@@ -332,8 +332,9 @@ for (const e of events) {
       if (!rules || k < 31) continue;
       const f = proOf(e, k);
       const sc = proScore(f, rules);
-      if (sc < cfg.pro.min) continue;
-      if (cfg.pro.skipWeakSector && f.rSectorOk === 0) continue; // 業種が20日で市場より-3%以下なら見送る（divreason-jp・pro-jp の reasonSims）
+      const skipNote = (why) => { (st.proSkips ??= []).push({ code: e.c, name: nameOf(e.c), date: dates[k], score: sc, why }); st.proSkips = st.proSkips.slice(-20); };
+      if (sc < cfg.pro.min) { skipNote(`点数${sc}（${cfg.pro.min}以上で買う）`); continue; }
+      if (cfg.pro.skipWeakSector && f.rSectorOk === 0) { skipNote('業種が弱い'); continue; } // 業種が20日で市場より-3%以下なら見送る（divreason-jp・pro-jp の reasonSims）
       const hit = rules.chosen.filter((c) => proScore(f, { chosen: [c] }) > 0).map(proLabel);
       if (rules.useIntra && f.timing === 'intraday') hit.push('場中の発表');
       reason += `／点数${sc}：${hit.join('・')}${Number.isFinite(f.yield) ? `（利回り${pct(f.yield)}%）` : ''}`;
@@ -375,6 +376,7 @@ for (const [k, cfg] of Object.entries(STRATS)) {
     holdings: st.positions.map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, entryDate: p.entryDate, daysHeld: p.held, shares: p.shares, unrealPct: pct(((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx - 1), costYen: Math.round(p.size), valueYen: Math.round(p.size * ((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx) })),
     nextBuys: st.pending.sort((a, b) => b.score - a.score).slice(0, 10).map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, late: p.late })),
     recentClosed: afterExit(st.closed.slice(-30).reverse()),
+    proSkips: (st.proSkips ?? []).slice().reverse(),
     equityHistory: st.equity,
   };
 }
