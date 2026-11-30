@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-11-30T03:29:35.170Z",
+  "updatedAt": "2026-11-30T22:48:32.497Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-11-30T03:29:33.059Z",
+    "chosenAt": "2026-11-30T22:48:28.645Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-11-27",
+  "lastDate": "2026-11-30",
   "capital": 300000,
-  "equityYen": 290607,
-  "returnPct": -3.1,
-  "spyReturnPct": -3.5,
-  "idleInSpyPct": 89.7,
-  "idlePct": 89.7,
+  "equityYen": 290866,
+  "returnPct": -3,
+  "spyReturnPct": -2.8,
+  "idleInSpyPct": 90.2,
+  "idlePct": 90.2,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,11 +27,11 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 1,
-      "daysLeft": 19,
-      "unrealPct": 3.3,
+      "daysHeld": 2,
+      "daysLeft": 18,
+      "unrealPct": -1.5,
       "costYen": 28964,
-      "valueYen": 29930
+      "valueYen": 28543
     }
   ],
   "nextBuys": [],
@@ -119,36 +119,6 @@
       "name": "Hewlett Packard Enterprise",
       "date": "2026-11-24",
       "rePct": -16.3
-    },
-    {
-      "t": "WMT",
-      "name": "Walmart",
-      "date": "2026-11-20",
-      "rePct": 1.5
-    },
-    {
-      "t": "ROST",
-      "name": "Ross Stores",
-      "date": "2026-11-20",
-      "rePct": -2.9
-    },
-    {
-      "t": "WSM",
-      "name": "Williams-Sonoma, Inc.",
-      "date": "2026-11-20",
-      "rePct": -4.5
-    },
-    {
-      "t": "KEYS",
-      "name": "Keysight Technologies",
-      "date": "2026-11-20",
-      "rePct": -7.1
-    },
-    {
-      "t": "INTU",
-      "name": "Intuit",
-      "date": "2026-11-20",
-      "rePct": -12.8
     }
   ],
   "recentClosed": [],
@@ -192,16 +162,20 @@
     {
       "date": "2026-11-27",
       "value": 290607
+    },
+    {
+      "date": "2026-11-30",
+      "value": 290866
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-11-30T03:29:33.712Z",
+    "chosenAt": "2026-11-30T22:48:29.549Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 288027,
-    "returnPct": -4,
+    "equityYen": 289900,
+    "returnPct": -3.4,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -222,11 +196,11 @@
         "name": "Analog Devices",
         "reason": "決算の翌日に+6.4%（2026-11-25）／点数4：EPSが大きく伸びた・50日線の近く・値幅が大きい・売買代金が大きい",
         "entryDate": "2026-11-27",
-        "daysHeld": 1,
-        "daysLeft": 39,
-        "unrealPct": 0.7,
+        "daysHeld": 2,
+        "daysLeft": 38,
+        "unrealPct": 2.1,
         "costYen": 28811,
-        "valueYen": 29005
+        "valueYen": 29413
       }
     ],
     "nextBuys": [],
@@ -271,6 +245,10 @@
       {
         "date": "2026-11-27",
         "value": 288027
+      },
+      {
+        "date": "2026-11-30",
+        "value": 289900
       }
     ]
   }
