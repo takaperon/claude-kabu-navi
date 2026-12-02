@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-02T17:29:53.253Z",
+  "updatedAt": "2026-12-02T22:49:32.661Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-02T17:29:51.006Z",
+    "chosenAt": "2026-12-02T22:49:29.354Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-01",
+  "lastDate": "2026-12-02",
   "capital": 300000,
-  "equityYen": 293060,
-  "returnPct": -2.3,
-  "spyReturnPct": -2,
-  "idleInSpyPct": 90.3,
-  "idlePct": 90.3,
+  "equityYen": 294035,
+  "returnPct": -2,
+  "spyReturnPct": -2.1,
+  "idleInSpyPct": 89.9,
+  "idlePct": 89.9,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,15 +27,39 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 2,
-      "daysLeft": 18,
-      "unrealPct": -1.5,
+      "daysHeld": 3,
+      "daysLeft": 17,
+      "unrealPct": 2.1,
       "costYen": 28964,
-      "valueYen": 28543
+      "valueYen": 29586
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "OKTA",
+      "name": "Okta, Inc.",
+      "date": "2026-12-02",
+      "rePct": 2
+    },
+    {
+      "t": "MRVL",
+      "name": "Marvell Technology",
+      "date": "2026-12-02",
+      "rePct": 0.2
+    },
+    {
+      "t": "CPRT",
+      "name": "Copart",
+      "date": "2026-12-02",
+      "rePct": -1.9
+    },
+    {
+      "t": "NTAP",
+      "name": "NetApp",
+      "date": "2026-12-02",
+      "rePct": -6.8
+    },
     {
       "t": "DE",
       "name": "Deere & Company",
@@ -95,30 +119,6 @@
       "name": "Autodesk",
       "date": "2026-11-25",
       "rePct": -3.5
-    },
-    {
-      "t": "A",
-      "name": "Agilent Technologies",
-      "date": "2026-11-24",
-      "rePct": 4.2
-    },
-    {
-      "t": "CRWD",
-      "name": "CrowdStrike",
-      "date": "2026-11-24",
-      "rePct": 0.9
-    },
-    {
-      "t": "J",
-      "name": "Jacobs Solutions",
-      "date": "2026-11-24",
-      "rePct": -3.5
-    },
-    {
-      "t": "HPE",
-      "name": "Hewlett Packard Enterprise",
-      "date": "2026-11-24",
-      "rePct": -16.3
     }
   ],
   "recentClosed": [],
@@ -170,15 +170,19 @@
     {
       "date": "2026-12-01",
       "value": 293060
+    },
+    {
+      "date": "2026-12-02",
+      "value": 294035
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-02T17:29:51.695Z",
+    "chosenAt": "2026-12-02T22:49:30.411Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 293387,
+    "equityYen": 293326,
     "returnPct": -2.2,
     "taxYen": 0,
     "trades": 0,
@@ -257,6 +261,10 @@
       {
         "date": "2026-12-01",
         "value": 293387
+      },
+      {
+        "date": "2026-12-02",
+        "value": 293326
       }
     ]
   }
