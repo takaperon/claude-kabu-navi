@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-03T21:35:25.573Z",
+  "updatedAt": "2026-12-03T22:48:28.415Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-03T21:35:22.711Z",
+    "chosenAt": "2026-12-03T22:48:25.303Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-02",
+  "lastDate": "2026-12-03",
   "capital": 300000,
-  "equityYen": 294035,
+  "equityYen": 293926,
   "returnPct": -2,
-  "spyReturnPct": -2.1,
-  "idleInSpyPct": 89.9,
-  "idlePct": 89.9,
+  "spyReturnPct": -2,
+  "idleInSpyPct": 90,
+  "idlePct": 90,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,15 +27,27 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 3,
-      "daysLeft": 17,
-      "unrealPct": 2.1,
+      "daysHeld": 4,
+      "daysLeft": 16,
+      "unrealPct": 1.4,
       "costYen": 28964,
-      "valueYen": 29586
+      "valueYen": 29362
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "CRM",
+      "name": "Salesforce",
+      "date": "2026-12-03",
+      "rePct": -4.9
+    },
+    {
+      "t": "HRL",
+      "name": "Hormel Foods",
+      "date": "2026-12-03",
+      "rePct": -11.6
+    },
     {
       "t": "OKTA",
       "name": "Okta, Inc.",
@@ -65,60 +77,6 @@
       "name": "Deere & Company",
       "date": "2026-11-27",
       "rePct": 2.1
-    },
-    {
-      "t": "HPQ",
-      "name": "HP Inc.",
-      "date": "2026-11-25",
-      "rePct": 11.5
-    },
-    {
-      "t": "ADI",
-      "name": "Analog Devices",
-      "date": "2026-11-25",
-      "rePct": 6.4
-    },
-    {
-      "t": "BBY",
-      "name": "Best Buy",
-      "date": "2026-11-25",
-      "rePct": 3
-    },
-    {
-      "t": "WDAY",
-      "name": "Workday, Inc.",
-      "date": "2026-11-25",
-      "rePct": 0.7
-    },
-    {
-      "t": "DELL",
-      "name": "Dell Technologies",
-      "date": "2026-11-25",
-      "rePct": 0.6
-    },
-    {
-      "t": "MDT",
-      "name": "Medtronic",
-      "date": "2026-11-25",
-      "rePct": -0.1
-    },
-    {
-      "t": "SJM",
-      "name": "J.M. Smucker Company (The)",
-      "date": "2026-11-25",
-      "rePct": -0.6
-    },
-    {
-      "t": "DLTR",
-      "name": "Dollar Tree",
-      "date": "2026-11-25",
-      "rePct": -1.6
-    },
-    {
-      "t": "ADSK",
-      "name": "Autodesk",
-      "date": "2026-11-25",
-      "rePct": -3.5
     }
   ],
   "recentClosed": [],
@@ -174,15 +132,19 @@
     {
       "date": "2026-12-02",
       "value": 294035
+    },
+    {
+      "date": "2026-12-03",
+      "value": 293926
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-03T21:35:23.363Z",
+    "chosenAt": "2026-12-03T22:48:26.121Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 293326,
+    "equityYen": 293428,
     "returnPct": -2.2,
     "taxYen": 0,
     "trades": 0,
@@ -265,6 +227,10 @@
       {
         "date": "2026-12-02",
         "value": 293326
+      },
+      {
+        "date": "2026-12-03",
+        "value": 293428
       }
     ]
   }
