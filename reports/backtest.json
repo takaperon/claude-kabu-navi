@@ -166,7 +166,7 @@
         "test": {
           "n": 137,
           "winRate": 0.3066,
-          "avgRet": -0.0161,
+          "avgRet": -0.0162,
           "medRet": -0.0626,
           "profitFactor": 0.82
         },
@@ -175,7 +175,7 @@
           "maxDDPct": 61.1
         },
         "portTest": {
-          "returnPct": -23.7,
+          "returnPct": -23.8,
           "maxDDPct": 38.1
         }
       },
@@ -191,7 +191,7 @@
         "test": {
           "n": 137,
           "winRate": 0.3212,
-          "avgRet": -0.0368,
+          "avgRet": -0.0371,
           "medRet": -0.08,
           "profitFactor": 0.69
         },
@@ -200,8 +200,8 @@
           "maxDDPct": 91.4
         },
         "portTest": {
-          "returnPct": -42.8,
-          "maxDDPct": 45.2
+          "returnPct": -43,
+          "maxDDPct": 45.5
         }
       },
       "day2_open_hold20": {
@@ -216,7 +216,7 @@
         "test": {
           "n": 136,
           "winRate": 0.3382,
-          "avgRet": -0.0553,
+          "avgRet": -0.0557,
           "medRet": -0.0788,
           "profitFactor": 0.5
         },
@@ -225,32 +225,32 @@
           "maxDDPct": 90.1
         },
         "portTest": {
-          "returnPct": -54.5,
-          "maxDDPct": 55.7
+          "returnPct": -54.7,
+          "maxDDPct": 55.8
         }
       },
       "day21_open_hold20": {
         "name": "上場から1か月後の寄りで買って20日持つ",
         "train": {
-          "n": 280,
-          "winRate": 0.3893,
-          "avgRet": -0.0256,
+          "n": 281,
+          "winRate": 0.3915,
+          "avgRet": -0.0255,
           "medRet": -0.0408,
           "profitFactor": 0.73
         },
         "test": {
           "n": 137,
-          "winRate": 0.4672,
-          "avgRet": 0.0235,
-          "medRet": -0.0029,
-          "profitFactor": 1.35
+          "winRate": 0.4453,
+          "avgRet": 0.0219,
+          "medRet": -0.0082,
+          "profitFactor": 1.32
         },
         "portTrain": {
-          "returnPct": -55.9,
+          "returnPct": -55.8,
           "maxDDPct": 65.4
         },
         "portTest": {
-          "returnPct": 32.2,
+          "returnPct": 29.3,
           "maxDDPct": 22.2
         }
       },
@@ -281,30 +281,30 @@
       }
     }
   },
-  "generatedAt": "2026-12-03T12:37:13.075Z",
-  "days": 1239,
+  "generatedAt": "2026-12-04T19:04:57.710Z",
+  "days": 1240,
   "universe": 3703,
   "fins": {
-    "days": 1854,
-    "rows": 96836,
+    "days": 1855,
+    "rows": 96862,
     "events": {
       "earn_up": 5989,
       "earn_down": 4207,
       "guidance": 4195,
-      "div_up": 9734,
-      "results": 72396
+      "div_up": 9735,
+      "results": 72399
     }
   },
   "periods": {
     "train": {
       "name": "学習期間",
       "from": "2021-11-08",
-      "to": "2024-11-18"
+      "to": "2024-11-19"
     },
     "test": {
       "name": "テスト期間",
-      "from": "2024-11-19",
-      "to": "2026-12-03"
+      "from": "2024-11-20",
+      "to": "2026-12-04"
     }
   },
   "rules": {
@@ -321,95 +321,95 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 5405,
-            "winRate": 0.466,
-            "avgRet": -0.0026,
+            "n": 5409,
+            "winRate": 0.4659,
+            "avgRet": -0.0027,
             "medRet": -0.0042,
             "profitFactor": 0.9
           },
           "test": {
-            "n": 3907,
-            "winRate": 0.4456,
+            "n": 3908,
+            "winRate": 0.446,
             "avgRet": -0.0045,
-            "medRet": -0.006,
+            "medRet": -0.0059,
             "profitFactor": 0.85
           },
           "portfolioTrain": {
-            "final": 365367,
-            "returnPct": -63.5,
+            "final": 358549,
+            "returnPct": -64.1,
             "maxDDPct": 72.5,
-            "trades": 1392,
+            "trades": 1394,
             "yearly": {
               "2021": 3.2,
               "2022": -41.1,
               "2023": -4.2,
-              "2024": -37.3
+              "2024": -38.5
             }
           },
           "portfolioTest": {
-            "final": 530368,
-            "returnPct": -47,
-            "maxDDPct": 48.3,
-            "trades": 962,
+            "final": 513493,
+            "returnPct": -48.7,
+            "maxDDPct": 51,
+            "trades": 966,
             "yearly": {
-              "2024": -7,
-              "2025": -23.7,
-              "2026": -25.3
+              "2024": -0.1,
+              "2025": -31,
+              "2026": -25.5
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 5405,
-            "winRate": 0.481,
+            "n": 5409,
+            "winRate": 0.4809,
             "avgRet": 0.0026,
             "medRet": -0.0026,
             "profitFactor": 1.08
           },
           "test": {
-            "n": 3904,
-            "winRate": 0.469,
+            "n": 3901,
+            "winRate": 0.4691,
             "avgRet": -0.0013,
             "medRet": -0.0052,
             "profitFactor": 0.96
           },
           "portfolioTrain": {
-            "final": 715117,
-            "returnPct": -28.5,
+            "final": 697259,
+            "returnPct": -30.3,
             "maxDDPct": 44.4,
-            "trades": 713,
+            "trades": 714,
             "yearly": {
               "2021": 4.4,
               "2022": -6.8,
               "2023": -5.1,
-              "2024": -22.6
+              "2024": -24.5
             }
           },
           "portfolioTest": {
-            "final": 511768,
-            "returnPct": -48.8,
-            "maxDDPct": 58.6,
-            "trades": 488,
+            "final": 614913,
+            "returnPct": -38.5,
+            "maxDDPct": 52.2,
+            "trades": 487,
             "yearly": {
-              "2024": 1,
-              "2025": -18.1,
-              "2026": -38.1
+              "2024": 8.8,
+              "2025": -14,
+              "2026": -34.3
             }
           }
         },
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 5405,
-            "winRate": 0.4666,
+            "n": 5409,
+            "winRate": 0.4664,
             "avgRet": 0.0013,
             "medRet": -0.0048,
             "profitFactor": 1.04
           },
           "test": {
-            "n": 3904,
-            "winRate": 0.4547,
+            "n": 3901,
+            "winRate": 0.4548,
             "avgRet": -0.0003,
             "medRet": -0.0086,
             "profitFactor": 0.99
@@ -427,14 +427,14 @@
             }
           },
           "portfolioTest": {
-            "final": 731245,
-            "returnPct": -26.9,
-            "maxDDPct": 28.3,
-            "trades": 724,
+            "final": 763792,
+            "returnPct": -23.6,
+            "maxDDPct": 25.1,
+            "trades": 721,
             "yearly": {
-              "2024": -4.3,
-              "2025": -6.6,
-              "2026": -18.2
+              "2024": -0.1,
+              "2025": -5.8,
+              "2026": -18.8
             }
           }
         }
@@ -446,17 +446,17 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 25283,
-            "winRate": 0.4341,
+            "n": 25316,
+            "winRate": 0.4342,
             "avgRet": -0.0067,
             "medRet": -0.0074,
             "profitFactor": 0.77
           },
           "test": {
-            "n": 20651,
-            "winRate": 0.4491,
+            "n": 20621,
+            "winRate": 0.449,
             "avgRet": -0.0031,
-            "medRet": -0.006,
+            "medRet": -0.0061,
             "profitFactor": 0.9
           },
           "portfolioTrain": {
@@ -472,32 +472,32 @@
             }
           },
           "portfolioTest": {
-            "final": 282051,
-            "returnPct": -71.8,
-            "maxDDPct": 74.3,
-            "trades": 988,
+            "final": 270879,
+            "returnPct": -72.9,
+            "maxDDPct": 73.5,
+            "trades": 986,
             "yearly": {
-              "2024": 3.1,
-              "2025": -45.4,
-              "2026": -49.9
+              "2024": -7.8,
+              "2025": -52.4,
+              "2026": -38.2
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 25283,
-            "winRate": 0.449,
+            "n": 25316,
+            "winRate": 0.4492,
             "avgRet": -0.0056,
             "medRet": -0.0076,
             "profitFactor": 0.84
           },
           "test": {
-            "n": 20615,
-            "winRate": 0.4696,
+            "n": 20585,
+            "winRate": 0.4693,
             "avgRet": 0.0002,
-            "medRet": -0.0051,
-            "profitFactor": 1.01
+            "medRet": -0.0052,
+            "profitFactor": 1
           },
           "portfolioTrain": {
             "final": 243565,
@@ -512,32 +512,32 @@
             }
           },
           "portfolioTest": {
-            "final": 392576,
-            "returnPct": -60.7,
-            "maxDDPct": 63.6,
+            "final": 297562,
+            "returnPct": -70.2,
+            "maxDDPct": 71,
             "trades": 490,
             "yearly": {
-              "2024": -2.2,
-              "2025": -40.5,
-              "2026": -32.6
+              "2024": -9.6,
+              "2025": -56.9,
+              "2026": -23.7
             }
           }
         },
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 25283,
-            "winRate": 0.4314,
-            "avgRet": -0.0039,
+            "n": 25316,
+            "winRate": 0.4316,
+            "avgRet": -0.0038,
             "medRet": -0.0109,
-            "profitFactor": 0.87
+            "profitFactor": 0.88
           },
           "test": {
-            "n": 20615,
-            "winRate": 0.4502,
+            "n": 20585,
+            "winRate": 0.4499,
             "avgRet": 0.0005,
             "medRet": -0.0093,
-            "profitFactor": 1.02
+            "profitFactor": 1.01
           },
           "portfolioTrain": {
             "final": 225373,
@@ -552,14 +552,14 @@
             }
           },
           "portfolioTest": {
-            "final": 564406,
-            "returnPct": -43.6,
-            "maxDDPct": 52.7,
-            "trades": 1023,
+            "final": 654961,
+            "returnPct": -34.5,
+            "maxDDPct": 48.2,
+            "trades": 1020,
             "yearly": {
-              "2024": -11.9,
-              "2025": -32.5,
-              "2026": -5.1
+              "2024": 1.6,
+              "2025": -31.5,
+              "2026": -5.9
             }
           }
         }
@@ -571,55 +571,55 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 65358,
-            "winRate": 0.4912,
+            "n": 65439,
+            "winRate": 0.4911,
             "avgRet": 0.0003,
             "medRet": -0.0007,
             "profitFactor": 1.02
           },
           "test": {
-            "n": 56636,
+            "n": 56560,
             "winRate": 0.4995,
             "avgRet": 0.0006,
             "medRet": -0.0001,
             "profitFactor": 1.03
           },
           "portfolioTrain": {
-            "final": 1148543,
-            "returnPct": 14.9,
+            "final": 1156020,
+            "returnPct": 15.6,
             "maxDDPct": 23,
-            "trades": 1320,
+            "trades": 1323,
             "yearly": {
               "2021": 0,
               "2022": 2.6,
               "2023": 34.9,
-              "2024": -17
+              "2024": -16.5
             }
           },
           "portfolioTest": {
-            "final": 963655,
-            "returnPct": -3.6,
+            "final": 1069866,
+            "returnPct": 7,
             "maxDDPct": 32.5,
-            "trades": 980,
+            "trades": 982,
             "yearly": {
-              "2024": -1.3,
-              "2025": 14.8,
-              "2026": -15
+              "2024": -1.6,
+              "2025": 29.4,
+              "2026": -16
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 65357,
-            "winRate": 0.489,
-            "avgRet": -0.0002,
-            "medRet": -0.0015,
-            "profitFactor": 0.99
+            "n": 65438,
+            "winRate": 0.4892,
+            "avgRet": -0.0001,
+            "medRet": -0.0014,
+            "profitFactor": 1
           },
           "test": {
-            "n": 56177,
-            "winRate": 0.5171,
+            "n": 56289,
+            "winRate": 0.5175,
             "avgRet": 0.005,
             "medRet": 0.0023,
             "profitFactor": 1.18
@@ -637,54 +637,54 @@
             }
           },
           "portfolioTest": {
-            "final": 623733,
-            "returnPct": -37.6,
-            "maxDDPct": 44.9,
+            "final": 854082,
+            "returnPct": -14.6,
+            "maxDDPct": 35.5,
             "trades": 490,
             "yearly": {
-              "2024": -1.1,
-              "2025": -9.2,
-              "2026": -30.5
+              "2024": 2.7,
+              "2025": 1.8,
+              "2026": -18.3
             }
           }
         },
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 65359,
-            "winRate": 0.4778,
+            "n": 65440,
+            "winRate": 0.478,
             "avgRet": 0.0002,
-            "medRet": -0.0031,
+            "medRet": -0.003,
             "profitFactor": 1.01
           },
           "test": {
-            "n": 56177,
-            "winRate": 0.4986,
-            "avgRet": 0.003,
-            "medRet": -0.0002,
-            "profitFactor": 1.11
+            "n": 56289,
+            "winRate": 0.4989,
+            "avgRet": 0.0031,
+            "medRet": -0.0001,
+            "profitFactor": 1.12
           },
           "portfolioTrain": {
-            "final": 1335462,
-            "returnPct": 33.5,
+            "final": 1342737,
+            "returnPct": 34.3,
             "maxDDPct": 21.5,
-            "trades": 756,
+            "trades": 758,
             "yearly": {
               "2021": 0,
               "2022": 4.2,
               "2023": 14.2,
-              "2024": 12.2
+              "2024": 12.8
             }
           },
           "portfolioTest": {
-            "final": 1121736,
-            "returnPct": 12.2,
-            "maxDDPct": 25.7,
-            "trades": 611,
+            "final": 1043793,
+            "returnPct": 4.4,
+            "maxDDPct": 28.9,
+            "trades": 610,
             "yearly": {
-              "2024": 1.6,
-              "2025": 13.9,
-              "2026": -3
+              "2024": 4,
+              "2025": 8.2,
+              "2026": -7.3
             }
           }
         }
@@ -696,15 +696,15 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 34358,
+            "n": 34420,
             "winRate": 0.5296,
             "avgRet": 0.0096,
             "medRet": 0.0049,
             "profitFactor": 1.35
           },
           "test": {
-            "n": 29659,
-            "winRate": 0.5039,
+            "n": 29635,
+            "winRate": 0.5038,
             "avgRet": 0.0081,
             "medRet": 0.0007,
             "profitFactor": 1.26
@@ -722,32 +722,32 @@
             }
           },
           "portfolioTest": {
-            "final": 526296,
-            "returnPct": -47.4,
-            "maxDDPct": 67.7,
-            "trades": 988,
+            "final": 598379,
+            "returnPct": -40.2,
+            "maxDDPct": 62,
+            "trades": 986,
             "yearly": {
-              "2024": -9.1,
-              "2025": 31.9,
-              "2026": -56.1
+              "2024": -6.5,
+              "2025": 9.2,
+              "2026": -41.4
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 34357,
-            "winRate": 0.5272,
+            "n": 34419,
+            "winRate": 0.5273,
             "avgRet": 0.0145,
             "medRet": 0.0068,
             "profitFactor": 1.37
           },
           "test": {
-            "n": 28489,
-            "winRate": 0.467,
-            "avgRet": 0.004,
-            "medRet": -0.0079,
-            "profitFactor": 1.09
+            "n": 28616,
+            "winRate": 0.4688,
+            "avgRet": 0.0044,
+            "medRet": -0.0075,
+            "profitFactor": 1.1
           },
           "portfolioTrain": {
             "final": 250157,
@@ -762,54 +762,54 @@
             }
           },
           "portfolioTest": {
-            "final": 482105,
-            "returnPct": -51.8,
-            "maxDDPct": 65.1,
-            "trades": 490,
+            "final": 413563,
+            "returnPct": -58.6,
+            "maxDDPct": 64,
+            "trades": 489,
             "yearly": {
-              "2024": -0.4,
-              "2025": 16.7,
-              "2026": -58.5
+              "2024": -1.3,
+              "2025": -25.3,
+              "2026": -43.9
             }
           }
         },
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 34358,
-            "winRate": 0.4864,
+            "n": 34420,
+            "winRate": 0.4865,
             "avgRet": 0.011,
             "medRet": -0.0035,
             "profitFactor": 1.32
           },
           "test": {
-            "n": 28489,
-            "winRate": 0.4235,
-            "avgRet": 0.0012,
-            "medRet": -0.0274,
+            "n": 28616,
+            "winRate": 0.424,
+            "avgRet": 0.0013,
+            "medRet": -0.0273,
             "profitFactor": 1.03
           },
           "portfolioTrain": {
-            "final": 359814,
-            "returnPct": -64,
+            "final": 366102,
+            "returnPct": -63.4,
             "maxDDPct": 64.6,
-            "trades": 1366,
+            "trades": 1372,
             "yearly": {
               "2021": -8.8,
               "2022": -48.7,
               "2023": -3.5,
-              "2024": -20.4
+              "2024": -19
             }
           },
           "portfolioTest": {
-            "final": 770245,
-            "returnPct": -23,
+            "final": 820008,
+            "returnPct": -18,
             "maxDDPct": 41.3,
             "trades": 1042,
             "yearly": {
-              "2024": 4.2,
-              "2025": -3.2,
-              "2026": -23.6
+              "2024": 7.8,
+              "2025": -2.6,
+              "2026": -21.9
             }
           }
         }
@@ -835,26 +835,26 @@
             "profitFactor": 0.97
           },
           "portfolioTrain": {
-            "final": 1256205,
-            "returnPct": 25.6,
-            "maxDDPct": 23.1,
+            "final": 1213733,
+            "returnPct": 21.4,
+            "maxDDPct": 16.1,
             "trades": 1430,
             "yearly": {
-              "2021": 3.2,
-              "2022": 5,
-              "2023": 12.4,
-              "2024": 3.2
+              "2021": 1.7,
+              "2022": -5.6,
+              "2023": 12.2,
+              "2024": 12.6
             }
           },
           "portfolioTest": {
-            "final": 896547,
-            "returnPct": -10.3,
-            "maxDDPct": 27.4,
+            "final": 810215,
+            "returnPct": -19,
+            "maxDDPct": 33.1,
             "trades": 980,
             "yearly": {
-              "2024": -0.9,
-              "2025": 4.2,
-              "2026": -13.2
+              "2024": 0.6,
+              "2025": 14.8,
+              "2026": -29.9
             }
           }
         },
@@ -875,26 +875,26 @@
             "profitFactor": 1.08
           },
           "portfolioTrain": {
-            "final": 1403111,
-            "returnPct": 40.3,
-            "maxDDPct": 18.5,
+            "final": 1187600,
+            "returnPct": 18.8,
+            "maxDDPct": 19,
             "trades": 720,
             "yearly": {
-              "2021": 4.3,
-              "2022": -5.5,
-              "2023": 13.2,
-              "2024": 25.7
+              "2021": 1.8,
+              "2022": 11.2,
+              "2023": -3.1,
+              "2024": 8.2
             }
           },
           "portfolioTest": {
-            "final": 956735,
-            "returnPct": -4.3,
-            "maxDDPct": 25.1,
+            "final": 989065,
+            "returnPct": -1.1,
+            "maxDDPct": 36.5,
             "trades": 490,
             "yearly": {
-              "2024": 1.8,
-              "2025": 4.3,
-              "2026": -9.9
+              "2024": 11.3,
+              "2025": 29.1,
+              "2026": -31.2
             }
           }
         },
@@ -915,26 +915,26 @@
             "profitFactor": 1.08
           },
           "portfolioTrain": {
-            "final": 1305568,
-            "returnPct": 30.6,
-            "maxDDPct": 18.3,
-            "trades": 763,
+            "final": 1136319,
+            "returnPct": 13.6,
+            "maxDDPct": 19.5,
+            "trades": 761,
             "yearly": {
-              "2021": 4.4,
-              "2022": -11.3,
-              "2023": 28,
-              "2024": 10.2
+              "2021": 1.8,
+              "2022": -12.9,
+              "2023": 11.4,
+              "2024": 15
             }
           },
           "portfolioTest": {
-            "final": 1018266,
-            "returnPct": 1.8,
-            "maxDDPct": 27,
-            "trades": 526,
+            "final": 1125792,
+            "returnPct": 12.6,
+            "maxDDPct": 21,
+            "trades": 525,
             "yearly": {
-              "2024": 4,
-              "2025": 18.2,
-              "2026": -17.2
+              "2024": 1.8,
+              "2025": 30.2,
+              "2026": -15.1
             }
           }
         }
@@ -946,14 +946,14 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 15922,
+            "n": 15925,
             "winRate": 0.505,
             "avgRet": 0.0038,
             "medRet": 0.0006,
             "profitFactor": 1.16
           },
           "test": {
-            "n": 12834,
+            "n": 12831,
             "winRate": 0.4991,
             "avgRet": -0.0002,
             "medRet": -0.0002,
@@ -986,7 +986,7 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 15922,
+            "n": 15925,
             "winRate": 0.5306,
             "avgRet": 0.0091,
             "medRet": 0.0046,
@@ -994,7 +994,7 @@
           },
           "test": {
             "n": 12828,
-            "winRate": 0.5228,
+            "winRate": 0.5229,
             "avgRet": 0.0056,
             "medRet": 0.0036,
             "profitFactor": 1.2
@@ -1026,7 +1026,7 @@
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 15922,
+            "n": 15925,
             "winRate": 0.5094,
             "avgRet": 0.0065,
             "medRet": 0.0014,
@@ -1034,7 +1034,7 @@
           },
           "test": {
             "n": 12828,
-            "winRate": 0.5064,
+            "winRate": 0.5065,
             "avgRet": 0.0051,
             "medRet": 0.0011,
             "profitFactor": 1.19
@@ -1052,14 +1052,14 @@
             }
           },
           "portfolioTest": {
-            "final": 751527,
-            "returnPct": -24.8,
-            "maxDDPct": 30,
-            "trades": 566,
+            "final": 770118,
+            "returnPct": -23,
+            "maxDDPct": 29.9,
+            "trades": 569,
             "yearly": {
               "2024": 5.4,
               "2025": -16.8,
-              "2026": -14.3
+              "2026": -12.2
             }
           }
         }
@@ -1446,15 +1446,15 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 2512,
-            "winRate": 0.5545,
+            "n": 2513,
+            "winRate": 0.5543,
             "avgRet": 0.0118,
             "medRet": 0.0072,
             "profitFactor": 1.66
           },
           "test": {
             "n": 2370,
-            "winRate": 0.5165,
+            "winRate": 0.5169,
             "avgRet": 0.0021,
             "medRet": 0.0024,
             "profitFactor": 1.09
@@ -1472,29 +1472,29 @@
             }
           },
           "portfolioTest": {
-            "final": 1370921,
-            "returnPct": 37.1,
+            "final": 1371755,
+            "returnPct": 37.2,
             "maxDDPct": 12.9,
-            "trades": 622,
+            "trades": 623,
             "yearly": {
               "2024": 4.3,
               "2025": 9.2,
-              "2026": 20.3
+              "2026": 20.4
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 2512,
-            "winRate": 0.5681,
+            "n": 2513,
+            "winRate": 0.5682,
             "avgRet": 0.0153,
             "medRet": 0.0107,
             "profitFactor": 1.69
           },
           "test": {
-            "n": 2369,
-            "winRate": 0.5192,
+            "n": 2368,
+            "winRate": 0.519,
             "avgRet": 0.0062,
             "medRet": 0.0038,
             "profitFactor": 1.22
@@ -1526,15 +1526,15 @@
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 2512,
-            "winRate": 0.5486,
+            "n": 2513,
+            "winRate": 0.5487,
             "avgRet": 0.0127,
             "medRet": 0.0081,
-            "profitFactor": 1.55
+            "profitFactor": 1.56
           },
           "test": {
-            "n": 2369,
-            "winRate": 0.4977,
+            "n": 2368,
+            "winRate": 0.4975,
             "avgRet": 0.005,
             "medRet": -0.0006,
             "profitFactor": 1.18
@@ -1578,9 +1578,9 @@
             "profitFactor": 1.28
           },
           "test": {
-            "n": 509,
-            "winRate": 0.4735,
-            "avgRet": -0.0069,
+            "n": 510,
+            "winRate": 0.4725,
+            "avgRet": -0.007,
             "medRet": -0.0017,
             "profitFactor": 0.77
           },
@@ -1597,14 +1597,14 @@
             }
           },
           "portfolioTest": {
-            "final": 724143,
-            "returnPct": -27.6,
+            "final": 722034,
+            "returnPct": -27.8,
             "maxDDPct": 31,
-            "trades": 328,
+            "trades": 329,
             "yearly": {
               "2024": 0,
               "2025": -10,
-              "2026": -19.6
+              "2026": -19.8
             }
           }
         },
@@ -1618,10 +1618,10 @@
             "profitFactor": 1.65
           },
           "test": {
-            "n": 507,
-            "winRate": 0.5069,
-            "avgRet": -0.0049,
-            "medRet": 0.0016,
+            "n": 508,
+            "winRate": 0.5079,
+            "avgRet": -0.0047,
+            "medRet": 0.0019,
             "profitFactor": 0.86
           },
           "portfolioTrain": {
@@ -1637,14 +1637,14 @@
             }
           },
           "portfolioTest": {
-            "final": 870536,
-            "returnPct": -12.9,
-            "maxDDPct": 23,
-            "trades": 258,
+            "final": 880993,
+            "returnPct": -11.9,
+            "maxDDPct": 23.3,
+            "trades": 259,
             "yearly": {
               "2024": 0.2,
               "2025": -3.3,
-              "2026": -10.2
+              "2026": -9.1
             }
           }
         },
@@ -1658,11 +1658,11 @@
             "profitFactor": 1.41
           },
           "test": {
-            "n": 507,
-            "winRate": 0.4832,
-            "avgRet": -0.0025,
-            "medRet": -0.0009,
-            "profitFactor": 0.92
+            "n": 508,
+            "winRate": 0.4843,
+            "avgRet": -0.0023,
+            "medRet": -0.0006,
+            "profitFactor": 0.93
           },
           "portfolioTrain": {
             "final": 1183636,
@@ -1677,14 +1677,14 @@
             }
           },
           "portfolioTest": {
-            "final": 936657,
-            "returnPct": -6.3,
+            "final": 947570,
+            "returnPct": -5.2,
             "maxDDPct": 14.6,
-            "trades": 277,
+            "trades": 278,
             "yearly": {
               "2024": 0.2,
               "2025": -0.5,
-              "2026": -6.1
+              "2026": -5
             }
           }
         }
@@ -1946,15 +1946,15 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 1543,
-            "winRate": 0.5321,
+            "n": 1544,
+            "winRate": 0.5317,
             "avgRet": 0.0084,
             "medRet": 0.0032,
-            "profitFactor": 1.47
+            "profitFactor": 1.46
           },
           "test": {
-            "n": 1731,
-            "winRate": 0.5113,
+            "n": 1730,
+            "winRate": 0.5116,
             "avgRet": 0.0022,
             "medRet": 0.0012,
             "profitFactor": 1.1
@@ -1986,15 +1986,15 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 1543,
-            "winRate": 0.5535,
+            "n": 1544,
+            "winRate": 0.5538,
             "avgRet": 0.0121,
-            "medRet": 0.0081,
+            "medRet": 0.0082,
             "profitFactor": 1.54
           },
           "test": {
-            "n": 1731,
-            "winRate": 0.528,
+            "n": 1730,
+            "winRate": 0.5277,
             "avgRet": 0.0101,
             "medRet": 0.0047,
             "profitFactor": 1.39
@@ -2026,15 +2026,15 @@
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 1543,
-            "winRate": 0.5301,
+            "n": 1544,
+            "winRate": 0.5304,
             "avgRet": 0.0089,
-            "medRet": 0.0051,
-            "profitFactor": 1.37
+            "medRet": 0.0052,
+            "profitFactor": 1.38
           },
           "test": {
-            "n": 1731,
-            "winRate": 0.5026,
+            "n": 1730,
+            "winRate": 0.5023,
             "avgRet": 0.0068,
             "medRet": 0.0008,
             "profitFactor": 1.26
@@ -2071,15 +2071,15 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 2316,
-            "winRate": 0.5497,
+            "n": 2317,
+            "winRate": 0.5494,
             "avgRet": 0.011,
-            "medRet": 0.0066,
+            "medRet": 0.0064,
             "profitFactor": 1.61
           },
           "test": {
             "n": 2216,
-            "winRate": 0.5113,
+            "winRate": 0.5117,
             "avgRet": 0.0011,
             "medRet": 0.0016,
             "profitFactor": 1.05
@@ -2097,10 +2097,10 @@
             }
           },
           "portfolioTest": {
-            "final": 1267823,
-            "returnPct": 26.8,
+            "final": 1268594,
+            "returnPct": 26.9,
             "maxDDPct": 15.1,
-            "trades": 602,
+            "trades": 603,
             "yearly": {
               "2024": 4.3,
               "2025": 5,
@@ -2111,15 +2111,15 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 2316,
-            "winRate": 0.5609,
+            "n": 2317,
+            "winRate": 0.5611,
             "avgRet": 0.014,
             "medRet": 0.0099,
             "profitFactor": 1.63
           },
           "test": {
-            "n": 2215,
-            "winRate": 0.5156,
+            "n": 2214,
+            "winRate": 0.5154,
             "avgRet": 0.0051,
             "medRet": 0.003,
             "profitFactor": 1.18
@@ -2151,15 +2151,15 @@
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 2316,
-            "winRate": 0.5415,
+            "n": 2317,
+            "winRate": 0.5416,
             "avgRet": 0.0117,
             "medRet": 0.0072,
             "profitFactor": 1.51
           },
           "test": {
-            "n": 2215,
-            "winRate": 0.4944,
+            "n": 2214,
+            "winRate": 0.4941,
             "avgRet": 0.0042,
             "medRet": -0.0011,
             "profitFactor": 1.15
@@ -2196,16 +2196,16 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 1660,
-            "winRate": 0.5759,
-            "avgRet": 0.0154,
+            "n": 1661,
+            "winRate": 0.5756,
+            "avgRet": 0.0153,
             "medRet": 0.0102,
-            "profitFactor": 1.92
+            "profitFactor": 1.91
           },
           "test": {
             "n": 1532,
-            "winRate": 0.5189,
-            "avgRet": 0.0033,
+            "winRate": 0.5196,
+            "avgRet": 0.0034,
             "medRet": 0.0031,
             "profitFactor": 1.14
           },
@@ -2222,30 +2222,30 @@
             }
           },
           "portfolioTest": {
-            "final": 1393891,
-            "returnPct": 39.4,
+            "final": 1394739,
+            "returnPct": 39.5,
             "maxDDPct": 13.3,
-            "trades": 526,
+            "trades": 527,
             "yearly": {
               "2024": 5.5,
               "2025": 20.3,
-              "2026": 9.8
+              "2026": 9.9
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 1660,
-            "winRate": 0.588,
+            "n": 1661,
+            "winRate": 0.5882,
             "avgRet": 0.0187,
             "medRet": 0.0135,
             "profitFactor": 1.91
           },
           "test": {
-            "n": 1531,
-            "winRate": 0.5127,
-            "avgRet": 0.0065,
+            "n": 1530,
+            "winRate": 0.5124,
+            "avgRet": 0.0064,
             "medRet": 0.003,
             "profitFactor": 1.22
           },
@@ -2276,15 +2276,15 @@
         "stop": {
           "name": "損切り-8%／利確+15%／最大10日",
           "train": {
-            "n": 1660,
-            "winRate": 0.5729,
+            "n": 1661,
+            "winRate": 0.5731,
             "avgRet": 0.0164,
             "medRet": 0.0129,
-            "profitFactor": 1.76
+            "profitFactor": 1.77
           },
           "test": {
-            "n": 1531,
-            "winRate": 0.4964,
+            "n": 1530,
+            "winRate": 0.4961,
             "avgRet": 0.0056,
             "medRet": -0.001,
             "profitFactor": 1.2
@@ -2457,66 +2457,66 @@
         }
       },
       "portfolioTest": {
-        "final": 1104146,
-        "returnPct": 10.4,
+        "final": 1104810,
+        "returnPct": 10.5,
         "maxDDPct": 17.5,
-        "trades": 536,
+        "trades": 537,
         "yearly": {
           "2024": 3.8,
           "2025": 1.3,
-          "2026": 5
+          "2026": 5.1
         }
       }
     },
     "combo_b": {
       "name": "組み合わせB：上方修正＋上向き(10日) → 増配(5日) → 押し目(10日、最大5銘柄)",
       "portfolioTrain": {
-        "final": 2026458,
-        "returnPct": 102.6,
+        "final": 2034411,
+        "returnPct": 103.4,
         "maxDDPct": 27,
-        "trades": 816,
+        "trades": 817,
         "yearly": {
           "2021": -2.3,
           "2022": 34.6,
           "2023": 21.2,
-          "2024": 27.2
+          "2024": 27.7
         }
       },
       "portfolioTest": {
-        "final": 1001276,
-        "returnPct": 0.1,
-        "maxDDPct": 23.2,
-        "trades": 558,
+        "final": 1109942,
+        "returnPct": 11,
+        "maxDDPct": 21.3,
+        "trades": 564,
         "yearly": {
-          "2024": -0.1,
-          "2025": 4.6,
-          "2026": -4.2
+          "2024": 3.4,
+          "2025": 1.7,
+          "2026": 5.6
         }
       }
     },
     "combo_c": {
       "name": "組み合わせC：上方修正＋上向き(10日) → 押し目(10日、最大5銘柄)",
       "portfolioTrain": {
-        "final": 1260767,
-        "returnPct": 26.1,
+        "final": 1265688,
+        "returnPct": 26.6,
         "maxDDPct": 33.1,
-        "trades": 594,
+        "trades": 595,
         "yearly": {
           "2021": -1.9,
           "2022": 11.5,
           "2023": 19.9,
-          "2024": -3.9
+          "2024": -3.5
         }
       },
       "portfolioTest": {
-        "final": 1097029,
-        "returnPct": 9.7,
-        "maxDDPct": 22.9,
-        "trades": 430,
+        "final": 1633698,
+        "returnPct": 63.4,
+        "maxDDPct": 20.8,
+        "trades": 428,
         "yearly": {
-          "2024": -2.6,
-          "2025": 12.3,
-          "2026": 0.3
+          "2024": 0.8,
+          "2025": 41,
+          "2026": 14.9
         }
       }
     },
@@ -2535,10 +2535,10 @@
         }
       },
       "portfolioTest": {
-        "final": 1117273,
-        "returnPct": 11.7,
+        "final": 1117945,
+        "returnPct": 11.8,
         "maxDDPct": 18.4,
-        "trades": 500,
+        "trades": 501,
         "yearly": {
           "2024": 3.9,
           "2025": -2.1,
@@ -2551,16 +2551,16 @@
     "name": "無作為に10日保有×200回",
     "train": {
       "runs": 200,
-      "avgReturnPct": 3.9,
-      "p10": -20,
-      "p90": 35.2,
-      "avgMaxDDPct": 27.1
+      "avgReturnPct": 5.2,
+      "p10": -18.5,
+      "p90": 32.8,
+      "avgMaxDDPct": 27.3
     },
     "test": {
       "runs": 200,
-      "avgReturnPct": 9.9,
-      "p10": -11.7,
-      "p90": 37.1,
+      "avgReturnPct": 9.4,
+      "p10": -15.9,
+      "p90": 36.2,
       "avgMaxDDPct": 24.7
     }
   },
@@ -2568,17 +2568,17 @@
     "ev_div_up|hold5": {
       "name": "配当予想の引き上げ（+5%以上） / 5日保有",
       "fullPeriod": {
-        "final": 3186578,
-        "returnPct": 218.7,
+        "final": 3188517,
+        "returnPct": 218.9,
         "maxDDPct": 25.4,
-        "trades": 1453,
+        "trades": 1454,
         "yearly": {
           "2021": -1.3,
           "2022": 52.2,
           "2023": 34,
           "2024": 20.6,
           "2025": 9.2,
-          "2026": 20.3
+          "2026": 20.4
         }
       },
       "slip2": {
@@ -2595,10 +2595,10 @@
           }
         },
         "test": {
-          "final": 1210975,
+          "final": 1211469,
           "returnPct": 21.1,
           "maxDDPct": 14.1,
-          "trades": 622,
+          "trades": 623,
           "yearly": {
             "2024": 3.9,
             "2025": 2.9,
@@ -2620,14 +2620,14 @@
           }
         },
         "test": {
-          "final": 1069719,
+          "final": 1069941,
           "returnPct": 7,
           "maxDDPct": 18.4,
-          "trades": 622,
+          "trades": 623,
           "yearly": {
             "2024": 3.5,
             "2025": -2.9,
-            "2026": 6.4
+            "2026": 6.5
           }
         }
       }
@@ -2769,17 +2769,17 @@
     "ev_div_up_gap|hold5": {
       "name": "増配＋寄り付きが前日終値より上 / 5日保有",
       "fullPeriod": {
-        "final": 3679873,
-        "returnPct": 268,
+        "final": 3682112,
+        "returnPct": 268.2,
         "maxDDPct": 17.8,
-        "trades": 1222,
+        "trades": 1223,
         "yearly": {
           "2021": -1.6,
           "2022": 54,
           "2023": 48.6,
           "2024": 23.7,
           "2025": 20.3,
-          "2026": 9.8
+          "2026": 9.9
         }
       },
       "slip2": {
@@ -2796,14 +2796,14 @@
           }
         },
         "test": {
-          "final": 1254978,
+          "final": 1255490,
           "returnPct": 25.5,
           "maxDDPct": 14.5,
-          "trades": 526,
+          "trades": 527,
           "yearly": {
             "2024": 5.2,
             "2025": 14.7,
-            "2026": 4
+            "2026": 4.1
           }
         }
       },
@@ -2821,10 +2821,10 @@
           }
         },
         "test": {
-          "final": 1129861,
+          "final": 1130096,
           "returnPct": 13,
           "maxDDPct": 15.8,
-          "trades": 526,
+          "trades": 527,
           "yearly": {
             "2024": 4.8,
             "2025": 9.3,
@@ -2903,38 +2903,38 @@
   },
   "randomYearly": {
     "2021": {
-      "avg": 2,
+      "avg": 1.8,
       "p90": 4.2
     },
     "2022": {
-      "avg": -8,
-      "p90": 6.3
+      "avg": -5,
+      "p90": 9.7
     },
     "2023": {
-      "avg": 9,
-      "p90": 25.7
+      "avg": 10.8,
+      "p90": 26.4
     },
     "2024": {
-      "avg": 2.7,
-      "p90": 18.3
+      "avg": 2,
+      "p90": 18.5
     },
     "2025": {
-      "avg": 11.9,
-      "p90": 28.5
+      "avg": 11.8,
+      "p90": 25.7
     },
     "2026": {
-      "avg": -2.9,
-      "p90": 11.6
+      "avg": -1.7,
+      "p90": 19.9
     }
   },
   "daytrade": {
     "div_up|nostop|all": {
       "name": "配当予想の引き上げ / 損切りなし / 条件なし",
       "train": {
-        "n": 2512,
-        "winRate": 0.508,
+        "n": 2513,
+        "winRate": 0.5078,
         "avgRet": 0.003,
-        "medRet": 0.001,
+        "medRet": 0.0009,
         "profitFactor": 1.24
       },
       "test": {
@@ -2956,23 +2956,23 @@
         }
       },
       "portfolioTest": {
-        "returnPct": 55.7,
+        "returnPct": 55.5,
         "maxDDPct": 9.6,
-        "trades": 1386,
+        "trades": 1387,
         "yearly": {
           "2024": 0.4,
           "2025": 33,
-          "2026": 16.5
+          "2026": 16.3
         }
       }
     },
     "div_up|nostop|gapUp": {
       "name": "配当予想の引き上げ / 損切りなし / 寄り付きが前日終値より上",
       "train": {
-        "n": 1660,
-        "winRate": 0.512,
+        "n": 1661,
+        "winRate": 0.5117,
         "avgRet": 0.0036,
-        "medRet": 0.0013,
+        "medRet": 0.0012,
         "profitFactor": 1.29
       },
       "test": {
@@ -2994,13 +2994,13 @@
         }
       },
       "portfolioTest": {
-        "returnPct": 43.5,
+        "returnPct": 43.3,
         "maxDDPct": 8.5,
-        "trades": 1076,
+        "trades": 1077,
         "yearly": {
           "2024": 0.9,
           "2025": 25.3,
-          "2026": 13.5
+          "2026": 13.3
         }
       }
     },
@@ -3045,8 +3045,8 @@
     "div_up|nostop|bigGap": {
       "name": "配当予想の引き上げ / 損切りなし / 寄り付きで+3%以上",
       "train": {
-        "n": 937,
-        "winRate": 0.5112,
+        "n": 938,
+        "winRate": 0.5107,
         "avgRet": 0.0047,
         "medRet": 0.0014,
         "profitFactor": 1.35
@@ -3070,21 +3070,21 @@
         }
       },
       "portfolioTest": {
-        "returnPct": 21.4,
+        "returnPct": 21.2,
         "maxDDPct": 10.3,
-        "trades": 652,
+        "trades": 653,
         "yearly": {
           "2024": 2.5,
           "2025": 15.9,
-          "2026": 2.1
+          "2026": 2
         }
       }
     },
     "div_up|stop2|all": {
       "name": "配当予想の引き上げ / 損切り-2% / 条件なし",
       "train": {
-        "n": 2512,
-        "winRate": 0.4005,
+        "n": 2513,
+        "winRate": 0.4003,
         "avgRet": 0.0017,
         "medRet": -0.0088,
         "profitFactor": 1.16
@@ -3093,7 +3093,7 @@
         "n": 2375,
         "winRate": 0.4013,
         "avgRet": 0.0011,
-        "medRet": -0.0114,
+        "medRet": -0.0115,
         "profitFactor": 1.09
       },
       "portfolioTrain": {
@@ -3108,23 +3108,23 @@
         }
       },
       "portfolioTest": {
-        "returnPct": 20.2,
+        "returnPct": 19.9,
         "maxDDPct": 10.8,
-        "trades": 1386,
+        "trades": 1387,
         "yearly": {
           "2024": -1.2,
           "2025": 4.9,
-          "2026": 16
+          "2026": 15.8
         }
       }
     },
     "div_up|stop2|gapUp": {
       "name": "配当予想の引き上げ / 損切り-2% / 寄り付きが前日終値より上",
       "train": {
-        "n": 1660,
-        "winRate": 0.4054,
+        "n": 1661,
+        "winRate": 0.4052,
         "avgRet": 0.0021,
-        "medRet": -0.0077,
+        "medRet": -0.0079,
         "profitFactor": 1.19
       },
       "test": {
@@ -3146,13 +3146,13 @@
         }
       },
       "portfolioTest": {
-        "returnPct": 13.5,
+        "returnPct": 13.3,
         "maxDDPct": 8.4,
-        "trades": 1076,
+        "trades": 1077,
         "yearly": {
           "2024": -0.7,
           "2025": 1.2,
-          "2026": 13
+          "2026": 12.7
         }
       }
     },
@@ -3197,8 +3197,8 @@
     "div_up|stop2|bigGap": {
       "name": "配当予想の引き上げ / 損切り-2% / 寄り付きで+3%以上",
       "train": {
-        "n": 937,
-        "winRate": 0.3746,
+        "n": 938,
+        "winRate": 0.3742,
         "avgRet": 0.0024,
         "medRet": -0.022,
         "profitFactor": 1.2
@@ -3208,7 +3208,7 @@
         "winRate": 0.3488,
         "avgRet": -0.0001,
         "medRet": -0.022,
-        "profitFactor": 1
+        "profitFactor": 0.99
       },
       "portfolioTrain": {
         "returnPct": 19,
@@ -3222,13 +3222,13 @@
         }
       },
       "portfolioTest": {
-        "returnPct": -0.8,
+        "returnPct": -1,
         "maxDDPct": 11.4,
-        "trades": 652,
+        "trades": 653,
         "yearly": {
           "2024": 0.7,
           "2025": -4.3,
-          "2026": 3
+          "2026": 2.8
         }
       }
     },
@@ -3843,15 +3843,15 @@
     "results|nostop|all": {
       "name": "比較用：決算発表すべて / 損切りなし / 条件なし",
       "train": {
-        "n": 15922,
-        "winRate": 0.4633,
+        "n": 15925,
+        "winRate": 0.4632,
         "avgRet": -0.0007,
         "medRet": -0.002,
         "profitFactor": 0.95
       },
       "test": {
-        "n": 12837,
-        "winRate": 0.4538,
+        "n": 12835,
+        "winRate": 0.4539,
         "avgRet": -0.0021,
         "medRet": -0.002,
         "profitFactor": 0.86
@@ -3868,28 +3868,28 @@
         }
       },
       "portfolioTest": {
-        "returnPct": -59.5,
+        "returnPct": -59.3,
         "maxDDPct": 61.5,
-        "trades": 2536,
+        "trades": 2537,
         "yearly": {
           "2024": -0.1,
           "2025": -40.7,
-          "2026": -31.5
+          "2026": -31.3
         }
       }
     },
     "results|nostop|gapUp": {
       "name": "比較用：決算発表すべて / 損切りなし / 寄り付きが前日終値より上",
       "train": {
-        "n": 7614,
-        "winRate": 0.471,
+        "n": 7615,
+        "winRate": 0.4709,
         "avgRet": 0,
         "medRet": -0.002,
         "profitFactor": 1
       },
       "test": {
         "n": 6292,
-        "winRate": 0.4628,
+        "winRate": 0.463,
         "avgRet": -0.0019,
         "medRet": -0.002,
         "profitFactor": 0.87
@@ -3906,28 +3906,28 @@
         }
       },
       "portfolioTest": {
-        "returnPct": -47.8,
+        "returnPct": -47.7,
         "maxDDPct": 49.3,
-        "trades": 1907,
+        "trades": 1908,
         "yearly": {
           "2024": 1.4,
           "2025": -35.6,
-          "2026": -20.1
+          "2026": -19.8
         }
       }
     },
     "results|nostop|gapDown": {
       "name": "比較用：決算発表すべて / 損切りなし / 寄り付きが前日終値以下",
       "train": {
-        "n": 8308,
-        "winRate": 0.4563,
+        "n": 8310,
+        "winRate": 0.4562,
         "avgRet": -0.0013,
         "medRet": -0.002,
         "profitFactor": 0.91
       },
       "test": {
-        "n": 6545,
-        "winRate": 0.4451,
+        "n": 6543,
+        "winRate": 0.4452,
         "avgRet": -0.0023,
         "medRet": -0.003,
         "profitFactor": 0.84
@@ -3957,15 +3957,15 @@
     "results|nostop|bigGap": {
       "name": "比較用：決算発表すべて / 損切りなし / 寄り付きで+3%以上",
       "train": {
-        "n": 3663,
-        "winRate": 0.4707,
+        "n": 3664,
+        "winRate": 0.4705,
         "avgRet": 0.0005,
         "medRet": -0.002,
         "profitFactor": 1.03
       },
       "test": {
-        "n": 2515,
-        "winRate": 0.4569,
+        "n": 2514,
+        "winRate": 0.457,
         "avgRet": -0.0016,
         "medRet": -0.002,
         "profitFactor": 0.91
@@ -3995,15 +3995,15 @@
     "results|stop2|all": {
       "name": "比較用：決算発表すべて / 損切り-2% / 条件なし",
       "train": {
-        "n": 15922,
-        "winRate": 0.3682,
+        "n": 15925,
+        "winRate": 0.3681,
         "avgRet": -0.0003,
         "medRet": -0.0147,
         "profitFactor": 0.97
       },
       "test": {
-        "n": 12837,
-        "winRate": 0.3606,
+        "n": 12835,
+        "winRate": 0.3607,
         "avgRet": -0.0017,
         "medRet": -0.0174,
         "profitFactor": 0.86
@@ -4020,28 +4020,28 @@
         }
       },
       "portfolioTest": {
-        "returnPct": -54.3,
+        "returnPct": -54.2,
         "maxDDPct": 55.5,
-        "trades": 2536,
+        "trades": 2537,
         "yearly": {
           "2024": -0.6,
           "2025": -42.3,
-          "2026": -20.3
+          "2026": -20
         }
       }
     },
     "results|stop2|gapUp": {
       "name": "比較用：決算発表すべて / 損切り-2% / 寄り付きが前日終値より上",
       "train": {
-        "n": 7614,
-        "winRate": 0.3779,
+        "n": 7615,
+        "winRate": 0.3778,
         "avgRet": 0.0006,
         "medRet": -0.0119,
         "profitFactor": 1.05
       },
       "test": {
         "n": 6292,
-        "winRate": 0.3687,
+        "winRate": 0.3689,
         "avgRet": -0.0013,
         "medRet": -0.0149,
         "profitFactor": 0.89
@@ -4058,30 +4058,30 @@
         }
       },
       "portfolioTest": {
-        "returnPct": -36.5,
+        "returnPct": -36.3,
         "maxDDPct": 39.6,
-        "trades": 1907,
+        "trades": 1908,
         "yearly": {
           "2024": 0.3,
           "2025": -35.3,
-          "2026": -2.1
+          "2026": -1.8
         }
       }
     },
     "results|stop2|gapDown": {
       "name": "比較用：決算発表すべて / 損切り-2% / 寄り付きが前日終値以下",
       "train": {
-        "n": 8308,
-        "winRate": 0.3593,
-        "avgRet": -0.0011,
+        "n": 8310,
+        "winRate": 0.3592,
+        "avgRet": -0.0012,
         "medRet": -0.0194,
         "profitFactor": 0.9
       },
       "test": {
-        "n": 6545,
-        "winRate": 0.3528,
+        "n": 6543,
+        "winRate": 0.3529,
         "avgRet": -0.002,
-        "medRet": -0.0208,
+        "medRet": -0.0209,
         "profitFactor": 0.84
       },
       "portfolioTrain": {
@@ -4109,15 +4109,15 @@
     "results|stop2|bigGap": {
       "name": "比較用：決算発表すべて / 損切り-2% / 寄り付きで+3%以上",
       "train": {
-        "n": 3663,
-        "winRate": 0.347,
+        "n": 3664,
+        "winRate": 0.3469,
         "avgRet": 0.0013,
         "medRet": -0.022,
         "profitFactor": 1.11
       },
       "test": {
-        "n": 2515,
-        "winRate": 0.3181,
+        "n": 2514,
+        "winRate": 0.3182,
         "avgRet": -0.0015,
         "medRet": -0.022,
         "profitFactor": 0.89
@@ -4451,378 +4451,378 @@
     "surge10|nostop|all": {
       "name": "前日+10%以上上がった銘柄 / 損切りなし / 条件なし",
       "train": {
-        "n": 7024,
-        "winRate": 0.457,
+        "n": 7035,
+        "winRate": 0.4569,
         "avgRet": -0.0048,
         "medRet": -0.0036,
-        "profitFactor": 0.83
+        "profitFactor": 0.82
       },
       "test": {
-        "n": 7053,
-        "winRate": 0.3893,
-        "avgRet": -0.0105,
-        "medRet": -0.0106,
+        "n": 7060,
+        "winRate": 0.3884,
+        "avgRet": -0.0107,
+        "medRet": -0.0107,
         "profitFactor": 0.67
       },
       "portfolioTrain": {
         "returnPct": -99.7,
         "maxDDPct": 99.7,
-        "trades": 4922,
+        "trades": 4928,
         "yearly": {
           "2021": -9.8,
           "2022": -82.1,
           "2023": -79.3,
-          "2024": -92.2
+          "2024": -92.3
         }
       },
       "portfolioTest": {
         "returnPct": -99.8,
         "maxDDPct": 99.8,
-        "trades": 4154,
+        "trades": 4158,
         "yearly": {
-          "2024": -16.5,
+          "2024": -15.7,
           "2025": -94.1,
-          "2026": -95.3
+          "2026": -95.6
         }
       }
     },
     "surge10|nostop|gapUp": {
       "name": "前日+10%以上上がった銘柄 / 損切りなし / 寄り付きが前日終値より上",
       "train": {
-        "n": 3464,
+        "n": 3467,
         "winRate": 0.39,
         "avgRet": -0.0141,
         "medRet": -0.011,
         "profitFactor": 0.59
       },
       "test": {
-        "n": 3336,
-        "winRate": 0.3723,
-        "avgRet": -0.0173,
-        "medRet": -0.0117,
-        "profitFactor": 0.57
+        "n": 3347,
+        "winRate": 0.3708,
+        "avgRet": -0.0176,
+        "medRet": -0.0118,
+        "profitFactor": 0.56
       },
       "portfolioTrain": {
         "returnPct": -99.4,
         "maxDDPct": 99.4,
-        "trades": 3083,
+        "trades": 3086,
         "yearly": {
           "2021": -12.8,
           "2022": -80.9,
           "2023": -71.7,
-          "2024": -87.8
+          "2024": -88
         }
       },
       "portfolioTest": {
         "returnPct": -99.6,
         "maxDDPct": 99.6,
-        "trades": 2774,
+        "trades": 2781,
         "yearly": {
-          "2024": -9.1,
+          "2024": -7.9,
           "2025": -92,
-          "2026": -93.8
+          "2026": -94.4
         }
       }
     },
     "surge10|nostop|gapDown": {
       "name": "前日+10%以上上がった銘柄 / 損切りなし / 寄り付きが前日終値以下",
       "train": {
-        "n": 3560,
-        "winRate": 0.5222,
+        "n": 3568,
+        "winRate": 0.5219,
         "avgRet": 0.0043,
-        "medRet": 0.0031,
+        "medRet": 0.003,
         "profitFactor": 1.21
       },
       "test": {
-        "n": 3717,
-        "winRate": 0.4046,
+        "n": 3713,
+        "winRate": 0.4043,
         "avgRet": -0.0045,
         "medRet": -0.01,
         "profitFactor": 0.83
       },
       "portfolioTrain": {
-        "returnPct": -53,
+        "returnPct": -52.9,
         "maxDDPct": 64.2,
-        "trades": 2735,
+        "trades": 2738,
         "yearly": {
           "2021": 3.5,
           "2022": 3.9,
           "2023": -26.7,
-          "2024": -40.5
+          "2024": -40.2
         }
       },
       "portfolioTest": {
-        "returnPct": -86.5,
+        "returnPct": -86.7,
         "maxDDPct": 86.8,
-        "trades": 2671,
+        "trades": 2672,
         "yearly": {
-          "2024": -9.5,
+          "2024": -9.8,
           "2025": -54.3,
-          "2026": -67.3
+          "2026": -67.7
         }
       }
     },
     "surge10|nostop|bigGap": {
       "name": "前日+10%以上上がった銘柄 / 損切りなし / 寄り付きで+3%以上",
       "train": {
-        "n": 1483,
-        "winRate": 0.3378,
+        "n": 1484,
+        "winRate": 0.3376,
         "avgRet": -0.0274,
-        "medRet": -0.0218,
+        "medRet": -0.0216,
         "profitFactor": 0.45
       },
       "test": {
-        "n": 1654,
-        "winRate": 0.3543,
-        "avgRet": -0.0248,
-        "medRet": -0.0095,
+        "n": 1659,
+        "winRate": 0.3532,
+        "avgRet": -0.025,
+        "medRet": -0.0096,
         "profitFactor": 0.51
       },
       "portfolioTrain": {
         "returnPct": -98.4,
         "maxDDPct": 98.4,
-        "trades": 1463,
+        "trades": 1464,
         "yearly": {
           "2021": -10.3,
           "2022": -76.1,
           "2023": -59.9,
-          "2024": -81.4
+          "2024": -81.5
         }
       },
       "portfolioTest": {
-        "returnPct": -98.5,
+        "returnPct": -98.6,
         "maxDDPct": 98.6,
-        "trades": 1587,
+        "trades": 1592,
         "yearly": {
-          "2024": -14.1,
+          "2024": -13.8,
           "2025": -86.3,
-          "2026": -87.5
+          "2026": -88
         }
       }
     },
     "surge10|stop2|all": {
       "name": "前日+10%以上上がった銘柄 / 損切り-2% / 条件なし",
       "train": {
-        "n": 7024,
-        "winRate": 0.281,
+        "n": 7035,
+        "winRate": 0.2809,
         "avgRet": -0.0006,
         "medRet": -0.022,
         "profitFactor": 0.96
       },
       "test": {
-        "n": 7053,
-        "winRate": 0.2154,
-        "avgRet": -0.0044,
+        "n": 7060,
+        "winRate": 0.2149,
+        "avgRet": -0.0045,
         "medRet": -0.022,
         "profitFactor": 0.73
       },
       "portfolioTrain": {
-        "returnPct": -87.4,
+        "returnPct": -87.5,
         "maxDDPct": 88,
-        "trades": 4922,
+        "trades": 4928,
         "yearly": {
           "2021": -2.5,
           "2022": -48.9,
           "2023": -51,
-          "2024": -48.5
+          "2024": -48.8
         }
       },
       "portfolioTest": {
-        "returnPct": -89.6,
-        "maxDDPct": 90.3,
-        "trades": 4154,
+        "returnPct": -89.7,
+        "maxDDPct": 90.4,
+        "trades": 4158,
         "yearly": {
-          "2024": -0.8,
+          "2024": -0.1,
           "2025": -69.7,
-          "2026": -65.2
+          "2026": -65.9
         }
       }
     },
     "surge10|stop2|gapUp": {
       "name": "前日+10%以上上がった銘柄 / 損切り-2% / 寄り付きが前日終値より上",
       "train": {
-        "n": 3464,
-        "winRate": 0.1983,
+        "n": 3467,
+        "winRate": 0.1984,
         "avgRet": -0.0054,
         "medRet": -0.022,
         "profitFactor": 0.68
       },
       "test": {
-        "n": 3336,
-        "winRate": 0.1838,
-        "avgRet": -0.0054,
+        "n": 3347,
+        "winRate": 0.1829,
+        "avgRet": -0.0055,
         "medRet": -0.022,
         "profitFactor": 0.67
       },
       "portfolioTrain": {
         "returnPct": -83.6,
         "maxDDPct": 84,
-        "trades": 3083,
+        "trades": 3086,
         "yearly": {
           "2021": -1.1,
           "2022": -46.2,
           "2023": -45.8,
-          "2024": -43
+          "2024": -43.1
         }
       },
       "portfolioTest": {
-        "returnPct": -78.7,
-        "maxDDPct": 80.6,
-        "trades": 2774,
+        "returnPct": -79.1,
+        "maxDDPct": 80.8,
+        "trades": 2781,
         "yearly": {
-          "2024": 5.3,
+          "2024": 5.5,
           "2025": -58,
-          "2026": -51.9
+          "2026": -52.9
         }
       }
     },
     "surge10|stop2|gapDown": {
       "name": "前日+10%以上上がった銘柄 / 損切り-2% / 寄り付きが前日終値以下",
       "train": {
-        "n": 3560,
-        "winRate": 0.3615,
-        "avgRet": 0.0041,
+        "n": 3568,
+        "winRate": 0.361,
+        "avgRet": 0.004,
         "medRet": -0.022,
-        "profitFactor": 1.31
+        "profitFactor": 1.3
       },
       "test": {
-        "n": 3717,
+        "n": 3713,
         "winRate": 0.2437,
         "avgRet": -0.0035,
         "medRet": -0.022,
         "profitFactor": 0.78
       },
       "portfolioTrain": {
-        "returnPct": -30.3,
+        "returnPct": -30.6,
         "maxDDPct": 40.7,
-        "trades": 2735,
+        "trades": 2738,
         "yearly": {
           "2021": -1.4,
           "2022": 3.6,
           "2023": -16,
-          "2024": -18.8
+          "2024": -19.2
         }
       },
       "portfolioTest": {
-        "returnPct": -77.3,
+        "returnPct": -77.4,
         "maxDDPct": 77.4,
-        "trades": 2671,
+        "trades": 2672,
         "yearly": {
-          "2024": -5.8,
+          "2024": -5.3,
           "2025": -49.9,
-          "2026": -51.8
+          "2026": -52.3
         }
       }
     },
     "surge10|stop2|bigGap": {
       "name": "前日+10%以上上がった銘柄 / 損切り-2% / 寄り付きで+3%以上",
       "train": {
-        "n": 1483,
-        "winRate": 0.1214,
+        "n": 1484,
+        "winRate": 0.1213,
         "avgRet": -0.0084,
         "medRet": -0.022,
         "profitFactor": 0.53
       },
       "test": {
-        "n": 1654,
-        "winRate": 0.133,
+        "n": 1659,
+        "winRate": 0.1326,
         "avgRet": -0.0061,
         "medRet": -0.022,
-        "profitFactor": 0.65
+        "profitFactor": 0.64
       },
       "portfolioTrain": {
         "returnPct": -71,
         "maxDDPct": 71.1,
-        "trades": 1463,
+        "trades": 1464,
         "yearly": {
           "2021": -2.3,
           "2022": -31.3,
           "2023": -34.1,
-          "2024": -34.3
+          "2024": -34.5
         }
       },
       "portfolioTest": {
-        "returnPct": -64.2,
+        "returnPct": -64.5,
         "maxDDPct": 65.6,
-        "trades": 1587,
+        "trades": 1592,
         "yearly": {
-          "2024": -0.9,
+          "2024": -0.6,
           "2025": -41.8,
-          "2026": -37.9
+          "2026": -38.6
         }
       }
     },
     "drop10|nostop|all": {
       "name": "前日-10%以上下がった銘柄（反発狙い） / 損切りなし / 条件なし",
       "train": {
-        "n": 4334,
-        "winRate": 0.4774,
+        "n": 4335,
+        "winRate": 0.4775,
         "avgRet": -0.001,
         "medRet": -0.002,
         "profitFactor": 0.95
       },
       "test": {
         "n": 4106,
-        "winRate": 0.4484,
+        "winRate": 0.4481,
         "avgRet": -0.0031,
-        "medRet": -0.0037,
+        "medRet": -0.0038,
         "profitFactor": 0.87
       },
       "portfolioTrain": {
-        "returnPct": -84.7,
+        "returnPct": -84.5,
         "maxDDPct": 84.8,
-        "trades": 2788,
+        "trades": 2794,
         "yearly": {
           "2021": -8.8,
           "2022": -46.6,
           "2023": -49.4,
-          "2024": -37.9
+          "2024": -37.1
         }
       },
       "portfolioTest": {
-        "returnPct": -88.7,
+        "returnPct": -88.9,
         "maxDDPct": 89.3,
-        "trades": 2646,
+        "trades": 2641,
         "yearly": {
-          "2024": -9.1,
+          "2024": -10.3,
           "2025": -70,
-          "2026": -58.6
+          "2026": -58.8
         }
       }
     },
     "drop10|nostop|gapUp": {
       "name": "前日-10%以上下がった銘柄（反発狙い） / 損切りなし / 寄り付きが前日終値より上",
       "train": {
-        "n": 2490,
-        "winRate": 0.5494,
+        "n": 2491,
+        "winRate": 0.5496,
         "avgRet": 0.0052,
         "medRet": 0.0052,
-        "profitFactor": 1.31
+        "profitFactor": 1.32
       },
       "test": {
-        "n": 2312,
-        "winRate": 0.497,
-        "avgRet": -0.0015,
-        "medRet": -0.0003,
-        "profitFactor": 0.93
+        "n": 2311,
+        "winRate": 0.4968,
+        "avgRet": -0.0016,
+        "medRet": -0.0004,
+        "profitFactor": 0.92
       },
       "portfolioTrain": {
-        "returnPct": -64.1,
+        "returnPct": -63.7,
         "maxDDPct": 65.3,
-        "trades": 1443,
+        "trades": 1447,
         "yearly": {
           "2021": -0.7,
           "2022": -27.9,
           "2023": -37,
-          "2024": -20.4
+          "2024": -19.4
         }
       },
       "portfolioTest": {
-        "returnPct": -69.4,
+        "returnPct": -69.8,
         "maxDDPct": 70.6,
-        "trades": 1461,
+        "trades": 1457,
         "yearly": {
-          "2024": -3.8,
+          "2024": -5,
           "2025": -37.4,
           "2026": -49.2
         }
@@ -4838,47 +4838,47 @@
         "profitFactor": 0.66
       },
       "test": {
-        "n": 1794,
-        "winRate": 0.3857,
+        "n": 1795,
+        "winRate": 0.3855,
         "avgRet": -0.0052,
         "medRet": -0.0115,
         "profitFactor": 0.81
       },
       "portfolioTrain": {
-        "returnPct": -61.8,
+        "returnPct": -61.7,
         "maxDDPct": 62.9,
-        "trades": 1648,
+        "trades": 1650,
         "yearly": {
           "2021": -8.2,
           "2022": -28,
           "2023": -22.5,
-          "2024": -25.4
+          "2024": -25.3
         }
       },
       "portfolioTest": {
-        "returnPct": -73.8,
+        "returnPct": -73.9,
         "maxDDPct": 75.2,
-        "trades": 1551,
+        "trades": 1550,
         "yearly": {
           "2024": -5.6,
           "2025": -55.3,
-          "2026": -37.8
+          "2026": -38.2
         }
       }
     },
     "drop10|nostop|bigGap": {
       "name": "前日-10%以上下がった銘柄（反発狙い） / 損切りなし / 寄り付きで+3%以上",
       "train": {
-        "n": 1231,
-        "winRate": 0.6824,
+        "n": 1232,
+        "winRate": 0.6826,
         "avgRet": 0.0154,
-        "medRet": 0.0182,
-        "profitFactor": 2.26
+        "medRet": 0.0187,
+        "profitFactor": 2.27
       },
       "test": {
-        "n": 980,
-        "winRate": 0.5816,
-        "avgRet": 0.0051,
+        "n": 979,
+        "winRate": 0.5812,
+        "avgRet": 0.005,
         "medRet": 0.0097,
         "profitFactor": 1.27
       },
@@ -4907,74 +4907,74 @@
     "drop10|stop2|all": {
       "name": "前日-10%以上下がった銘柄（反発狙い） / 損切り-2% / 条件なし",
       "train": {
-        "n": 4334,
-        "winRate": 0.3316,
+        "n": 4335,
+        "winRate": 0.3317,
         "avgRet": 0.0011,
         "medRet": -0.022,
         "profitFactor": 1.08
       },
       "test": {
         "n": 4106,
-        "winRate": 0.3078,
+        "winRate": 0.3076,
         "avgRet": 0,
         "medRet": -0.022,
         "profitFactor": 1
       },
       "portfolioTrain": {
-        "returnPct": -60.3,
+        "returnPct": -59.8,
         "maxDDPct": 60.3,
-        "trades": 2788,
+        "trades": 2794,
         "yearly": {
           "2021": -7.2,
           "2022": -30.7,
           "2023": -19.2,
-          "2024": -23.5
+          "2024": -22.5
         }
       },
       "portfolioTest": {
-        "returnPct": -64.4,
+        "returnPct": -64.9,
         "maxDDPct": 66.4,
-        "trades": 2646,
+        "trades": 2641,
         "yearly": {
-          "2024": -3,
+          "2024": -4.2,
           "2025": -37.9,
-          "2026": -41
+          "2026": -41.1
         }
       }
     },
     "drop10|stop2|gapUp": {
       "name": "前日-10%以上下がった銘柄（反発狙い） / 損切り-2% / 寄り付きが前日終値より上",
       "train": {
-        "n": 2490,
-        "winRate": 0.4032,
+        "n": 2491,
+        "winRate": 0.4035,
         "avgRet": 0.0047,
         "medRet": -0.022,
-        "profitFactor": 1.38
+        "profitFactor": 1.39
       },
       "test": {
-        "n": 2312,
-        "winRate": 0.3746,
+        "n": 2311,
+        "winRate": 0.3743,
         "avgRet": 0.0016,
         "medRet": -0.022,
         "profitFactor": 1.12
       },
       "portfolioTrain": {
-        "returnPct": -40.6,
+        "returnPct": -39.9,
         "maxDDPct": 40.7,
-        "trades": 1443,
+        "trades": 1447,
         "yearly": {
           "2021": -3.2,
           "2022": -13.2,
           "2023": -21.2,
-          "2024": -10.3
+          "2024": -9.2
         }
       },
       "portfolioTest": {
-        "returnPct": -33,
+        "returnPct": -33.8,
         "maxDDPct": 35.5,
-        "trades": 1461,
+        "trades": 1457,
         "yearly": {
-          "2024": -0.9,
+          "2024": -2.1,
           "2025": -9.1,
           "2026": -25.7
         }
@@ -4990,49 +4990,49 @@
         "profitFactor": 0.76
       },
       "test": {
-        "n": 1794,
-        "winRate": 0.2219,
-        "avgRet": -0.0019,
+        "n": 1795,
+        "winRate": 0.2217,
+        "avgRet": -0.002,
         "medRet": -0.022,
         "profitFactor": 0.88
       },
       "portfolioTrain": {
         "returnPct": -38.5,
         "maxDDPct": 39.8,
-        "trades": 1648,
+        "trades": 1650,
         "yearly": {
           "2021": -4.1,
           "2022": -21.3,
           "2023": -3.6,
-          "2024": -15.5
+          "2024": -15.4
         }
       },
       "portfolioTest": {
-        "returnPct": -55.5,
+        "returnPct": -55.7,
         "maxDDPct": 58.6,
-        "trades": 1551,
+        "trades": 1550,
         "yearly": {
           "2024": -2.1,
           "2025": -33.4,
-          "2026": -31.8
+          "2026": -32
         }
       }
     },
     "drop10|stop2|bigGap": {
       "name": "前日-10%以上下がった銘柄（反発狙い） / 損切り-2% / 寄り付きで+3%以上",
       "train": {
-        "n": 1231,
-        "winRate": 0.4996,
+        "n": 1232,
+        "winRate": 0.5,
         "avgRet": 0.0112,
-        "medRet": -0.0009,
+        "medRet": 0.0001,
         "profitFactor": 2.05
       },
       "test": {
-        "n": 980,
-        "winRate": 0.4735,
-        "avgRet": 0.0087,
+        "n": 979,
+        "winRate": 0.4729,
+        "avgRet": 0.0086,
         "medRet": -0.0041,
-        "profitFactor": 1.8
+        "profitFactor": 1.79
       },
       "portfolioTrain": {
         "returnPct": -14.2,
@@ -5063,14 +5063,14 @@
       "sameDay": {
         "name": "その日の引けで売る（今のルール）",
         "train": {
-          "n": 2512,
-          "winRate": 0.508,
+          "n": 2513,
+          "winRate": 0.5078,
           "avgRet": 0.003,
-          "medRet": 0.001,
+          "medRet": 0.0009,
           "profitFactor": 1.24,
           "avgDays": 1,
           "losersOnly": {
-            "n": 1236,
+            "n": 1237,
             "winRate": 0,
             "avgRet": -0.0256,
             "medRet": -0.0191,
@@ -5096,15 +5096,15 @@
       "holdUpTo1": {
         "name": "マイナスなら最長1日持ち越す",
         "train": {
-          "n": 2512,
-          "winRate": 0.6469,
+          "n": 2513,
+          "winRate": 0.6466,
           "avgRet": 0.006,
           "medRet": 0.0081,
           "profitFactor": 1.44,
           "avgDays": 1.49,
           "losersOnly": {
-            "n": 1236,
-            "winRate": 0.2824,
+            "n": 1237,
+            "winRate": 0.2821,
             "avgRet": -0.0195,
             "medRet": -0.018,
             "profitFactor": 0.29
@@ -5129,15 +5129,15 @@
       "holdUpTo3": {
         "name": "マイナスなら最長3日持ち越す",
         "train": {
-          "n": 2512,
-          "winRate": 0.7209,
-          "avgRet": 0.007,
+          "n": 2513,
+          "winRate": 0.7207,
+          "avgRet": 0.0069,
           "medRet": 0.0107,
           "profitFactor": 1.51,
           "avgDays": 2.15,
           "losersOnly": {
-            "n": 1236,
-            "winRate": 0.4328,
+            "n": 1237,
+            "winRate": 0.4325,
             "avgRet": -0.0175,
             "medRet": -0.0103,
             "profitFactor": 0.37
@@ -5162,15 +5162,15 @@
       "holdUpTo5": {
         "name": "マイナスなら最長5日持ち越す",
         "train": {
-          "n": 2512,
-          "winRate": 0.7604,
+          "n": 2513,
+          "winRate": 0.76,
           "avgRet": 0.0078,
-          "medRet": 0.0115,
+          "medRet": 0.0114,
           "profitFactor": 1.58,
           "avgDays": 2.69,
           "losersOnly": {
-            "n": 1236,
-            "winRate": 0.5129,
+            "n": 1237,
+            "winRate": 0.5125,
             "avgRet": -0.0158,
             "medRet": 0.0003,
             "profitFactor": 0.42
@@ -5195,31 +5195,31 @@
       "holdUpTo10": {
         "name": "マイナスなら最長10日持ち越す",
         "train": {
-          "n": 2512,
-          "winRate": 0.8137,
+          "n": 2513,
+          "winRate": 0.8138,
           "avgRet": 0.0081,
           "medRet": 0.0125,
           "profitFactor": 1.58,
           "avgDays": 3.77,
           "losersOnly": {
-            "n": 1236,
-            "winRate": 0.6214,
-            "avgRet": -0.0153,
+            "n": 1237,
+            "winRate": 0.6217,
+            "avgRet": -0.0152,
             "medRet": 0.0032,
             "profitFactor": 0.46
           }
         },
         "test": {
           "n": 2375,
-          "winRate": 0.7937,
+          "winRate": 0.7933,
           "avgRet": 0.0052,
-          "medRet": 0.0124,
+          "medRet": 0.0123,
           "profitFactor": 1.32,
           "avgDays": 3.93,
           "losersOnly": {
             "n": 1147,
-            "winRate": 0.5728,
-            "avgRet": -0.0205,
+            "winRate": 0.5719,
+            "avgRet": -0.0206,
             "medRet": 0.0024,
             "profitFactor": 0.39
           }
@@ -5228,33 +5228,33 @@
       "holdUpTo20": {
         "name": "マイナスなら最長20日持ち越す",
         "train": {
-          "n": 2512,
+          "n": 2513,
           "winRate": 0.8623,
           "avgRet": 0.0093,
           "medRet": 0.0132,
           "profitFactor": 1.7,
           "avgDays": 5.37,
           "losersOnly": {
-            "n": 1236,
-            "winRate": 0.7201,
-            "avgRet": -0.0128,
+            "n": 1237,
+            "winRate": 0.7203,
+            "avgRet": -0.0127,
             "medRet": 0.0055,
-            "profitFactor": 0.52
+            "profitFactor": 0.53
           }
         },
         "test": {
           "n": 2375,
-          "winRate": 0.8421,
-          "avgRet": 0.0062,
+          "winRate": 0.8417,
+          "avgRet": 0.0057,
           "medRet": 0.0133,
-          "profitFactor": 1.38,
-          "avgDays": 5.58,
+          "profitFactor": 1.34,
+          "avgDays": 5.6,
           "losersOnly": {
             "n": 1147,
-            "winRate": 0.6731,
-            "avgRet": -0.0185,
-            "medRet": 0.0052,
-            "profitFactor": 0.45
+            "winRate": 0.6722,
+            "avgRet": -0.0196,
+            "medRet": 0.0051,
+            "profitFactor": 0.44
           }
         }
       }
@@ -5263,12 +5263,12 @@
   "dtBaseline": {
     "name": "無作為に10銘柄を寄り買い引け売り×200回",
     "train": {
-      "avg": -80.2,
-      "p90": -75.9
+      "avg": -79.9,
+      "p90": -74.3
     },
     "test": {
-      "avg": -70.3,
-      "p90": -62.8
+      "avg": -70.2,
+      "p90": -62.9
     }
   },
   "dayMoveBuckets": {
@@ -5282,24 +5282,24 @@
           "profitFactor": 1.18
         },
         "test": {
-          "n": 1009,
-          "winRate": 0.5025,
+          "n": 1010,
+          "winRate": 0.502,
           "avgRet": 0.0017,
           "medRet": 0.0005,
-          "profitFactor": 1.13
+          "profitFactor": 1.12
         }
       },
       "0〜5%": {
         "train": {
-          "n": 1252,
-          "winRate": 0.5096,
+          "n": 1253,
+          "winRate": 0.5092,
           "avgRet": 0.0026,
           "medRet": 0.0008,
           "profitFactor": 1.22
         },
         "test": {
-          "n": 1032,
-          "winRate": 0.5252,
+          "n": 1031,
+          "winRate": 0.5257,
           "avgRet": 0.0028,
           "medRet": 0.0023,
           "profitFactor": 1.23
@@ -5348,26 +5348,26 @@
           "profitFactor": 1.57
         },
         "test": {
-          "n": 1007,
-          "winRate": 0.5104,
+          "n": 1008,
+          "winRate": 0.5109,
           "avgRet": 0.003,
-          "medRet": 0.0024,
+          "medRet": 0.0025,
           "profitFactor": 1.12
         }
       },
       "0〜5%": {
         "train": {
-          "n": 1252,
-          "winRate": 0.5519,
+          "n": 1253,
+          "winRate": 0.5515,
           "avgRet": 0.0122,
           "medRet": 0.0068,
-          "profitFactor": 1.73
+          "profitFactor": 1.72
         },
         "test": {
-          "n": 1029,
-          "winRate": 0.517,
+          "n": 1028,
+          "winRate": 0.5175,
           "avgRet": 0.001,
-          "medRet": 0.0023,
+          "medRet": 0.0024,
           "profitFactor": 1.04
         }
       },
@@ -5539,7 +5539,7 @@
   },
   "afterDrops": {
     "-1〜-2%": {
-      "days": 119,
+      "days": 120,
       "next1": {
         "avgPct": 0.02,
         "upRatePct": 54.6,
@@ -5593,10 +5593,10 @@
       }
     },
     "比較：全営業日": {
-      "days": 1238,
+      "days": 1239,
       "next1": {
         "avgPct": 0.04,
-        "upRatePct": 55.1,
+        "upRatePct": 55,
         "worstPct": -12.4
       },
       "next5": {
@@ -5612,7 +5612,7 @@
     }
   },
   "lotSim": {
-    "rawDays": 1234,
+    "rawDays": 1235,
     "capitals": [
       300000,
       500000,
@@ -5678,10 +5678,10 @@
           },
           "300000|2": {
             "full": {
-              "final": 1689440,
-              "returnPct": 463.1,
+              "final": 1694330,
+              "returnPct": 464.8,
               "maxDDPct": 24.6,
-              "trades": 362,
+              "trades": 363,
               "skippedNoMoney": 238,
               "approxPrice": 0,
               "yearly": {
@@ -5690,7 +5690,7 @@
                 "2023": 55.9,
                 "2024": 82.9,
                 "2025": 13.1,
-                "2026": 43.9
+                "2026": 44.4
               }
             },
             "train": {
@@ -5708,25 +5708,25 @@
               }
             },
             "test": {
-              "final": 515504,
-              "returnPct": 71.8,
+              "final": 516482,
+              "returnPct": 72.2,
               "maxDDPct": 21.1,
-              "trades": 139,
+              "trades": 140,
               "skippedNoMoney": 185,
               "approxPrice": 0,
               "yearly": {
                 "2024": 2.9,
                 "2025": 33.3,
-                "2026": 25.2
+                "2026": 25.5
               }
             }
           },
           "300000|3": {
             "full": {
-              "final": 860839,
-              "returnPct": 186.9,
+              "final": 861817,
+              "returnPct": 187.3,
               "maxDDPct": 17.8,
-              "trades": 436,
+              "trades": 437,
               "skippedNoMoney": 755,
               "approxPrice": 0,
               "yearly": {
@@ -5735,7 +5735,7 @@
                 "2023": 16.5,
                 "2024": 58,
                 "2025": 15.1,
-                "2026": 1.9
+                "2026": 2
               }
             },
             "train": {
@@ -5757,7 +5757,7 @@
               "returnPct": 23.3,
               "maxDDPct": 14.1,
               "trades": 136,
-              "skippedNoMoney": 705,
+              "skippedNoMoney": 706,
               "approxPrice": 0,
               "yearly": {
                 "2024": 1.6,
@@ -5772,7 +5772,7 @@
               "returnPct": 62.1,
               "maxDDPct": 13.6,
               "trades": 296,
-              "skippedNoMoney": 2889,
+              "skippedNoMoney": 2890,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -5802,7 +5802,7 @@
               "returnPct": 10.3,
               "maxDDPct": 8.4,
               "trades": 91,
-              "skippedNoMoney": 1855,
+              "skippedNoMoney": 1856,
               "approxPrice": 0,
               "yearly": {
                 "2024": -1.3,
@@ -5817,7 +5817,7 @@
               "returnPct": 2.8,
               "maxDDPct": 3.7,
               "trades": 41,
-              "skippedNoMoney": 4841,
+              "skippedNoMoney": 4842,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -5847,7 +5847,7 @@
               "returnPct": 3,
               "maxDDPct": 2.6,
               "trades": 23,
-              "skippedNoMoney": 2347,
+              "skippedNoMoney": 2348,
               "approxPrice": 0,
               "yearly": {
                 "2024": 0,
@@ -5903,10 +5903,10 @@
           },
           "500000|2": {
             "full": {
-              "final": 2128319,
-              "returnPct": 325.7,
+              "final": 2134187,
+              "returnPct": 326.8,
               "maxDDPct": 24.1,
-              "trades": 389,
+              "trades": 390,
               "skippedNoMoney": 95,
               "approxPrice": 0,
               "yearly": {
@@ -5915,7 +5915,7 @@
                 "2023": 24.3,
                 "2024": 80.8,
                 "2025": 17.5,
-                "2026": 29.5
+                "2026": 29.9
               }
             },
             "train": {
@@ -5933,25 +5933,25 @@
               }
             },
             "test": {
-              "final": 551136,
-              "returnPct": 10.2,
+              "final": 552114,
+              "returnPct": 10.4,
               "maxDDPct": 23.9,
-              "trades": 150,
+              "trades": 151,
               "skippedNoMoney": 96,
               "approxPrice": 0,
               "yearly": {
                 "2024": 14.5,
                 "2025": 14.6,
-                "2026": -16.1
+                "2026": -15.9
               }
             }
           },
           "500000|3": {
             "full": {
-              "final": 1603903,
-              "returnPct": 220.8,
+              "final": 1606837,
+              "returnPct": 221.4,
               "maxDDPct": 22.4,
-              "trades": 518,
+              "trades": 519,
               "skippedNoMoney": 291,
               "approxPrice": 0,
               "yearly": {
@@ -5960,7 +5960,7 @@
                 "2023": 36.9,
                 "2024": 80.7,
                 "2025": -1.3,
-                "2026": 6
+                "2026": 6.2
               }
             },
             "train": {
@@ -5978,25 +5978,25 @@
               }
             },
             "test": {
-              "final": 567958,
-              "returnPct": 13.6,
-              "maxDDPct": 20.8,
-              "trades": 189,
+              "final": 568936,
+              "returnPct": 13.8,
+              "maxDDPct": 20.7,
+              "trades": 190,
               "skippedNoMoney": 282,
               "approxPrice": 0,
               "yearly": {
                 "2024": 3.1,
                 "2025": 13.9,
-                "2026": -3.3
+                "2026": -3.1
               }
             }
           },
           "500000|5": {
             "full": {
-              "final": 1189339,
-              "returnPct": 137.9,
+              "final": 1190317,
+              "returnPct": 138.1,
               "maxDDPct": 15.2,
-              "trades": 570,
+              "trades": 571,
               "skippedNoMoney": 1274,
               "approxPrice": 0,
               "yearly": {
@@ -6005,7 +6005,7 @@
                 "2023": 18.2,
                 "2024": 26.2,
                 "2025": 10,
-                "2026": 14.8
+                "2026": 14.9
               }
             },
             "train": {
@@ -6027,7 +6027,7 @@
               "returnPct": 16.5,
               "maxDDPct": 9.2,
               "trades": 181,
-              "skippedNoMoney": 1075,
+              "skippedNoMoney": 1076,
               "approxPrice": 0,
               "yearly": {
                 "2024": 1,
@@ -6042,7 +6042,7 @@
               "returnPct": 5,
               "maxDDPct": 7.3,
               "trades": 169,
-              "skippedNoMoney": 4710,
+              "skippedNoMoney": 4711,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -6072,7 +6072,7 @@
               "returnPct": 2,
               "maxDDPct": 3.9,
               "trades": 69,
-              "skippedNoMoney": 2300,
+              "skippedNoMoney": 2301,
               "approxPrice": 0,
               "yearly": {
                 "2024": -0.8,
@@ -6128,10 +6128,10 @@
           },
           "1000000|2": {
             "full": {
-              "final": 4185548,
-              "returnPct": 318.6,
+              "final": 4197284,
+              "returnPct": 319.7,
               "maxDDPct": 26.8,
-              "trades": 403,
+              "trades": 404,
               "skippedNoMoney": 34,
               "approxPrice": 0,
               "yearly": {
@@ -6140,7 +6140,7 @@
                 "2023": 20.6,
                 "2024": 74.6,
                 "2025": 10,
-                "2026": 64.2
+                "2026": 64.7
               }
             },
             "train": {
@@ -6158,25 +6158,25 @@
               }
             },
             "test": {
-              "final": 1731754,
-              "returnPct": 73.2,
+              "final": 1736644,
+              "returnPct": 73.7,
               "maxDDPct": 20.8,
-              "trades": 164,
+              "trades": 165,
               "skippedNoMoney": 13,
               "approxPrice": 0,
               "yearly": {
                 "2024": 1.4,
                 "2025": 12,
-                "2026": 52.6
+                "2026": 53
               }
             }
           },
           "1000000|3": {
             "full": {
-              "final": 3667262,
-              "returnPct": 266.7,
+              "final": 3674108,
+              "returnPct": 267.4,
               "maxDDPct": 26.8,
-              "trades": 575,
+              "trades": 576,
               "skippedNoMoney": 67,
               "approxPrice": 0,
               "yearly": {
@@ -6185,7 +6185,7 @@
                 "2023": 35.5,
                 "2024": 67.9,
                 "2025": -2.5,
-                "2026": 19.8
+                "2026": 20.1
               }
             },
             "train": {
@@ -6203,25 +6203,25 @@
               }
             },
             "test": {
-              "final": 990531,
-              "returnPct": -0.9,
+              "final": 992487,
+              "returnPct": -0.8,
               "maxDDPct": 28.8,
-              "trades": 226,
+              "trades": 227,
               "skippedNoMoney": 85,
               "approxPrice": 0,
               "yearly": {
                 "2024": 6.5,
                 "2025": 6,
-                "2026": -12.3
+                "2026": -12.2
               }
             }
           },
           "1000000|5": {
             "full": {
-              "final": 1720704,
-              "returnPct": 72.1,
+              "final": 1722660,
+              "returnPct": 72.3,
               "maxDDPct": 24.3,
-              "trades": 780,
+              "trades": 781,
               "skippedNoMoney": 421,
               "approxPrice": 0,
               "yearly": {
@@ -6230,7 +6230,7 @@
                 "2023": 7.3,
                 "2024": 36.4,
                 "2025": -8.3,
-                "2026": -6.1
+                "2026": -6
               }
             },
             "train": {
@@ -6248,16 +6248,16 @@
               }
             },
             "test": {
-              "final": 1335230,
-              "returnPct": 33.5,
+              "final": 1336208,
+              "returnPct": 33.6,
               "maxDDPct": 14.1,
-              "trades": 293,
+              "trades": 294,
               "skippedNoMoney": 315,
               "approxPrice": 0,
               "yearly": {
                 "2024": 6.4,
                 "2025": 16.2,
-                "2026": 8
+                "2026": 8.1
               }
             }
           },
@@ -6267,7 +6267,7 @@
               "returnPct": 57.9,
               "maxDDPct": 7.3,
               "trades": 631,
-              "skippedNoMoney": 2474,
+              "skippedNoMoney": 2475,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -6297,7 +6297,7 @@
               "returnPct": 10.5,
               "maxDDPct": 6.1,
               "trades": 229,
-              "skippedNoMoney": 1622,
+              "skippedNoMoney": 1623,
               "approxPrice": 0,
               "yearly": {
                 "2024": 0.5,
@@ -6353,10 +6353,10 @@
           },
           "2000000|2": {
             "full": {
-              "final": 14514058,
-              "returnPct": 625.7,
+              "final": 14557090,
+              "returnPct": 627.9,
               "maxDDPct": 26.8,
-              "trades": 407,
+              "trades": 408,
               "skippedNoMoney": 5,
               "approxPrice": 0,
               "yearly": {
@@ -6365,7 +6365,7 @@
                 "2023": 44.2,
                 "2024": 79.5,
                 "2025": 13.8,
-                "2026": 65.8
+                "2026": 66.2
               }
             },
             "train": {
@@ -6383,25 +6383,25 @@
               }
             },
             "test": {
-              "final": 3653440,
-              "returnPct": 82.7,
+              "final": 3664198,
+              "returnPct": 83.2,
               "maxDDPct": 24.4,
-              "trades": 166,
+              "trades": 167,
               "skippedNoMoney": 3,
               "approxPrice": 0,
               "yearly": {
                 "2024": 2.3,
                 "2025": 13.3,
-                "2026": 57.7
+                "2026": 58.1
               }
             }
           },
           "2000000|3": {
             "full": {
-              "final": 10218520,
-              "returnPct": 410.9,
+              "final": 10239058,
+              "returnPct": 412,
               "maxDDPct": 29.4,
-              "trades": 585,
+              "trades": 586,
               "skippedNoMoney": 15,
               "approxPrice": 0,
               "yearly": {
@@ -6410,7 +6410,7 @@
                 "2023": 59.4,
                 "2024": 58.7,
                 "2025": -1.3,
-                "2026": 38.9
+                "2026": 39.2
               }
             },
             "train": {
@@ -6428,25 +6428,25 @@
               }
             },
             "test": {
-              "final": 2521406,
-              "returnPct": 26.1,
+              "final": 2526296,
+              "returnPct": 26.3,
               "maxDDPct": 24,
-              "trades": 238,
+              "trades": 239,
               "skippedNoMoney": 15,
               "approxPrice": 0,
               "yearly": {
                 "2024": 9.4,
                 "2025": -1.6,
-                "2026": 17.2
+                "2026": 17.4
               }
             }
           },
           "2000000|5": {
             "full": {
-              "final": 5939180,
-              "returnPct": 197,
+              "final": 5946026,
+              "returnPct": 197.3,
               "maxDDPct": 24.5,
-              "trades": 884,
+              "trades": 885,
               "skippedNoMoney": 64,
               "approxPrice": 0,
               "yearly": {
@@ -6455,7 +6455,7 @@
                 "2023": 36,
                 "2024": 34.6,
                 "2025": 1.7,
-                "2026": 12.7
+                "2026": 12.8
               }
             },
             "train": {
@@ -6473,25 +6473,25 @@
               }
             },
             "test": {
-              "final": 1827181,
-              "returnPct": -8.6,
+              "final": 1829137,
+              "returnPct": -8.5,
               "maxDDPct": 26.7,
-              "trades": 343,
+              "trades": 344,
               "skippedNoMoney": 132,
               "approxPrice": 0,
               "yearly": {
                 "2024": 5.8,
                 "2025": -13.1,
-                "2026": -0.6
+                "2026": -0.5
               }
             }
           },
           "2000000|10": {
             "full": {
-              "final": 4377260,
-              "returnPct": 118.9,
+              "final": 4379216,
+              "returnPct": 119,
               "maxDDPct": 11.6,
-              "trades": 1192,
+              "trades": 1193,
               "skippedNoMoney": 652,
               "approxPrice": 0,
               "yearly": {
@@ -6500,7 +6500,7 @@
                 "2023": 17.7,
                 "2024": 17.9,
                 "2025": 4.6,
-                "2026": 15.3
+                "2026": 15.4
               }
             },
             "train": {
@@ -6518,16 +6518,16 @@
               }
             },
             "test": {
-              "final": 2586787,
-              "returnPct": 29.3,
+              "final": 2587765,
+              "returnPct": 29.4,
               "maxDDPct": 10.1,
-              "trades": 439,
+              "trades": 440,
               "skippedNoMoney": 558,
               "approxPrice": 0,
               "yearly": {
                 "2024": 3.2,
                 "2025": 7,
-                "2026": 17.1
+                "2026": 17.2
               }
             }
           },
@@ -6578,10 +6578,10 @@
           },
           "3000000|2": {
             "full": {
-              "final": 24915745,
-              "returnPct": 730.5,
+              "final": 24991051,
+              "returnPct": 733,
               "maxDDPct": 27.9,
-              "trades": 408,
+              "trades": 409,
               "skippedNoMoney": 1,
               "approxPrice": 0,
               "yearly": {
@@ -6590,7 +6590,7 @@
                 "2023": 62.1,
                 "2024": 78.3,
                 "2025": 13.2,
-                "2026": 68.3
+                "2026": 68.9
               }
             },
             "train": {
@@ -6608,25 +6608,25 @@
               }
             },
             "test": {
-              "final": 5567782,
-              "returnPct": 85.6,
+              "final": 5584408,
+              "returnPct": 86.1,
               "maxDDPct": 26.3,
-              "trades": 166,
+              "trades": 167,
               "skippedNoMoney": 1,
               "approxPrice": 0,
               "yearly": {
                 "2024": 3.1,
                 "2025": 11.3,
-                "2026": 61.7
+                "2026": 62.2
               }
             }
           },
           "3000000|3": {
             "full": {
-              "final": 20443637,
-              "returnPct": 581.5,
+              "final": 20484713,
+              "returnPct": 582.8,
               "maxDDPct": 28.6,
-              "trades": 588,
+              "trades": 589,
               "skippedNoMoney": 6,
               "approxPrice": 0,
               "yearly": {
@@ -6635,7 +6635,7 @@
                 "2023": 79.8,
                 "2024": 69.2,
                 "2025": -1,
-                "2026": 52.9
+                "2026": 53.2
               }
             },
             "train": {
@@ -6653,25 +6653,25 @@
               }
             },
             "test": {
-              "final": 3664451,
-              "returnPct": 22.1,
+              "final": 3671297,
+              "returnPct": 22.4,
               "maxDDPct": 28.4,
-              "trades": 239,
+              "trades": 240,
               "skippedNoMoney": 9,
               "approxPrice": 0,
               "yearly": {
                 "2024": 9.4,
                 "2025": -5.9,
-                "2026": 18.7
+                "2026": 18.9
               }
             }
           },
           "3000000|5": {
             "full": {
-              "final": 9992457,
-              "returnPct": 233.1,
+              "final": 10004193,
+              "returnPct": 233.5,
               "maxDDPct": 24.2,
-              "trades": 900,
+              "trades": 901,
               "skippedNoMoney": 23,
               "approxPrice": 0,
               "yearly": {
@@ -6680,7 +6680,7 @@
                 "2023": 38.9,
                 "2024": 38.9,
                 "2025": -1.2,
-                "2026": 20.1
+                "2026": 20.3
               }
             },
             "train": {
@@ -6698,10 +6698,10 @@
               }
             },
             "test": {
-              "final": 3153081,
-              "returnPct": 5.1,
+              "final": 3156015,
+              "returnPct": 5.2,
               "maxDDPct": 21.5,
-              "trades": 363,
+              "trades": 364,
               "skippedNoMoney": 39,
               "approxPrice": 0,
               "yearly": {
@@ -6713,10 +6713,10 @@
           },
           "3000000|10": {
             "full": {
-              "final": 6228751,
-              "returnPct": 107.6,
+              "final": 6231685,
+              "returnPct": 107.7,
               "maxDDPct": 21.1,
-              "trades": 1354,
+              "trades": 1355,
               "skippedNoMoney": 269,
               "approxPrice": 0,
               "yearly": {
@@ -6725,7 +6725,7 @@
                 "2023": 17.8,
                 "2024": 14.6,
                 "2025": 2.8,
-                "2026": 8.1
+                "2026": 8.2
               }
             },
             "train": {
@@ -6743,10 +6743,10 @@
               }
             },
             "test": {
-              "final": 3794236,
+              "final": 3796192,
               "returnPct": 26.5,
               "maxDDPct": 11,
-              "trades": 540,
+              "trades": 541,
               "skippedNoMoney": 247,
               "approxPrice": 0,
               "yearly": {
@@ -6808,10 +6808,10 @@
           },
           "300000|2": {
             "full": {
-              "final": 1757239,
-              "returnPct": 485.7,
+              "final": 1762129,
+              "returnPct": 487.4,
               "maxDDPct": 19.8,
-              "trades": 343,
+              "trades": 344,
               "skippedNoMoney": 167,
               "approxPrice": 0,
               "yearly": {
@@ -6820,7 +6820,7 @@
                 "2023": 34.6,
                 "2024": 66.5,
                 "2025": 13.7,
-                "2026": 47.3
+                "2026": 47.7
               }
             },
             "train": {
@@ -6838,25 +6838,25 @@
               }
             },
             "test": {
-              "final": 544120,
-              "returnPct": 81.4,
+              "final": 545098,
+              "returnPct": 81.7,
               "maxDDPct": 12.2,
-              "trades": 121,
+              "trades": 122,
               "skippedNoMoney": 172,
               "approxPrice": 0,
               "yearly": {
                 "2024": 4.3,
                 "2025": 24.6,
-                "2026": 39.6
+                "2026": 39.8
               }
             }
           },
           "300000|3": {
             "full": {
-              "final": 956481,
-              "returnPct": 218.8,
+              "final": 957459,
+              "returnPct": 219.2,
               "maxDDPct": 14.6,
-              "trades": 386,
+              "trades": 387,
               "skippedNoMoney": 556,
               "approxPrice": 0,
               "yearly": {
@@ -6865,7 +6865,7 @@
                 "2023": 40.8,
                 "2024": 22.8,
                 "2025": 15.2,
-                "2026": 11.5
+                "2026": 11.6
               }
             },
             "train": {
@@ -6887,7 +6887,7 @@
               "returnPct": 11.7,
               "maxDDPct": 10.4,
               "trades": 102,
-              "skippedNoMoney": 668,
+              "skippedNoMoney": 669,
               "approxPrice": 0,
               "yearly": {
                 "2024": 4.3,
@@ -6902,7 +6902,7 @@
               "returnPct": 67.9,
               "maxDDPct": 8.1,
               "trades": 223,
-              "skippedNoMoney": 2212,
+              "skippedNoMoney": 2213,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -6932,7 +6932,7 @@
               "returnPct": 8.1,
               "maxDDPct": 4,
               "trades": 55,
-              "skippedNoMoney": 1341,
+              "skippedNoMoney": 1342,
               "approxPrice": 0,
               "yearly": {
                 "2024": 0,
@@ -6947,7 +6947,7 @@
               "returnPct": 1.3,
               "maxDDPct": 1.8,
               "trades": 20,
-              "skippedNoMoney": 3172,
+              "skippedNoMoney": 3173,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -6977,7 +6977,7 @@
               "returnPct": 0.5,
               "maxDDPct": 1.9,
               "trades": 11,
-              "skippedNoMoney": 1521,
+              "skippedNoMoney": 1522,
               "approxPrice": 0,
               "yearly": {
                 "2024": 0,
@@ -7033,10 +7033,10 @@
           },
           "500000|2": {
             "full": {
-              "final": 1993378,
-              "returnPct": 298.7,
+              "final": 1999246,
+              "returnPct": 299.8,
               "maxDDPct": 28.9,
-              "trades": 367,
+              "trades": 368,
               "skippedNoMoney": 69,
               "approxPrice": 0,
               "yearly": {
@@ -7045,7 +7045,7 @@
                 "2023": 48.8,
                 "2024": 35.6,
                 "2025": 6,
-                "2026": 26
+                "2026": 26.4
               }
             },
             "train": {
@@ -7063,25 +7063,25 @@
               }
             },
             "test": {
-              "final": 673934,
-              "returnPct": 34.8,
+              "final": 675890,
+              "returnPct": 35.2,
               "maxDDPct": 20.7,
-              "trades": 136,
+              "trades": 137,
               "skippedNoMoney": 87,
               "approxPrice": 0,
               "yearly": {
                 "2024": -0.5,
                 "2025": 27.8,
-                "2026": 6
+                "2026": 6.4
               }
             }
           },
           "500000|3": {
             "full": {
-              "final": 2600359,
-              "returnPct": 420.1,
+              "final": 2605249,
+              "returnPct": 421,
               "maxDDPct": 22.1,
-              "trades": 497,
+              "trades": 498,
               "skippedNoMoney": 165,
               "approxPrice": 0,
               "yearly": {
@@ -7090,7 +7090,7 @@
                 "2023": 54.1,
                 "2024": 42.5,
                 "2025": 5.3,
-                "2026": 21.5
+                "2026": 21.7
               }
             },
             "train": {
@@ -7108,25 +7108,25 @@
               }
             },
             "test": {
-              "final": 796309,
-              "returnPct": 59.3,
+              "final": 797287,
+              "returnPct": 59.5,
               "maxDDPct": 12.6,
-              "trades": 163,
+              "trades": 164,
               "skippedNoMoney": 225,
               "approxPrice": 0,
               "yearly": {
                 "2024": 4,
                 "2025": 19,
-                "2026": 28.7
+                "2026": 28.8
               }
             }
           },
           "500000|5": {
             "full": {
-              "final": 1573766,
-              "returnPct": 214.8,
+              "final": 1574744,
+              "returnPct": 214.9,
               "maxDDPct": 10.1,
-              "trades": 504,
+              "trades": 505,
               "skippedNoMoney": 904,
               "approxPrice": 0,
               "yearly": {
@@ -7135,7 +7135,7 @@
                 "2023": 41.6,
                 "2024": 25.4,
                 "2025": 13.6,
-                "2026": 22.3
+                "2026": 22.4
               }
             },
             "train": {
@@ -7157,7 +7157,7 @@
               "returnPct": 27,
               "maxDDPct": 5.8,
               "trades": 135,
-              "skippedNoMoney": 829,
+              "skippedNoMoney": 830,
               "approxPrice": 0,
               "yearly": {
                 "2024": 2.6,
@@ -7172,7 +7172,7 @@
               "returnPct": 5.2,
               "maxDDPct": 3.7,
               "trades": 101,
-              "skippedNoMoney": 3090,
+              "skippedNoMoney": 3091,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -7202,7 +7202,7 @@
               "returnPct": 0.7,
               "maxDDPct": 4.2,
               "trades": 34,
-              "skippedNoMoney": 1498,
+              "skippedNoMoney": 1499,
               "approxPrice": 0,
               "yearly": {
                 "2024": 0,
@@ -7258,10 +7258,10 @@
           },
           "1000000|2": {
             "full": {
-              "final": 3722400,
-              "returnPct": 272.2,
+              "final": 3733158,
+              "returnPct": 273.3,
               "maxDDPct": 24.9,
-              "trades": 375,
+              "trades": 376,
               "skippedNoMoney": 28,
               "approxPrice": 0,
               "yearly": {
@@ -7270,7 +7270,7 @@
                 "2023": 65.9,
                 "2024": 47.9,
                 "2025": 3.7,
-                "2026": 27.3
+                "2026": 27.7
               }
             },
             "train": {
@@ -7288,25 +7288,25 @@
               }
             },
             "test": {
-              "final": 1747030,
-              "returnPct": 74.7,
+              "final": 1751920,
+              "returnPct": 75.2,
               "maxDDPct": 16.9,
-              "trades": 156,
+              "trades": 157,
               "skippedNoMoney": 10,
               "approxPrice": 0,
               "yearly": {
                 "2024": 7.5,
                 "2025": 14.7,
-                "2026": 41.6
+                "2026": 42
               }
             }
           },
           "1000000|3": {
             "full": {
-              "final": 4546661,
-              "returnPct": 354.7,
+              "final": 4555463,
+              "returnPct": 355.5,
               "maxDDPct": 24.5,
-              "trades": 529,
+              "trades": 530,
               "skippedNoMoney": 48,
               "approxPrice": 0,
               "yearly": {
@@ -7315,7 +7315,7 @@
                 "2023": 64.7,
                 "2024": 33.5,
                 "2025": -3.6,
-                "2026": 38
+                "2026": 38.3
               }
             },
             "train": {
@@ -7333,25 +7333,25 @@
               }
             },
             "test": {
-              "final": 1290783,
-              "returnPct": 29.1,
+              "final": 1292739,
+              "returnPct": 29.3,
               "maxDDPct": 16.4,
-              "trades": 211,
+              "trades": 212,
               "skippedNoMoney": 70,
               "approxPrice": 0,
               "yearly": {
                 "2024": 1.9,
                 "2025": 20.9,
-                "2026": 4.8
+                "2026": 4.9
               }
             }
           },
           "1000000|5": {
             "full": {
-              "final": 2824410,
-              "returnPct": 182.4,
+              "final": 2827344,
+              "returnPct": 182.7,
               "maxDDPct": 16.3,
-              "trades": 698,
+              "trades": 699,
               "skippedNoMoney": 266,
               "approxPrice": 0,
               "yearly": {
@@ -7360,7 +7360,7 @@
                 "2023": 25.7,
                 "2024": 30.4,
                 "2025": 7.3,
-                "2026": 5.3
+                "2026": 5.4
               }
             },
             "train": {
@@ -7378,16 +7378,16 @@
               }
             },
             "test": {
-              "final": 1608441,
-              "returnPct": 60.8,
+              "final": 1610397,
+              "returnPct": 61,
               "maxDDPct": 7.3,
-              "trades": 252,
+              "trades": 253,
               "skippedNoMoney": 259,
               "approxPrice": 0,
               "yearly": {
                 "2024": 7.3,
                 "2025": 22.4,
-                "2026": 22.5
+                "2026": 22.7
               }
             }
           },
@@ -7397,7 +7397,7 @@
               "returnPct": 59.3,
               "maxDDPct": 5.8,
               "trades": 496,
-              "skippedNoMoney": 1889,
+              "skippedNoMoney": 1890,
               "approxPrice": 0,
               "yearly": {
                 "2021": 0,
@@ -7427,7 +7427,7 @@
               "returnPct": 7.5,
               "maxDDPct": 5.6,
               "trades": 152,
-              "skippedNoMoney": 1233,
+              "skippedNoMoney": 1234,
               "approxPrice": 0,
               "yearly": {
                 "2024": 1.3,
@@ -7483,10 +7483,10 @@
           },
           "2000000|2": {
             "full": {
-              "final": 18651945,
-              "returnPct": 832.6,
+              "final": 18707691,
+              "returnPct": 835.4,
               "maxDDPct": 26.3,
-              "trades": 380,
+              "trades": 381,
               "skippedNoMoney": 5,
               "approxPrice": 0,
               "yearly": {
@@ -7495,7 +7495,7 @@
                 "2023": 115.2,
                 "2024": 77.9,
                 "2025": 5.3,
-                "2026": 37.2
+                "2026": 37.7
               }
             },
             "train": {
@@ -7513,25 +7513,25 @@
               }
             },
             "test": {
-              "final": 2966646,
-              "returnPct": 48.3,
+              "final": 2975448,
+              "returnPct": 48.8,
               "maxDDPct": 21.1,
-              "trades": 158,
+              "trades": 159,
               "skippedNoMoney": 4,
               "approxPrice": 0,
               "yearly": {
                 "2024": 10.3,
                 "2025": 5.7,
-                "2026": 27.2
+                "2026": 27.6
               }
             }
           },
           "2000000|3": {
             "full": {
-              "final": 18759195,
-              "returnPct": 838,
+              "final": 18796359,
+              "returnPct": 839.8,
               "maxDDPct": 21.7,
-              "trades": 542,
+              "trades": 543,
               "skippedNoMoney": 10,
               "approxPrice": 0,
               "yearly": {
@@ -7540,7 +7540,7 @@
                 "2023": 104.8,
                 "2024": 67,
                 "2025": 3,
-                "2026": 60.1
+                "2026": 60.4
               }
             },
             "train": {
@@ -7558,25 +7558,25 @@
               }
             },
             "test": {
-              "final": 2680677,
-              "returnPct": 34,
+              "final": 2685567,
+              "returnPct": 34.3,
               "maxDDPct": 19.2,
-              "trades": 224,
+              "trades": 225,
               "skippedNoMoney": 16,
               "approxPrice": 0,
               "yearly": {
                 "2024": 10.9,
                 "2025": 3.8,
-                "2026": 16.4
+                "2026": 16.6
               }
             }
           },
           "2000000|5": {
             "full": {
-              "final": 7066534,
-              "returnPct": 253.3,
+              "final": 7074358,
+              "returnPct": 253.7,
               "maxDDPct": 23.1,
-              "trades": 775,
+              "trades": 776,
               "skippedNoMoney": 59,
               "approxPrice": 0,
               "yearly": {
@@ -7585,7 +7585,7 @@
                 "2023": 35,
                 "2024": 25.9,
                 "2025": 15.5,
-                "2026": 15.6
+                "2026": 15.7
               }
             },
             "train": {
@@ -7603,10 +7603,10 @@
               }
             },
             "test": {
-              "final": 2280378,
-              "returnPct": 14,
+              "final": 2282334,
+              "returnPct": 14.1,
               "maxDDPct": 15.4,
-              "trades": 307,
+              "trades": 308,
               "skippedNoMoney": 90,
               "approxPrice": 0,
               "yearly": {
@@ -7618,10 +7618,10 @@
           },
           "2000000|10": {
             "full": {
-              "final": 4489651,
-              "returnPct": 124.5,
+              "final": 4491607,
+              "returnPct": 124.6,
               "maxDDPct": 10.3,
-              "trades": 974,
+              "trades": 975,
               "skippedNoMoney": 522,
               "approxPrice": 0,
               "yearly": {
@@ -7648,10 +7648,10 @@
               }
             },
             "test": {
-              "final": 2569610,
+              "final": 2570588,
               "returnPct": 28.5,
               "maxDDPct": 7,
-              "trades": 347,
+              "trades": 348,
               "skippedNoMoney": 486,
               "approxPrice": 0,
               "yearly": {
@@ -7708,10 +7708,10 @@
           },
           "3000000|2": {
             "full": {
-              "final": 24444809,
-              "returnPct": 714.8,
+              "final": 24518159,
+              "returnPct": 717.3,
               "maxDDPct": 26.8,
-              "trades": 381,
+              "trades": 382,
               "skippedNoMoney": 1,
               "approxPrice": 0,
               "yearly": {
@@ -7720,7 +7720,7 @@
                 "2023": 90.6,
                 "2024": 73.6,
                 "2025": 5,
-                "2026": 36.6
+                "2026": 37
               }
             },
             "train": {
@@ -7738,25 +7738,25 @@
               }
             },
             "test": {
-              "final": 4805159,
-              "returnPct": 60.2,
+              "final": 4818851,
+              "returnPct": 60.6,
               "maxDDPct": 22.1,
-              "trades": 158,
+              "trades": 159,
               "skippedNoMoney": 1,
               "approxPrice": 0,
               "yearly": {
                 "2024": 10.6,
                 "2025": 5.1,
-                "2026": 37.9
+                "2026": 38.3
               }
             }
           },
           "3000000|3": {
             "full": {
-              "final": 30847190,
-              "returnPct": 928.2,
+              "final": 30908804,
+              "returnPct": 930.3,
               "maxDDPct": 21.2,
-              "trades": 543,
+              "trades": 544,
               "skippedNoMoney": 5,
               "approxPrice": 0,
               "yearly": {
@@ -7765,7 +7765,7 @@
                 "2023": 129.6,
                 "2024": 73.8,
                 "2025": 3.3,
-                "2026": 58.8
+                "2026": 59.1
               }
             },
             "train": {
@@ -7783,25 +7783,25 @@
               }
             },
             "test": {
-              "final": 4519331,
-              "returnPct": 50.6,
+              "final": 4528133,
+              "returnPct": 50.9,
               "maxDDPct": 19.9,
-              "trades": 225,
+              "trades": 226,
               "skippedNoMoney": 8,
               "approxPrice": 0,
               "yearly": {
                 "2024": 11.7,
                 "2025": -2.2,
-                "2026": 37.9
+                "2026": 38.1
               }
             }
           },
           "3000000|5": {
             "full": {
-              "final": 15299437,
-              "returnPct": 410,
+              "final": 15318019,
+              "returnPct": 410.6,
               "maxDDPct": 25.8,
-              "trades": 792,
+              "trades": 793,
               "skippedNoMoney": 18,
               "approxPrice": 0,
               "yearly": {
@@ -7810,7 +7810,7 @@
                 "2023": 47.3,
                 "2024": 29,
                 "2025": 17.5,
-                "2026": 31.5
+                "2026": 31.6
               }
             },
             "train": {
@@ -7828,25 +7828,25 @@
               }
             },
             "test": {
-              "final": 3987892,
-              "returnPct": 32.9,
+              "final": 3991804,
+              "returnPct": 33.1,
               "maxDDPct": 13,
-              "trades": 325,
+              "trades": 326,
               "skippedNoMoney": 31,
               "approxPrice": 0,
               "yearly": {
                 "2024": 3.6,
                 "2025": 11,
-                "2026": 15.6
+                "2026": 15.7
               }
             }
           },
           "3000000|10": {
             "full": {
-              "final": 6769966,
-              "returnPct": 125.7,
+              "final": 6773878,
+              "returnPct": 125.8,
               "maxDDPct": 15.3,
-              "trades": 1095,
+              "trades": 1096,
               "skippedNoMoney": 246,
               "approxPrice": 0,
               "yearly": {
@@ -7873,10 +7873,10 @@
               }
             },
             "test": {
-              "final": 3939986,
-              "returnPct": 31.3,
+              "final": 3941942,
+              "returnPct": 31.4,
               "maxDDPct": 7.2,
-              "trades": 440,
+              "trades": 441,
               "skippedNoMoney": 209,
               "approxPrice": 0,
               "yearly": {
@@ -10155,10 +10155,10 @@
         "grid": {
           "300000|1": {
             "full": {
-              "final": 729768,
-              "returnPct": 143.3,
+              "final": 719657,
+              "returnPct": 139.9,
               "maxDDPct": 50.7,
-              "trades": 751,
+              "trades": 752,
               "skippedNoMoney": 158,
               "yearly": {
                 "2021": -3.9,
@@ -10166,7 +10166,7 @@
                 "2023": -10.4,
                 "2024": 1.1,
                 "2025": 85.7,
-                "2026": -11.8
+                "2026": -13
               }
             },
             "train": {
@@ -10187,7 +10187,7 @@
               "returnPct": 104.8,
               "maxDDPct": 39.8,
               "trades": 325,
-              "skippedNoMoney": 59,
+              "skippedNoMoney": 60,
               "yearly": {
                 "2024": 12.3,
                 "2025": 111,
@@ -10197,10 +10197,10 @@
           },
           "300000|2": {
             "full": {
-              "final": 1440273,
-              "returnPct": 380.1,
+              "final": 1430162,
+              "returnPct": 376.7,
               "maxDDPct": 28.3,
-              "trades": 1024,
+              "trades": 1025,
               "skippedNoMoney": 711,
               "yearly": {
                 "2021": 0,
@@ -10208,7 +10208,7 @@
                 "2023": 26.6,
                 "2024": 54.1,
                 "2025": 89.8,
-                "2026": 8.6
+                "2026": 7.9
               }
             },
             "train": {
@@ -10229,7 +10229,7 @@
               "returnPct": 136.9,
               "maxDDPct": 21.8,
               "trades": 433,
-              "skippedNoMoney": 395,
+              "skippedNoMoney": 396,
               "yearly": {
                 "2024": 4.8,
                 "2025": 90.4,
@@ -10243,7 +10243,7 @@
               "returnPct": 255.5,
               "maxDDPct": 12.9,
               "trades": 921,
-              "skippedNoMoney": 1838,
+              "skippedNoMoney": 1839,
               "yearly": {
                 "2021": 0,
                 "2022": 11.9,
@@ -10271,7 +10271,7 @@
               "returnPct": 38.5,
               "maxDDPct": 13.2,
               "trades": 288,
-              "skippedNoMoney": 1279,
+              "skippedNoMoney": 1280,
               "yearly": {
                 "2024": 2.2,
                 "2025": 42.4,
@@ -10285,7 +10285,7 @@
               "returnPct": 27.4,
               "maxDDPct": 4.2,
               "trades": 268,
-              "skippedNoMoney": 4467,
+              "skippedNoMoney": 4468,
               "yearly": {
                 "2021": 0,
                 "2022": 4.5,
@@ -10313,7 +10313,7 @@
               "returnPct": 19.6,
               "maxDDPct": 3.9,
               "trades": 114,
-              "skippedNoMoney": 2211,
+              "skippedNoMoney": 2212,
               "yearly": {
                 "2024": -0.1,
                 "2025": 9.5,
@@ -10327,7 +10327,7 @@
               "returnPct": 4.7,
               "maxDDPct": 0.9,
               "trades": 41,
-              "skippedNoMoney": 4846,
+              "skippedNoMoney": 4847,
               "yearly": {
                 "2021": 0,
                 "2022": -0.4,
@@ -10355,7 +10355,7 @@
               "returnPct": 4.2,
               "maxDDPct": 0.7,
               "trades": 23,
-              "skippedNoMoney": 2352,
+              "skippedNoMoney": 2353,
               "yearly": {
                 "2024": 0,
                 "2025": 2.4,
@@ -10365,10 +10365,10 @@
           },
           "500000|1": {
             "full": {
-              "final": 1136060,
-              "returnPct": 127.2,
+              "final": 1125949,
+              "returnPct": 125.2,
               "maxDDPct": 51.2,
-              "trades": 784,
+              "trades": 785,
               "skippedNoMoney": 59,
               "yearly": {
                 "2021": -1.9,
@@ -10376,7 +10376,7 @@
                 "2023": 7,
                 "2024": 3.6,
                 "2025": 88.7,
-                "2026": -22.3
+                "2026": -23
               }
             },
             "train": {
@@ -10393,24 +10393,24 @@
               }
             },
             "test": {
-              "final": 901950,
-              "returnPct": 80.4,
+              "final": 891838,
+              "returnPct": 78.4,
               "maxDDPct": 45.1,
-              "trades": 332,
+              "trades": 333,
               "skippedNoMoney": 19,
               "yearly": {
                 "2024": 11.3,
                 "2025": 94,
-                "2026": -16.4
+                "2026": -17.3
               }
             }
           },
           "500000|2": {
             "full": {
-              "final": 2932888,
-              "returnPct": 486.6,
+              "final": 2912666,
+              "returnPct": 482.5,
               "maxDDPct": 27,
-              "trades": 1252,
+              "trades": 1253,
               "skippedNoMoney": 191,
               "yearly": {
                 "2021": 0.2,
@@ -10418,7 +10418,7 @@
                 "2023": 7.4,
                 "2024": 44.6,
                 "2025": 106.6,
-                "2026": -0.1
+                "2026": -0.8
               }
             },
             "train": {
@@ -10439,7 +10439,7 @@
               "returnPct": 114,
               "maxDDPct": 27.8,
               "trades": 514,
-              "skippedNoMoney": 165,
+              "skippedNoMoney": 166,
               "yearly": {
                 "2024": 3.7,
                 "2025": 90.9,
@@ -10449,10 +10449,10 @@
           },
           "500000|3": {
             "full": {
-              "final": 2424351,
-              "returnPct": 384.9,
+              "final": 2414240,
+              "returnPct": 382.8,
               "maxDDPct": 19,
-              "trades": 1308,
+              "trades": 1309,
               "skippedNoMoney": 820,
               "yearly": {
                 "2021": 0.2,
@@ -10460,7 +10460,7 @@
                 "2023": 28.1,
                 "2024": 48.7,
                 "2025": 55.2,
-                "2026": 42.9
+                "2026": 42.4
               }
             },
             "train": {
@@ -10481,7 +10481,7 @@
               "returnPct": 111.4,
               "maxDDPct": 12,
               "trades": 523,
-              "skippedNoMoney": 577,
+              "skippedNoMoney": 578,
               "yearly": {
                 "2024": 3.8,
                 "2025": 49.7,
@@ -10495,7 +10495,7 @@
               "returnPct": 56.4,
               "maxDDPct": 12.3,
               "trades": 798,
-              "skippedNoMoney": 3088,
+              "skippedNoMoney": 3089,
               "yearly": {
                 "2021": 0,
                 "2022": 8.7,
@@ -10523,7 +10523,7 @@
               "returnPct": 39.5,
               "maxDDPct": 5.4,
               "trades": 314,
-              "skippedNoMoney": 1668,
+              "skippedNoMoney": 1669,
               "yearly": {
                 "2024": 1.3,
                 "2025": 31.6,
@@ -10537,7 +10537,7 @@
               "returnPct": 5.2,
               "maxDDPct": 4.1,
               "trades": 170,
-              "skippedNoMoney": 4717,
+              "skippedNoMoney": 4718,
               "yearly": {
                 "2021": 0,
                 "2022": -0.4,
@@ -10565,7 +10565,7 @@
               "returnPct": 7.2,
               "maxDDPct": 0.9,
               "trades": 78,
-              "skippedNoMoney": 2297,
+              "skippedNoMoney": 2298,
               "yearly": {
                 "2024": -0.1,
                 "2025": 4,
@@ -10575,10 +10575,10 @@
           },
           "1000000|1": {
             "full": {
-              "final": 2693293,
-              "returnPct": 169.3,
+              "final": 2652848,
+              "returnPct": 165.3,
               "maxDDPct": 54.9,
-              "trades": 800,
+              "trades": 801,
               "skippedNoMoney": 12,
               "yearly": {
                 "2021": -3.2,
@@ -10586,7 +10586,7 @@
                 "2023": 5.8,
                 "2024": 5.5,
                 "2025": 112.9,
-                "2026": -29.3
+                "2026": -30.4
               }
             },
             "train": {
@@ -10603,24 +10603,24 @@
               }
             },
             "test": {
-              "final": 1632603,
-              "returnPct": 63.3,
+              "final": 1612380,
+              "returnPct": 61.2,
               "maxDDPct": 50.3,
-              "trades": 337,
+              "trades": 338,
               "skippedNoMoney": 2,
               "yearly": {
                 "2024": 15.3,
                 "2025": 99.3,
-                "2026": -28.9
+                "2026": -29.8
               }
             }
           },
           "1000000|2": {
             "full": {
-              "final": 6545862,
-              "returnPct": 554.6,
+              "final": 6505417,
+              "returnPct": 550.5,
               "maxDDPct": 30.2,
-              "trades": 1322,
+              "trades": 1323,
               "skippedNoMoney": 41,
               "yearly": {
                 "2021": -0.9,
@@ -10628,7 +10628,7 @@
                 "2023": 9.6,
                 "2024": 38.3,
                 "2025": 120.6,
-                "2026": -3.9
+                "2026": -4.5
               }
             },
             "train": {
@@ -10645,24 +10645,24 @@
               }
             },
             "test": {
-              "final": 2211674,
-              "returnPct": 121.2,
+              "final": 2201562,
+              "returnPct": 120.2,
               "maxDDPct": 28.6,
-              "trades": 566,
+              "trades": 567,
               "skippedNoMoney": 31,
               "yearly": {
                 "2024": 1.4,
                 "2025": 115.7,
-                "2026": 1.1
+                "2026": 0.7
               }
             }
           },
           "1000000|3": {
             "full": {
-              "final": 5277037,
-              "returnPct": 427.7,
+              "final": 5256815,
+              "returnPct": 425.7,
               "maxDDPct": 29.7,
-              "trades": 1611,
+              "trades": 1612,
               "skippedNoMoney": 177,
               "yearly": {
                 "2021": -1.1,
@@ -10670,7 +10670,7 @@
                 "2023": 10.8,
                 "2024": 55.5,
                 "2025": 54,
-                "2026": 38.2
+                "2026": 37.7
               }
             },
             "train": {
@@ -10687,15 +10687,15 @@
               }
             },
             "test": {
-              "final": 2417682,
-              "returnPct": 141.8,
+              "final": 2407571,
+              "returnPct": 140.8,
               "maxDDPct": 18.1,
-              "trades": 690,
+              "trades": 691,
               "skippedNoMoney": 144,
               "yearly": {
                 "2024": 1,
                 "2025": 59.8,
-                "2026": 49.7
+                "2026": 49.1
               }
             }
           },
@@ -10705,7 +10705,7 @@
               "returnPct": 209.4,
               "maxDDPct": 12.7,
               "trades": 1715,
-              "skippedNoMoney": 982,
+              "skippedNoMoney": 983,
               "yearly": {
                 "2021": 0.1,
                 "2022": 15,
@@ -10733,7 +10733,7 @@
               "returnPct": 53.1,
               "maxDDPct": 10,
               "trades": 663,
-              "skippedNoMoney": 748,
+              "skippedNoMoney": 749,
               "yearly": {
                 "2024": 4.8,
                 "2025": 20.9,
@@ -10747,7 +10747,7 @@
               "returnPct": 35.4,
               "maxDDPct": 3,
               "trades": 791,
-              "skippedNoMoney": 3869,
+              "skippedNoMoney": 3870,
               "yearly": {
                 "2021": 0,
                 "2022": 4.5,
@@ -10775,7 +10775,7 @@
               "returnPct": 13,
               "maxDDPct": 2.2,
               "trades": 296,
-              "skippedNoMoney": 2024,
+              "skippedNoMoney": 2025,
               "yearly": {
                 "2024": 0.6,
                 "2025": 11.1,
@@ -10785,10 +10785,10 @@
           },
           "2000000|1": {
             "full": {
-              "final": 5643266,
-              "returnPct": 182.2,
+              "final": 5562376,
+              "returnPct": 178.1,
               "maxDDPct": 56,
-              "trades": 805,
+              "trades": 806,
               "skippedNoMoney": 2,
               "yearly": {
                 "2021": -3.8,
@@ -10796,7 +10796,7 @@
                 "2023": 9.2,
                 "2024": 19.8,
                 "2025": 109.6,
-                "2026": -36.3
+                "2026": -37.2
               }
             },
             "train": {
@@ -10813,24 +10813,24 @@
               }
             },
             "test": {
-              "final": 3169568,
-              "returnPct": 58.5,
+              "final": 3129123,
+              "returnPct": 56.5,
               "maxDDPct": 52.7,
-              "trades": 338,
+              "trades": 339,
               "skippedNoMoney": 1,
               "yearly": {
                 "2024": 18.2,
                 "2025": 106.2,
-                "2026": -35
+                "2026": -35.8
               }
             }
           },
           "2000000|2": {
             "full": {
-              "final": 15849035,
-              "returnPct": 692.5,
+              "final": 15737812,
+              "returnPct": 686.9,
               "maxDDPct": 31.6,
-              "trades": 1335,
+              "trades": 1336,
               "skippedNoMoney": 14,
               "yearly": {
                 "2021": -1.6,
@@ -10838,7 +10838,7 @@
                 "2023": 23.7,
                 "2024": 44.7,
                 "2025": 127.6,
-                "2026": -6.5
+                "2026": -7.1
               }
             },
             "train": {
@@ -10855,24 +10855,24 @@
               }
             },
             "test": {
-              "final": 3938335,
-              "returnPct": 96.9,
+              "final": 3918112,
+              "returnPct": 95.9,
               "maxDDPct": 30.5,
-              "trades": 576,
+              "trades": 577,
               "skippedNoMoney": 7,
               "yearly": {
                 "2024": -0.1,
                 "2025": 118.8,
-                "2026": -9.9
+                "2026": -10.4
               }
             }
           },
           "2000000|3": {
             "full": {
-              "final": 10507268,
-              "returnPct": 425.4,
+              "final": 10456712,
+              "returnPct": 422.8,
               "maxDDPct": 31.4,
-              "trades": 1691,
+              "trades": 1692,
               "skippedNoMoney": 35,
               "yearly": {
                 "2021": -1.1,
@@ -10880,7 +10880,7 @@
                 "2023": 6.9,
                 "2024": 47.3,
                 "2025": 57.8,
-                "2026": 33.8
+                "2026": 33.1
               }
             },
             "train": {
@@ -10897,24 +10897,24 @@
               }
             },
             "test": {
-              "final": 4121423,
-              "returnPct": 106.1,
+              "final": 4101201,
+              "returnPct": 105.1,
               "maxDDPct": 29.3,
-              "trades": 735,
+              "trades": 736,
               "skippedNoMoney": 35,
               "yearly": {
                 "2024": -0.6,
                 "2025": 51.1,
-                "2026": 37.1
+                "2026": 36.4
               }
             }
           },
           "2000000|5": {
             "full": {
-              "final": 7021550,
-              "returnPct": 251.1,
+              "final": 7001328,
+              "returnPct": 250.1,
               "maxDDPct": 20.4,
-              "trades": 2109,
+              "trades": 2110,
               "skippedNoMoney": 184,
               "yearly": {
                 "2021": -0.5,
@@ -10922,7 +10922,7 @@
                 "2023": 16.4,
                 "2024": 16.4,
                 "2025": 41.9,
-                "2026": 35.1
+                "2026": 34.7
               }
             },
             "train": {
@@ -10939,15 +10939,15 @@
               }
             },
             "test": {
-              "final": 3903782,
-              "returnPct": 95.2,
+              "final": 3893671,
+              "returnPct": 94.7,
               "maxDDPct": 14.3,
-              "trades": 921,
+              "trades": 922,
               "skippedNoMoney": 159,
               "yearly": {
                 "2024": 2.3,
                 "2025": 40.5,
-                "2026": 35.8
+                "2026": 35.4
               }
             }
           },
@@ -10957,7 +10957,7 @@
               "returnPct": 96.6,
               "maxDDPct": 7.8,
               "trades": 2061,
-              "skippedNoMoney": 1655,
+              "skippedNoMoney": 1656,
               "yearly": {
                 "2021": 0.1,
                 "2022": 7.1,
@@ -10985,7 +10985,7 @@
               "returnPct": 44.7,
               "maxDDPct": 4,
               "trades": 826,
-              "skippedNoMoney": 1035,
+              "skippedNoMoney": 1036,
               "yearly": {
                 "2024": 2.4,
                 "2025": 19,
@@ -10995,10 +10995,10 @@
           },
           "3000000|1": {
             "full": {
-              "final": 8754418,
-              "returnPct": 191.8,
+              "final": 8622973,
+              "returnPct": 187.4,
               "maxDDPct": 58.1,
-              "trades": 806,
+              "trades": 807,
               "skippedNoMoney": 1,
               "yearly": {
                 "2021": -4,
@@ -11006,7 +11006,7 @@
                 "2023": 9.4,
                 "2024": 19.1,
                 "2025": 113.1,
-                "2026": -36.5
+                "2026": -37.5
               }
             },
             "train": {
@@ -11023,24 +11023,24 @@
               }
             },
             "test": {
-              "final": 5201538,
-              "returnPct": 73.4,
+              "final": 5130759,
+              "returnPct": 71,
               "maxDDPct": 53.4,
-              "trades": 339,
+              "trades": 340,
               "skippedNoMoney": 0,
               "yearly": {
                 "2024": 24.9,
                 "2025": 111.1,
-                "2026": -34.2
+                "2026": -35.1
               }
             }
           },
           "3000000|2": {
             "full": {
-              "final": 24848190,
-              "returnPct": 728.3,
+              "final": 24666188,
+              "returnPct": 722.2,
               "maxDDPct": 31.4,
-              "trades": 1341,
+              "trades": 1342,
               "skippedNoMoney": 6,
               "yearly": {
                 "2021": -1.8,
@@ -11048,7 +11048,7 @@
                 "2023": 19.5,
                 "2024": 49.8,
                 "2025": 129.7,
-                "2026": -6.5
+                "2026": -7.1
               }
             },
             "train": {
@@ -11065,24 +11065,24 @@
               }
             },
             "test": {
-              "final": 6265507,
-              "returnPct": 108.9,
+              "final": 6225062,
+              "returnPct": 107.5,
               "maxDDPct": 30.5,
-              "trades": 576,
+              "trades": 577,
               "skippedNoMoney": 3,
               "yearly": {
                 "2024": -0.2,
                 "2025": 120.8,
-                "2026": -5.2
+                "2026": -5.8
               }
             }
           },
           "3000000|3": {
             "full": {
-              "final": 16999006,
-              "returnPct": 466.6,
+              "final": 16918116,
+              "returnPct": 463.9,
               "maxDDPct": 31.6,
-              "trades": 1697,
+              "trades": 1698,
               "skippedNoMoney": 22,
               "yearly": {
                 "2021": -1.1,
@@ -11090,7 +11090,7 @@
                 "2023": 14.9,
                 "2024": 51.5,
                 "2025": 59.2,
-                "2026": 35.2
+                "2026": 34.5
               }
             },
             "train": {
@@ -11107,24 +11107,24 @@
               }
             },
             "test": {
-              "final": 6484838,
-              "returnPct": 116.2,
+              "final": 6454504,
+              "returnPct": 115.2,
               "maxDDPct": 28.6,
-              "trades": 742,
+              "trades": 743,
               "skippedNoMoney": 13,
               "yearly": {
                 "2024": -1.6,
                 "2025": 59.9,
-                "2026": 37.5
+                "2026": 36.8
               }
             }
           },
           "3000000|5": {
             "full": {
-              "final": 10657648,
-              "returnPct": 255.3,
+              "final": 10627314,
+              "returnPct": 254.2,
               "maxDDPct": 19.5,
-              "trades": 2172,
+              "trades": 2173,
               "skippedNoMoney": 75,
               "yearly": {
                 "2021": -0.7,
@@ -11132,7 +11132,7 @@
                 "2023": 18.2,
                 "2024": 13.3,
                 "2025": 41.7,
-                "2026": 37.2
+                "2026": 36.8
               }
             },
             "train": {
@@ -11149,24 +11149,24 @@
               }
             },
             "test": {
-              "final": 5795586,
-              "returnPct": 93.2,
+              "final": 5785475,
+              "returnPct": 92.8,
               "maxDDPct": 19.6,
-              "trades": 967,
+              "trades": 968,
               "skippedNoMoney": 61,
               "yearly": {
                 "2024": -1.4,
                 "2025": 39.6,
-                "2026": 40.4
+                "2026": 40.1
               }
             }
           },
           "3000000|10": {
             "full": {
-              "final": 7842136,
-              "returnPct": 161.4,
+              "final": 7832025,
+              "returnPct": 161.1,
               "maxDDPct": 7.3,
-              "trades": 2672,
+              "trades": 2673,
               "skippedNoMoney": 618,
               "yearly": {
                 "2021": -0.4,
@@ -11174,7 +11174,7 @@
                 "2023": 10.3,
                 "2024": 22.8,
                 "2025": 28.1,
-                "2026": 23.8
+                "2026": 23.7
               }
             },
             "train": {
@@ -11195,7 +11195,7 @@
               "returnPct": 45.6,
               "maxDDPct": 7.2,
               "trades": 1106,
-              "skippedNoMoney": 526,
+              "skippedNoMoney": 527,
               "yearly": {
                 "2024": 1.2,
                 "2025": 21.9,
@@ -11210,10 +11210,10 @@
         "grid": {
           "300000|1": {
             "full": {
-              "final": 1070846,
-              "returnPct": 256.9,
+              "final": 1060734,
+              "returnPct": 253.6,
               "maxDDPct": 50.4,
-              "trades": 649,
+              "trades": 650,
               "skippedNoMoney": 133,
               "yearly": {
                 "2021": -4.3,
@@ -11221,7 +11221,7 @@
                 "2023": 5.8,
                 "2024": -13.8,
                 "2025": 115.1,
-                "2026": 12.7
+                "2026": 11.6
               }
             },
             "train": {
@@ -11238,15 +11238,15 @@
               }
             },
             "test": {
-              "final": 729114,
-              "returnPct": 143,
+              "final": 719003,
+              "returnPct": 139.7,
               "maxDDPct": 36.7,
-              "trades": 283,
+              "trades": 284,
               "skippedNoMoney": 65,
               "yearly": {
                 "2024": 0.1,
                 "2025": 137.4,
-                "2026": 2.3
+                "2026": 0.9
               }
             }
           },
@@ -11256,7 +11256,7 @@
               "returnPct": 192.7,
               "maxDDPct": 24.8,
               "trades": 752,
-              "skippedNoMoney": 777,
+              "skippedNoMoney": 778,
               "yearly": {
                 "2021": 0,
                 "2022": 22,
@@ -11284,7 +11284,7 @@
               "returnPct": 55.2,
               "maxDDPct": 18.9,
               "trades": 299,
-              "skippedNoMoney": 458,
+              "skippedNoMoney": 459,
               "yearly": {
                 "2024": 2.4,
                 "2025": 52.1,
@@ -11298,7 +11298,7 @@
               "returnPct": 155.8,
               "maxDDPct": 11,
               "trades": 624,
-              "skippedNoMoney": 1604,
+              "skippedNoMoney": 1605,
               "yearly": {
                 "2021": 0,
                 "2022": 13.1,
@@ -11326,7 +11326,7 @@
               "returnPct": 42.8,
               "maxDDPct": 12.4,
               "trades": 199,
-              "skippedNoMoney": 1006,
+              "skippedNoMoney": 1007,
               "yearly": {
                 "2024": 2.4,
                 "2025": 37.6,
@@ -11340,7 +11340,7 @@
               "returnPct": 17,
               "maxDDPct": 2.6,
               "trades": 150,
-              "skippedNoMoney": 3021,
+              "skippedNoMoney": 3022,
               "yearly": {
                 "2021": 0,
                 "2022": 3.7,
@@ -11368,7 +11368,7 @@
               "returnPct": 11.3,
               "maxDDPct": 1.1,
               "trades": 59,
-              "skippedNoMoney": 1477,
+              "skippedNoMoney": 1478,
               "yearly": {
                 "2024": 0,
                 "2025": 9.9,
@@ -11382,7 +11382,7 @@
               "returnPct": 2.6,
               "maxDDPct": 0.4,
               "trades": 20,
-              "skippedNoMoney": 3176,
+              "skippedNoMoney": 3177,
               "yearly": {
                 "2021": 0,
                 "2022": -0.4,
@@ -11410,7 +11410,7 @@
               "returnPct": 2.6,
               "maxDDPct": 0.2,
               "trades": 11,
-              "skippedNoMoney": 1525,
+              "skippedNoMoney": 1526,
               "yearly": {
                 "2024": 0,
                 "2025": 2.6,
@@ -11420,10 +11420,10 @@
           },
           "500000|1": {
             "full": {
-              "final": 1119919,
-              "returnPct": 124,
+              "final": 1109808,
+              "returnPct": 122,
               "maxDDPct": 46.1,
-              "trades": 661,
+              "trades": 662,
               "skippedNoMoney": 101,
               "yearly": {
                 "2021": -2.6,
@@ -11431,7 +11431,7 @@
                 "2023": 6.9,
                 "2024": -15.6,
                 "2025": 112.7,
-                "2026": 13.2
+                "2026": 12.2
               }
             },
             "train": {
@@ -11448,24 +11448,24 @@
               }
             },
             "test": {
-              "final": 1184391,
-              "returnPct": 136.9,
+              "final": 1174280,
+              "returnPct": 134.9,
               "maxDDPct": 35.3,
-              "trades": 297,
+              "trades": 298,
               "skippedNoMoney": 16,
               "yearly": {
                 "2024": 2.5,
                 "2025": 157.6,
-                "2026": -10.3
+                "2026": -11.1
               }
             }
           },
           "500000|2": {
             "full": {
-              "final": 1800011,
-              "returnPct": 260,
+              "final": 1789900,
+              "returnPct": 258,
               "maxDDPct": 30.2,
-              "trades": 993,
+              "trades": 994,
               "skippedNoMoney": 269,
               "yearly": {
                 "2021": 0,
@@ -11473,7 +11473,7 @@
                 "2023": 3,
                 "2024": 2.8,
                 "2025": 105.6,
-                "2026": 2.8
+                "2026": 2.3
               }
             },
             "train": {
@@ -11494,7 +11494,7 @@
               "returnPct": 104.7,
               "maxDDPct": 24.9,
               "trades": 414,
-              "skippedNoMoney": 158,
+              "skippedNoMoney": 159,
               "yearly": {
                 "2024": 3.5,
                 "2025": 82.9,
@@ -11508,7 +11508,7 @@
               "returnPct": 158,
               "maxDDPct": 16.4,
               "trades": 948,
-              "skippedNoMoney": 832,
+              "skippedNoMoney": 833,
               "yearly": {
                 "2021": 0,
                 "2022": 9.7,
@@ -11536,7 +11536,7 @@
               "returnPct": 53.4,
               "maxDDPct": 11.7,
               "trades": 359,
-              "skippedNoMoney": 594,
+              "skippedNoMoney": 595,
               "yearly": {
                 "2024": 2.3,
                 "2025": 27.3,
@@ -11550,7 +11550,7 @@
               "returnPct": 76.8,
               "maxDDPct": 8.9,
               "trades": 638,
-              "skippedNoMoney": 2075,
+              "skippedNoMoney": 2076,
               "yearly": {
                 "2021": 0,
                 "2022": 11.3,
@@ -11578,7 +11578,7 @@
               "returnPct": 24.2,
               "maxDDPct": 5.1,
               "trades": 194,
-              "skippedNoMoney": 1261,
+              "skippedNoMoney": 1262,
               "yearly": {
                 "2024": 1.4,
                 "2025": 23.1,
@@ -11592,7 +11592,7 @@
               "returnPct": 3.7,
               "maxDDPct": 1.8,
               "trades": 91,
-              "skippedNoMoney": 3105,
+              "skippedNoMoney": 3106,
               "yearly": {
                 "2021": 0,
                 "2022": -0.1,
@@ -11620,7 +11620,7 @@
               "returnPct": 5.3,
               "maxDDPct": 0.4,
               "trades": 38,
-              "skippedNoMoney": 1498,
+              "skippedNoMoney": 1499,
               "yearly": {
                 "2024": 0,
                 "2025": 4.7,
@@ -11630,10 +11630,10 @@
           },
           "1000000|1": {
             "full": {
-              "final": 2508125,
-              "returnPct": 150.8,
+              "final": 2477792,
+              "returnPct": 147.8,
               "maxDDPct": 51.6,
-              "trades": 695,
+              "trades": 696,
               "skippedNoMoney": 15,
               "yearly": {
                 "2021": -3.9,
@@ -11641,7 +11641,7 @@
                 "2023": 11.9,
                 "2024": -26.3,
                 "2025": 143.5,
-                "2026": -6.7
+                "2026": -7.9
               }
             },
             "train": {
@@ -11658,24 +11658,24 @@
               }
             },
             "test": {
-              "final": 2183039,
-              "returnPct": 118.3,
+              "final": 2152705,
+              "returnPct": 115.3,
               "maxDDPct": 37.7,
-              "trades": 301,
+              "trades": 302,
               "skippedNoMoney": 3,
               "yearly": {
                 "2024": 0.7,
                 "2025": 161,
-                "2026": -16.9
+                "2026": -18.1
               }
             }
           },
           "1000000|2": {
             "full": {
-              "final": 3820630,
-              "returnPct": 282.1,
+              "final": 3800408,
+              "returnPct": 280,
               "maxDDPct": 34.7,
-              "trades": 1089,
+              "trades": 1090,
               "skippedNoMoney": 64,
               "yearly": {
                 "2021": -1.3,
@@ -11683,7 +11683,7 @@
                 "2023": 8.2,
                 "2024": -7.3,
                 "2025": 151.4,
-                "2026": -1.5
+                "2026": -2
               }
             },
             "train": {
@@ -11700,24 +11700,24 @@
               }
             },
             "test": {
-              "final": 2467996,
-              "returnPct": 146.8,
+              "final": 2457885,
+              "returnPct": 145.8,
               "maxDDPct": 26.4,
-              "trades": 473,
+              "trades": 474,
               "skippedNoMoney": 29,
               "yearly": {
                 "2024": -0.4,
                 "2025": 134,
-                "2026": 5.8
+                "2026": 5.4
               }
             }
           },
           "1000000|3": {
             "full": {
-              "final": 2277603,
-              "returnPct": 127.8,
+              "final": 2267492,
+              "returnPct": 126.7,
               "maxDDPct": 30.4,
-              "trades": 1224,
+              "trades": 1225,
               "skippedNoMoney": 315,
               "yearly": {
                 "2021": -1.3,
@@ -11725,7 +11725,7 @@
                 "2023": -0.4,
                 "2024": -5.4,
                 "2025": 57.3,
-                "2026": 20.4
+                "2026": 19.9
               }
             },
             "train": {
@@ -11746,7 +11746,7 @@
               "returnPct": 60,
               "maxDDPct": 17,
               "trades": 544,
-              "skippedNoMoney": 146,
+              "skippedNoMoney": 147,
               "yearly": {
                 "2024": 0.9,
                 "2025": 48.3,
@@ -11760,7 +11760,7 @@
               "returnPct": 130.9,
               "maxDDPct": 9.3,
               "trades": 1273,
-              "skippedNoMoney": 899,
+              "skippedNoMoney": 900,
               "yearly": {
                 "2021": 0,
                 "2022": 11.9,
@@ -11788,7 +11788,7 @@
               "returnPct": 59.3,
               "maxDDPct": 7.1,
               "trades": 514,
-              "skippedNoMoney": 559,
+              "skippedNoMoney": 560,
               "yearly": {
                 "2024": 4.1,
                 "2025": 23.9,
@@ -11802,7 +11802,7 @@
               "returnPct": 31.3,
               "maxDDPct": 2.2,
               "trades": 503,
-              "skippedNoMoney": 2644,
+              "skippedNoMoney": 2645,
               "yearly": {
                 "2021": 0,
                 "2022": 5.4,
@@ -11830,7 +11830,7 @@
               "returnPct": 6.3,
               "maxDDPct": 1.6,
               "trades": 162,
-              "skippedNoMoney": 1374,
+              "skippedNoMoney": 1375,
               "yearly": {
                 "2024": 0.7,
                 "2025": 6.3,
@@ -11840,10 +11840,10 @@
           },
           "2000000|1": {
             "full": {
-              "final": 6460337,
-              "returnPct": 223,
+              "final": 6369336,
+              "returnPct": 218.5,
               "maxDDPct": 55.1,
-              "trades": 703,
+              "trades": 704,
               "skippedNoMoney": 1,
               "yearly": {
                 "2021": -4.5,
@@ -11851,7 +11851,7 @@
                 "2023": 29.2,
                 "2024": -18.7,
                 "2025": 163,
-                "2026": -18
+                "2026": -19.2
               }
             },
             "train": {
@@ -11868,24 +11868,24 @@
               }
             },
             "test": {
-              "final": 4497501,
-              "returnPct": 124.9,
+              "final": 4436834,
+              "returnPct": 121.8,
               "maxDDPct": 37.2,
-              "trades": 301,
+              "trades": 302,
               "skippedNoMoney": 1,
               "yearly": {
                 "2024": 2.6,
                 "2025": 165.5,
-                "2026": -17.5
+                "2026": -18.6
               }
             }
           },
           "2000000|2": {
             "full": {
-              "final": 10732706,
-              "returnPct": 436.6,
+              "final": 10651817,
+              "returnPct": 432.6,
               "maxDDPct": 34,
-              "trades": 1119,
+              "trades": 1120,
               "skippedNoMoney": 13,
               "yearly": {
                 "2021": -1.9,
@@ -11893,7 +11893,7 @@
                 "2023": 24.2,
                 "2024": -0.1,
                 "2025": 167.7,
-                "2026": -4.8
+                "2026": -5.5
               }
             },
             "train": {
@@ -11910,24 +11910,24 @@
               }
             },
             "test": {
-              "final": 4765157,
-              "returnPct": 138.3,
+              "final": 4734824,
+              "returnPct": 136.7,
               "maxDDPct": 27.9,
-              "trades": 481,
+              "trades": 482,
               "skippedNoMoney": 3,
               "yearly": {
                 "2024": -1.7,
                 "2025": 143.6,
-                "2026": -0.5
+                "2026": -1.1
               }
             }
           },
           "2000000|3": {
             "full": {
-              "final": 5432827,
-              "returnPct": 171.6,
+              "final": 5412605,
+              "returnPct": 170.6,
               "maxDDPct": 30.5,
-              "trades": 1371,
+              "trades": 1372,
               "skippedNoMoney": 39,
               "yearly": {
                 "2021": -1.3,
@@ -11935,7 +11935,7 @@
                 "2023": 7.9,
                 "2024": -10,
                 "2025": 74,
-                "2026": 8.3
+                "2026": 7.9
               }
             },
             "train": {
@@ -11952,24 +11952,24 @@
               }
             },
             "test": {
-              "final": 3935902,
-              "returnPct": 96.8,
+              "final": 3925790,
+              "returnPct": 96.3,
               "maxDDPct": 18.9,
-              "trades": 598,
+              "trades": 599,
               "skippedNoMoney": 25,
               "yearly": {
                 "2024": -1.7,
                 "2025": 71.6,
-                "2026": 16.6
+                "2026": 16.3
               }
             }
           },
           "2000000|5": {
             "full": {
-              "final": 4901139,
-              "returnPct": 145.1,
+              "final": 4891028,
+              "returnPct": 144.6,
               "maxDDPct": 13.7,
-              "trades": 1652,
+              "trades": 1653,
               "skippedNoMoney": 200,
               "yearly": {
                 "2021": -0.6,
@@ -11977,7 +11977,7 @@
                 "2023": 16.9,
                 "2024": 8.8,
                 "2025": 38.2,
-                "2026": 12.1
+                "2026": 11.9
               }
             },
             "train": {
@@ -11998,7 +11998,7 @@
               "returnPct": 63.4,
               "maxDDPct": 10.3,
               "trades": 725,
-              "skippedNoMoney": 161,
+              "skippedNoMoney": 162,
               "yearly": {
                 "2024": 1.8,
                 "2025": 34.5,
@@ -12012,7 +12012,7 @@
               "returnPct": 59.7,
               "maxDDPct": 5.3,
               "trades": 1398,
-              "skippedNoMoney": 1404,
+              "skippedNoMoney": 1405,
               "yearly": {
                 "2021": 0,
                 "2022": 6.3,
@@ -12040,7 +12040,7 @@
               "returnPct": 20.9,
               "maxDDPct": 3.3,
               "trades": 548,
-              "skippedNoMoney": 846,
+              "skippedNoMoney": 847,
               "yearly": {
                 "2024": 2,
                 "2025": 9,
@@ -12050,10 +12050,10 @@
           },
           "3000000|1": {
             "full": {
-              "final": 10477085,
-              "returnPct": 249.2,
+              "final": 10325417,
+              "returnPct": 244.2,
               "maxDDPct": 53.8,
-              "trades": 703,
+              "trades": 704,
               "skippedNoMoney": 1,
               "yearly": {
                 "2021": -4.7,
@@ -12061,7 +12061,7 @@
                 "2023": 33.8,
                 "2024": -18,
                 "2025": 168.3,
-                "2026": -17.6
+                "2026": -18.8
               }
             },
             "train": {
@@ -12078,24 +12078,24 @@
               }
             },
             "test": {
-              "final": 7095796,
-              "returnPct": 136.5,
+              "final": 6994684,
+              "returnPct": 133.2,
               "maxDDPct": 38.1,
-              "trades": 302,
+              "trades": 303,
               "skippedNoMoney": 0,
               "yearly": {
                 "2024": 8.4,
                 "2025": 167,
-                "2026": -18.3
+                "2026": -19.5
               }
             }
           },
           "3000000|2": {
             "full": {
-              "final": 17271121,
-              "returnPct": 475.7,
+              "final": 17139675,
+              "returnPct": 471.3,
               "maxDDPct": 33.7,
-              "trades": 1126,
+              "trades": 1127,
               "skippedNoMoney": 6,
               "yearly": {
                 "2021": -2.2,
@@ -12103,7 +12103,7 @@
                 "2023": 20.8,
                 "2024": 2.5,
                 "2025": 172.7,
-                "2026": -6.1
+                "2026": -6.8
               }
             },
             "train": {
@@ -12120,24 +12120,24 @@
               }
             },
             "test": {
-              "final": 7351841,
-              "returnPct": 145.1,
+              "final": 7301285,
+              "returnPct": 143.4,
               "maxDDPct": 29.2,
-              "trades": 482,
+              "trades": 483,
               "skippedNoMoney": 1,
               "yearly": {
                 "2024": -3.5,
                 "2025": 167,
-                "2026": -4.9
+                "2026": -5.6
               }
             }
           },
           "3000000|3": {
             "full": {
-              "final": 9386029,
-              "returnPct": 212.9,
+              "final": 9345584,
+              "returnPct": 211.5,
               "maxDDPct": 28.6,
-              "trades": 1380,
+              "trades": 1381,
               "skippedNoMoney": 23,
               "yearly": {
                 "2021": -1.3,
@@ -12145,7 +12145,7 @@
                 "2023": 12.5,
                 "2024": -6.8,
                 "2025": 84,
-                "2026": 10.6
+                "2026": 10.2
               }
             },
             "train": {
@@ -12162,24 +12162,24 @@
               }
             },
             "test": {
-              "final": 5659997,
-              "returnPct": 88.7,
+              "final": 5639775,
+              "returnPct": 88,
               "maxDDPct": 21.6,
-              "trades": 604,
+              "trades": 605,
               "skippedNoMoney": 9,
               "yearly": {
                 "2024": -1.3,
                 "2025": 75.2,
-                "2026": 9.1
+                "2026": 8.7
               }
             }
           },
           "3000000|5": {
             "full": {
-              "final": 8008106,
-              "returnPct": 166.9,
+              "final": 7987884,
+              "returnPct": 166.3,
               "maxDDPct": 16.2,
-              "trades": 1728,
+              "trades": 1729,
               "skippedNoMoney": 68,
               "yearly": {
                 "2021": -0.9,
@@ -12187,7 +12187,7 @@
                 "2023": 18.2,
                 "2024": 7,
                 "2025": 47.6,
-                "2026": 10.8
+                "2026": 10.5
               }
             },
             "train": {
@@ -12204,15 +12204,15 @@
               }
             },
             "test": {
-              "final": 4742761,
-              "returnPct": 58.1,
+              "final": 4732650,
+              "returnPct": 57.8,
               "maxDDPct": 10.8,
-              "trades": 776,
+              "trades": 777,
               "skippedNoMoney": 61,
               "yearly": {
                 "2024": 0.5,
                 "2025": 36,
-                "2026": 15.7
+                "2026": 15.4
               }
             }
           },
@@ -12222,7 +12222,7 @@
               "returnPct": 77.8,
               "maxDDPct": 7,
               "trades": 1930,
-              "skippedNoMoney": 650,
+              "skippedNoMoney": 651,
               "yearly": {
                 "2021": -0.4,
                 "2022": 15.8,
@@ -12250,7 +12250,7 @@
               "returnPct": 24.9,
               "maxDDPct": 5.7,
               "trades": 812,
-              "skippedNoMoney": 458,
+              "skippedNoMoney": 459,
               "yearly": {
                 "2024": 0.7,
                 "2025": 15.7,
@@ -12269,7 +12269,7 @@
               "returnPct": 35.1,
               "maxDDPct": 37.7,
               "trades": 691,
-              "skippedNoMoney": 348,
+              "skippedNoMoney": 349,
               "yearly": {
                 "2021": -3.7,
                 "2022": 17,
@@ -12297,7 +12297,7 @@
               "returnPct": 29.2,
               "maxDDPct": 25,
               "trades": 303,
-              "skippedNoMoney": 145,
+              "skippedNoMoney": 146,
               "yearly": {
                 "2024": 2.2,
                 "2025": 17,
@@ -12311,7 +12311,7 @@
               "returnPct": 105.7,
               "maxDDPct": 19.7,
               "trades": 816,
-              "skippedNoMoney": 1387,
+              "skippedNoMoney": 1388,
               "yearly": {
                 "2021": 0,
                 "2022": 9.1,
@@ -12339,7 +12339,7 @@
               "returnPct": 13.7,
               "maxDDPct": 16.8,
               "trades": 341,
-              "skippedNoMoney": 723,
+              "skippedNoMoney": 724,
               "yearly": {
                 "2024": 4,
                 "2025": 23.8,
@@ -12353,7 +12353,7 @@
               "returnPct": 36.6,
               "maxDDPct": 13.9,
               "trades": 636,
-              "skippedNoMoney": 2701,
+              "skippedNoMoney": 2702,
               "yearly": {
                 "2021": 0,
                 "2022": 6.3,
@@ -12381,7 +12381,7 @@
               "returnPct": 28.3,
               "maxDDPct": 8,
               "trades": 252,
-              "skippedNoMoney": 1500,
+              "skippedNoMoney": 1501,
               "yearly": {
                 "2024": 1.7,
                 "2025": 15,
@@ -12395,7 +12395,7 @@
               "returnPct": 10.3,
               "maxDDPct": 6.2,
               "trades": 243,
-              "skippedNoMoney": 4532,
+              "skippedNoMoney": 4533,
               "yearly": {
                 "2021": 0,
                 "2022": 0.7,
@@ -12423,7 +12423,7 @@
               "returnPct": 9.3,
               "maxDDPct": 3.6,
               "trades": 110,
-              "skippedNoMoney": 2236,
+              "skippedNoMoney": 2237,
               "yearly": {
                 "2024": -0.3,
                 "2025": 5.7,
@@ -12437,7 +12437,7 @@
               "returnPct": 1.7,
               "maxDDPct": 0.6,
               "trades": 41,
-              "skippedNoMoney": 4846,
+              "skippedNoMoney": 4847,
               "yearly": {
                 "2021": 0,
                 "2022": -0.5,
@@ -12465,7 +12465,7 @@
               "returnPct": 1.5,
               "maxDDPct": 0.6,
               "trades": 23,
-              "skippedNoMoney": 2352,
+              "skippedNoMoney": 2353,
               "yearly": {
                 "2024": 0,
                 "2025": 1.6,
@@ -12479,7 +12479,7 @@
               "returnPct": -19,
               "maxDDPct": 50,
               "trades": 735,
-              "skippedNoMoney": 227,
+              "skippedNoMoney": 228,
               "yearly": {
                 "2021": -1.8,
                 "2022": -1,
@@ -12507,7 +12507,7 @@
               "returnPct": -4.2,
               "maxDDPct": 22.4,
               "trades": 328,
-              "skippedNoMoney": 60,
+              "skippedNoMoney": 61,
               "yearly": {
                 "2024": 1.9,
                 "2025": 6.6,
@@ -12521,7 +12521,7 @@
               "returnPct": 63.7,
               "maxDDPct": 28.7,
               "trades": 1114,
-              "skippedNoMoney": 524,
+              "skippedNoMoney": 525,
               "yearly": {
                 "2021": 0.2,
                 "2022": 41.1,
@@ -12549,7 +12549,7 @@
               "returnPct": 53.8,
               "maxDDPct": 23.6,
               "trades": 472,
-              "skippedNoMoney": 285,
+              "skippedNoMoney": 286,
               "yearly": {
                 "2024": 3,
                 "2025": 22.4,
@@ -12563,7 +12563,7 @@
               "returnPct": 87.6,
               "maxDDPct": 16.2,
               "trades": 1071,
-              "skippedNoMoney": 1470,
+              "skippedNoMoney": 1471,
               "yearly": {
                 "2021": 0.2,
                 "2022": 3.3,
@@ -12591,7 +12591,7 @@
               "returnPct": 6.4,
               "maxDDPct": 11.3,
               "trades": 421,
-              "skippedNoMoney": 892,
+              "skippedNoMoney": 893,
               "yearly": {
                 "2024": 3.3,
                 "2025": 12.3,
@@ -12605,7 +12605,7 @@
               "returnPct": 29.5,
               "maxDDPct": 5,
               "trades": 667,
-              "skippedNoMoney": 3495,
+              "skippedNoMoney": 3496,
               "yearly": {
                 "2021": 0,
                 "2022": 2,
@@ -12633,7 +12633,7 @@
               "returnPct": 18.3,
               "maxDDPct": 4.8,
               "trades": 264,
-              "skippedNoMoney": 1832,
+              "skippedNoMoney": 1833,
               "yearly": {
                 "2024": 1,
                 "2025": 9.1,
@@ -12647,7 +12647,7 @@
               "returnPct": 1,
               "maxDDPct": 2.2,
               "trades": 160,
-              "skippedNoMoney": 4727,
+              "skippedNoMoney": 4728,
               "yearly": {
                 "2021": 0,
                 "2022": -1.2,
@@ -12675,7 +12675,7 @@
               "returnPct": 3.2,
               "maxDDPct": 1.3,
               "trades": 76,
-              "skippedNoMoney": 2299,
+              "skippedNoMoney": 2300,
               "yearly": {
                 "2024": -0.2,
                 "2025": 2.5,
@@ -12685,10 +12685,10 @@
           },
           "1000000|1": {
             "full": {
-              "final": 769698,
-              "returnPct": -23,
+              "final": 755191,
+              "returnPct": -24.5,
               "maxDDPct": 49.3,
-              "trades": 792,
+              "trades": 793,
               "skippedNoMoney": 45,
               "yearly": {
                 "2021": -3,
@@ -12696,7 +12696,7 @@
                 "2023": -16.9,
                 "2024": -2.7,
                 "2025": -8.1,
-                "2026": -2.7
+                "2026": -4.5
               }
             },
             "train": {
@@ -12713,24 +12713,24 @@
               }
             },
             "test": {
-              "final": 874859,
-              "returnPct": -12.5,
+              "final": 860352,
+              "returnPct": -14,
               "maxDDPct": 28.3,
-              "trades": 334,
+              "trades": 335,
               "skippedNoMoney": 16,
               "yearly": {
                 "2024": -0.8,
                 "2025": -9.2,
-                "2026": -2.9
+                "2026": -4.6
               }
             }
           },
           "1000000|2": {
             "full": {
-              "final": 2082155,
-              "returnPct": 108.2,
+              "final": 2067649,
+              "returnPct": 106.8,
               "maxDDPct": 28,
-              "trades": 1305,
+              "trades": 1306,
               "skippedNoMoney": 81,
               "yearly": {
                 "2021": -0.9,
@@ -12738,7 +12738,7 @@
                 "2023": -6.1,
                 "2024": 9.2,
                 "2025": 14.7,
-                "2026": 4.6
+                "2026": 3.9
               }
             },
             "train": {
@@ -12759,7 +12759,7 @@
               "returnPct": 18.7,
               "maxDDPct": 26.4,
               "trades": 544,
-              "skippedNoMoney": 95,
+              "skippedNoMoney": 96,
               "yearly": {
                 "2024": -1.2,
                 "2025": 6.7,
@@ -12773,7 +12773,7 @@
               "returnPct": 91.6,
               "maxDDPct": 22.9,
               "trades": 1522,
-              "skippedNoMoney": 395,
+              "skippedNoMoney": 396,
               "yearly": {
                 "2021": -1,
                 "2022": 38.4,
@@ -12801,7 +12801,7 @@
               "returnPct": 51.6,
               "maxDDPct": 13.3,
               "trades": 635,
-              "skippedNoMoney": 282,
+              "skippedNoMoney": 283,
               "yearly": {
                 "2024": 0.1,
                 "2025": 6.6,
@@ -12815,7 +12815,7 @@
               "returnPct": 60.7,
               "maxDDPct": 13.4,
               "trades": 1497,
-              "skippedNoMoney": 1464,
+              "skippedNoMoney": 1465,
               "yearly": {
                 "2021": 0.1,
                 "2022": 6.1,
@@ -12843,7 +12843,7 @@
               "returnPct": 11.3,
               "maxDDPct": 12.4,
               "trades": 560,
-              "skippedNoMoney": 988,
+              "skippedNoMoney": 989,
               "yearly": {
                 "2024": 1,
                 "2025": -1.7,
@@ -12857,7 +12857,7 @@
               "returnPct": 15.1,
               "maxDDPct": 3.2,
               "trades": 678,
-              "skippedNoMoney": 4052,
+              "skippedNoMoney": 4053,
               "yearly": {
                 "2021": 0,
                 "2022": 0.9,
@@ -12885,7 +12885,7 @@
               "returnPct": 5.5,
               "maxDDPct": 3,
               "trades": 267,
-              "skippedNoMoney": 2059,
+              "skippedNoMoney": 2060,
               "yearly": {
                 "2024": 0.5,
                 "2025": 3.9,
@@ -12895,10 +12895,10 @@
           },
           "2000000|1": {
             "full": {
-              "final": 1378383,
-              "returnPct": -31.1,
+              "final": 1349370,
+              "returnPct": -32.5,
               "maxDDPct": 51.7,
-              "trades": 798,
+              "trades": 799,
               "skippedNoMoney": 17,
               "yearly": {
                 "2021": -3.3,
@@ -12906,7 +12906,7 @@
                 "2023": -16.5,
                 "2024": -3.3,
                 "2025": -15.2,
-                "2026": -3.8
+                "2026": -5.8
               }
             },
             "train": {
@@ -12923,24 +12923,24 @@
               }
             },
             "test": {
-              "final": 1529678,
-              "returnPct": -23.5,
+              "final": 1500664,
+              "returnPct": -25,
               "maxDDPct": 32.8,
-              "trades": 337,
+              "trades": 338,
               "skippedNoMoney": 5,
               "yearly": {
                 "2024": -1.3,
                 "2025": -16.4,
-                "2026": -7.3
+                "2026": -9.1
               }
             }
           },
           "2000000|2": {
             "full": {
-              "final": 4305555,
-              "returnPct": 115.3,
+              "final": 4262035,
+              "returnPct": 113.1,
               "maxDDPct": 30.7,
-              "trades": 1333,
+              "trades": 1334,
               "skippedNoMoney": 23,
               "yearly": {
                 "2021": -1.5,
@@ -12948,7 +12948,7 @@
                 "2023": -3.6,
                 "2024": 19.7,
                 "2025": 16.9,
-                "2026": -4.1
+                "2026": -5.1
               }
             },
             "train": {
@@ -12965,24 +12965,24 @@
               }
             },
             "test": {
-              "final": 2224176,
-              "returnPct": 11.2,
+              "final": 2209669,
+              "returnPct": 10.5,
               "maxDDPct": 30.2,
-              "trades": 570,
+              "trades": 571,
               "skippedNoMoney": 24,
               "yearly": {
                 "2024": -3.8,
                 "2025": 14,
-                "2026": 1.4
+                "2026": 0.8
               }
             }
           },
           "2000000|3": {
             "full": {
-              "final": 4887227,
-              "returnPct": 144.4,
+              "final": 4858213,
+              "returnPct": 142.9,
               "maxDDPct": 29.7,
-              "trades": 1681,
+              "trades": 1682,
               "skippedNoMoney": 63,
               "yearly": {
                 "2021": -1,
@@ -12990,7 +12990,7 @@
                 "2023": -8.5,
                 "2024": 27.6,
                 "2025": -1.6,
-                "2026": 38.7
+                "2026": 37.9
               }
             },
             "train": {
@@ -13007,24 +13007,24 @@
               }
             },
             "test": {
-              "final": 2836919,
-              "returnPct": 41.8,
+              "final": 2822412,
+              "returnPct": 41.1,
               "maxDDPct": 24.4,
-              "trades": 718,
+              "trades": 719,
               "skippedNoMoney": 73,
               "yearly": {
                 "2024": -2.5,
                 "2025": 0.9,
-                "2026": 44.3
+                "2026": 43.6
               }
             }
           },
           "2000000|5": {
             "full": {
-              "final": 3459519,
-              "returnPct": 73,
+              "final": 3445012,
+              "returnPct": 72.3,
               "maxDDPct": 15.6,
-              "trades": 2025,
+              "trades": 2026,
               "skippedNoMoney": 370,
               "yearly": {
                 "2021": -0.5,
@@ -13032,7 +13032,7 @@
                 "2023": -1.2,
                 "2024": 7.3,
                 "2025": 1.9,
-                "2026": 29
+                "2026": 28.5
               }
             },
             "train": {
@@ -13053,7 +13053,7 @@
               "returnPct": 18.9,
               "maxDDPct": 14.5,
               "trades": 853,
-              "skippedNoMoney": 313,
+              "skippedNoMoney": 314,
               "yearly": {
                 "2024": -1,
                 "2025": -0.2,
@@ -13067,7 +13067,7 @@
               "returnPct": 33.6,
               "maxDDPct": 4.9,
               "trades": 1738,
-              "skippedNoMoney": 2231,
+              "skippedNoMoney": 2232,
               "yearly": {
                 "2021": 0.1,
                 "2022": 1.8,
@@ -13095,7 +13095,7 @@
               "returnPct": 12.4,
               "maxDDPct": 5.1,
               "trades": 720,
-              "skippedNoMoney": 1240,
+              "skippedNoMoney": 1241,
               "yearly": {
                 "2024": 0.5,
                 "2025": 2.8,
@@ -13105,10 +13105,10 @@
           },
           "3000000|1": {
             "full": {
-              "final": 1883519,
-              "returnPct": -37.2,
-              "maxDDPct": 52.3,
-              "trades": 804,
+              "final": 1854505,
+              "returnPct": -38.2,
+              "maxDDPct": 52.8,
+              "trades": 805,
               "skippedNoMoney": 5,
               "yearly": {
                 "2021": -3.6,
@@ -13116,7 +13116,7 @@
                 "2023": -19.5,
                 "2024": 1.6,
                 "2025": -16.8,
-                "2026": -12.5
+                "2026": -13.8
               }
             },
             "train": {
@@ -13133,24 +13133,24 @@
               }
             },
             "test": {
-              "final": 2398912,
-              "returnPct": -20,
+              "final": 2355392,
+              "returnPct": -21.5,
               "maxDDPct": 34.3,
-              "trades": 339,
+              "trades": 340,
               "skippedNoMoney": 0,
               "yearly": {
                 "2024": 5.8,
                 "2025": -15.6,
-                "2026": -10.5
+                "2026": -12.1
               }
             }
           },
           "3000000|2": {
             "full": {
-              "final": 6069846,
-              "returnPct": 102.3,
+              "final": 6011819,
+              "returnPct": 100.4,
               "maxDDPct": 30.9,
-              "trades": 1339,
+              "trades": 1340,
               "skippedNoMoney": 11,
               "yearly": {
                 "2021": -1.7,
@@ -13158,7 +13158,7 @@
                 "2023": -11.5,
                 "2024": 18.2,
                 "2025": 16.4,
-                "2026": -2.6
+                "2026": -3.5
               }
             },
             "train": {
@@ -13175,24 +13175,24 @@
               }
             },
             "test": {
-              "final": 3252511,
-              "returnPct": 8.4,
+              "final": 3223498,
+              "returnPct": 7.4,
               "maxDDPct": 30.6,
-              "trades": 573,
+              "trades": 574,
               "skippedNoMoney": 11,
               "yearly": {
                 "2024": -4.5,
                 "2025": 15.4,
-                "2026": -1.7
+                "2026": -2.6
               }
             }
           },
           "3000000|3": {
             "full": {
-              "final": 6367207,
-              "returnPct": 112.2,
+              "final": 6323687,
+              "returnPct": 110.8,
               "maxDDPct": 31.2,
-              "trades": 1692,
+              "trades": 1693,
               "skippedNoMoney": 33,
               "yearly": {
                 "2021": -1,
@@ -13200,7 +13200,7 @@
                 "2023": -11.3,
                 "2024": 25.1,
                 "2025": -0.1,
-                "2026": 30.3
+                "2026": 29.4
               }
             },
             "train": {
@@ -13217,24 +13217,24 @@
               }
             },
             "test": {
-              "final": 3992528,
-              "returnPct": 33.1,
+              "final": 3963514,
+              "returnPct": 32.1,
               "maxDDPct": 26.3,
-              "trades": 736,
+              "trades": 737,
               "skippedNoMoney": 33,
               "yearly": {
                 "2024": -3.2,
                 "2025": 0.8,
-                "2026": 36.4
+                "2026": 35.4
               }
             }
           },
           "3000000|5": {
             "full": {
-              "final": 5556716,
-              "returnPct": 85.2,
+              "final": 5542209,
+              "returnPct": 84.7,
               "maxDDPct": 18.9,
-              "trades": 2147,
+              "trades": 2148,
               "skippedNoMoney": 132,
               "yearly": {
                 "2021": -0.7,
@@ -13242,7 +13242,7 @@
                 "2023": -1.7,
                 "2024": 3.2,
                 "2025": 4.2,
-                "2026": 34.8
+                "2026": 34.4
               }
             },
             "train": {
@@ -13259,15 +13259,15 @@
               }
             },
             "test": {
-              "final": 4034316,
-              "returnPct": 34.5,
+              "final": 4019809,
+              "returnPct": 34,
               "maxDDPct": 15.4,
-              "trades": 940,
+              "trades": 941,
               "skippedNoMoney": 113,
               "yearly": {
                 "2024": -1.5,
                 "2025": 4.5,
-                "2026": 30.6
+                "2026": 30.1
               }
             }
           },
@@ -13277,7 +13277,7 @@
               "returnPct": 43.8,
               "maxDDPct": 8.2,
               "trades": 2421,
-              "skippedNoMoney": 1057,
+              "skippedNoMoney": 1058,
               "yearly": {
                 "2021": -0.4,
                 "2022": 10.2,
@@ -13305,7 +13305,7 @@
               "returnPct": 24.4,
               "maxDDPct": 3.9,
               "trades": 1032,
-              "skippedNoMoney": 653,
+              "skippedNoMoney": 654,
               "yearly": {
                 "2024": 0.2,
                 "2025": 6.4,
@@ -13324,7 +13324,7 @@
               "returnPct": -87.5,
               "maxDDPct": 89.4,
               "trades": 740,
-              "skippedNoMoney": 3069,
+              "skippedNoMoney": 3070,
               "yearly": {
                 "2021": -0.8,
                 "2022": -14,
@@ -13352,7 +13352,7 @@
               "returnPct": -77.7,
               "maxDDPct": 81.5,
               "trades": 296,
-              "skippedNoMoney": 1408,
+              "skippedNoMoney": 1409,
               "yearly": {
                 "2024": -6.8,
                 "2025": -57.2,
@@ -13366,7 +13366,7 @@
               "returnPct": -73.6,
               "maxDDPct": 85.9,
               "trades": 1220,
-              "skippedNoMoney": 5498,
+              "skippedNoMoney": 5499,
               "yearly": {
                 "2021": 8.5,
                 "2022": 48.3,
@@ -13394,7 +13394,7 @@
               "returnPct": -73.1,
               "maxDDPct": 76.7,
               "trades": 393,
-              "skippedNoMoney": 3837,
+              "skippedNoMoney": 3838,
               "yearly": {
                 "2024": -4.4,
                 "2025": -56,
@@ -13408,7 +13408,7 @@
               "returnPct": -51.1,
               "maxDDPct": 71.1,
               "trades": 1519,
-              "skippedNoMoney": 7200,
+              "skippedNoMoney": 7201,
               "yearly": {
                 "2021": 2.3,
                 "2022": 43.2,
@@ -13436,7 +13436,7 @@
               "returnPct": -54,
               "maxDDPct": 59.8,
               "trades": 477,
-              "skippedNoMoney": 5284,
+              "skippedNoMoney": 5285,
               "yearly": {
                 "2024": -4.3,
                 "2025": -36.5,
@@ -13450,7 +13450,7 @@
               "returnPct": -10.8,
               "maxDDPct": 38.1,
               "trades": 1604,
-              "skippedNoMoney": 14404,
+              "skippedNoMoney": 14405,
               "yearly": {
                 "2021": 0.2,
                 "2022": 29.9,
@@ -13478,7 +13478,7 @@
               "returnPct": -28.2,
               "maxDDPct": 40.6,
               "trades": 545,
-              "skippedNoMoney": 8120,
+              "skippedNoMoney": 8121,
               "yearly": {
                 "2024": -0.9,
                 "2025": -7.4,
@@ -13492,7 +13492,7 @@
               "returnPct": -15.5,
               "maxDDPct": 20.5,
               "trades": 841,
-              "skippedNoMoney": 26913,
+              "skippedNoMoney": 26914,
               "yearly": {
                 "2021": 0.1,
                 "2022": 0,
@@ -13520,7 +13520,7 @@
               "returnPct": -12.3,
               "maxDDPct": 22.2,
               "trades": 393,
-              "skippedNoMoney": 11742,
+              "skippedNoMoney": 11743,
               "yearly": {
                 "2024": -0.8,
                 "2025": -1.6,
@@ -13534,7 +13534,7 @@
               "returnPct": -92.4,
               "maxDDPct": 93,
               "trades": 766,
-              "skippedNoMoney": 2929,
+              "skippedNoMoney": 2930,
               "yearly": {
                 "2021": -4.4,
                 "2022": -28,
@@ -13562,7 +13562,7 @@
               "returnPct": -75.6,
               "maxDDPct": 85,
               "trades": 347,
-              "skippedNoMoney": 742,
+              "skippedNoMoney": 743,
               "yearly": {
                 "2024": 3.9,
                 "2025": -65.9,
@@ -13576,7 +13576,7 @@
               "returnPct": -82.3,
               "maxDDPct": 89.9,
               "trades": 1376,
-              "skippedNoMoney": 4116,
+              "skippedNoMoney": 4117,
               "yearly": {
                 "2021": 2.4,
                 "2022": 37.2,
@@ -13604,7 +13604,7 @@
               "returnPct": -71.6,
               "maxDDPct": 75.3,
               "trades": 493,
-              "skippedNoMoney": 2257,
+              "skippedNoMoney": 2258,
               "yearly": {
                 "2024": -1.7,
                 "2025": -53.9,
@@ -13618,7 +13618,7 @@
               "returnPct": -67.2,
               "maxDDPct": 80,
               "trades": 1769,
-              "skippedNoMoney": 5339,
+              "skippedNoMoney": 5340,
               "yearly": {
                 "2021": 1,
                 "2022": 39.2,
@@ -13646,7 +13646,7 @@
               "returnPct": -67.9,
               "maxDDPct": 70.9,
               "trades": 569,
-              "skippedNoMoney": 4069,
+              "skippedNoMoney": 4070,
               "yearly": {
                 "2024": -5.2,
                 "2025": -55.3,
@@ -13660,7 +13660,7 @@
               "returnPct": -33,
               "maxDDPct": 59.8,
               "trades": 2213,
-              "skippedNoMoney": 8347,
+              "skippedNoMoney": 8348,
               "yearly": {
                 "2021": 1.4,
                 "2022": 55.5,
@@ -13688,7 +13688,7 @@
               "returnPct": -41.6,
               "maxDDPct": 49.1,
               "trades": 724,
-              "skippedNoMoney": 6137,
+              "skippedNoMoney": 6138,
               "yearly": {
                 "2024": -2.5,
                 "2025": -24.5,
@@ -13702,7 +13702,7 @@
               "returnPct": -14.9,
               "maxDDPct": 33.8,
               "trades": 1723,
-              "skippedNoMoney": 22770,
+              "skippedNoMoney": 22771,
               "yearly": {
                 "2021": 0,
                 "2022": 17.4,
@@ -13730,7 +13730,7 @@
               "returnPct": -14.8,
               "maxDDPct": 22.7,
               "trades": 632,
-              "skippedNoMoney": 10511,
+              "skippedNoMoney": 10512,
               "yearly": {
                 "2024": 0.1,
                 "2025": -8.4,
@@ -13744,7 +13744,7 @@
               "returnPct": -96.3,
               "maxDDPct": 96.5,
               "trades": 792,
-              "skippedNoMoney": 2755,
+              "skippedNoMoney": 2756,
               "yearly": {
                 "2021": -11,
                 "2022": -54.1,
@@ -13772,7 +13772,7 @@
               "returnPct": -85.4,
               "maxDDPct": 89.8,
               "trades": 384,
-              "skippedNoMoney": 321,
+              "skippedNoMoney": 322,
               "yearly": {
                 "2024": 6.5,
                 "2025": -68.6,
@@ -13786,7 +13786,7 @@
               "returnPct": -90.9,
               "maxDDPct": 94.3,
               "trades": 1451,
-              "skippedNoMoney": 3757,
+              "skippedNoMoney": 3758,
               "yearly": {
                 "2021": 3.9,
                 "2022": 5.8,
@@ -13814,7 +13814,7 @@
               "returnPct": -73.3,
               "maxDDPct": 78.8,
               "trades": 651,
-              "skippedNoMoney": 837,
+              "skippedNoMoney": 838,
               "yearly": {
                 "2024": 7,
                 "2025": -59.6,
@@ -13828,7 +13828,7 @@
               "returnPct": -83.6,
               "maxDDPct": 90.1,
               "trades": 1926,
-              "skippedNoMoney": 4577,
+              "skippedNoMoney": 4578,
               "yearly": {
                 "2021": 0.7,
                 "2022": 36,
@@ -13856,7 +13856,7 @@
               "returnPct": -79.1,
               "maxDDPct": 80.6,
               "trades": 751,
-              "skippedNoMoney": 2453,
+              "skippedNoMoney": 2454,
               "yearly": {
                 "2024": 2.2,
                 "2025": -58.3,
@@ -13870,7 +13870,7 @@
               "returnPct": -54.4,
               "maxDDPct": 70.4,
               "trades": 2807,
-              "skippedNoMoney": 4603,
+              "skippedNoMoney": 4604,
               "yearly": {
                 "2021": -0.8,
                 "2022": 46.2,
@@ -13898,7 +13898,7 @@
               "returnPct": -61.5,
               "maxDDPct": 63.1,
               "trades": 951,
-              "skippedNoMoney": 3759,
+              "skippedNoMoney": 3760,
               "yearly": {
                 "2024": 2.1,
                 "2025": -42.1,
@@ -13912,7 +13912,7 @@
               "returnPct": -19.7,
               "maxDDPct": 45.6,
               "trades": 3429,
-              "skippedNoMoney": 12224,
+              "skippedNoMoney": 12225,
               "yearly": {
                 "2021": 0.7,
                 "2022": 44.5,
@@ -13940,7 +13940,7 @@
               "returnPct": -29.3,
               "maxDDPct": 35.5,
               "trades": 1101,
-              "skippedNoMoney": 7973,
+              "skippedNoMoney": 7974,
               "yearly": {
                 "2024": -1.1,
                 "2025": -16.4,
@@ -13954,7 +13954,7 @@
               "returnPct": -95.9,
               "maxDDPct": 96.6,
               "trades": 941,
-              "skippedNoMoney": 1191,
+              "skippedNoMoney": 1192,
               "yearly": {
                 "2021": -7.3,
                 "2022": -49.3,
@@ -13982,7 +13982,7 @@
               "returnPct": -89.7,
               "maxDDPct": 93.1,
               "trades": 407,
-              "skippedNoMoney": 174,
+              "skippedNoMoney": 175,
               "yearly": {
                 "2024": 9.3,
                 "2025": -72.2,
@@ -13996,7 +13996,7 @@
               "returnPct": -92.7,
               "maxDDPct": 94.3,
               "trades": 1669,
-              "skippedNoMoney": 1913,
+              "skippedNoMoney": 1914,
               "yearly": {
                 "2021": 1.5,
                 "2022": 3.4,
@@ -14024,7 +14024,7 @@
               "returnPct": -79.8,
               "maxDDPct": 84.4,
               "trades": 720,
-              "skippedNoMoney": 375,
+              "skippedNoMoney": 376,
               "yearly": {
                 "2024": 10.6,
                 "2025": -67.4,
@@ -14038,7 +14038,7 @@
               "returnPct": -89.4,
               "maxDDPct": 92.4,
               "trades": 2218,
-              "skippedNoMoney": 2737,
+              "skippedNoMoney": 2738,
               "yearly": {
                 "2021": 0.9,
                 "2022": 24.9,
@@ -14066,7 +14066,7 @@
               "returnPct": -75.8,
               "maxDDPct": 80.8,
               "trades": 914,
-              "skippedNoMoney": 914,
+              "skippedNoMoney": 915,
               "yearly": {
                 "2024": 0.7,
                 "2025": -66.4,
@@ -14080,7 +14080,7 @@
               "returnPct": -59.5,
               "maxDDPct": 73.9,
               "trades": 3355,
-              "skippedNoMoney": 1808,
+              "skippedNoMoney": 1809,
               "yearly": {
                 "2021": -0.1,
                 "2022": 29.5,
@@ -14108,7 +14108,7 @@
               "returnPct": -54.9,
               "maxDDPct": 61.7,
               "trades": 1295,
-              "skippedNoMoney": 1291,
+              "skippedNoMoney": 1292,
               "yearly": {
                 "2024": 0,
                 "2025": -44.5,
@@ -14122,7 +14122,7 @@
               "returnPct": -28.8,
               "maxDDPct": 49.6,
               "trades": 4601,
-              "skippedNoMoney": 5372,
+              "skippedNoMoney": 5373,
               "yearly": {
                 "2021": 0,
                 "2022": 31.8,
@@ -14150,7 +14150,7 @@
               "returnPct": -41.8,
               "maxDDPct": 47.4,
               "trades": 1630,
-              "skippedNoMoney": 4103,
+              "skippedNoMoney": 4104,
               "yearly": {
                 "2024": 0.3,
                 "2025": -27.1,
@@ -14164,7 +14164,7 @@
               "returnPct": -95.9,
               "maxDDPct": 96.9,
               "trades": 988,
-              "skippedNoMoney": 550,
+              "skippedNoMoney": 551,
               "yearly": {
                 "2021": -6.5,
                 "2022": -51.1,
@@ -14188,15 +14188,15 @@
               }
             },
             "test": {
-              "final": 357552,
-              "returnPct": -88.1,
+              "final": 366127,
+              "returnPct": -87.8,
               "maxDDPct": 91.4,
-              "trades": 429,
+              "trades": 430,
               "skippedNoMoney": 42,
               "yearly": {
                 "2024": 8.4,
                 "2025": -72.2,
-                "2026": -60.4
+                "2026": -59.5
               }
             }
           },
@@ -14206,7 +14206,7 @@
               "returnPct": -91.1,
               "maxDDPct": 93.2,
               "trades": 1762,
-              "skippedNoMoney": 903,
+              "skippedNoMoney": 904,
               "yearly": {
                 "2021": 0.6,
                 "2022": -3.6,
@@ -14234,7 +14234,7 @@
               "returnPct": -85.2,
               "maxDDPct": 87.9,
               "trades": 728,
-              "skippedNoMoney": 320,
+              "skippedNoMoney": 321,
               "yearly": {
                 "2024": 5.9,
                 "2025": -74.2,
@@ -14248,7 +14248,7 @@
               "returnPct": -91.7,
               "maxDDPct": 93.9,
               "trades": 2315,
-              "skippedNoMoney": 2123,
+              "skippedNoMoney": 2124,
               "yearly": {
                 "2021": 3.8,
                 "2022": 12.8,
@@ -14276,7 +14276,7 @@
               "returnPct": -76,
               "maxDDPct": 79,
               "trades": 1005,
-              "skippedNoMoney": 406,
+              "skippedNoMoney": 407,
               "yearly": {
                 "2024": 0.2,
                 "2025": -63.5,
@@ -14290,7 +14290,7 @@
               "returnPct": -68.3,
               "maxDDPct": 81.1,
               "trades": 3477,
-              "skippedNoMoney": 1367,
+              "skippedNoMoney": 1368,
               "yearly": {
                 "2021": -0.1,
                 "2022": 29,
@@ -14318,7 +14318,7 @@
               "returnPct": -66.9,
               "maxDDPct": 72,
               "trades": 1348,
-              "skippedNoMoney": 998,
+              "skippedNoMoney": 999,
               "yearly": {
                 "2024": -3.5,
                 "2025": -56.8,
@@ -14332,7 +14332,7 @@
               "returnPct": -27.8,
               "maxDDPct": 48.8,
               "trades": 5177,
-              "skippedNoMoney": 2947,
+              "skippedNoMoney": 2948,
               "yearly": {
                 "2021": 0.4,
                 "2022": 25.4,
@@ -14360,7 +14360,7 @@
               "returnPct": -36.9,
               "maxDDPct": 44.4,
               "trades": 2030,
-              "skippedNoMoney": 1951,
+              "skippedNoMoney": 1952,
               "yearly": {
                 "2024": 0.8,
                 "2025": -25.9,
@@ -14373,76 +14373,76 @@
     },
     "random": {
       "300000|1": {
-        "avg": -21.2,
-        "p90": 63.9,
-        "p10": -79.6,
-        "avgDD": 63
+        "avg": -12.4,
+        "p90": 66.5,
+        "p10": -75.8,
+        "avgDD": 62.6
       },
       "300000|2": {
-        "avg": -8.8,
-        "p90": 71.6,
-        "p10": -64.2,
-        "avgDD": 52.8
+        "avg": -16.3,
+        "p90": 90.8,
+        "p10": -75.6,
+        "avgDD": 59.4
       },
       "300000|3": {
-        "avg": -27.8,
-        "p90": 24.4,
-        "p10": -67.4,
-        "avgDD": 54.9
+        "avg": -28.7,
+        "p90": 29.3,
+        "p10": -65.8,
+        "avgDD": 57.7
       },
       "300000|5": {
-        "avg": -21.7,
-        "p90": 7.3,
-        "p10": -42.2,
-        "avgDD": 40.5
+        "avg": -15.3,
+        "p90": 28.4,
+        "p10": -42,
+        "avgDD": 38.1
       },
       "500000|1": {
-        "avg": -14.7,
-        "p90": 58.5,
-        "p10": -76.3,
-        "avgDD": 62.3
+        "avg": -21.6,
+        "p90": 68.8,
+        "p10": -85.9,
+        "avgDD": 63.6
       },
       "500000|2": {
-        "avg": -27.1,
-        "p90": 30.9,
-        "p10": -75.4,
-        "avgDD": 55.8
+        "avg": -23.6,
+        "p90": 32.3,
+        "p10": -64.8,
+        "avgDD": 52.8
       },
       "500000|3": {
-        "avg": -15.1,
-        "p90": 45.8,
-        "p10": -61.1,
-        "avgDD": 49.2
+        "avg": -21.7,
+        "p90": 30,
+        "p10": -65.1,
+        "avgDD": 50.7
       },
       "500000|5": {
-        "avg": -26.5,
-        "p90": -4,
-        "p10": -49.4,
-        "avgDD": 46.3
+        "avg": -28.2,
+        "p90": 1.6,
+        "p10": -52.7,
+        "avgDD": 45.5
       },
       "1000000|1": {
-        "avg": -24.7,
-        "p90": 45.7,
-        "p10": -75.8,
+        "avg": -17.7,
+        "p90": 80.3,
+        "p10": -77.7,
         "avgDD": 65.1
       },
       "1000000|2": {
-        "avg": -17,
-        "p90": 42.8,
-        "p10": -63.1,
-        "avgDD": 52.2
+        "avg": -12.7,
+        "p90": 44.2,
+        "p10": -57.7,
+        "avgDD": 51.9
       },
       "1000000|3": {
-        "avg": -16.2,
-        "p90": 19.7,
-        "p10": -50.2,
-        "avgDD": 46.4
+        "avg": -8.6,
+        "p90": 53.7,
+        "p10": -63,
+        "avgDD": 45
       },
       "1000000|5": {
-        "avg": -9.4,
-        "p90": 41.1,
-        "p10": -47.8,
-        "avgDD": 39.3
+        "avg": -16.8,
+        "p90": 20.6,
+        "p10": -54.2,
+        "avgDD": 41.7
       }
     }
   }
