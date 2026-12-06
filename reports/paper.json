@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:59:37.295Z",
+  "updatedAt": "2026-12-06T04:39:14.150Z",
   "startDate": "2026-11-05",
   "lastDate": "2026-12-04",
   "strategies": {
@@ -327,6 +327,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-05",
@@ -643,6 +644,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-05",
@@ -1089,6 +1091,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-05",
@@ -1350,6 +1353,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-05",
@@ -1741,6 +1745,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-05",
@@ -1927,6 +1932,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-12",
@@ -2049,6 +2055,7 @@
         }
       ],
       "proSkips": [],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-12",
@@ -2116,10 +2123,50 @@
         }
       ]
     },
+    "real30_dt2": {
+      "name": "試験中：30万円・100株単位・2銘柄（増配デイトレ）",
+      "trial": true,
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 300000,
+      "taxYen": 0,
+      "capital": 300000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [
+        {
+          "code": "96780",
+          "name": "カナモト",
+          "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
+          "late": false
+        },
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
+          "late": false
+        }
+      ],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-04",
+          "value": 300000
+        }
+      ]
+    },
     "real30_dt_pro": {
       "name": "試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）",
       "trial": true,
-      "proChosenAt": "2026-12-03T12:33:10.318Z",
+      "proChosenAt": "2026-12-04T18:59:48.173Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2179,6 +2226,7 @@
           "why": "点数1（2以上で買う）"
         }
       ],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-16",
@@ -2241,7 +2289,7 @@
     "real30_dt_pro_sec": {
       "name": "試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）",
       "trial": true,
-      "proChosenAt": "2026-12-03T12:33:10.318Z",
+      "proChosenAt": "2026-12-04T18:59:48.173Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2301,6 +2349,7 @@
           "why": "点数1（2以上で買う）"
         }
       ],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-20",
@@ -2347,7 +2396,7 @@
     "real30_div_pro": {
       "name": "試験中：プロの判断のスイング（点数1以上・5日）",
       "trial": true,
-      "proChosenAt": "2026-12-03T12:33:10.318Z",
+      "proChosenAt": "2026-12-04T18:59:48.173Z",
       "hold": 5,
       "gap": false,
       "kinds": [
@@ -2385,6 +2434,7 @@
           "why": "点数0（1以上で買う）"
         }
       ],
+      "lotSkips": [],
       "equityHistory": [
         {
           "date": "2026-11-16",
