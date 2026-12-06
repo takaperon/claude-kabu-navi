@@ -42,6 +42,8 @@ const STRATS = {
   real30_dt: { name: '本番想定：30万円・100株単位・3銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 3, lot: 100 },
   real30_div_gap: { name: '本番想定：30万円・100株単位・2銘柄（増配＋朝高）', kinds: ['div_up'], hold: 5, gap: true, base: 'swing_div_gap', capital: 300_000, maxN: 2, lot: 100 },
   // 試験中（2026-11-17〜、オーナーの指示「もっと専門性を持って」）：プロの判断の検証（scripts/pro.mjs）で前半だけで選んだ「効く特徴」の点数で選ぶ
+  // 2026-12-06 週次研究：30万円なら2銘柄の方が前半・後半とも良い（lotSim の div_up|nostop|all：3銘柄 +75%/+39%、2銘柄 +133%/+137%。3銘柄は1銘柄10万円で1株1,000円超を買えない）
+  real30_dt2: { name: '試験中：30万円・100株単位・2銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 2, lot: 100, trial: true },
   real30_dt_pro: { name: '試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2 }, trial: true },
   real30_dt_pro_sec: { name: '試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2, skipWeakSector: true }, trial: true },
   real30_div_pro: { name: '試験中：プロの判断のスイング（点数1以上・5日）', kinds: ['div_up'], hold: 5, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|h5', min: 1 }, trial: true },
@@ -187,7 +189,7 @@ for (const T of newDates) {
         const raw = rawOn(T).get(pd.code) ?? p.o;
         const lotCost = raw * cfg.lot * (1 + SLIP);
         const lots = Math.floor(Math.min(st.cash, eq / cfg.maxN) / lotCost);
-        if (lots < 1) continue;
+        if (lots < 1) { (st.lotSkips ??= []).push({ code: pd.code, name: nameOf(pd.code), date: T, need: Math.round(lotCost), limit: Math.round(Math.min(st.cash, eq / cfg.maxN)) }); st.lotSkips = st.lotSkips.slice(-20); continue; }
         size = lots * lotCost;
         pd.shares = lots * cfg.lot;
       } else {
@@ -377,6 +379,7 @@ for (const [k, cfg] of Object.entries(STRATS)) {
     nextBuys: st.pending.sort((a, b) => b.score - a.score).slice(0, 10).map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, late: p.late })),
     recentClosed: afterExit(st.closed.slice(-30).reverse()),
     proSkips: (st.proSkips ?? []).slice().reverse(),
+    lotSkips: (st.lotSkips ?? []).slice().reverse(),
     equityHistory: st.equity,
   };
 }
