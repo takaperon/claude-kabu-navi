@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-07T03:32:51.866Z",
+  "updatedAt": "2026-12-07T22:48:48.823Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-07T03:32:48.930Z",
+    "chosenAt": "2026-12-07T22:48:46.038Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-04",
+  "lastDate": "2026-12-07",
   "capital": 300000,
-  "equityYen": 289916,
-  "returnPct": -3.4,
-  "spyReturnPct": -3.5,
+  "equityYen": 287180,
+  "returnPct": -4.3,
+  "spyReturnPct": -4.4,
   "idleInSpyPct": 89.9,
   "idlePct": 89.9,
   "taxYen": 0,
@@ -27,11 +27,11 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 5,
-      "daysLeft": 15,
-      "unrealPct": 1.2,
+      "daysHeld": 6,
+      "daysLeft": 14,
+      "unrealPct": 0.4,
       "costYen": 28964,
-      "valueYen": 29325
+      "valueYen": 29074
     }
   ],
   "nextBuys": [],
@@ -59,12 +59,6 @@
       "name": "Dollar General",
       "date": "2026-12-04",
       "rePct": 3.1
-    },
-    {
-      "t": "BF.B",
-      "name": "Brown–Forman",
-      "date": "2026-12-04",
-      "rePct": 2.8
     },
     {
       "t": "VEEV",
@@ -170,16 +164,20 @@
     {
       "date": "2026-12-04",
       "value": 289916
+    },
+    {
+      "date": "2026-12-07",
+      "value": 287180
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-07T03:32:49.595Z",
+    "chosenAt": "2026-12-07T22:48:46.690Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 289894,
-    "returnPct": -3.4,
+    "equityYen": 287685,
+    "returnPct": -4.1,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -269,6 +267,10 @@
       {
         "date": "2026-12-04",
         "value": 289894
+      },
+      {
+        "date": "2026-12-07",
+        "value": 287685
       }
     ]
   }
