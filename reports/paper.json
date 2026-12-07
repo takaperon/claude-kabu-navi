@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T04:39:14.150Z",
+  "updatedAt": "2026-12-07T22:48:14.247Z",
   "startDate": "2026-11-05",
-  "lastDate": "2026-12-04",
+  "lastDate": "2026-12-07",
   "strategies": {
     "swing_div": {
       "name": "配当予想の引き上げ（5日保有）",
@@ -11,80 +11,93 @@
       "kinds": [
         "div_up"
       ],
-      "equityYen": 1067898,
-      "taxYen": 12966,
+      "equityYen": 1072206,
+      "taxYen": 13224,
       "capital": 1000000,
-      "returnPct": 6.8,
-      "trades": 22,
-      "winRatePct": 50,
-      "avgRetPct": 3.31,
+      "returnPct": 7.2,
+      "trades": 23,
+      "winRatePct": 52.2,
+      "avgRetPct": 3.22,
       "holdings": [
-        {
-          "code": "99340",
-          "name": "因幡電機産業",
-          "reason": "配当予想を+23.5%引き上げ（2026-11-30発表）",
-          "entryDate": "2026-12-01",
-          "daysHeld": 4,
-          "unrealPct": 2,
-          "costYen": 104939,
-          "valueYen": 106998
-        },
         {
           "code": "141A0",
           "name": "トライアルホールディングス",
           "reason": "配当予想を+17.6%引き上げ（2026-12-01発表）",
           "entryDate": "2026-12-02",
-          "daysHeld": 3,
-          "unrealPct": 5.2,
+          "daysHeld": 4,
+          "unrealPct": 3.5,
           "costYen": 104939,
-          "valueYen": 110366
+          "valueYen": 108662
         },
         {
           "code": "25930",
           "name": "伊藤園",
           "reason": "配当予想を+7.7%引き上げ（2026-12-01発表）",
           "entryDate": "2026-12-02",
-          "daysHeld": 3,
-          "unrealPct": 8.8,
+          "daysHeld": 4,
+          "unrealPct": 9.2,
           "costYen": 104939,
-          "valueYen": 114175
+          "valueYen": 114589
         },
         {
           "code": "46580",
           "name": "日本空調サービス",
           "reason": "配当予想を+26.3%引き上げ（2026-12-02発表）",
           "entryDate": "2026-12-04",
-          "daysHeld": 1,
-          "unrealPct": 1.8,
+          "daysHeld": 2,
+          "unrealPct": 3.2,
           "costYen": 105035,
-          "valueYen": 106959
+          "valueYen": 108447
         },
         {
           "code": "94010",
           "name": "ＴＢＳホールディングス",
           "reason": "配当予想を+20%引き上げ（2026-12-03発表）",
           "entryDate": "2026-12-04",
-          "daysHeld": 1,
-          "unrealPct": -1.5,
+          "daysHeld": 2,
+          "unrealPct": -3.9,
           "costYen": 105035,
-          "valueYen": 103428
-        }
-      ],
-      "nextBuys": [
+          "valueYen": 100950
+        },
         {
           "code": "96780",
           "name": "カナモト",
           "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
-          "late": false
+          "entryDate": "2026-12-07",
+          "daysHeld": 1,
+          "unrealPct": 6.2,
+          "costYen": 105086,
+          "valueYen": 111566
         },
         {
           "code": "55920",
           "name": "くすりの窓口",
           "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
+          "entryDate": "2026-12-07",
+          "daysHeld": 1,
+          "unrealPct": 1.1,
+          "costYen": 105086,
+          "valueYen": 106242
+        }
+      ],
+      "nextBuys": [
+        {
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）",
           "late": false
         }
       ],
       "recentClosed": [
+        {
+          "code": "99340",
+          "name": "因幡電機産業",
+          "reason": "配当予想を+23.5%引き上げ（2026-11-30発表）",
+          "entryDate": "2026-12-01",
+          "exitDate": "2026-12-07",
+          "retPct": 1.2,
+          "profitYen": 1270
+        },
         {
           "code": "90090",
           "name": "京成電鉄",
@@ -92,7 +105,9 @@
           "entryDate": "2026-11-30",
           "exitDate": "2026-12-04",
           "retPct": 0.6,
-          "profitYen": 639
+          "profitYen": 639,
+          "afterExitPct": -0.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "94180",
@@ -102,8 +117,8 @@
           "exitDate": "2026-12-03",
           "retPct": 1.1,
           "profitYen": 1200,
-          "afterExitPct": -0.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 0.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "39680",
@@ -113,8 +128,8 @@
           "exitDate": "2026-11-19",
           "retPct": -6.4,
           "profitYen": -7204,
-          "afterExitPct": 8.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 5.8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "43770",
@@ -124,8 +139,8 @@
           "exitDate": "2026-11-19",
           "retPct": -7.7,
           "profitYen": -8627,
-          "afterExitPct": 5.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "78030",
@@ -135,8 +150,8 @@
           "exitDate": "2026-11-19",
           "retPct": -14,
           "profitYen": -15604,
-          "afterExitPct": 6.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "29820",
@@ -146,8 +161,8 @@
           "exitDate": "2026-11-19",
           "retPct": -8.6,
           "profitYen": -9566,
-          "afterExitPct": 3.8,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "59910",
@@ -157,8 +172,8 @@
           "exitDate": "2026-11-19",
           "retPct": -11,
           "profitYen": -12300,
-          "afterExitPct": 2.8,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 1.8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "40510",
@@ -168,8 +183,8 @@
           "exitDate": "2026-11-19",
           "retPct": -6.1,
           "profitYen": -6827,
-          "afterExitPct": -2.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "51420",
@@ -179,8 +194,8 @@
           "exitDate": "2026-11-19",
           "retPct": -8.6,
           "profitYen": -9645,
-          "afterExitPct": 0.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "85110",
@@ -191,7 +206,7 @@
           "retPct": -4.5,
           "profitYen": -5041,
           "afterExitPct": -0.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "68710",
@@ -201,8 +216,8 @@
           "exitDate": "2026-11-19",
           "retPct": -9.9,
           "profitYen": -11059,
-          "afterExitPct": 5.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.6,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "74330",
@@ -212,8 +227,8 @@
           "exitDate": "2026-11-19",
           "retPct": -0.1,
           "profitYen": -79,
-          "afterExitPct": 1.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 0.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "91010",
@@ -223,8 +238,8 @@
           "exitDate": "2026-11-12",
           "retPct": 0,
           "profitYen": -38,
-          "afterExitPct": 1.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 1.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "77600",
@@ -234,8 +249,8 @@
           "exitDate": "2026-11-12",
           "retPct": 27.6,
           "profitYen": 27585,
-          "afterExitPct": -10.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -11.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "31100",
@@ -245,8 +260,8 @@
           "exitDate": "2026-11-12",
           "retPct": 33.9,
           "profitYen": 33911,
-          "afterExitPct": -4.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -7.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "27300",
@@ -256,8 +271,8 @@
           "exitDate": "2026-11-12",
           "retPct": 5,
           "profitYen": 4997,
-          "afterExitPct": 1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "81500",
@@ -267,8 +282,8 @@
           "exitDate": "2026-11-12",
           "retPct": 9.3,
           "profitYen": 9273,
-          "afterExitPct": -0.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "69410",
@@ -278,8 +293,8 @@
           "exitDate": "2026-11-12",
           "retPct": 31,
           "profitYen": 31049,
-          "afterExitPct": 7.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "30340",
@@ -289,8 +304,8 @@
           "exitDate": "2026-11-12",
           "retPct": 0.7,
           "profitYen": 688,
-          "afterExitPct": -0.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "91190",
@@ -300,8 +315,8 @@
           "exitDate": "2026-11-12",
           "retPct": 5.4,
           "profitYen": 5373,
-          "afterExitPct": -2.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -2.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "77110",
@@ -311,8 +326,8 @@
           "exitDate": "2026-11-12",
           "retPct": 21.7,
           "profitYen": 21741,
-          "afterExitPct": -6.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -9.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "79170",
@@ -322,8 +337,8 @@
           "exitDate": "2026-11-12",
           "retPct": 13.4,
           "profitYen": 13360,
-          "afterExitPct": -2.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -2.5,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
@@ -412,6 +427,10 @@
         {
           "date": "2026-12-04",
           "value": 1067898
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1072206
         }
       ]
     },
@@ -441,8 +460,8 @@
           "exitDate": "2026-11-30",
           "retPct": -4.8,
           "profitYen": -4740,
-          "afterExitPct": 4.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 4.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "40880",
@@ -452,8 +471,8 @@
           "exitDate": "2026-11-24",
           "retPct": 8.2,
           "profitYen": 8544,
-          "afterExitPct": 2.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "69080",
@@ -463,8 +482,8 @@
           "exitDate": "2026-11-20",
           "retPct": -3.1,
           "profitYen": -3241,
-          "afterExitPct": 5.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 4.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "19690",
@@ -474,8 +493,8 @@
           "exitDate": "2026-11-20",
           "retPct": -8.1,
           "profitYen": -8320,
-          "afterExitPct": 13.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 12.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "72390",
@@ -485,8 +504,8 @@
           "exitDate": "2026-11-20",
           "retPct": -5.7,
           "profitYen": -5866,
-          "afterExitPct": 2.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 3.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "51420",
@@ -496,8 +515,8 @@
           "exitDate": "2026-11-19",
           "retPct": -8.6,
           "profitYen": -8716,
-          "afterExitPct": 0.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "40440",
@@ -507,8 +526,8 @@
           "exitDate": "2026-11-19",
           "retPct": -6.5,
           "profitYen": -6609,
-          "afterExitPct": 8.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "46310",
@@ -518,8 +537,8 @@
           "exitDate": "2026-11-19",
           "retPct": -8.1,
           "profitYen": -8161,
-          "afterExitPct": 1.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 0.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "78030",
@@ -529,8 +548,8 @@
           "exitDate": "2026-11-19",
           "retPct": -14,
           "profitYen": -14100,
-          "afterExitPct": 6.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "18030",
@@ -540,8 +559,8 @@
           "exitDate": "2026-11-16",
           "retPct": 4.4,
           "profitYen": 4430,
-          "afterExitPct": -1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "22640",
@@ -551,8 +570,8 @@
           "exitDate": "2026-11-16",
           "retPct": 3.6,
           "profitYen": 3586,
-          "afterExitPct": -3.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -2.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "51920",
@@ -562,8 +581,8 @@
           "exitDate": "2026-11-16",
           "retPct": -0.5,
           "profitYen": -548,
-          "afterExitPct": 1.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 1.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "54610",
@@ -573,8 +592,8 @@
           "exitDate": "2026-11-13",
           "retPct": 6.9,
           "profitYen": 6895,
-          "afterExitPct": -6.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -4.6,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "46350",
@@ -584,8 +603,8 @@
           "exitDate": "2026-11-13",
           "retPct": 9.9,
           "profitYen": 9918,
-          "afterExitPct": 10.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "97060",
@@ -595,8 +614,8 @@
           "exitDate": "2026-11-13",
           "retPct": 8.3,
           "profitYen": 8298,
-          "afterExitPct": 7.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 6.6,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "27300",
@@ -606,8 +625,8 @@
           "exitDate": "2026-11-12",
           "retPct": 5,
           "profitYen": 4997,
-          "afterExitPct": 1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "42020",
@@ -617,8 +636,8 @@
           "exitDate": "2026-11-12",
           "retPct": 7.6,
           "profitYen": 7606,
-          "afterExitPct": -3.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -3.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "72030",
@@ -628,8 +647,8 @@
           "exitDate": "2026-11-12",
           "retPct": -2.8,
           "profitYen": -2823,
-          "afterExitPct": 1.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "90210",
@@ -639,8 +658,8 @@
           "exitDate": "2026-11-12",
           "retPct": 3,
           "profitYen": 2961,
-          "afterExitPct": -4.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.1,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
@@ -729,6 +748,10 @@
         {
           "date": "2026-12-04",
           "value": 994112
+        },
+        {
+          "date": "2026-12-07",
+          "value": 994112
         }
       ]
     },
@@ -740,29 +763,41 @@
       "kinds": [
         "div_up"
       ],
-      "equityYen": 1068569,
-      "taxYen": 17481,
+      "equityYen": 1074756,
+      "taxYen": 19058,
       "capital": 1000000,
-      "returnPct": 6.9,
-      "trades": 82,
-      "winRatePct": 56.1,
-      "avgRetPct": 1.04,
+      "returnPct": 7.5,
+      "trades": 84,
+      "winRatePct": 57.1,
+      "avgRetPct": 1.1,
       "holdings": [],
       "nextBuys": [
+        {
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）",
+          "late": false
+        }
+      ],
+      "recentClosed": [
         {
           "code": "96780",
           "name": "カナモト",
           "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
-          "late": false
+          "entryDate": "2026-12-07",
+          "exitDate": "2026-12-07",
+          "retPct": 6.2,
+          "profitYen": 6590
         },
         {
           "code": "55920",
           "name": "くすりの窓口",
           "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
-          "late": false
-        }
-      ],
-      "recentClosed": [
+          "entryDate": "2026-12-07",
+          "exitDate": "2026-12-07",
+          "retPct": 1.1,
+          "profitYen": 1175
+        },
         {
           "code": "46580",
           "name": "日本空調サービス",
@@ -770,7 +805,9 @@
           "entryDate": "2026-12-04",
           "exitDate": "2026-12-04",
           "retPct": 1.8,
-          "profitYen": 1957
+          "profitYen": 1957,
+          "afterExitPct": 1.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "94010",
@@ -779,7 +816,9 @@
           "entryDate": "2026-12-04",
           "exitDate": "2026-12-04",
           "retPct": -1.5,
-          "profitYen": -1635
+          "profitYen": -1635,
+          "afterExitPct": -2.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "141A0",
@@ -789,8 +828,8 @@
           "exitDate": "2026-12-02",
           "retPct": -1.4,
           "profitYen": -1542,
-          "afterExitPct": 6.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 5.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "25930",
@@ -800,8 +839,8 @@
           "exitDate": "2026-12-02",
           "retPct": 6,
           "profitYen": 6401,
-          "afterExitPct": 2.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "99340",
@@ -811,8 +850,8 @@
           "exitDate": "2026-12-01",
           "retPct": 2.5,
           "profitYen": 2663,
-          "afterExitPct": -0.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "90090",
@@ -822,8 +861,8 @@
           "exitDate": "2026-11-30",
           "retPct": -1.1,
           "profitYen": -1205,
-          "afterExitPct": 1.8,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 1.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "94180",
@@ -833,8 +872,8 @@
           "exitDate": "2026-11-27",
           "retPct": 0.5,
           "profitYen": 530,
-          "afterExitPct": 0.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 0.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "36870",
@@ -844,8 +883,8 @@
           "exitDate": "2026-11-19",
           "retPct": -0.2,
           "profitYen": -212,
-          "afterExitPct": 14.8,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 9.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "65740",
@@ -855,8 +894,8 @@
           "exitDate": "2026-11-17",
           "retPct": -6.9,
           "profitYen": -7325,
-          "afterExitPct": -16.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -18.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "68900",
@@ -866,8 +905,8 @@
           "exitDate": "2026-11-17",
           "retPct": 3.5,
           "profitYen": 3755,
-          "afterExitPct": -0.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "30010",
@@ -877,8 +916,8 @@
           "exitDate": "2026-11-17",
           "retPct": 6.7,
           "profitYen": 7104,
-          "afterExitPct": -5.8,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "51050",
@@ -888,8 +927,8 @@
           "exitDate": "2026-11-17",
           "retPct": 1.2,
           "profitYen": 1303,
-          "afterExitPct": -3.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "648A0",
@@ -899,8 +938,8 @@
           "exitDate": "2026-11-16",
           "retPct": -4.3,
           "profitYen": -4642,
-          "afterExitPct": -5.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -4.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "53810",
@@ -910,8 +949,8 @@
           "exitDate": "2026-11-16",
           "retPct": -3.8,
           "profitYen": -4102,
-          "afterExitPct": 0.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "64070",
@@ -922,7 +961,7 @@
           "retPct": -3.5,
           "profitYen": -3807,
           "afterExitPct": 1.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "84110",
@@ -932,8 +971,8 @@
           "exitDate": "2026-11-16",
           "retPct": -1.7,
           "profitYen": -1845,
-          "afterExitPct": -2.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "19610",
@@ -943,8 +982,8 @@
           "exitDate": "2026-11-16",
           "retPct": -2.4,
           "profitYen": -2551,
-          "afterExitPct": 6.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 5.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "62580",
@@ -954,8 +993,8 @@
           "exitDate": "2026-11-16",
           "retPct": -7.1,
           "profitYen": -7676,
-          "afterExitPct": -1.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "59750",
@@ -966,7 +1005,7 @@
           "retPct": -4.3,
           "profitYen": -4628,
           "afterExitPct": 1,
-          "afterExitTo": "2026-12-04"
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "63170",
@@ -976,8 +1015,8 @@
           "exitDate": "2026-11-16",
           "retPct": 5.5,
           "profitYen": 5900,
-          "afterExitPct": 2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 1.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "62310",
@@ -987,8 +1026,8 @@
           "exitDate": "2026-11-16",
           "retPct": 4.6,
           "profitYen": 4925,
-          "afterExitPct": -6.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -6.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "58440",
@@ -998,8 +1037,8 @@
           "exitDate": "2026-11-16",
           "retPct": -3,
           "profitYen": -3262,
-          "afterExitPct": -4.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "39680",
@@ -1009,8 +1048,8 @@
           "exitDate": "2026-11-13",
           "retPct": 4.4,
           "profitYen": 4804,
-          "afterExitPct": -3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "43770",
@@ -1020,8 +1059,8 @@
           "exitDate": "2026-11-13",
           "retPct": 0.7,
           "profitYen": 726,
-          "afterExitPct": -3.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "78030",
@@ -1031,8 +1070,8 @@
           "exitDate": "2026-11-13",
           "retPct": -7,
           "profitYen": -7579,
-          "afterExitPct": -1.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.6,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "29820",
@@ -1042,8 +1081,8 @@
           "exitDate": "2026-11-13",
           "retPct": 0.3,
           "profitYen": 317,
-          "afterExitPct": -5.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "59910",
@@ -1053,8 +1092,8 @@
           "exitDate": "2026-11-13",
           "retPct": -3.8,
           "profitYen": -4149,
-          "afterExitPct": -4.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "40510",
@@ -1064,30 +1103,8 @@
           "exitDate": "2026-11-13",
           "retPct": -2.5,
           "profitYen": -2748,
-          "afterExitPct": -5.9,
-          "afterExitTo": "2026-12-04"
-        },
-        {
-          "code": "51420",
-          "name": "アキレス",
-          "reason": "配当予想を+20%引き上げ（2026-11-12発表）",
-          "entryDate": "2026-11-13",
-          "exitDate": "2026-11-13",
-          "retPct": 0.3,
-          "profitYen": 321,
-          "afterExitPct": -8.5,
-          "afterExitTo": "2026-12-04"
-        },
-        {
-          "code": "85110",
-          "name": "日本証券金融",
-          "reason": "配当予想を+19.1%引き上げ（2026-11-12発表）",
-          "entryDate": "2026-11-13",
-          "exitDate": "2026-11-13",
-          "retPct": -0.5,
-          "profitYen": -544,
-          "afterExitPct": -4.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.1,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
@@ -1176,6 +1193,10 @@
         {
           "date": "2026-12-04",
           "value": 1068569
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1074756
         }
       ]
     },
@@ -1205,8 +1226,8 @@
           "exitDate": "2026-11-30",
           "retPct": -4.8,
           "profitYen": -4839,
-          "afterExitPct": 4.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 4.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "40880",
@@ -1216,8 +1237,8 @@
           "exitDate": "2026-11-24",
           "retPct": 8.2,
           "profitYen": 8415,
-          "afterExitPct": 2.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "69080",
@@ -1227,8 +1248,8 @@
           "exitDate": "2026-11-20",
           "retPct": -3.1,
           "profitYen": -3192,
-          "afterExitPct": 5.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 4.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "19690",
@@ -1238,8 +1259,8 @@
           "exitDate": "2026-11-20",
           "retPct": -8.1,
           "profitYen": -8194,
-          "afterExitPct": 13.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 12.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "49110",
@@ -1250,7 +1271,7 @@
           "retPct": 5.5,
           "profitYen": 5500,
           "afterExitPct": 0.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "40230",
@@ -1261,7 +1282,7 @@
           "retPct": -3.3,
           "profitYen": -3297,
           "afterExitPct": 1.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "78320",
@@ -1272,7 +1293,7 @@
           "retPct": 4,
           "profitYen": 4015,
           "afterExitPct": 1.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "18850",
@@ -1282,8 +1303,8 @@
           "exitDate": "2026-11-17",
           "retPct": -8.5,
           "profitYen": -8524,
-          "afterExitPct": 10.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 12.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "41160",
@@ -1293,8 +1314,8 @@
           "exitDate": "2026-11-17",
           "retPct": 1.8,
           "profitYen": 1751,
-          "afterExitPct": 3.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 3.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "18030",
@@ -1304,8 +1325,8 @@
           "exitDate": "2026-11-16",
           "retPct": 4.4,
           "profitYen": 4430,
-          "afterExitPct": -1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "22640",
@@ -1315,8 +1336,8 @@
           "exitDate": "2026-11-16",
           "retPct": 3.6,
           "profitYen": 3586,
-          "afterExitPct": -3.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -2.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "51920",
@@ -1326,8 +1347,8 @@
           "exitDate": "2026-11-16",
           "retPct": -0.5,
           "profitYen": -548,
-          "afterExitPct": 1.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 1.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "46350",
@@ -1337,8 +1358,8 @@
           "exitDate": "2026-11-13",
           "retPct": 9.9,
           "profitYen": 9918,
-          "afterExitPct": 10.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "97060",
@@ -1348,8 +1369,8 @@
           "exitDate": "2026-11-13",
           "retPct": 8.3,
           "profitYen": 8298,
-          "afterExitPct": 7.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 6.6,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
@@ -1438,6 +1459,10 @@
         {
           "date": "2026-12-04",
           "value": 1013802
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1013802
         }
       ]
     },
@@ -1449,60 +1474,73 @@
       "kinds": [
         "div_up"
       ],
-      "equityYen": 974953,
+      "equityYen": 977414,
       "taxYen": 0,
       "capital": 1000000,
-      "returnPct": -2.5,
-      "trades": 22,
-      "winRatePct": 50,
-      "avgRetPct": -1.05,
+      "returnPct": -2.3,
+      "trades": 23,
+      "winRatePct": 52.2,
+      "avgRetPct": -0.95,
       "holdings": [
-        {
-          "code": "99340",
-          "name": "因幡電機産業",
-          "reason": "配当予想を+23.5%引き上げ（2026-11-30発表）",
-          "entryDate": "2026-12-01",
-          "daysHeld": 4,
-          "unrealPct": 2,
-          "costYen": 96784,
-          "valueYen": 98682
-        },
         {
           "code": "141A0",
           "name": "トライアルホールディングス",
           "reason": "配当予想を+17.6%引き上げ（2026-12-01発表）",
           "entryDate": "2026-12-02",
-          "daysHeld": 3,
-          "unrealPct": 5.2,
+          "daysHeld": 4,
+          "unrealPct": 3.5,
           "costYen": 96784,
-          "valueYen": 101788
+          "valueYen": 100217
         },
         {
           "code": "94010",
           "name": "ＴＢＳホールディングス",
           "reason": "配当予想を+20%引き上げ（2026-12-03発表）",
           "entryDate": "2026-12-04",
-          "daysHeld": 1,
-          "unrealPct": -1.5,
+          "daysHeld": 2,
+          "unrealPct": -3.9,
           "costYen": 96894,
-          "valueYen": 95411
-        }
-      ],
-      "nextBuys": [
+          "valueYen": 93126
+        },
         {
           "code": "96780",
           "name": "カナモト",
           "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
-          "late": false
+          "entryDate": "2026-12-07",
+          "daysHeld": 1,
+          "unrealPct": 6.2,
+          "costYen": 96953,
+          "valueYen": 102932
         },
         {
           "code": "55920",
           "name": "くすりの窓口",
           "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
+          "entryDate": "2026-12-07",
+          "daysHeld": 1,
+          "unrealPct": 1.1,
+          "costYen": 96953,
+          "valueYen": 98020
+        }
+      ],
+      "nextBuys": [
+        {
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）",
           "late": false
         }
       ],
       "recentClosed": [
+        {
+          "code": "99340",
+          "name": "因幡電機産業",
+          "reason": "配当予想を+23.5%引き上げ（2026-11-30発表）",
+          "entryDate": "2026-12-01",
+          "exitDate": "2026-12-07",
+          "retPct": 1.2,
+          "profitYen": 1171
+        },
         {
           "code": "90090",
           "name": "京成電鉄",
@@ -1510,7 +1548,9 @@
           "entryDate": "2026-11-30",
           "exitDate": "2026-12-04",
           "retPct": 0.6,
-          "profitYen": 590
+          "profitYen": 590,
+          "afterExitPct": -0.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "94180",
@@ -1520,8 +1560,8 @@
           "exitDate": "2026-12-03",
           "retPct": 1.1,
           "profitYen": 1107,
-          "afterExitPct": -0.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 0.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "648A0",
@@ -1531,8 +1571,8 @@
           "exitDate": "2026-11-20",
           "retPct": -21.6,
           "profitYen": -23189,
-          "afterExitPct": 15.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 16.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "53810",
@@ -1542,8 +1582,8 @@
           "exitDate": "2026-11-20",
           "retPct": -12.7,
           "profitYen": -13582,
-          "afterExitPct": 10.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "64070",
@@ -1553,8 +1593,8 @@
           "exitDate": "2026-11-20",
           "retPct": -14.8,
           "profitYen": -15871,
-          "afterExitPct": 14.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 14.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "84110",
@@ -1564,8 +1604,8 @@
           "exitDate": "2026-11-20",
           "retPct": -12.8,
           "profitYen": -13694,
-          "afterExitPct": 9.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 6,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "62580",
@@ -1575,8 +1615,8 @@
           "exitDate": "2026-11-20",
           "retPct": -21.4,
           "profitYen": -22880,
-          "afterExitPct": 16.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 17.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "63170",
@@ -1586,8 +1626,8 @@
           "exitDate": "2026-11-20",
           "retPct": -4.1,
           "profitYen": -4394,
-          "afterExitPct": 12.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 11.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "58440",
@@ -1597,8 +1637,8 @@
           "exitDate": "2026-11-20",
           "retPct": -9.9,
           "profitYen": -10572,
-          "afterExitPct": 2.9,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "21460",
@@ -1608,8 +1648,8 @@
           "exitDate": "2026-11-20",
           "retPct": -3.2,
           "profitYen": -3427,
-          "afterExitPct": 6.2,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 8.8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "39680",
@@ -1619,8 +1659,8 @@
           "exitDate": "2026-11-19",
           "retPct": -6.4,
           "profitYen": -6531,
-          "afterExitPct": 8.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 5.8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "43770",
@@ -1630,8 +1670,8 @@
           "exitDate": "2026-11-19",
           "retPct": -7.7,
           "profitYen": -7821,
-          "afterExitPct": 5.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "67770",
@@ -1641,8 +1681,8 @@
           "exitDate": "2026-11-13",
           "retPct": 20.5,
           "profitYen": 20451,
-          "afterExitPct": -8.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -11,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "66580",
@@ -1652,8 +1692,8 @@
           "exitDate": "2026-11-13",
           "retPct": 4.4,
           "profitYen": 4419,
-          "afterExitPct": 3.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.5,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "83930",
@@ -1663,8 +1703,8 @@
           "exitDate": "2026-11-13",
           "retPct": 12,
           "profitYen": 12007,
-          "afterExitPct": -13.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -14.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "63150",
@@ -1674,8 +1714,8 @@
           "exitDate": "2026-11-13",
           "retPct": 10.1,
           "profitYen": 10130,
-          "afterExitPct": 10,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 10.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "46350",
@@ -1685,8 +1725,8 @@
           "exitDate": "2026-11-13",
           "retPct": 9.9,
           "profitYen": 9918,
-          "afterExitPct": 10.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 7.7,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "15150",
@@ -1696,8 +1736,8 @@
           "exitDate": "2026-11-13",
           "retPct": 5.6,
           "profitYen": 5585,
-          "afterExitPct": -17.8,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -17,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "72720",
@@ -1707,8 +1747,8 @@
           "exitDate": "2026-11-13",
           "retPct": 2.6,
           "profitYen": 2598,
-          "afterExitPct": 2.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.4,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "49700",
@@ -1718,8 +1758,8 @@
           "exitDate": "2026-11-13",
           "retPct": 7.8,
           "profitYen": 7778,
-          "afterExitPct": -0.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "44750",
@@ -1729,8 +1769,8 @@
           "exitDate": "2026-11-12",
           "retPct": 21.9,
           "profitYen": 21933,
-          "afterExitPct": 26.1,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 33.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "46890",
@@ -1740,8 +1780,8 @@
           "exitDate": "2026-11-12",
           "retPct": -5,
           "profitYen": -5022,
-          "afterExitPct": -1.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.8,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
@@ -1830,6 +1870,10 @@
         {
           "date": "2026-12-04",
           "value": 974953
+        },
+        {
+          "date": "2026-12-07",
+          "value": 977414
         }
       ]
     },
@@ -1851,15 +1895,9 @@
       "holdings": [],
       "nextBuys": [
         {
-          "code": "96780",
-          "name": "カナモト",
-          "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
-          "late": false
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）",
           "late": false
         }
       ],
@@ -1872,8 +1910,8 @@
           "exitDate": "2026-11-16",
           "retPct": -3.8,
           "profitYen": -3479,
-          "afterExitPct": 0.5,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -1.9,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "21460",
@@ -1883,8 +1921,8 @@
           "exitDate": "2026-11-16",
           "retPct": 0.2,
           "profitYen": 213,
-          "afterExitPct": 2.6,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 5.1,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "67420",
@@ -1894,8 +1932,8 @@
           "exitDate": "2026-11-16",
           "retPct": -11.3,
           "profitYen": -11085,
-          "afterExitPct": 3.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 2.3,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "39680",
@@ -1905,8 +1943,8 @@
           "exitDate": "2026-11-13",
           "retPct": 4.4,
           "profitYen": 3823,
-          "afterExitPct": -3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.2,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "78030",
@@ -1916,8 +1954,8 @@
           "exitDate": "2026-11-13",
           "retPct": -7,
           "profitYen": -3600,
-          "afterExitPct": -1.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -0.6,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "29820",
@@ -1927,12 +1965,27 @@
           "exitDate": "2026-11-13",
           "retPct": 0.3,
           "profitYen": 237,
-          "afterExitPct": -5.4,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": -5.1,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
-      "lotSkips": [],
+      "lotSkips": [
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "date": "2026-12-07",
+          "need": 215215,
+          "limit": 95370
+        },
+        {
+          "code": "96780",
+          "name": "カナモト",
+          "date": "2026-12-07",
+          "need": 580580,
+          "limit": 95370
+        }
+      ],
       "equityHistory": [
         {
           "date": "2026-11-12",
@@ -1997,6 +2050,10 @@
         {
           "date": "2026-12-04",
           "value": 286111
+        },
+        {
+          "date": "2026-12-07",
+          "value": 286111
         }
       ]
     },
@@ -2018,15 +2075,9 @@
       "holdings": [],
       "nextBuys": [
         {
-          "code": "96780",
-          "name": "カナモト",
-          "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
-          "late": false
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）",
           "late": false
         }
       ],
@@ -2039,8 +2090,8 @@
           "exitDate": "2026-11-20",
           "retPct": -12.7,
           "profitYen": -11571,
-          "afterExitPct": 10.7,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 8,
+          "afterExitTo": "2026-12-07"
         },
         {
           "code": "39680",
@@ -2050,12 +2101,27 @@
           "exitDate": "2026-11-19",
           "retPct": -6.4,
           "profitYen": -5567,
-          "afterExitPct": 8.3,
-          "afterExitTo": "2026-12-04"
+          "afterExitPct": 5.8,
+          "afterExitTo": "2026-12-07"
         }
       ],
       "proSkips": [],
-      "lotSkips": [],
+      "lotSkips": [
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "date": "2026-12-07",
+          "need": 215215,
+          "limit": 141431
+        },
+        {
+          "code": "96780",
+          "name": "カナモト",
+          "date": "2026-12-07",
+          "need": 580580,
+          "limit": 141431
+        }
+      ],
       "equityHistory": [
         {
           "date": "2026-11-12",
@@ -2120,6 +2186,10 @@
         {
           "date": "2026-12-04",
           "value": 282862
+        },
+        {
+          "date": "2026-12-07",
+          "value": 282862
         }
       ]
     },
@@ -2141,24 +2211,37 @@
       "holdings": [],
       "nextBuys": [
         {
-          "code": "96780",
-          "name": "カナモト",
-          "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）",
-          "late": false
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "reason": "配当予想を+10%引き上げ（2026-12-04発表）",
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）",
           "late": false
         }
       ],
       "recentClosed": [],
       "proSkips": [],
-      "lotSkips": [],
+      "lotSkips": [
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "date": "2026-12-07",
+          "need": 215215,
+          "limit": 150000
+        },
+        {
+          "code": "96780",
+          "name": "カナモト",
+          "date": "2026-12-07",
+          "need": 580580,
+          "limit": 150000
+        }
+      ],
       "equityHistory": [
         {
           "date": "2026-12-04",
+          "value": 300000
+        },
+        {
+          "date": "2026-12-07",
           "value": 300000
         }
       ]
@@ -2166,7 +2249,7 @@
     "real30_dt_pro": {
       "name": "試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）",
       "trial": true,
-      "proChosenAt": "2026-12-04T18:59:48.173Z",
+      "proChosenAt": "2026-12-06T04:39:28.275Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2180,16 +2263,16 @@
       "winRatePct": null,
       "avgRetPct": null,
       "holdings": [],
-      "nextBuys": [
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "reason": "配当予想を+10%引き上げ（2026-12-04発表）／点数2：前日の市場が下げた後・場中の発表（利回り2.1%）／理由：去年も増配",
-          "late": false
-        }
-      ],
+      "nextBuys": [],
       "recentClosed": [],
       "proSkips": [
+        {
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "date": "2026-12-07",
+          "score": 0,
+          "why": "点数0（2以上で買う）"
+        },
         {
           "code": "96780",
           "name": "カナモト",
@@ -2226,7 +2309,15 @@
           "why": "点数1（2以上で買う）"
         }
       ],
-      "lotSkips": [],
+      "lotSkips": [
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "date": "2026-12-07",
+          "need": 215215,
+          "limit": 100000
+        }
+      ],
       "equityHistory": [
         {
           "date": "2026-11-16",
@@ -2283,13 +2374,17 @@
         {
           "date": "2026-12-04",
           "value": 300000
+        },
+        {
+          "date": "2026-12-07",
+          "value": 300000
         }
       ]
     },
     "real30_dt_pro_sec": {
       "name": "試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）",
       "trial": true,
-      "proChosenAt": "2026-12-04T18:59:48.173Z",
+      "proChosenAt": "2026-12-06T04:39:28.275Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2303,16 +2398,16 @@
       "winRatePct": null,
       "avgRetPct": null,
       "holdings": [],
-      "nextBuys": [
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "reason": "配当予想を+10%引き上げ（2026-12-04発表）／点数2：前日の市場が下げた後・場中の発表（利回り2.1%）／理由：去年も増配",
-          "late": false
-        }
-      ],
+      "nextBuys": [],
       "recentClosed": [],
       "proSkips": [
+        {
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "date": "2026-12-07",
+          "score": 0,
+          "why": "点数0（2以上で買う）"
+        },
         {
           "code": "96780",
           "name": "カナモト",
@@ -2349,7 +2444,15 @@
           "why": "点数1（2以上で買う）"
         }
       ],
-      "lotSkips": [],
+      "lotSkips": [
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "date": "2026-12-07",
+          "need": 215215,
+          "limit": 100000
+        }
+      ],
       "equityHistory": [
         {
           "date": "2026-11-20",
@@ -2390,13 +2493,17 @@
         {
           "date": "2026-12-04",
           "value": 300000
+        },
+        {
+          "date": "2026-12-07",
+          "value": 300000
         }
       ]
     },
     "real30_div_pro": {
       "name": "試験中：プロの判断のスイング（点数1以上・5日）",
       "trial": true,
-      "proChosenAt": "2026-12-04T18:59:48.173Z",
+      "proChosenAt": "2026-12-06T04:39:28.275Z",
       "hold": 5,
       "gap": false,
       "kinds": [
@@ -2412,15 +2519,9 @@
       "holdings": [],
       "nextBuys": [
         {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "reason": "配当予想を+10%引き上げ（2026-12-04発表）／点数3：直前20日で上がりすぎていない・前日の市場が下げた後・場中の発表（利回り2.1%）／理由：去年も増配",
-          "late": false
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "reason": "配当予想を来期+16.7%引き上げ（2026-12-04発表）／点数2：直前20日で上がりすぎていない・前日の市場が下げた後（利回り2.5%）／理由：利益が伴う・去年も増配",
+          "code": "40710",
+          "name": "プラスアルファ・コンサルティング",
+          "reason": "配当予想を+23.6%引き上げ（2026-12-07発表）／点数2：直前5日で上がりすぎていない・直前20日で上がりすぎていない（利回り3.6%）／理由：去年も増配",
           "late": false
         }
       ],
@@ -2434,7 +2535,22 @@
           "why": "点数0（1以上で買う）"
         }
       ],
-      "lotSkips": [],
+      "lotSkips": [
+        {
+          "code": "96780",
+          "name": "カナモト",
+          "date": "2026-12-07",
+          "need": 580580,
+          "limit": 100000
+        },
+        {
+          "code": "55920",
+          "name": "くすりの窓口",
+          "date": "2026-12-07",
+          "need": 215215,
+          "limit": 100000
+        }
+      ],
       "equityHistory": [
         {
           "date": "2026-11-16",
@@ -2490,6 +2606,10 @@
         },
         {
           "date": "2026-12-04",
+          "value": 300000
+        },
+        {
+          "date": "2026-12-07",
           "value": 300000
         }
       ]
@@ -2513,7 +2633,9 @@
         "exitDate": "2026-12-04",
         "retPct": -4.4,
         "profitYen": -6280,
-        "shares": 600
+        "shares": 600,
+        "afterExitPct": -2.5,
+        "afterExitTo": "2026-12-07"
       },
       {
         "code": "667A0",
@@ -2524,8 +2646,8 @@
         "retPct": -4.7,
         "profitYen": -4697,
         "shares": 100,
-        "afterExitPct": 2.4,
-        "afterExitTo": "2026-12-04"
+        "afterExitPct": 3.6,
+        "afterExitTo": "2026-12-07"
       },
       {
         "code": "664A0",
@@ -2536,8 +2658,8 @@
         "retPct": -1.5,
         "profitYen": -1841,
         "shares": 100,
-        "afterExitPct": -11.5,
-        "afterExitTo": "2026-12-04"
+        "afterExitPct": -10.8,
+        "afterExitTo": "2026-12-07"
       },
       {
         "code": "657A0",
@@ -2548,8 +2670,8 @@
         "retPct": 8.7,
         "profitYen": 12306,
         "shares": 300,
-        "afterExitPct": 2.1,
-        "afterExitTo": "2026-12-04"
+        "afterExitPct": 21.1,
+        "afterExitTo": "2026-12-07"
       }
     ],
     "equityHistory": [
@@ -2612,13 +2734,17 @@
       {
         "date": "2026-12-04",
         "value": 299488
+      },
+      {
+        "date": "2026-12-07",
+        "value": 299488
       }
     ]
   },
   "market": {
-    "date": "2026-12-04",
-    "dayPct": -1.4,
-    "fiveDayPct": 1.8,
-    "vsTrendPct": 0.2
+    "date": "2026-12-07",
+    "dayPct": -0.2,
+    "fiveDayPct": 1.1,
+    "vsTrendPct": 0.1
   }
 }
