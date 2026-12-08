@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-08T07:45:42.402Z",
+  "updatedAt": "2026-12-08T22:49:20.220Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-08T07:45:39.745Z",
+    "chosenAt": "2026-12-08T22:49:16.793Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-07",
+  "lastDate": "2026-12-08",
   "capital": 300000,
-  "equityYen": 287180,
-  "returnPct": -4.3,
-  "spyReturnPct": -4.4,
+  "equityYen": 288295,
+  "returnPct": -3.9,
+  "spyReturnPct": -4,
   "idleInSpyPct": 89.9,
   "idlePct": 89.9,
   "taxYen": 0,
@@ -27,11 +27,11 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 6,
-      "daysLeft": 14,
-      "unrealPct": 0.4,
+      "daysHeld": 7,
+      "daysLeft": 13,
+      "unrealPct": 0.3,
       "costYen": 28964,
-      "valueYen": 29074
+      "valueYen": 29036
     }
   ],
   "nextBuys": [],
@@ -174,16 +174,20 @@
     {
       "date": "2026-12-07",
       "value": 287180
+    },
+    {
+      "date": "2026-12-08",
+      "value": 288295
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-08T07:45:40.403Z",
+    "chosenAt": "2026-12-08T22:49:17.611Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 287685,
-    "returnPct": -4.1,
+    "equityYen": 288710,
+    "returnPct": -3.8,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -277,6 +281,10 @@
       {
         "date": "2026-12-07",
         "value": 287685
+      },
+      {
+        "date": "2026-12-08",
+        "value": 288710
       }
     ]
   }
