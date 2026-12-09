@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-09T06:48:25.002Z",
+  "updatedAt": "2026-12-09T22:48:43.590Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-09T06:48:21.615Z",
+    "chosenAt": "2026-12-09T22:48:40.808Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-08",
+  "lastDate": "2026-12-09",
   "capital": 300000,
-  "equityYen": 288295,
+  "equityYen": 288435,
   "returnPct": -3.9,
-  "spyReturnPct": -4,
+  "spyReturnPct": -3.9,
   "idleInSpyPct": 89.9,
   "idlePct": 89.9,
   "taxYen": 0,
@@ -36,6 +36,36 @@
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "SNPS",
+      "name": "Synopsys",
+      "date": "2026-12-09",
+      "rePct": 8.9
+    },
+    {
+      "t": "LULU",
+      "name": "Lululemon Athletica",
+      "date": "2026-12-09",
+      "rePct": 3.7
+    },
+    {
+      "t": "CASY",
+      "name": "Casey's",
+      "date": "2026-12-09",
+      "rePct": 2.4
+    },
+    {
+      "t": "AZO",
+      "name": "AutoZone",
+      "date": "2026-12-09",
+      "rePct": 2
+    },
+    {
+      "t": "BR",
+      "name": "Broadridge Financial Solutions",
+      "date": "2026-12-09",
+      "rePct": -0.2
+    },
     {
       "t": "ULTA",
       "name": "Ulta Beauty",
@@ -83,30 +113,6 @@
       "name": "Hormel Foods",
       "date": "2026-12-03",
       "rePct": -11.6
-    },
-    {
-      "t": "OKTA",
-      "name": "Okta, Inc.",
-      "date": "2026-12-02",
-      "rePct": 2
-    },
-    {
-      "t": "MRVL",
-      "name": "Marvell Technology",
-      "date": "2026-12-02",
-      "rePct": 0.2
-    },
-    {
-      "t": "CPRT",
-      "name": "Copart",
-      "date": "2026-12-02",
-      "rePct": -1.9
-    },
-    {
-      "t": "NTAP",
-      "name": "NetApp",
-      "date": "2026-12-02",
-      "rePct": -6.8
     }
   ],
   "recentClosed": [],
@@ -178,16 +184,20 @@
     {
       "date": "2026-12-08",
       "value": 288295
+    },
+    {
+      "date": "2026-12-09",
+      "value": 288435
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-09T06:48:22.503Z",
+    "chosenAt": "2026-12-09T22:48:41.639Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 288710,
-    "returnPct": -3.8,
+    "equityYen": 288834,
+    "returnPct": -3.7,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -285,6 +295,10 @@
       {
         "date": "2026-12-08",
         "value": 288710
+      },
+      {
+        "date": "2026-12-09",
+        "value": 288834
       }
     ]
   }
