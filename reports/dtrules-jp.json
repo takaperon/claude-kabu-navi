@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:11:49.645Z",
+ "generatedAt": "2026-12-11T08:20:31.105Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -1000,6 +1000,1361 @@
   "none|pro|hl0|even2"
  ],
  "pickedByTrain": "exA|size|hl0|fixed1",
+ "capital": {
+  "lotCost": {
+   "train": {
+    "n": 2510,
+    "p25": 137337,
+    "p50": 238238,
+    "p75": 380880,
+    "p90": 565565,
+    "p95": 769769
+   },
+   "test": {
+    "n": 2383,
+    "p25": 161061,
+    "p50": 262262,
+    "p75": 408408,
+    "p90": 631631,
+    "p95": 856355
+   },
+   "last1y": {
+    "n": 1373,
+    "p25": 172172,
+    "p50": 275976,
+    "p75": 416516,
+    "p90": 678678,
+    "p95": 960960
+   }
+  },
+  "affordable": {
+   "300000|1": {
+    "train": 63.6,
+    "test": 58,
+    "last1y": 55.7
+   },
+   "300000|2": {
+    "train": 28.4,
+    "test": 21.5,
+    "last1y": 19.3
+   },
+   "300000|3": {
+    "train": 13.7,
+    "test": 10.4,
+    "last1y": 9.4
+   },
+   "500000|1": {
+    "train": 86.3,
+    "test": 82.7,
+    "last1y": 80.8
+   },
+   "500000|2": {
+    "train": 52.8,
+    "test": 46.7,
+    "last1y": 44.6
+   },
+   "500000|3": {
+    "train": 32.5,
+    "test": 26.3,
+    "last1y": 23.6
+   },
+   "700000|1": {
+    "train": 93.7,
+    "test": 92.2,
+    "last1y": 91
+   },
+   "700000|2": {
+    "train": 71,
+    "test": 67.1,
+    "last1y": 65.1
+   },
+   "700000|3": {
+    "train": 48.8,
+    "test": 43.2,
+    "last1y": 41.4
+   },
+   "1000000|1": {
+    "train": 97.2,
+    "test": 96.1,
+    "last1y": 95.4
+   },
+   "1000000|2": {
+    "train": 86.3,
+    "test": 82.7,
+    "last1y": 80.8
+   },
+   "1000000|3": {
+    "train": 68.5,
+    "test": 64.4,
+    "last1y": 62.1
+   },
+   "1500000|1": {
+    "train": 98.2,
+    "test": 98,
+    "last1y": 97.4
+   },
+   "1500000|2": {
+    "train": 94.9,
+    "test": 93.1,
+    "last1y": 92.1
+   },
+   "1500000|3": {
+    "train": 86.3,
+    "test": 82.7,
+    "last1y": 80.8
+   },
+   "2000000|1": {
+    "train": 98.6,
+    "test": 98.8,
+    "last1y": 98.6
+   },
+   "2000000|2": {
+    "train": 97.2,
+    "test": 96.1,
+    "last1y": 95.4
+   },
+   "2000000|3": {
+    "train": 92.9,
+    "test": 90.9,
+    "last1y": 89.8
+   },
+   "3000000|1": {
+    "train": 99.2,
+    "test": 99.4,
+    "last1y": 99.3
+   },
+   "3000000|2": {
+    "train": 98.2,
+    "test": 98,
+    "last1y": 97.4
+   },
+   "3000000|3": {
+    "train": 97.2,
+    "test": 96.1,
+    "last1y": 95.4
+   }
+  },
+  "sims": {
+   "size|300000|1": {
+    "train": {
+     "returnPct": 60.2,
+     "maxDDPct": 49.9,
+     "trades": 421,
+     "noMoney": 114,
+     "usedPct": 73.4,
+     "exTop10Pct": -76.6,
+     "skipPct": 21.3
+    },
+    "test": {
+     "returnPct": 120.1,
+     "maxDDPct": 39.8,
+     "trades": 329,
+     "noMoney": 60,
+     "usedPct": 77.3,
+     "exTop10Pct": -28.6,
+     "skipPct": 15.4
+    },
+    "last1y": {
+     "returnPct": 26.6,
+     "maxDDPct": 31.8,
+     "trades": 165,
+     "noMoney": 101,
+     "usedPct": 67.9,
+     "exTop10Pct": -44.6,
+     "skipPct": 38
+    }
+   },
+   "yield|300000|1": {
+    "train": {
+     "returnPct": 214.9,
+     "maxDDPct": 25.1,
+     "trades": 440,
+     "noMoney": 64,
+     "usedPct": 77.1,
+     "exTop10Pct": 50.6,
+     "skipPct": 12.7
+    },
+    "test": {
+     "returnPct": 125.2,
+     "maxDDPct": 31.8,
+     "trades": 307,
+     "noMoney": 96,
+     "usedPct": 71.1,
+     "exTop10Pct": 37.2,
+     "skipPct": 23.8
+    },
+    "last1y": {
+     "returnPct": 129.3,
+     "maxDDPct": 19.2,
+     "trades": 173,
+     "noMoney": 45,
+     "usedPct": 72.5,
+     "exTop10Pct": 43.4,
+     "skipPct": 20.6
+    }
+   },
+   "size|300000|2": {
+    "train": {
+     "returnPct": 133.3,
+     "maxDDPct": 13.2,
+     "trades": 476,
+     "noMoney": 634,
+     "usedPct": 39.9,
+     "exTop10Pct": 64.4,
+     "skipPct": 57.1
+    },
+    "test": {
+     "returnPct": 136.7,
+     "maxDDPct": 20.7,
+     "trades": 438,
+     "noMoney": 397,
+     "usedPct": 49.9,
+     "exTop10Pct": 40.2,
+     "skipPct": 47.5
+    },
+    "last1y": {
+     "returnPct": -5.8,
+     "maxDDPct": 18.3,
+     "trades": 133,
+     "noMoney": 657,
+     "usedPct": 27.1,
+     "exTop10Pct": -31.2,
+     "skipPct": 83.2
+    }
+   },
+   "yield|300000|2": {
+    "train": {
+     "returnPct": 252.8,
+     "maxDDPct": 12.8,
+     "trades": 557,
+     "noMoney": 434,
+     "usedPct": 48.1,
+     "exTop10Pct": 152.2,
+     "skipPct": 43.8
+    },
+    "test": {
+     "returnPct": 171.2,
+     "maxDDPct": 15.7,
+     "trades": 412,
+     "noMoney": 430,
+     "usedPct": 47,
+     "exTop10Pct": 96.6,
+     "skipPct": 51.1
+    },
+    "last1y": {
+     "returnPct": 3.6,
+     "maxDDPct": 11.7,
+     "trades": 147,
+     "noMoney": 594,
+     "usedPct": 30.4,
+     "exTop10Pct": -28.2,
+     "skipPct": 80.2
+    }
+   },
+   "size|300000|3": {
+    "train": {
+     "returnPct": 74.7,
+     "maxDDPct": 9.2,
+     "trades": 380,
+     "noMoney": 1317,
+     "usedPct": 21.4,
+     "exTop10Pct": 29.7,
+     "skipPct": 77.6
+    },
+    "test": {
+     "returnPct": 41.7,
+     "maxDDPct": 12.4,
+     "trades": 290,
+     "noMoney": 1268,
+     "usedPct": 22.2,
+     "exTop10Pct": 0.4,
+     "skipPct": 81.4
+    },
+    "last1y": {
+     "returnPct": 10.5,
+     "maxDDPct": 7.5,
+     "trades": 106,
+     "noMoney": 955,
+     "usedPct": 15.1,
+     "exTop10Pct": -8.8,
+     "skipPct": 90
+    }
+   },
+   "yield|300000|3": {
+    "train": {
+     "returnPct": 126.9,
+     "maxDDPct": 7.8,
+     "trades": 455,
+     "noMoney": 1075,
+     "usedPct": 25.4,
+     "exTop10Pct": 74.6,
+     "skipPct": 70.3
+    },
+    "test": {
+     "returnPct": 64.6,
+     "maxDDPct": 7.2,
+     "trades": 317,
+     "noMoney": 1204,
+     "usedPct": 24.6,
+     "exTop10Pct": 22.1,
+     "skipPct": 79.2
+    },
+    "last1y": {
+     "returnPct": 21.5,
+     "maxDDPct": 4.8,
+     "trades": 115,
+     "noMoney": 942,
+     "usedPct": 16.5,
+     "exTop10Pct": -0.6,
+     "skipPct": 89.1
+    }
+   },
+   "size|500000|1": {
+    "train": {
+     "returnPct": 27.5,
+     "maxDDPct": 49.5,
+     "trades": 447,
+     "noMoney": 50,
+     "usedPct": 79.2,
+     "exTop10Pct": -93.8,
+     "skipPct": 10.1
+    },
+    "test": {
+     "returnPct": 91.4,
+     "maxDDPct": 45,
+     "trades": 337,
+     "noMoney": 19,
+     "usedPct": 83.9,
+     "exTop10Pct": -62.4,
+     "skipPct": 5.3
+    },
+    "last1y": {
+     "returnPct": 1.2,
+     "maxDDPct": 33.3,
+     "trades": 180,
+     "noMoney": 48,
+     "usedPct": 77.6,
+     "exTop10Pct": -67.1,
+     "skipPct": 21.1
+    }
+   },
+   "yield|500000|1": {
+    "train": {
+     "returnPct": 182.5,
+     "maxDDPct": 28.8,
+     "trades": 454,
+     "noMoney": 23,
+     "usedPct": 83,
+     "exTop10Pct": 19.8,
+     "skipPct": 4.8
+    },
+    "test": {
+     "returnPct": 235.8,
+     "maxDDPct": 28.7,
+     "trades": 335,
+     "noMoney": 22,
+     "usedPct": 82.9,
+     "exTop10Pct": 110.8,
+     "skipPct": 6.2
+    },
+    "last1y": {
+     "returnPct": 119.7,
+     "maxDDPct": 28.1,
+     "trades": 186,
+     "noMoney": 17,
+     "usedPct": 80.6,
+     "exTop10Pct": 44,
+     "skipPct": 8.4
+    }
+   },
+   "size|500000|2": {
+    "train": {
+     "returnPct": 161.5,
+     "maxDDPct": 26,
+     "trades": 672,
+     "noMoney": 187,
+     "usedPct": 58.1,
+     "exTop10Pct": 75.8,
+     "skipPct": 21.8
+    },
+    "test": {
+     "returnPct": 115.5,
+     "maxDDPct": 27.8,
+     "trades": 520,
+     "noMoney": 167,
+     "usedPct": 60.8,
+     "exTop10Pct": 13.5,
+     "skipPct": 24.3
+    },
+    "last1y": {
+     "returnPct": 27.6,
+     "maxDDPct": 20.3,
+     "trades": 238,
+     "noMoney": 241,
+     "usedPct": 48.4,
+     "exTop10Pct": -16,
+     "skipPct": 50.3
+    }
+   },
+   "yield|500000|2": {
+    "train": {
+     "returnPct": 283.2,
+     "maxDDPct": 19.9,
+     "trades": 692,
+     "noMoney": 135,
+     "usedPct": 60.8,
+     "exTop10Pct": 159.4,
+     "skipPct": 16.3
+    },
+    "test": {
+     "returnPct": 93,
+     "maxDDPct": 18.6,
+     "trades": 482,
+     "noMoney": 224,
+     "usedPct": 55.6,
+     "exTop10Pct": 37.4,
+     "skipPct": 31.7
+    },
+    "last1y": {
+     "returnPct": 68.7,
+     "maxDDPct": 14.9,
+     "trades": 256,
+     "noMoney": 151,
+     "usedPct": 51.7,
+     "exTop10Pct": 21.5,
+     "skipPct": 37.1
+    }
+   },
+   "size|500000|3": {
+    "train": {
+     "returnPct": 118.3,
+     "maxDDPct": 11.8,
+     "trades": 607,
+     "noMoney": 697,
+     "usedPct": 34.5,
+     "exTop10Pct": 67.4,
+     "skipPct": 53.5
+    },
+    "test": {
+     "returnPct": 114.9,
+     "maxDDPct": 12,
+     "trades": 529,
+     "noMoney": 578,
+     "usedPct": 40.4,
+     "exTop10Pct": 56.3,
+     "skipPct": 52.2
+    },
+    "last1y": {
+     "returnPct": -7.7,
+     "maxDDPct": 15.3,
+     "trades": 173,
+     "noMoney": 673,
+     "usedPct": 24.2,
+     "exTop10Pct": -28.9,
+     "skipPct": 79.6
+    }
+   },
+   "yield|500000|3": {
+    "train": {
+     "returnPct": 128.5,
+     "maxDDPct": 10.3,
+     "trades": 640,
+     "noMoney": 621,
+     "usedPct": 36.6,
+     "exTop10Pct": 78.9,
+     "skipPct": 49.2
+    },
+    "test": {
+     "returnPct": 92.4,
+     "maxDDPct": 12.8,
+     "trades": 511,
+     "noMoney": 557,
+     "usedPct": 38.8,
+     "exTop10Pct": 52,
+     "skipPct": 52.2
+    },
+    "last1y": {
+     "returnPct": 1.6,
+     "maxDDPct": 11,
+     "trades": 191,
+     "noMoney": 633,
+     "usedPct": 26.8,
+     "exTop10Pct": -19,
+     "skipPct": 76.8
+    }
+   },
+   "size|700000|1": {
+    "train": {
+     "returnPct": 55.1,
+     "maxDDPct": 51.5,
+     "trades": 458,
+     "noMoney": 18,
+     "usedPct": 86.6,
+     "exTop10Pct": -107.9,
+     "skipPct": 3.8
+    },
+    "test": {
+     "returnPct": 82.1,
+     "maxDDPct": 50.7,
+     "trades": 340,
+     "noMoney": 11,
+     "usedPct": 87.7,
+     "exTop10Pct": -78.7,
+     "skipPct": 3.1
+    },
+    "last1y": {
+     "returnPct": -7.8,
+     "maxDDPct": 39.9,
+     "trades": 184,
+     "noMoney": 25,
+     "usedPct": 78.7,
+     "exTop10Pct": -70.1,
+     "skipPct": 12
+    }
+   },
+   "yield|700000|1": {
+    "train": {
+     "returnPct": 247,
+     "maxDDPct": 31.2,
+     "trades": 462,
+     "noMoney": 9,
+     "usedPct": 88.9,
+     "exTop10Pct": 53.3,
+     "skipPct": 1.9
+    },
+    "test": {
+     "returnPct": 166,
+     "maxDDPct": 30.8,
+     "trades": 339,
+     "noMoney": 11,
+     "usedPct": 85.5,
+     "exTop10Pct": 63.3,
+     "skipPct": 3.1
+    },
+    "last1y": {
+     "returnPct": 156.5,
+     "maxDDPct": 26.8,
+     "trades": 187,
+     "noMoney": 10,
+     "usedPct": 85.5,
+     "exTop10Pct": 64.2,
+     "skipPct": 5.1
+    }
+   },
+   "size|700000|2": {
+    "train": {
+     "returnPct": 141.1,
+     "maxDDPct": 30.2,
+     "trades": 707,
+     "noMoney": 113,
+     "usedPct": 61.9,
+     "exTop10Pct": 57.3,
+     "skipPct": 13.8
+    },
+    "test": {
+     "returnPct": 114.6,
+     "maxDDPct": 28.3,
+     "trades": 557,
+     "noMoney": 75,
+     "usedPct": 66.7,
+     "exTop10Pct": 20.4,
+     "skipPct": 11.9
+    },
+    "last1y": {
+     "returnPct": 20.5,
+     "maxDDPct": 22.5,
+     "trades": 267,
+     "noMoney": 148,
+     "usedPct": 54.8,
+     "exTop10Pct": -17.6,
+     "skipPct": 35.7
+    }
+   },
+   "yield|700000|2": {
+    "train": {
+     "returnPct": 285.2,
+     "maxDDPct": 18,
+     "trades": 726,
+     "noMoney": 60,
+     "usedPct": 65.2,
+     "exTop10Pct": 157.4,
+     "skipPct": 7.6
+    },
+    "test": {
+     "returnPct": 86.7,
+     "maxDDPct": 15.2,
+     "trades": 526,
+     "noMoney": 129,
+     "usedPct": 61.3,
+     "exTop10Pct": 39.4,
+     "skipPct": 19.7
+    },
+    "last1y": {
+     "returnPct": 68.5,
+     "maxDDPct": 14.2,
+     "trades": 279,
+     "noMoney": 86,
+     "usedPct": 58.5,
+     "exTop10Pct": 27.4,
+     "skipPct": 23.6
+    }
+   },
+   "size|700000|3": {
+    "train": {
+     "returnPct": 80.5,
+     "maxDDPct": 17.8,
+     "trades": 735,
+     "noMoney": 428,
+     "usedPct": 42.6,
+     "exTop10Pct": 32.8,
+     "skipPct": 36.8
+    },
+    "test": {
+     "returnPct": 120,
+     "maxDDPct": 13.1,
+     "trades": 615,
+     "noMoney": 329,
+     "usedPct": 47.3,
+     "exTop10Pct": 58.7,
+     "skipPct": 34.9
+    },
+    "last1y": {
+     "returnPct": 37.1,
+     "maxDDPct": 10.4,
+     "trades": 299,
+     "noMoney": 323,
+     "usedPct": 40.6,
+     "exTop10Pct": 5.7,
+     "skipPct": 51.9
+    }
+   },
+   "yield|700000|3": {
+    "train": {
+     "returnPct": 204.9,
+     "maxDDPct": 17.8,
+     "trades": 815,
+     "noMoney": 257,
+     "usedPct": 47,
+     "exTop10Pct": 138,
+     "skipPct": 24
+    },
+    "test": {
+     "returnPct": 128,
+     "maxDDPct": 13,
+     "trades": 611,
+     "noMoney": 287,
+     "usedPct": 46.9,
+     "exTop10Pct": 80.7,
+     "skipPct": 32
+    },
+    "last1y": {
+     "returnPct": 53.7,
+     "maxDDPct": 8,
+     "trades": 310,
+     "noMoney": 239,
+     "usedPct": 42.4,
+     "exTop10Pct": 23.6,
+     "skipPct": 43.5
+    }
+   },
+   "size|1000000|1": {
+    "train": {
+     "returnPct": 53.3,
+     "maxDDPct": 55.4,
+     "trades": 461,
+     "noMoney": 10,
+     "usedPct": 89.2,
+     "exTop10Pct": -112.4,
+     "skipPct": 2.1
+    },
+    "test": {
+     "returnPct": 76,
+     "maxDDPct": 50.2,
+     "trades": 342,
+     "noMoney": 2,
+     "usedPct": 90.3,
+     "exTop10Pct": -86.3,
+     "skipPct": 0.6
+    },
+    "last1y": {
+     "returnPct": 5.6,
+     "maxDDPct": 45,
+     "trades": 187,
+     "noMoney": 12,
+     "usedPct": 84.5,
+     "exTop10Pct": -71.7,
+     "skipPct": 6
+    }
+   },
+   "yield|1000000|1": {
+    "train": {
+     "returnPct": 287,
+     "maxDDPct": 32.6,
+     "trades": 463,
+     "noMoney": 6,
+     "usedPct": 92.4,
+     "exTop10Pct": 63.7,
+     "skipPct": 1.3
+    },
+    "test": {
+     "returnPct": 193.5,
+     "maxDDPct": 28.8,
+     "trades": 340,
+     "noMoney": 8,
+     "usedPct": 89.2,
+     "exTop10Pct": 75.5,
+     "skipPct": 2.3
+    },
+    "last1y": {
+     "returnPct": 112.2,
+     "maxDDPct": 32.2,
+     "trades": 188,
+     "noMoney": 6,
+     "usedPct": 88.2,
+     "exTop10Pct": 28.7,
+     "skipPct": 3.1
+    }
+   },
+   "size|1000000|2": {
+    "train": {
+     "returnPct": 208.3,
+     "maxDDPct": 23.7,
+     "trades": 745,
+     "noMoney": 38,
+     "usedPct": 69.4,
+     "exTop10Pct": 93.5,
+     "skipPct": 4.9
+    },
+    "test": {
+     "returnPct": 130.2,
+     "maxDDPct": 28,
+     "trades": 574,
+     "noMoney": 29,
+     "usedPct": 71.6,
+     "exTop10Pct": 26.3,
+     "skipPct": 4.8
+    },
+    "last1y": {
+     "returnPct": 23.2,
+     "maxDDPct": 25.4,
+     "trades": 297,
+     "noMoney": 72,
+     "usedPct": 62.6,
+     "exTop10Pct": -22.4,
+     "skipPct": 19.5
+    }
+   },
+   "yield|1000000|2": {
+    "train": {
+     "returnPct": 349.7,
+     "maxDDPct": 16.3,
+     "trades": 748,
+     "noMoney": 26,
+     "usedPct": 70.2,
+     "exTop10Pct": 197.1,
+     "skipPct": 3.4
+    },
+    "test": {
+     "returnPct": 135.8,
+     "maxDDPct": 16.6,
+     "trades": 563,
+     "noMoney": 38,
+     "usedPct": 68.6,
+     "exTop10Pct": 74.5,
+     "skipPct": 6.3
+    },
+    "last1y": {
+     "returnPct": 82.9,
+     "maxDDPct": 13.9,
+     "trades": 306,
+     "noMoney": 32,
+     "usedPct": 66.1,
+     "exTop10Pct": 35.4,
+     "skipPct": 9.5
+    }
+   },
+   "size|1000000|3": {
+    "train": {
+     "returnPct": 151.3,
+     "maxDDPct": 19.5,
+     "trades": 870,
+     "noMoney": 155,
+     "usedPct": 50.5,
+     "exTop10Pct": 89.7,
+     "skipPct": 15.1
+    },
+    "test": {
+     "returnPct": 152.5,
+     "maxDDPct": 17.4,
+     "trades": 699,
+     "noMoney": 143,
+     "usedPct": 54.9,
+     "exTop10Pct": 85.5,
+     "skipPct": 17
+    },
+    "last1y": {
+     "returnPct": 40.7,
+     "maxDDPct": 11.9,
+     "trades": 341,
+     "noMoney": 180,
+     "usedPct": 47,
+     "exTop10Pct": 7.3,
+     "skipPct": 34.5
+    }
+   },
+   "yield|1000000|3": {
+    "train": {
+     "returnPct": 222.7,
+     "maxDDPct": 14.8,
+     "trades": 891,
+     "noMoney": 101,
+     "usedPct": 52.3,
+     "exTop10Pct": 148,
+     "skipPct": 10.2
+    },
+    "test": {
+     "returnPct": 118.1,
+     "maxDDPct": 15.4,
+     "trades": 686,
+     "noMoney": 142,
+     "usedPct": 53.4,
+     "exTop10Pct": 75.8,
+     "skipPct": 17.1
+    },
+    "last1y": {
+     "returnPct": 61.6,
+     "maxDDPct": 9.9,
+     "trades": 353,
+     "noMoney": 122,
+     "usedPct": 48.3,
+     "exTop10Pct": 30.5,
+     "skipPct": 25.7
+    }
+   },
+   "size|1500000|1": {
+    "train": {
+     "returnPct": 75.6,
+     "maxDDPct": 54.9,
+     "trades": 463,
+     "noMoney": 5,
+     "usedPct": 92.6,
+     "exTop10Pct": -104.2,
+     "skipPct": 1.1
+    },
+    "test": {
+     "returnPct": 93.9,
+     "maxDDPct": 51.9,
+     "trades": 343,
+     "noMoney": 1,
+     "usedPct": 94,
+     "exTop10Pct": -88.2,
+     "skipPct": 0.3
+    },
+    "last1y": {
+     "returnPct": -3,
+     "maxDDPct": 50.7,
+     "trades": 189,
+     "noMoney": 7,
+     "usedPct": 89.2,
+     "exTop10Pct": -83.5,
+     "skipPct": 3.6
+    }
+   },
+   "yield|1500000|1": {
+    "train": {
+     "returnPct": 243.9,
+     "maxDDPct": 33.9,
+     "trades": 466,
+     "noMoney": 2,
+     "usedPct": 94.5,
+     "exTop10Pct": 38.6,
+     "skipPct": 0.4
+    },
+    "test": {
+     "returnPct": 214.8,
+     "maxDDPct": 29.4,
+     "trades": 343,
+     "noMoney": 1,
+     "usedPct": 92.6,
+     "exTop10Pct": 86.1,
+     "skipPct": 0.3
+    },
+    "last1y": {
+     "returnPct": 131.5,
+     "maxDDPct": 30.5,
+     "trades": 190,
+     "noMoney": 1,
+     "usedPct": 92.4,
+     "exTop10Pct": 42,
+     "skipPct": 0.5
+    }
+   },
+   "size|1500000|2": {
+    "train": {
+     "returnPct": 324.9,
+     "maxDDPct": 22.6,
+     "trades": 755,
+     "noMoney": 19,
+     "usedPct": 74,
+     "exTop10Pct": 169.6,
+     "skipPct": 2.5
+    },
+    "test": {
+     "returnPct": 115.3,
+     "maxDDPct": 26.6,
+     "trades": 579,
+     "noMoney": 16,
+     "usedPct": 74.8,
+     "exTop10Pct": 12.5,
+     "skipPct": 2.7
+    },
+    "last1y": {
+     "returnPct": 17.8,
+     "maxDDPct": 25.3,
+     "trades": 314,
+     "noMoney": 31,
+     "usedPct": 68.6,
+     "exTop10Pct": -21.8,
+     "skipPct": 9
+    }
+   },
+   "yield|1500000|2": {
+    "train": {
+     "returnPct": 396.8,
+     "maxDDPct": 16.2,
+     "trades": 755,
+     "noMoney": 13,
+     "usedPct": 73.9,
+     "exTop10Pct": 223.4,
+     "skipPct": 1.7
+    },
+    "test": {
+     "returnPct": 117,
+     "maxDDPct": 16.6,
+     "trades": 578,
+     "noMoney": 15,
+     "usedPct": 73.3,
+     "exTop10Pct": 57.7,
+     "skipPct": 2.5
+    },
+    "last1y": {
+     "returnPct": 74,
+     "maxDDPct": 17,
+     "trades": 314,
+     "noMoney": 16,
+     "usedPct": 70.3,
+     "exTop10Pct": 29.1,
+     "skipPct": 4.8
+    }
+   },
+   "size|1500000|3": {
+    "train": {
+     "returnPct": 164.5,
+     "maxDDPct": 20.7,
+     "trades": 925,
+     "noMoney": 62,
+     "usedPct": 56,
+     "exTop10Pct": 97.4,
+     "skipPct": 6.3
+    },
+    "test": {
+     "returnPct": 145.5,
+     "maxDDPct": 21,
+     "trades": 727,
+     "noMoney": 67,
+     "usedPct": 58.6,
+     "exTop10Pct": 74.6,
+     "skipPct": 8.4
+    },
+    "last1y": {
+     "returnPct": 55.5,
+     "maxDDPct": 18.5,
+     "trades": 386,
+     "noMoney": 79,
+     "usedPct": 55.1,
+     "exTop10Pct": 16.1,
+     "skipPct": 17
+    }
+   },
+   "yield|1500000|3": {
+    "train": {
+     "returnPct": 253.2,
+     "maxDDPct": 16.9,
+     "trades": 932,
+     "noMoney": 41,
+     "usedPct": 57.5,
+     "exTop10Pct": 168.8,
+     "skipPct": 4.2
+    },
+    "test": {
+     "returnPct": 108.3,
+     "maxDDPct": 14.2,
+     "trades": 721,
+     "noMoney": 56,
+     "usedPct": 57.6,
+     "exTop10Pct": 69.9,
+     "skipPct": 7.2
+    },
+    "last1y": {
+     "returnPct": 71.8,
+     "maxDDPct": 10,
+     "trades": 387,
+     "noMoney": 52,
+     "usedPct": 54.8,
+     "exTop10Pct": 39.3,
+     "skipPct": 11.8
+    }
+   },
+   "size|2000000|1": {
+    "train": {
+     "returnPct": 70.7,
+     "maxDDPct": 55.3,
+     "trades": 465,
+     "noMoney": 2,
+     "usedPct": 94.2,
+     "exTop10Pct": -110.5,
+     "skipPct": 0.4
+    },
+    "test": {
+     "returnPct": 78.4,
+     "maxDDPct": 52.5,
+     "trades": 343,
+     "noMoney": 1,
+     "usedPct": 95.6,
+     "exTop10Pct": -93.5,
+     "skipPct": 0.3
+    },
+    "last1y": {
+     "returnPct": -15.2,
+     "maxDDPct": 50.8,
+     "trades": 190,
+     "noMoney": 2,
+     "usedPct": 90.6,
+     "exTop10Pct": -88,
+     "skipPct": 1
+    }
+   },
+   "yield|2000000|1": {
+    "train": {
+     "returnPct": 284.2,
+     "maxDDPct": 33.9,
+     "trades": 466,
+     "noMoney": 1,
+     "usedPct": 96,
+     "exTop10Pct": 53.5,
+     "skipPct": 0.2
+    },
+    "test": {
+     "returnPct": 221.9,
+     "maxDDPct": 31,
+     "trades": 343,
+     "noMoney": 1,
+     "usedPct": 94.7,
+     "exTop10Pct": 88.1,
+     "skipPct": 0.3
+    },
+    "last1y": {
+     "returnPct": 125.3,
+     "maxDDPct": 30.4,
+     "trades": 191,
+     "noMoney": 0,
+     "usedPct": 94.8,
+     "exTop10Pct": 35.1,
+     "skipPct": 0
+    }
+   },
+   "size|2000000|2": {
+    "train": {
+     "returnPct": 258.8,
+     "maxDDPct": 25.1,
+     "trades": 757,
+     "noMoney": 14,
+     "usedPct": 75.5,
+     "exTop10Pct": 126.3,
+     "skipPct": 1.8
+    },
+    "test": {
+     "returnPct": 105.4,
+     "maxDDPct": 30.4,
+     "trades": 584,
+     "noMoney": 7,
+     "usedPct": 77.7,
+     "exTop10Pct": 4.1,
+     "skipPct": 1.2
+    },
+    "last1y": {
+     "returnPct": 9.8,
+     "maxDDPct": 27.9,
+     "trades": 318,
+     "noMoney": 18,
+     "usedPct": 71.2,
+     "exTop10Pct": -29,
+     "skipPct": 5.4
+    }
+   },
+   "yield|2000000|2": {
+    "train": {
+     "returnPct": 386.7,
+     "maxDDPct": 15.8,
+     "trades": 757,
+     "noMoney": 11,
+     "usedPct": 75.6,
+     "exTop10Pct": 215.2,
+     "skipPct": 1.4
+    },
+    "test": {
+     "returnPct": 133.6,
+     "maxDDPct": 17.5,
+     "trades": 580,
+     "noMoney": 7,
+     "usedPct": 76.4,
+     "exTop10Pct": 70,
+     "skipPct": 1.2
+    },
+    "last1y": {
+     "returnPct": 68,
+     "maxDDPct": 16.4,
+     "trades": 319,
+     "noMoney": 9,
+     "usedPct": 73.7,
+     "exTop10Pct": 23.9,
+     "skipPct": 2.7
+    }
+   },
+   "size|2000000|3": {
+    "train": {
+     "returnPct": 158.4,
+     "maxDDPct": 21.1,
+     "trades": 944,
+     "noMoney": 32,
+     "usedPct": 59.3,
+     "exTop10Pct": 91.1,
+     "skipPct": 3.3
+    },
+    "test": {
+     "returnPct": 122.3,
+     "maxDDPct": 28.3,
+     "trades": 743,
+     "noMoney": 35,
+     "usedPct": 62.3,
+     "exTop10Pct": 55.3,
+     "skipPct": 4.5
+    },
+    "last1y": {
+     "returnPct": 55.2,
+     "maxDDPct": 20.1,
+     "trades": 399,
+     "noMoney": 44,
+     "usedPct": 57.7,
+     "exTop10Pct": 14.7,
+     "skipPct": 9.9
+    }
+   },
+   "yield|2000000|3": {
+    "train": {
+     "returnPct": 239.3,
+     "maxDDPct": 15.8,
+     "trades": 945,
+     "noMoney": 23,
+     "usedPct": 59.8,
+     "exTop10Pct": 160.6,
+     "skipPct": 2.4
+    },
+    "test": {
+     "returnPct": 131,
+     "maxDDPct": 17.3,
+     "trades": 738,
+     "noMoney": 28,
+     "usedPct": 61.3,
+     "exTop10Pct": 87.3,
+     "skipPct": 3.7
+    },
+    "last1y": {
+     "returnPct": 93.6,
+     "maxDDPct": 9.8,
+     "trades": 402,
+     "noMoney": 22,
+     "usedPct": 59.2,
+     "exTop10Pct": 55,
+     "skipPct": 5.2
+    }
+   },
+   "size|3000000|1": {
+    "train": {
+     "returnPct": 68.1,
+     "maxDDPct": 58.2,
+     "trades": 466,
+     "noMoney": 1,
+     "usedPct": 96.3,
+     "exTop10Pct": -119.2,
+     "skipPct": 0.2
+    },
+    "test": {
+     "returnPct": 91.2,
+     "maxDDPct": 54.3,
+     "trades": 344,
+     "noMoney": 0,
+     "usedPct": 97.1,
+     "exTop10Pct": -101.5,
+     "skipPct": 0
+    },
+    "last1y": {
+     "returnPct": -19.7,
+     "maxDDPct": 52.2,
+     "trades": 191,
+     "noMoney": 0,
+     "usedPct": 92.9,
+     "exTop10Pct": -93.8,
+     "skipPct": 0
+    }
+   },
+   "yield|3000000|1": {
+    "train": {
+     "returnPct": 281.9,
+     "maxDDPct": 34.4,
+     "trades": 466,
+     "noMoney": 1,
+     "usedPct": 97.1,
+     "exTop10Pct": 49.3,
+     "skipPct": 0.2
+    },
+    "test": {
+     "returnPct": 234.2,
+     "maxDDPct": 30.9,
+     "trades": 344,
+     "noMoney": 0,
+     "usedPct": 96.9,
+     "exTop10Pct": 94.6,
+     "skipPct": 0
+    },
+    "last1y": {
+     "returnPct": 130.4,
+     "maxDDPct": 30.9,
+     "trades": 191,
+     "noMoney": 0,
+     "usedPct": 96.1,
+     "exTop10Pct": 36.5,
+     "skipPct": 0
+    }
+   },
+   "size|3000000|2": {
+    "train": {
+     "returnPct": 271.3,
+     "maxDDPct": 25,
+     "trades": 763,
+     "noMoney": 6,
+     "usedPct": 77.5,
+     "exTop10Pct": 133.7,
+     "skipPct": 0.8
+    },
+    "test": {
+     "returnPct": 121.6,
+     "maxDDPct": 30.6,
+     "trades": 584,
+     "noMoney": 3,
+     "usedPct": 79.9,
+     "exTop10Pct": 13.5,
+     "skipPct": 0.5
+    },
+    "last1y": {
+     "returnPct": 7.3,
+     "maxDDPct": 26.6,
+     "trades": 320,
+     "noMoney": 9,
+     "usedPct": 74.9,
+     "exTop10Pct": -32,
+     "skipPct": 2.7
+    }
+   },
+   "yield|3000000|2": {
+    "train": {
+     "returnPct": 407.3,
+     "maxDDPct": 17.1,
+     "trades": 764,
+     "noMoney": 3,
+     "usedPct": 78.2,
+     "exTop10Pct": 227.4,
+     "skipPct": 0.4
+    },
+    "test": {
+     "returnPct": 140.2,
+     "maxDDPct": 17.5,
+     "trades": 584,
+     "noMoney": 1,
+     "usedPct": 79.1,
+     "exTop10Pct": 74.1,
+     "skipPct": 0.2
+    },
+    "last1y": {
+     "returnPct": 71.7,
+     "maxDDPct": 16.8,
+     "trades": 321,
+     "noMoney": 3,
+     "usedPct": 77,
+     "exTop10Pct": 25.9,
+     "skipPct": 0.9
+    }
+   },
+   "size|3000000|3": {
+    "train": {
+     "returnPct": 176.4,
+     "maxDDPct": 18.9,
+     "trades": 950,
+     "noMoney": 18,
+     "usedPct": 61.7,
+     "exTop10Pct": 103.9,
+     "skipPct": 1.9
+    },
+    "test": {
+     "returnPct": 129.4,
+     "maxDDPct": 27.8,
+     "trades": 750,
+     "noMoney": 13,
+     "usedPct": 65.2,
+     "exTop10Pct": 56.2,
+     "skipPct": 1.7
+    },
+    "last1y": {
+     "returnPct": 47.9,
+     "maxDDPct": 23.3,
+     "trades": 409,
+     "noMoney": 24,
+     "usedPct": 62.1,
+     "exTop10Pct": 8.7,
+     "skipPct": 5.5
+    }
+   },
+   "yield|3000000|3": {
+    "train": {
+     "returnPct": 257.6,
+     "maxDDPct": 14.7,
+     "trades": 951,
+     "noMoney": 14,
+     "usedPct": 62.6,
+     "exTop10Pct": 171.8,
+     "skipPct": 1.5
+    },
+    "test": {
+     "returnPct": 121.9,
+     "maxDDPct": 16.2,
+     "trades": 747,
+     "noMoney": 13,
+     "usedPct": 64.9,
+     "exTop10Pct": 78.4,
+     "skipPct": 1.7
+    },
+    "last1y": {
+     "returnPct": 92,
+     "maxDDPct": 8.8,
+     "trades": 410,
+     "noMoney": 11,
+     "usedPct": 63.1,
+     "exTop10Pct": 53.9,
+     "skipPct": 2.6
+    }
+   }
+  }
+ },
  "sims": {
   "none|size|hl0|fixed1": {
    "train": {
