@@ -649,12 +649,26 @@ try {
   // 前半だけで選ぶ（最大の減りが25%以内の中で前半の成績が一番）→ 後半はその結果を見るだけ
   const okDD = Object.keys(sims).filter((k) => sims[k].train.maxDDPct <= 25);
   const pickTrain = okDD.sort((a, b) => sims[b].train.returnPct - sims[a].train.returnPct)[0];
+  // 資金はいくらあれば足りるか（2026-12-11 オーナー「いくらあればいけるの？」）：100株の必要額（調整前の始値×100）の分布と、資金ごとの成績
+  const CAPS = [300000, 500000, 700000, 1000000, 1500000, 2000000, 3000000];
+  const qs = (a) => { const z = a.filter((x) => x > 0).sort((x, y) => x - y); const q = (p) => Math.round(z[Math.min(z.length - 1, Math.floor(z.length * p))]); return z.length ? { n: z.length, p25: q(0.25), p50: q(0.5), p75: q(0.75), p90: q(0.9), p95: q(0.95) } : { n: 0 }; };
+  const recentFrom = Math.max(0, D - 245); // 直近およそ1年
+  const groups = { train: DT.filter((t) => t.half === 'train'), test: DT.filter((t) => t.half === 'test'), last1y: DT.filter((t) => t.e >= recentFrom) };
+  const capital = { lotCost: Object.fromEntries(Object.entries(groups).map(([k, a]) => [k, qs(a.map((t) => t.unit))])), affordable: {}, sims: {} };
+  for (const cap of CAPS) for (const maxN of [1, 2, 3]) {
+    capital.affordable[cap + '|' + maxN] = Object.fromEntries(Object.entries(groups).map(([k, a]) => [k, a.length ? Math.round((a.filter((t) => t.unit <= cap / maxN).length / a.length) * 1000) / 10 : null]));
+    for (const pk of ['size', 'yield']) {
+      const bd = byDayX(FILTERS.none, PRI[pk], 0);
+      const one = (f, t) => { const r = simX(bd, f, t, { capital: cap, maxN, mode: 'fixed' }); r.skipPct = r.trades + r.noMoney ? Math.round((r.noMoney / (r.trades + r.noMoney)) * 1000) / 10 : null; delete r.byYearPct; return r; };
+      capital.sims[`${pk}|${cap}|${maxN}`] = { train: one(31, split - 1), test: one(split, D - 1), last1y: one(recentFrom, D - 1) };
+    }
+  }
   fs.writeFileSync(path.join(OUT, 'dtrules-jp.json'), JSON.stringify({
     generatedAt: new Date().toISOString(), periods: result.periods, events: { train: trDT.length, test: DT.length - trDT.length },
     note: '増配デイトレの入る場面・順番・お金の割り振り・手じまい。キーは 見送り|順番|手じまい(hl0=その日の引け、hlN=マイナスなら最長N日持ち越し)|割り振り銘柄数。30万円・100株単位（調整前の始値）・滑り0.1%。exTop10Pct＝一番もうかった10回を除いた損益（元手比・複利なし）',
     exclusionRule: '前半の5分位で、悪い側の平均が全体より0.2%以上低く中央値も全体以下なら見送る（前半だけで決める）', baseTrain: baseTr,
     exclChosen: exclChosen.map((c) => ({ f: FNAME[c.key], key: c.key, side: c.side, cut: r4(c.cut), atOpen: c.open })), exclAll, single, perTrade,
-    base: BASE, base2: BASE2, beatsBothHalves: both, pickedByTrain: pickTrain, sims,
+    base: BASE, base2: BASE2, beatsBothHalves: both, pickedByTrain: pickTrain, capital, sims,
   }, null, 1));
   status.dtrules = { events: DT.length, sims: Object.keys(sims).length, excl: exclChosen.length, beats: both.length };
 } catch (e) { status.dtrulesError = String(e.stack ?? e.message).slice(0, 300); }
