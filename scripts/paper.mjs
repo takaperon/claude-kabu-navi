@@ -44,6 +44,9 @@ const STRATS = {
   // 試験中（2026-11-17〜、オーナーの指示「もっと専門性を持って」）：プロの判断の検証（scripts/pro.mjs）で前半だけで選んだ「効く特徴」の点数で選ぶ
   // 2026-12-06 週次研究：30万円なら2銘柄の方が前半・後半とも良い（lotSim の div_up|nostop|all：3銘柄 +75%/+39%、2銘柄 +133%/+137%。3銘柄は1銘柄10万円で1株1,000円超を買えない）
   real30_dt2: { name: '試験中：30万円・100株単位・2銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 2, lot: 100, trial: true },
+  // 2026-12-11 デイトレのルールを詰める（reports/dtrules-jp.json の none|yield|hl0|fixed2）：同じ日に候補が多い時、配当利回り（引き上げ後）の高い順に買う。
+  // 30万円・2銘柄で 前半+253%/後半+171%（引き上げ幅の順は +133%/+137%）。最大の減り 12.8%/15.7%
+  real30_dt2_yield: { name: '試験中：30万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）', kinds: ['div_up'], hold: 1, capital: 300_000, maxN: 2, lot: 100, order: 'yield', trial: true },
   real30_dt_pro: { name: '試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2 }, trial: true },
   real30_dt_pro_sec: { name: '試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2, skipWeakSector: true }, trial: true },
   real30_div_pro: { name: '試験中：プロの判断のスイング（点数1以上・5日）', kinds: ['div_up'], hold: 5, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|h5', min: 1 }, trial: true },
@@ -329,6 +332,11 @@ for (const e of events) {
       ? `配当予想を${e.detail.nextYear ? '来期' : ''}+${pct(e.score)}%引き上げ（${e.dd}発表）`
       : `営業利益予想を+${pct(e.score)}%上方修正（${e.dd}発表）`;
     let score = e.score;
+    if (cfg.order === 'yield') { // 配当利回り（引き上げ後の配当÷シグナル日の調整前の始値）の高い順。分からなければ最後
+      const f = proOf(e, k);
+      score = Number.isFinite(f.yield) ? f.yield : -1;
+      if (Number.isFinite(f.yield)) reason += `／利回り${pct(f.yield)}%`;
+    }
     if (cfg.pro) {
       const rules = PRO?.rules?.[cfg.pro.key];
       if (!rules || k < 31) continue;
