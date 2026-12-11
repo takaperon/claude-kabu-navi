@@ -320,12 +320,126 @@ addShort('all_overnight', '比較：無作為に10銘柄を夜だけ持つ', () 
 // SPY自体の、昼（寄り→引け）と夜（引け→翌朝）の合計（滑りなし）
 const spyIntraday = (() => { let a = 1, b = 1; for (let k = 30; k < D - 1; k++) { a *= spy[k][4] / spy[k][1]; b *= spy[k + 1][1] / spy[k][4]; } return { dayPct: Math.round((a - 1) * 1000) / 10, nightPct: Math.round((b - 1) * 1000) / 10 }; })();
 
+// ---------- 途中で売る条件（2026-12-11〜、オーナー「何日か持つ必要があるけど、絶対に途中で売った方がいい場合があるはず」） ----------
+// 今の設定（決算で+10%以上→次の朝に買い20日持つ、空いているお金はSPY）について、
+// (1) 持っている株を途中で売る条件、(2) 空いているお金のSPYを現金にする条件 を前半・後半で比べる。
+// 判断はその日の引けまでに分かる情報だけ（VIXは FRED の終値）。株は次の朝の寄りで売る。SPY⇔現金はその日の引けで切り替える（次の日の値動きから反映）。
+const earlyExit = (() => {
+  const out = {};
+  try {
+    return (async () => {
+      const VIX = new Float64Array(D).fill(NaN);
+      try {
+        const res = await fetch('https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS', { headers: { 'User-Agent': 'kabunavi-research' }, signal: AbortSignal.timeout(30000) });
+        const m = new Map();
+        for (const l of (await res.text()).trim().split('\n').slice(1)) { const [dt, v] = l.split(','); if (+v > 0) m.set(dt, +v); }
+        let last = NaN; for (let k = 0; k < D; k++) { if (m.has(dates[k])) last = m.get(dates[k]); VIX[k] = last; }
+        out.vixDays = m.size;
+      } catch (e) { out.vixError = e.name; }
+      const sc = (k) => spy[k][4];
+      const sday = (k) => sc(k) / sc(k - 1) - 1;
+      const hi252 = (k) => { let h = 0; for (let j = Math.max(0, k - 251); j <= k; j++) h = Math.max(h, sc(j)); return h; };
+      const HOLD = out.hold = choice?.hold ?? 20, TH = out.react = choice?.react ?? 0.1;
+      const SR = {
+        none: { name: '今のルール（決めた日数まで持つ）', f: () => false },
+        stop8: { name: '買値から-8%で引けたら売る', f: (s, e, k, st) => s.C[k] / st.entry - 1 <= -0.08 },
+        stop12: { name: '買値から-12%で引けたら売る', f: (s, e, k, st) => s.C[k] / st.entry - 1 <= -0.12 },
+        stop15: { name: '買値から-15%で引けたら売る', f: (s, e, k, st) => s.C[k] / st.entry - 1 <= -0.15 },
+        trail10: { name: '持ってからの最高値（引け）から-10%で売る', f: (s, e, k, st) => s.C[k] / st.maxC - 1 <= -0.1 },
+        trail15: { name: '持ってからの最高値（引け）から-15%で売る', f: (s, e, k, st) => s.C[k] / st.maxC - 1 <= -0.15 },
+        spyDay2: { name: 'S&P500がその日-2%以下', f: (s, e, k) => sday(k) <= -0.02 },
+        spyDay3: { name: 'S&P500がその日-3%以下', f: (s, e, k) => sday(k) <= -0.03 },
+        spyCum5: { name: '買ってからS&P500が-5%以下', f: (s, e, k) => sc(k) / sc(e - 1) - 1 <= -0.05 },
+        spy200: { name: 'S&P500が200日平均を下に割った', f: (s, e, k) => sc(k) < spyMA200[k] && sc(e - 1) >= spyMA200[e - 1] },
+        vix25: { name: 'VIXが25以上になった（買った時は25未満）', f: (s, e, k) => VIX[k] >= 25 && VIX[e - 1] < 25 },
+        vixJump: { name: 'VIXが1日で+20%以上', f: (s, e, k) => VIX[k] / VIX[k - 1] - 1 >= 0.2 },
+        rel10: { name: 'S&P500より10%以上弱い', f: (s, e, k, st) => s.C[k] / st.entry - 1 - (sc(k) / sc(e - 1) - 1) <= -0.1 },
+      };
+      const IR = {
+        spy: { name: 'いつもSPY（今の設定）', f: () => true },
+        trend: { name: 'SPYが200日平均より上の時だけ', f: (d) => sc(d) > spyMA200[d] },
+        vix25: { name: 'VIXが25未満の時だけ', f: (d) => !(VIX[d] >= 25) },
+        ret20: { name: 'SPYの20日の動きが-5%より上の時だけ', f: (d) => sc(d) / sc(d - 20) - 1 > -0.05 },
+        dd10: { name: 'SPYが1年の最高値から-10%以内の時だけ', f: (d) => sc(d) / hi252(d) - 1 > -0.1 },
+        vixTrend: { name: 'VIX25未満かつ200日平均より上の時だけ', f: (d) => !(VIX[d] >= 25) && sc(d) > spyMA200[d] },
+      };
+      function tradeX(e, rk) {
+        const s = S[e.i], o = s.O[e.entry];
+        const x = e.entry + HOLD - 1;
+        if (!(o > 0) || x >= D || Number.isNaN(s.C[x])) return null;
+        const entry = o * (1 + SLIP), st = { entry, maxC: entry };
+        for (let k = e.entry; k < x; k++) {
+          if (!(s.C[k] > 0)) continue;
+          st.maxC = Math.max(st.maxC, s.C[k]);
+          if (SR[rk].f(s, e.entry, k, st) && s.O[k + 1] > 0) return { ret: (s.O[k + 1] * (1 - SLIP)) / entry - 1, exitIdx: k + 1, hit: true };
+        }
+        return { ret: (s.C[x] * (1 - SLIP)) / entry - 1, exitIdx: x, hit: false };
+      }
+      // portfolio() と同じ（最大10銘柄×10%）。空いているお金は idleF(前日) が真の日だけSPYの値動き
+      function port(byEntry, from, to, idleF) {
+        let cash = 1_000_000, peak = cash, maxDD = 0, trades = 0;
+        const pos = [];
+        for (let d = from; d <= to; d++) {
+          if (d > from && idleF(d - 1)) cash *= sc(d) / sc(d - 1);
+          for (const c of byEntry.get(d) ?? []) {
+            if (pos.length >= 10) break;
+            if (pos.some((p) => p.i === c.i)) continue;
+            const eq = cash + pos.reduce((a, p) => a + p.size, 0);
+            const size = Math.min(cash, eq * 0.1);
+            if (size < eq * 0.05) break;
+            cash -= size; trades++;
+            pos.push({ i: c.i, size, exitIdx: c.exitIdx, ret: c.ret, px: S[c.i].O[d] * (1 + SLIP) });
+          }
+          for (let k = pos.length - 1; k >= 0; k--) if (pos[k].exitIdx <= d) { cash += pos[k].size * (1 + pos[k].ret); pos.splice(k, 1); }
+          const m = cash + pos.reduce((a, p) => a + p.size * (S[p.i].C[d] > 0 ? S[p.i].C[d] / p.px : 1), 0);
+          peak = Math.max(peak, m); maxDD = Math.max(maxDD, 1 - m / peak);
+        }
+        for (const p of pos) cash += p.size * (1 + p.ret);
+        return { returnPct: Math.round((cash / 1e6 - 1) * 1000) / 10, maxDDPct: Math.round(maxDD * 1000) / 10, trades };
+      }
+      const r2 = (x) => Math.round(x * 10000) / 100;
+      const evs = EV.react5.filter((e) => e.score >= TH && S[e.i].RC[e.sig] >= 5);
+      const recentFrom = firstIdxOnOrAfter('2026-11-13');
+      out.stock = {}; out.portfolio = {}; out.beatsBothHalves = [];
+      const byRule = {};
+      for (const rk of Object.keys(SR)) {
+        const byEntry = new Map(), seen = new Set(), per = { train: [], test: [] };
+        for (const e of evs) {
+          const key = e.i * D + e.entry; if (seen.has(key)) continue; seen.add(key);
+          const t = tradeX(e, rk), b = tradeX(e, 'none'); if (!t) continue;
+          per[e.entry < split ? 'train' : 'test'].push({ r: t.ret, b: b.ret, hit: t.hit });
+          if (!byEntry.has(e.entry)) byEntry.set(e.entry, []);
+          byEntry.get(e.entry).push({ i: e.i, score: e.score, ...t });
+        }
+        for (const a of byEntry.values()) a.sort((x, y) => y.score - x.score);
+        byRule[rk] = byEntry;
+        const st = (a) => a.length ? { n: a.length, avgPct: r2(a.reduce((p, x) => p + x.r, 0) / a.length), diffPct: r2(a.reduce((p, x) => p + x.r - x.b, 0) / a.length), hitPct: r2(a.filter((x) => x.hit).length / a.length) } : { n: 0 };
+        out.stock[rk] = { name: SR[rk].name, train: st(per.train), test: st(per.test) };
+      }
+      for (const rk of Object.keys(SR)) for (const ik of Object.keys(IR)) {
+        const key = rk + '|' + ik;
+        const v = { train: port(byRule[rk], 30, split - 1, IR[ik].f), test: port(byRule[rk], split, D - 1, IR[ik].f), recent: recentFrom != null && recentFrom < D ? port(byRule[rk], recentFrom, D - 1, IR[ik].f) : null };
+        out.portfolio[key] = v;
+      }
+      const base = out.portfolio['none|spy'];
+      for (const [key, v] of Object.entries(out.portfolio)) if (key !== 'none|spy' && v.train.returnPct > base.train.returnPct && v.test.returnPct > base.test.returnPct) out.beatsBothHalves.push({ key, train: v.train, test: v.test, recent: v.recent });
+      out.beatsBothHalves.sort((a, b) => Math.min(b.train.returnPct - base.train.returnPct, b.test.returnPct - base.test.returnPct) - Math.min(a.train.returnPct - base.train.returnPct, a.test.returnPct - base.test.returnPct));
+      out.rules = Object.fromEntries(Object.entries(SR).map(([k, v]) => [k, v.name]));
+      out.idleRules = Object.fromEntries(Object.entries(IR).map(([k, v]) => [k, v.name]));
+      out.spy = { trainPct: spyRet(30, split - 1), testPct: spyRet(split, D - 1), recentPct: recentFrom != null && recentFrom < D ? spyRet(recentFrom, D - 1) : null, recentFrom: recentFrom != null ? dates[recentFrom] : null, lastDate: dates[D - 1] };
+      out.market = [];
+      for (let k = Math.max(1, firstIdxOnOrAfter('2026-11-10') ?? D); k < D; k++) out.market.push({ date: dates[k], spyPct: r2(sday(k)), vix: VIX[k] || null, below200: sc(k) < spyMA200[k] });
+      return out;
+    })();
+  } catch (e) { return { error: String(e.message).slice(0, 200) }; }
+})();
 const out = {
   ok: true,
   choice,
   candidates: candidates.slice(0, 15),
   shortTerm,
   spyIntraday,
+  earlyExit: await earlyExit.catch((e) => ({ error: String(e.message).slice(0, 200) })),
   generatedAt: new Date().toISOString(),
   universe: N,
   days: D,

@@ -672,6 +672,119 @@ try {
   }, null, 1));
   status.dtrules = { events: DT.length, sims: Object.keys(sims).length, excl: exclChosen.length, beats: both.length };
 } catch (e) { status.dtrulesError = String(e.stack ?? e.message).slice(0, 300); }
+// ---------- 途中で売る条件（2026-12-11〜、オーナー「何日か持つ必要があるけど、絶対に途中で売った方がいい場合があるはず。11/20以降の暴落でマイナスをくらった」） ----------
+// 5日保有のスイング（増配・増配＋朝高・上方修正＋上向き・上方修正＋上向き＋朝高）で、途中で売る条件を前半・後半で比べる。
+// 判断は「その日の引けまで」か「次の朝の寄り前まで（前夜の米国株・VIX）」に分かる情報だけ。売るのは次の朝の寄り（厳しめ）。参考に「引けで売る」も出す。
+// 公開は集計値と、直近（2026-11-01〜）の取引の損益率だけ（値段は出さない）。reports-out/earlyexit-jp.json
+try {
+  const VIX = new Map();
+  try {
+    const res = await fetch('https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS', { headers: { 'User-Agent': 'kabunavi-research' }, signal: AbortSignal.timeout(30000) });
+    for (const l of (await res.text()).trim().split('\n').slice(1)) { const [dt, v] = l.split(','); if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && +v > 0) VIX.set(dt, +v); }
+  } catch (e) { status.vixError = e.name; }
+  const vixDates = [...VIX.keys()].sort();
+  const vixBefore = (jpDate, back = 0) => { let lo = 0, hi = vixDates.length; while (lo < hi) { const m = (lo + hi) >> 1; if (vixDates[m] < jpDate) lo = m + 1; else hi = m; } const k = lo - 1 - back; return k >= 0 ? VIX.get(vixDates[k]) : NaN; };
+  const HOLD = 5;
+  const GROUPS = {
+    div: { name: '増配（5日）', f: (t) => t.kind === 'div_up' },
+    div_gap: { name: '増配＋朝高（5日）', f: (t) => t.kind === 'div_up' && t.f.gap > 0 },
+    earn: { name: '上方修正＋上向き（5日）', f: (t) => t.kind === 'earn_up' && t.f.ma25 > 0 },
+    earn_gap: { name: '上方修正＋上向き＋朝高（5日）', f: (t) => t.kind === 'earn_up' && t.f.ma25 > 0 && t.f.gap > 0 },
+  };
+  // 取引ごとの道のり（買った日 e の始値で買い、e+4 の引けで売るのが今のルール）
+  const P = [];
+  let dropped = 0;
+  for (const t of T) {
+    const { i, e } = t;
+    if (e + HOLD >= D) { dropped++; continue; }
+    let ok = at(O, i, e) > 0;
+    for (let k = e; k <= e + HOLD; k++) if (!(at(C, i, k) > 0 && at(O, i, k) > 0)) ok = false;
+    if (!ok) { dropped++; continue; }
+    P.push(t);
+  }
+  const mcum = (e, k) => MKTI[k] / MKTI[e - 1] - 1;
+  const crossedBelow25 = (e, k) => MKTI[k] < mktMA(k, 25) && MKTI[e - 1] >= mktMA(e - 1, 25);
+  // 条件：(t, k, s) → 売るか。s = { entry, maxC }。pre=true は次の朝の寄り前に分かる情報（前夜の米国株・VIX）
+  const RULES = {
+    none: { name: '今のルール（5日目の引けまで持つ）', f: () => false },
+    stop3: { name: '買値から-3%で引けたら売る', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 <= -0.03 },
+    stop5: { name: '買値から-5%で引けたら売る', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 <= -0.05 },
+    stop7: { name: '買値から-7%で引けたら売る', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 <= -0.07 },
+    stop10: { name: '買値から-10%で引けたら売る', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 <= -0.1 },
+    trail5: { name: '持ってからの最高値（引け）から-5%で売る', f: (t, k, s) => at(C, t.i, k) / s.maxC - 1 <= -0.05 },
+    trail8: { name: '持ってからの最高値（引け）から-8%で売る', f: (t, k, s) => at(C, t.i, k) / s.maxC - 1 <= -0.08 },
+    mkt1_15: { name: '市場全体がその日-1.5%以下', f: (t, k) => MKT[k] <= -0.015 },
+    mkt1_2: { name: '市場全体がその日-2%以下', f: (t, k) => MKT[k] <= -0.02 },
+    mkt1_3: { name: '市場全体がその日-3%以下', f: (t, k) => MKT[k] <= -0.03 },
+    mktcum2: { name: '買ってから市場全体が-2%以下', f: (t, k) => mcum(t.e, k) <= -0.02 },
+    mktcum3: { name: '買ってから市場全体が-3%以下', f: (t, k) => mcum(t.e, k) <= -0.03 },
+    mktcum5: { name: '買ってから市場全体が-5%以下', f: (t, k) => mcum(t.e, k) <= -0.05 },
+    mkt25: { name: '市場全体が25日平均を下に割った', f: (t, k) => crossedBelow25(t.e, k) },
+    rel5: { name: '市場全体より5%以上弱い', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 - mcum(t.e, k) <= -0.05 },
+    rel8: { name: '市場全体より8%以上弱い', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 - mcum(t.e, k) <= -0.08 },
+    us15: { name: '前夜の米国株（S&P500）が-1.5%以下', pre: true, f: (t, k) => usBefore(dates[k + 1]) <= -0.015 },
+    us2: { name: '前夜の米国株（S&P500）が-2%以下', pre: true, f: (t, k) => usBefore(dates[k + 1]) <= -0.02 },
+    us3: { name: '前夜の米国株（S&P500）が-3%以下', pre: true, f: (t, k) => usBefore(dates[k + 1]) <= -0.03 },
+    vix25: { name: 'VIXが25以上になった（買った時は25未満）', pre: true, f: (t, k) => vixBefore(dates[k + 1]) >= 25 && vixBefore(dates[t.e]) < 25 },
+    vixjump: { name: 'VIXが1日で+20%以上', pre: true, f: (t, k) => vixBefore(dates[k + 1]) / vixBefore(dates[k + 1], 1) - 1 >= 0.2 },
+    stop5mkt: { name: '買値から-5%かつ市場全体もその日マイナス', f: (t, k, s) => at(C, t.i, k) / s.entry - 1 <= -0.05 && MKT[k] < 0 },
+    mktOrUs: { name: '買ってから市場全体-3%以下か前夜の米国株-2%以下', pre: true, f: (t, k) => mcum(t.e, k) <= -0.03 || usBefore(dates[k + 1]) <= -0.02 },
+  };
+  // 1取引の結果。mode: 'open'＝条件が出たら次の朝の寄りで売る、'close'＝その日の引けで売る（引け直前に判断できる前提、甘め）
+  function run(t, rk, mode) {
+    const r = RULES[rk];
+    const entry = at(O, t.i, t.e) * (1 + SLIP);
+    const sell = (px) => (px * (1 - SLIP)) / entry - 1;
+    const s = { entry, maxC: entry };
+    for (let k = t.e; k < t.e + HOLD - 1; k++) {
+      s.maxC = Math.max(s.maxC, at(C, t.i, k));
+      if (r.f(t, k, s)) return { ret: r.pre || mode === 'open' ? sell(at(O, t.i, k + 1)) : sell(at(C, t.i, k)), hit: k - t.e + 1 };
+    }
+    return { ret: sell(at(C, t.i, t.e + HOLD - 1)), hit: 0 };
+  }
+  const med = (a) => { if (!a.length) return NaN; const b = a.slice().sort((x, y) => x - y); const m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+  const p2 = (x) => (Number.isFinite(x) ? Math.round(x * 10000) / 100 : null);
+  const stat = (base, rr) => {
+    const n = rr.length; if (!n) return { n: 0 };
+    const hits = rr.map((r, j) => (r.hit ? r.ret - base[j].ret : null)).filter((x) => x != null);
+    const avg = rr.reduce((s, r) => s + r.ret, 0) / n, bavg = base.reduce((s, r) => s + r.ret, 0) / n;
+    return { n, avgPct: p2(avg), medPct: p2(med(rr.map((r) => r.ret))), winPct: p2(rr.filter((r) => r.ret > 0).length / n), worstPct: p2(Math.min(...rr.map((r) => r.ret))), diffPct: p2(avg - bavg), hitPct: p2(hits.length / n), hitDiffAvgPct: p2(hits.length ? hits.reduce((s, x) => s + x, 0) / hits.length : NaN), hitHelpedPct: p2(hits.length ? hits.filter((x) => x > 0).length / hits.length : NaN) };
+  };
+  const out = { groups: {}, beatsBothHalves: [], pickedByTrain: {} };
+  const recentFrom = dates.findIndex((x) => x >= '2026-11-01');
+  for (const [gk, g] of Object.entries(GROUPS)) {
+    const A = P.filter(g.f);
+    const res = {};
+    for (const mode of ['open', 'close']) for (const rk of Object.keys(RULES)) {
+      if (mode === 'close' && (rk === 'none' || RULES[rk].pre)) continue;
+      const key = rk + '|' + mode;
+      const R = A.map((t) => ({ t, r: run(t, rk, mode), b: run(t, 'none', mode) }));
+      const part = (flt) => { const S = R.filter(flt); return stat(S.map((x) => x.b), S.map((x) => x.r)); };
+      const byYear = {};
+      for (const y of [...new Set(A.map((t) => t.year))].sort()) byYear[y] = part((x) => x.t.year === y).diffPct;
+      res[key] = { train: part((x) => x.t.half === 'train'), test: part((x) => x.t.half === 'test'), recent: recentFrom >= 0 ? part((x) => x.t.e >= recentFrom) : null, byYearDiffPct: byYear };
+    }
+    out.groups[gk] = { name: g.name, n: A.length, results: res };
+    for (const [key, v] of Object.entries(res)) if (!key.startsWith('none') && v.train.diffPct >= 0.1 && v.test.diffPct >= 0.1) out.beatsBothHalves.push({ group: gk, key, train: v.train.diffPct, test: v.test.diffPct, testAvg: v.test.avgPct, testMed: v.test.medPct, hitPct: v.test.hitPct, years: v.byYearDiffPct });
+    const pick = Object.entries(res).filter(([k]) => k.endsWith('|open')).sort((a, b) => b[1].train.avgPct - a[1].train.avgPct)[0];
+    out.pickedByTrain[gk] = { key: pick[0], train: pick[1].train, test: pick[1].test, baseTest: res['none|open'].test };
+    // 直近の取引（2026-11-01〜に買った分）：今のルールと主な条件での損益率、毎日の引けの損益率
+    if (recentFrom >= 0) out.groups[gk].recentTrades = A.filter((t) => t.e >= recentFrom).map((t) => {
+      const entry = at(O, t.i, t.e) * (1 + SLIP);
+      return { code: codes[t.i], entry: dates[t.e], pathPct: Array.from({ length: HOLD }, (_, j) => p2((at(C, t.i, t.e + j) * (1 - SLIP)) / entry - 1)), rules: Object.fromEntries(['none', 'stop5', 'stop7', 'mkt1_2', 'mktcum3', 'us2', 'vix25', 'mktOrUs'].map((rk) => [rk, p2(run(t, rk, 'open').ret)])) };
+    });
+  }
+  out.beatsBothHalves.sort((a, b) => Math.min(b.train, b.test) - Math.min(a.train, a.test));
+  // 11/10〜11/27 の市場の様子（市場全体の1日の動き・前夜の米国株・VIX）
+  const mk = [];
+  for (let d = 0; d < D; d++) if (dates[d] >= '2026-11-10' && dates[d] <= '2026-11-27') mk.push({ date: dates[d], mktPct: p2(MKT[d]), usNightPct: p2(usBefore(dates[d])), vixBefore: vixBefore(dates[d]) || null });
+  fs.writeFileSync(path.join(OUT, 'earlyexit-jp.json'), JSON.stringify({
+    generatedAt: new Date().toISOString(), periods: result.periods, trades: P.length, dropped, vixDays: VIX.size, spyDays: US.size,
+    note: '5日保有のスイングで途中で売る条件。条件は引けまで（または前夜の米国株・VIXは寄り前まで）に分かる情報だけ。|open＝次の朝の寄りで売る、|close＝その日の引けで売る（甘め）。diffPct＝今のルールとの1回あたりの差。hitPct＝条件が出た割合、hitDiffAvgPct＝出た取引だけの平均の差、hitHelpedPct＝出た取引のうち得した割合。滑り0.1%。',
+    rules: Object.fromEntries(Object.entries(RULES).map(([k, v]) => [k, v.name])), market: mk, ...out,
+  }, null, 1));
+  status.earlyexit = { trades: P.length, beats: out.beatsBothHalves.length };
+} catch (e) { status.earlyexitError = String(e.stack ?? e.message).slice(0, 300); }
 // 仮想売買（scripts/paper.mjs）が使う「効く特徴」の選び方を保存する（前半だけで選んだもの）
 try {
   fs.mkdirSync(path.join(DATA, 'paper'), { recursive: true });
