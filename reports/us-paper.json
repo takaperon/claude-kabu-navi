@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-11T11:35:47.151Z",
+  "updatedAt": "2026-12-11T22:49:07.426Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-11T11:35:44.101Z",
+    "chosenAt": "2026-12-11T22:49:03.996Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-10",
+  "lastDate": "2026-12-11",
   "capital": 300000,
-  "equityYen": 279116,
+  "equityYen": 278863,
   "returnPct": -7,
-  "spyReturnPct": -6.7,
-  "idleInSpyPct": 90.2,
-  "idlePct": 90.2,
+  "spyReturnPct": -6.5,
+  "idleInSpyPct": 90.5,
+  "idlePct": 90.5,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,15 +27,27 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 8,
-      "daysLeft": 12,
-      "unrealPct": -5.7,
+      "daysHeld": 9,
+      "daysLeft": 11,
+      "unrealPct": -8.7,
       "costYen": 28964,
-      "valueYen": 27324
+      "valueYen": 26430
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "CIEN",
+      "name": "Ciena",
+      "date": "2026-12-11",
+      "rePct": 4
+    },
+    {
+      "t": "COST",
+      "name": "Costco",
+      "date": "2026-12-11",
+      "rePct": -1.6
+    },
     {
       "t": "AVGO",
       "name": "Broadcom",
@@ -77,42 +89,6 @@
       "name": "Broadridge Financial Solutions",
       "date": "2026-12-09",
       "rePct": -0.2
-    },
-    {
-      "t": "ULTA",
-      "name": "Ulta Beauty",
-      "date": "2026-12-04",
-      "rePct": 5.9
-    },
-    {
-      "t": "COO",
-      "name": "Cooper Companies (The)",
-      "date": "2026-12-04",
-      "rePct": 5.7
-    },
-    {
-      "t": "KR",
-      "name": "Kroger",
-      "date": "2026-12-04",
-      "rePct": 3.8
-    },
-    {
-      "t": "DG",
-      "name": "Dollar General",
-      "date": "2026-12-04",
-      "rePct": 3.1
-    },
-    {
-      "t": "BF.B",
-      "name": "Brown–Forman",
-      "date": "2026-12-04",
-      "rePct": 2.8
-    },
-    {
-      "t": "VEEV",
-      "name": "Veeva Systems",
-      "date": "2026-12-04",
-      "rePct": 2.7
     }
   ],
   "recentClosed": [],
@@ -192,16 +168,20 @@
     {
       "date": "2026-12-10",
       "value": 279116
+    },
+    {
+      "date": "2026-12-11",
+      "value": 278863
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-11T11:35:45.152Z",
+    "chosenAt": "2026-12-11T22:49:05.029Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 282069,
-    "returnPct": -6,
+    "equityYen": 282639,
+    "returnPct": -5.8,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -307,6 +287,10 @@
       {
         "date": "2026-12-10",
         "value": 282069
+      },
+      {
+        "date": "2026-12-11",
+        "value": 282639
       }
     ]
   }
