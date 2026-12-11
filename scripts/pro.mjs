@@ -522,6 +522,142 @@ for (const exit of ['dt', 'hl10', 'h5']) {
   for (const t of T.filter((t) => t.kind === 'div_up')) { const r = t.out[exit]?.ret; if (r != null) (g[t.year] ??= []).push(r); }
   result.byYear[exit] = Object.fromEntries(Object.entries(g).map(([y, a]) => [y, summ(a)]));
 }
+// ---------- デイトレのルールを詰める（2026-12-11、オーナー「デイトレのルールを詰めて」） ----------
+// 増配デイトレ（寄りで買って引けで売る）を 30万円・100株単位で回す時の「入る場面」「順番」「お金の割り振り」「手じまい」を前半（学習）・後半（テスト）で比べる。
+//   見送り：前半だけで、5分位の悪い側（平均が全体より0.2%以上低く、中央値も全体以下）を選ぶ。寄りの前に分かるもの（A）と、寄り付きを見てから決めるもの（B＝A＋寄り付きの上げ下げ・市場全体の寄り付き）
+//   順番：同じ日に候補が多い時、何を先に買うか（引き上げ幅＝今・配当利回り・前半で選んだ点数・安い順）
+//   割り振り：fixed＝1銘柄の上限を資金÷銘柄数（今）、flex＝上限を超えても現金で100株買えるなら買う、even＝その日の候補数で資金を分ける（足りなければ100株だけ）
+//   手じまい：その日の引け（今）・マイナスなら最長N日持ち越し（N=2,3,5,10）
+// 公開は集計値だけ（reports-out/dtrules-jp.json）。個別銘柄の値段は出さない
+try {
+  const DT = T.filter((t) => t.kind === 'div_up' && t.out.dt);
+  const rulesDt = result.scored['div_up|dt']?.rules ?? null;
+  const unitOf = (i, e) => { const px = at(RO, i, e) > 0 ? at(RO, i, e) : at(O, i, e); return px > 0 ? px * 100 * (1 + SLIP) : NaN; };
+  // マイナスなら最長N日持ち越し（買値以上で引けた最初の日に売る）
+  const carry = (t, n) => {
+    const { i, e } = t; const o = at(O, i, e), c0 = at(C, i, e);
+    if (!(o > 0 && c0 > 0)) return null;
+    const entry = o * (1 + SLIP), sell = (px) => (px * (1 - SLIP)) / entry - 1;
+    if (n === 0 || sell(c0) >= 0) return { ret: sell(c0), days: 1 };
+    if (e + n >= D) return null;
+    let px = c0, held = 0;
+    for (let j = 1; j <= n; j++) { const cj = at(C, i, e + j); if (!(cj > 0)) continue; px = cj; held = j; if (sell(cj) >= 0) break; }
+    return { ret: sell(px), days: held + 1 };
+  };
+  for (const t of DT) { t.unit = unitOf(t.i, t.e); t.cr = {}; for (const n of [0, 2, 3, 5, 10]) t.cr[n] = carry(t, n); }
+
+  // 1) 見送りのルールを前半だけで選ぶ
+  const trDT = DT.filter((t) => t.half === 'train');
+  const baseTr = summ(trDT.map((t) => t.out.dt.ret));
+  const CAND = ['yield', 'size', 'react0', 'run5', 'run20', 'ma25', 'vol20', 'atr', 'liq', 'crowd', 'mkt1', 'mkt5', 'mktTrend', 'us1', 'gap', 'mgap'];
+  const exclChosen = [];
+  const exclAll = {};
+  for (const f of CAND) {
+    const v = trDT.map((t) => t.f[f]).filter(Number.isFinite).sort((a, b) => a - b);
+    if (v.length < trDT.length * 0.5) continue;
+    const lo = v[Math.floor(v.length * 0.2)], hi = v[Math.floor(v.length * 0.8)];
+    const bot = summ(trDT.filter((t) => t.f[f] <= lo).map((t) => t.out.dt.ret));
+    const top = summ(trDT.filter((t) => t.f[f] >= hi).map((t) => t.out.dt.ret));
+    exclAll[f] = { lowCut: r4(lo), low: bot, highCut: r4(hi), high: top };
+    const bad = (s) => s.n >= 100 && s.avg <= baseTr.avg - 0.002 && s.med <= baseTr.med;
+    if (bad(bot) && (!bad(top) || bot.avg <= top.avg)) exclChosen.push({ key: f, side: 'low', cut: lo, open: OPENF.has(f) });
+    else if (bad(top)) exclChosen.push({ key: f, side: 'high', cut: hi, open: OPENF.has(f) });
+  }
+  const hitEx = (t, c) => { const v = t.f[c.key]; return Number.isFinite(v) && (c.side === 'low' ? v <= c.cut : v >= c.cut); };
+  const FILTERS = {
+    none: () => true,
+    exA: (t) => !exclChosen.some((c) => !c.open && hitEx(t, c)),
+    exB: (t) => !exclChosen.some((c) => hitEx(t, c)),
+  };
+  // それぞれの見送りを1つだけ使った時（後半でも効くかの確認用）
+  const single = {};
+  for (const c of exclChosen) {
+    const keep = (t) => !hitEx(t, c);
+    single[c.key + '_' + c.side] = { name: FNAME[c.key] + (c.side === 'low' ? 'が低い時は見送る' : 'が高い時は見送る'), cut: r4(c.cut), atOpen: c.open,
+      skipped: { train: summ(DT.filter((t) => t.half === 'train' && !keep(t)).map((t) => t.out.dt.ret)), test: summ(DT.filter((t) => t.half === 'test' && !keep(t)).map((t) => t.out.dt.ret)) },
+      kept: { train: summ(DT.filter((t) => t.half === 'train' && keep(t)).map((t) => t.out.dt.ret)), test: summ(DT.filter((t) => t.half === 'test' && keep(t)).map((t) => t.out.dt.ret)) } };
+  }
+  const perTrade = {};
+  for (const [fk, ok] of Object.entries(FILTERS)) for (const n of [0, 2, 3, 5, 10]) {
+    perTrade[fk + '|hl' + n] = Object.fromEntries(['train', 'test'].map((h) => { const a = DT.filter((t) => t.half === h && ok(t) && t.cr[n]); return [h, { ...summ(a.map((t) => t.cr[n].ret)), days: a.length ? r4(a.reduce((x, t) => x + t.cr[n].days, 0) / a.length) : null }]; }));
+  }
+
+  // 2) 順番
+  const PRI = {
+    size: (t) => t.score,
+    yield: (t) => (Number.isFinite(t.f.yield) ? t.f.yield : -1),
+    pro: (t) => proScore(t.f, rulesDt) * 10 + t.score,
+    cheap: (t) => (Number.isFinite(t.unit) ? -t.unit : -Infinity),
+  };
+  // 3) お金の割り振りを変えられるシミュレーション（100株単位）
+  function simX(byDay, fromD, toD, { capital = 300000, maxN = 3, mode = 'fixed' } = {}) {
+    let cash = capital, peak = capital, maxDD = 0, trades = 0, noMoney = 0, candDays = 0, usedSum = 0;
+    const pos = [], prof = [], yr = {};
+    for (let d = fromD; d <= toD; d++) {
+      for (let k = pos.length - 1; k >= 0; k--) if (pos[k].exitD <= d) { const p = pos[k].size * pos[k].ret; cash += pos[k].size + p; prof.push(p); const y = dates[Math.min(pos[k].exitD, D - 1)].slice(0, 4); yr[y] = (yr[y] ?? 0) + p; pos.splice(k, 1); }
+      const eq = cash + pos.reduce((a, p) => a + p.size, 0);
+      const list = (byDay.get(d - 1) ?? []).filter((s) => !pos.some((p) => p.i === s.i));
+      if (list.length && pos.length < maxN) {
+        candDays++;
+        const nToday = Math.min(maxN - pos.length, list.length);
+        const cap = mode === 'even' ? cash / nToday : eq / maxN;
+        let used = 0;
+        for (const s of list) {
+          if (pos.length >= maxN) break;
+          const unit = s.unit;
+          if (!(unit > 0)) continue;
+          let lots = Math.floor(Math.min(cash, cap) / unit);
+          if (lots < 1 && mode !== 'fixed' && unit <= cash) lots = 1;
+          if (lots < 1) { noMoney++; continue; }
+          const size = lots * unit;
+          cash -= size; used += size;
+          pos.push({ i: s.i, exitD: d + s.days, ret: s.ret, size, entryPx: at(O, s.i, d) * (1 + SLIP) });
+          trades++;
+        }
+        usedSum += used / eq;
+      }
+      const m = cash + pos.reduce((a, p) => { const c = at(C, p.i, d); return a + (c > 0 ? p.size * (c * (1 - SLIP)) / p.entryPx : p.size); }, 0);
+      peak = Math.max(peak, m); maxDD = Math.max(maxDD, 1 - m / peak);
+    }
+    for (const p of pos) { const x = p.size * p.ret; cash += p.size + x; prof.push(x); }
+    const tot = prof.reduce((a, b) => a + b, 0);
+    const top10 = prof.slice().sort((a, b) => b - a).slice(0, 10).reduce((a, b) => a + b, 0);
+    return { returnPct: Math.round((cash / capital - 1) * 1000) / 10, maxDDPct: Math.round(maxDD * 1000) / 10, trades, noMoney,
+      usedPct: candDays ? Math.round((usedSum / candDays) * 1000) / 10 : null,
+      exTop10Pct: Math.round(((tot - top10) / capital) * 1000) / 10, // 一番もうかった10回を除いた損益（元手に対する%、複利なし）
+      byYearPct: Object.fromEntries(Object.entries(yr).sort().map(([y, v]) => [y, Math.round((v / capital) * 1000) / 10])) };
+  }
+  const byDayX = (ok, pri, n) => {
+    const m = new Map();
+    for (const t of DT) { if (!ok(t)) continue; const o = t.cr[n]; if (!o) continue; if (!m.has(t.d)) m.set(t.d, []); m.get(t.d).push({ i: t.i, ret: o.ret, days: o.days, unit: t.unit, p: pri(t) }); }
+    for (const a of m.values()) a.sort((x, y) => y.p - x.p);
+    return m;
+  };
+  const sims = {};
+  const run = (fk, pk, n, mode, maxN) => {
+    const key = `${fk}|${pk}|hl${n}|${mode}${maxN}`;
+    if (sims[key]) return sims[key];
+    const bd = byDayX(FILTERS[fk], PRI[pk], n);
+    return (sims[key] = { train: simX(bd, 31, split - 1, { maxN, mode }), test: simX(bd, split, D - 1, { maxN, mode }) });
+  };
+  for (const fk of Object.keys(FILTERS)) for (const pk of Object.keys(PRI)) for (const mode of ['fixed', 'flex', 'even']) for (const maxN of [1, 2, 3]) run(fk, pk, 0, mode, maxN);
+  for (const fk of Object.keys(FILTERS)) for (const n of [2, 3, 5, 10]) for (const mode of ['fixed', 'flex']) for (const maxN of [2, 3]) run(fk, 'size', n, mode, maxN);
+  // 比較対象：今の本番想定（見送りなし・引き上げ幅の順・1銘柄の上限は資金÷3・その日の引け）と、試験中の2銘柄
+  const BASE = 'none|size|hl0|fixed3', BASE2 = 'none|size|hl0|fixed2';
+  const beats = (k, b) => sims[k].train.returnPct > sims[b].train.returnPct && sims[k].test.returnPct > sims[b].test.returnPct;
+  const both = Object.keys(sims).filter((k) => k !== BASE && beats(k, BASE) && beats(k, BASE2));
+  // 前半だけで選ぶ（最大の減りが25%以内の中で前半の成績が一番）→ 後半はその結果を見るだけ
+  const okDD = Object.keys(sims).filter((k) => sims[k].train.maxDDPct <= 25);
+  const pickTrain = okDD.sort((a, b) => sims[b].train.returnPct - sims[a].train.returnPct)[0];
+  fs.writeFileSync(path.join(OUT, 'dtrules-jp.json'), JSON.stringify({
+    generatedAt: new Date().toISOString(), periods: result.periods, events: { train: trDT.length, test: DT.length - trDT.length },
+    note: '増配デイトレの入る場面・順番・お金の割り振り・手じまい。キーは 見送り|順番|手じまい(hl0=その日の引け、hlN=マイナスなら最長N日持ち越し)|割り振り銘柄数。30万円・100株単位（調整前の始値）・滑り0.1%。exTop10Pct＝一番もうかった10回を除いた損益（元手比・複利なし）',
+    exclusionRule: '前半の5分位で、悪い側の平均が全体より0.2%以上低く中央値も全体以下なら見送る（前半だけで決める）', baseTrain: baseTr,
+    exclChosen: exclChosen.map((c) => ({ f: FNAME[c.key], key: c.key, side: c.side, cut: r4(c.cut), atOpen: c.open })), exclAll, single, perTrade,
+    base: BASE, base2: BASE2, beatsBothHalves: both, pickedByTrain: pickTrain, sims,
+  }, null, 1));
+  status.dtrules = { events: DT.length, sims: Object.keys(sims).length, excl: exclChosen.length, beats: both.length };
+} catch (e) { status.dtrulesError = String(e.stack ?? e.message).slice(0, 300); }
 // 仮想売買（scripts/paper.mjs）が使う「効く特徴」の選び方を保存する（前半だけで選んだもの）
 try {
   fs.mkdirSync(path.join(DATA, 'paper'), { recursive: true });
