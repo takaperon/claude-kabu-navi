@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:06:07.933Z",
+  "updatedAt": "2026-12-11T08:11:25.801Z",
   "startDate": "2026-11-05",
   "lastDate": "2026-12-11",
   "strategies": {
@@ -2635,10 +2635,37 @@
         }
       ]
     },
+    "real30_dt2_yield": {
+      "name": "試験中：30万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）",
+      "trial": true,
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 300000,
+      "taxYen": 0,
+      "capital": 300000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-11",
+          "value": 300000
+        }
+      ]
+    },
     "real30_dt_pro": {
       "name": "試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）",
       "trial": true,
-      "proChosenAt": "2026-12-11T03:21:11.612Z",
+      "proChosenAt": "2026-12-11T08:06:18.654Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2831,7 +2858,7 @@
     "real30_dt_pro_sec": {
       "name": "試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）",
       "trial": true,
-      "proChosenAt": "2026-12-11T03:21:11.612Z",
+      "proChosenAt": "2026-12-11T08:06:18.654Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -3008,7 +3035,7 @@
     "real30_div_pro": {
       "name": "試験中：プロの判断のスイング（点数1以上・5日）",
       "trial": true,
-      "proChosenAt": "2026-12-11T03:21:11.612Z",
+      "proChosenAt": "2026-12-11T08:06:18.654Z",
       "hold": 5,
       "gap": false,
       "kinds": [
