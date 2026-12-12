@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-12-12T11:51:35.273Z",
+  "startedAt": "2026-12-12T22:47:40.661Z",
   "keyPresent": true,
   "universe": 502,
   "tiingo": {
     "requests": 51,
-    "updated": 44,
-    "failed": 0,
+    "updated": 42,
+    "failed": 3,
     "limitHits": 1,
     "lastError": "429 {\"detail\":\"Error: You have run over your hourly request allocation. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.\"}",
     "priority": 11,
-    "needed": 183
+    "needed": 150
   },
   "sec": {
-    "requests": 503,
-    "submissions": 502,
-    "facts": 1,
+    "requests": 0,
+    "submissions": 0,
+    "facts": 0,
     "failed": 0,
     "lastError": null,
     "probe": [
@@ -23,8 +23,7 @@
         "status": 200,
         "body": "ok"
       }
-    ],
-    "newEarnings": 1
+    ]
   },
   "av": {
     "keyPresent": true,
@@ -36,7 +35,7 @@
     "needed": 0
   },
   "stoppedBy": "tiingo-limit-later",
-  "finishedAt": "2026-12-12T11:53:47.983Z",
+  "finishedAt": "2026-12-12T22:48:35.308Z",
   "pricesStored": 503,
   "secStored": 502
 }
