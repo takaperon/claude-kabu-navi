@@ -89,10 +89,52 @@ for (const e of ev) {
   }
 }
 const fin = (X) => Object.fromEntries(Object.entries(X).map(([k, w]) => [k, Object.fromEntries(Object.entries(w).map(([kk, v]) => [kk, { train: summ(v.train), test: summ(v.test) }]))]));
+// C) CPI（消費者物価）の発表日（2026-12-13〜）。出どころ：ALFRED の CPI リリース（rid=10）の公表日の一覧。
+//    一覧には季節調整の見直しの日も入るので、月ごとに一番遅い日を発表日とみなす。発表は米東部8:30（寄りの前）なので、反応は前日の引け→当日の引けに入る。
+//    結果（予想より高い・低い）はその日まで分からないので比べ方には使わない。買う前に分かる「利上げ局面か」だけで分ける。
+async function cpiDates() {
+  try {
+    const r = await fetch('https://alfred.stlouisfed.org/release/downloaddates?rid=10&ff=txt', { headers: { 'User-Agent': 'kabunavi-research' } });
+    if (!r.ok) return { err: `HTTP ${r.status}` };
+    const all = [...new Set((await r.text()).match(/\d{4}-\d{2}-\d{2}/g) ?? [])].sort();
+    const byMonth = new Map(); for (const d of all) { const m = d.slice(0, 7); if (!byMonth.has(m) || d > byMonth.get(m)) byMonth.set(m, d); }
+    return { all: all.length, dates: [...byMonth.values()].sort() };
+  } catch (e) { return { err: String(e?.message ?? e).slice(0, 80) }; }
+}
+const cpi = await cpiDates();
+const cpiOut = { source: 'ALFRED release/downloaddates?rid=10', ok: !!cpi.dates, err: cpi.err ?? null, rawDates: cpi.all ?? 0 };
+if (cpi.dates) {
+  const cyc = (k, d) => { const ffNow = before(DFF, d), ffAgo = before(DFF, dates[k - 126]); return !(Number.isFinite(ffNow) && Number.isFinite(ffAgo)) ? '不明' : ffNow - ffAgo >= 0.25 ? '利上げ局面' : ffNow - ffAgo <= -0.25 ? '利下げ局面' : '据え置き局面'; };
+  const cm = []; for (const d of cpi.dates) { const k = di.get(d); if (k == null || k < 130 || k + 2 >= D) continue; cm.push({ d, k, cycle: cyc(k, d) }); }
+  const CA = {}; const isC = new Set(cm.map((m) => m.k)); const isF = new Set(meet.map((m) => m.k));
+  for (const m of cm) {
+    const h = m.k < split ? 'train' : 'test';
+    const day = SC[m.k] / SC[m.k - 1] - 1, gap = SO[m.k] / SC[m.k - 1] - 1, next = SC[m.k + 1] / SC[m.k] - 1, absDay = Math.abs(day);
+    for (const key of ['全部', m.cycle]) { add((CA.day ??= {}), key, h, day); add((CA.gap ??= {}), key, h, gap); add((CA.next ??= {}), key, h, next); add((CA.absDay ??= {}), key, h, absDay); }
+  }
+  const oth = { train: [], test: [] }, othAbs = { train: [], test: [] };
+  for (let k = 1; k < D; k++) if (!isC.has(k) && !isF.has(k)) { const r = SC[k] / SC[k - 1] - 1; oth[k < split ? 'train' : 'test'].push(r); othAbs[k < split ? 'train' : 'test'].push(Math.abs(r)); }
+  const CB = {}; let cUsed = 0;
+  for (const e of ev) {
+    const k = di.get(e.entry); if (k == null || k + 19 >= D) continue;
+    const f = path.join(DATA, 'prices', `${e.t}.json`); if (!fs.existsSync(f)) continue;
+    const m = cm.find((mm) => mm.k > k && mm.k <= k + 18); if (!m) continue;
+    const O = new Map(), C = new Map(); for (const r of JSON.parse(fs.readFileSync(f, 'utf8'))) { O.set(r[0], r[1]); C.set(r[0], r[4]); }
+    const o0 = O.get(dates[k]), cx = C.get(dates[k + 19]), cPrev = C.get(dates[m.k - 1]), oNext = O.get(dates[m.k + 1]);
+    if (!(o0 > 0 && cx > 0 && cPrev > 0 && oNext > 0)) continue;
+    const hold = (cx * (1 - SLIP)) / (o0 * (1 + SLIP)) - 1, part1 = (cPrev * (1 - SLIP)) / (o0 * (1 + SLIP)), dodge = part1 * ((cx * (1 - SLIP)) / (oNext * (1 + SLIP))) - 1;
+    const h = k < split ? 'train' : 'test'; cUsed++;
+    for (const key of ['全部', m.cycle]) { const g = (CB[key] ??= {}); for (const [nm, v] of [['hold', hold], ['dodge', dodge], ['dodgeMinusHold', dodge - hold], ['acrossRelease', oNext / cPrev - 1]]) ((g[nm] ??= { train: [], test: [] })[h]).push(v); }
+  }
+  Object.assign(cpiOut, { releases: cm.length, first: cm[0]?.d ?? null, last: cm.at(-1)?.d ?? null, recent: cm.slice(-6).map((m) => m.d),
+    spy: Object.fromEntries(['day', 'gap', 'next', 'absDay'].map((w) => [w, Object.fromEntries(Object.entries(CA[w] ?? {}).map(([k, v]) => [k, { train: summ(v.train), test: summ(v.test) }]))])),
+    otherDays: { train: summ(oth.train), test: summ(oth.test) }, otherAbs: { train: summ(othAbs.train), test: summ(othAbs.test) }, rule: fin(CB), ruleEvents: cUsed,
+    note: 'day＝前日の引け→発表日の引け、gap＝前日の引け→発表日の寄り、next＝発表日の引け→翌日の引け、absDay＝発表日の値動きの大きさ（向きなし）。otherDays/otherAbs＝CPI・FOMCの日以外。rule＝今のルールで持っている途中にCPIがあった件（dodge＝前日の引けで売って翌日の寄りで買い直す）' });
+}
 const upcoming = FOMC.filter((d) => d > dates[D - 1]).slice(0, 3);
 write({ ok: true, generatedAt: new Date().toISOString(), asOf: dates[D - 1], periods: { train: [dates[0], dates[split - 1]], test: [dates[split], dates[D - 1]] }, fred: { DFEDTARU: TGT ? TGT.size : 0, DFF: DFF ? DFF.size : 0 },
   meetings: meet.map((m) => ({ d: m.d, decision: m.decision, cycle: m.cycle })), upcoming,
   note: 'A) SPY の会合の日（day=前日の引け→当日の引け）・次の日（next）・2日分（both）。otherDays＝会合の日とその次の日以外の毎日。B) 今のルールで持っている途中に会合があった件：hold＝そのまま／dodge＝前日の引けで売って次の日の寄りで買い直す／exit＝前日の引けで売って終わり。決定の中身はその日まで分からないので説明用',
   spy: Object.fromEntries(['day', 'next', 'both'].map((w) => [w, Object.fromEntries(Object.entries(A[w] ?? {}).map(([k, v]) => [k, { train: summ(v.train), test: summ(v.test) }]))])),
-  otherDays: { train: summ(other.train), test: summ(other.test) }, rule: fin(B), ruleEvents: used });
-console.log(`macro-us ok: meetings=${meet.length} ruleEvents=${used}`);
+  otherDays: { train: summ(other.train), test: summ(other.test) }, rule: fin(B), ruleEvents: used, cpi: cpiOut });
+console.log(`macro-us ok: meetings=${meet.length} ruleEvents=${used} cpi=${cpiOut.ok ? cpiOut.releases : 'NG ' + cpiOut.err} cpiRule=${cpiOut.ruleEvents ?? 0}`);
