@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generatedAt": "2026-12-11T08:28:06.733Z",
+ "generatedAt": "2026-12-13T04:39:17.168Z",
  "periods": {
   "train": [
    "2021-01-04",
@@ -8,80 +8,80 @@
   ],
   "test": [
    "2024-07-26",
-   "2026-12-10"
+   "2026-12-11"
   ]
  },
  "note": "毎月、過去の同じ月にS&P500より上がっていた上位20銘柄（2年以上の記録）を月初の寄りで買い月末の引けで売る。S&P500との差。consistent＝毎年+2%以上だった銘柄すべて",
  "top": {
   "train": {
    "n": 19,
-   "avg": -0.0053,
-   "med": -0.0014,
+   "avg": -0.0065,
+   "med": -0.0001,
    "win": 0.4737
   },
   "test": {
-   "n": 28,
+   "n": 29,
    "avg": 0.0137,
-   "med": 0.0122,
-   "win": 0.6429
+   "med": 0.0069,
+   "win": 0.5862
   }
  },
  "bottom": {
   "train": {
    "n": 19,
-   "avg": 0.0128,
+   "avg": 0.0123,
    "med": -0.0006,
    "win": 0.4737
   },
   "test": {
-   "n": 28,
-   "avg": 0.0263,
-   "med": 0.023,
-   "win": 0.6429
+   "n": 29,
+   "avg": 0.0269,
+   "med": 0.0221,
+   "win": 0.6897
   }
  },
  "consistent": {
   "train": {
    "n": 19,
-   "avg": -0.0033,
-   "med": -0.0012,
-   "win": 0.4737
+   "avg": -0.0036,
+   "med": -0.0015,
+   "win": 0.4211
   },
   "test": {
-   "n": 28,
-   "avg": -0.0015,
-   "med": -0.0101,
-   "win": 0.4643
+   "n": 29,
+   "avg": -0.0034,
+   "med": -0.011,
+   "win": 0.4483
   }
  },
  "byMonth": [
   {
    "ym": "2023-01",
-   "top20": -0.0014,
+   "top20": 0.0003,
    "bottom20": 0.0829,
-   "consistentN": 52,
+   "consistentN": 53,
    "top3": [
+    "OXY",
     "FANG",
-    "XOM",
-    "SLB"
+    "XOM"
    ]
   },
   {
    "ym": "2023-02",
-   "top20": -0.0175,
-   "bottom20": -0.0168,
-   "consistentN": 123,
+   "top20": -0.0102,
+   "bottom20": -0.0171,
+   "consistentN": 125,
    "top3": [
     "NUE",
     "DVN",
-    "RCL"
+    "OXY"
    ]
   },
   {
    "ym": "2023-03",
-   "top20": -0.0309,
+   "top20": -0.0405,
    "bottom20": -0.031,
-   "consistentN": 89,
+   "consistentN": 90,
    "top3": [
     "TPL",
     "EQT",
@@ -92,7 +92,7 @@
    "ym": "2023-04",
    "top20": -0.0257,
    "bottom20": -0.0974,
-   "consistentN": 72,
+   "consistentN": 75,
    "top3": [
     "SHW",
     "AVY",
@@ -101,9 +101,9 @@
   },
   {
    "ym": "2023-05",
-   "top20": -0.033,
+   "top20": -0.0388,
    "bottom20": 0.0899,
-   "consistentN": 95,
+   "consistentN": 97,
    "top3": [
     "DVN",
     "EXE",
@@ -113,8 +113,8 @@
   {
    "ym": "2023-06",
    "top20": -0.0363,
-   "bottom20": 0.1149,
-   "consistentN": 47,
+   "bottom20": 0.116,
+   "consistentN": 48,
    "top3": [
     "BIIB",
     "MRNA",
@@ -124,8 +124,8 @@
   {
    "ym": "2023-07",
    "top20": 0.0434,
-   "bottom20": 0.047,
-   "consistentN": 73,
+   "bottom20": 0.0489,
+   "consistentN": 77,
    "top3": [
     "MRNA",
     "HCA",
@@ -145,8 +145,8 @@
   },
   {
    "ym": "2023-09",
-   "top20": 0.0133,
-   "bottom20": -0.0178,
+   "top20": 0.0205,
+   "bottom20": -0.0192,
    "consistentN": 59,
    "top3": [
     "BIIB",
@@ -158,7 +158,7 @@
    "ym": "2023-10",
    "top20": -0.0377,
    "bottom20": -0.0595,
-   "consistentN": 69,
+   "consistentN": 72,
    "top3": [
     "DXCM",
     "BE",
@@ -167,19 +167,19 @@
   },
   {
    "ym": "2023-11",
-   "top20": 0.0455,
-   "bottom20": 0.0747,
-   "consistentN": 64,
+   "top20": 0.0472,
+   "bottom20": 0.061,
+   "consistentN": 63,
    "top3": [
     "AMD",
-    "NVDA",
-    "SMCI"
+    "SMCI",
+    "QCOM"
    ]
   },
   {
    "ym": "2023-12",
    "top20": 0.024,
-   "bottom20": 0.125,
+   "bottom20": 0.1367,
    "consistentN": 119,
    "top3": [
     "CIEN",
@@ -189,29 +189,29 @@
   },
   {
    "ym": "2024-01",
-   "top20": -0.0701,
-   "bottom20": 0.0075,
-   "consistentN": 16,
+   "top20": -0.0729,
+   "bottom20": 0.0099,
+   "consistentN": 17,
    "top3": [
     "CVNA",
     "COIN",
-    "ABNB"
+    "OXY"
    ]
   },
   {
    "ym": "2024-02",
-   "top20": 0.011,
-   "bottom20": -0.0049,
-   "consistentN": 43,
+   "top20": 0.0129,
+   "bottom20": -0.0097,
+   "consistentN": 44,
    "top3": [
     "RCL",
-    "NUE",
-    "STLD"
+    "MOS",
+    "NUE"
    ]
   },
   {
    "ym": "2024-03",
-   "top20": 0.0321,
+   "top20": 0.0184,
    "bottom20": 0.036,
    "consistentN": 19,
    "top3": [
@@ -233,9 +233,9 @@
   },
   {
    "ym": "2024-05",
-   "top20": 0.0106,
-   "bottom20": -0.0612,
-   "consistentN": 16,
+   "top20": -0.0001,
+   "bottom20": -0.0627,
+   "consistentN": 17,
    "top3": [
     "SMCI",
     "APP",
@@ -245,7 +245,7 @@
   {
    "ym": "2024-06",
    "top20": -0.0067,
-   "bottom20": -0.029,
+   "bottom20": -0.0324,
    "consistentN": 9,
    "top3": [
     "CVNA",
@@ -257,7 +257,7 @@
    "ym": "2024-07",
    "top20": 0.0078,
    "bottom20": 0.0185,
-   "consistentN": 23,
+   "consistentN": 24,
    "top3": [
     "CVNA",
     "SMCI",
@@ -277,9 +277,9 @@
   },
   {
    "ym": "2024-09",
-   "top20": -0.0166,
-   "bottom20": 0.0345,
-   "consistentN": 25,
+   "top20": -0.0223,
+   "bottom20": 0.0356,
+   "consistentN": 26,
    "top3": [
     "CF",
     "COP",
@@ -289,8 +289,8 @@
   {
    "ym": "2024-10",
    "top20": -0.0224,
-   "bottom20": 0.017,
-   "consistentN": 25,
+   "bottom20": 0.0143,
+   "consistentN": 26,
    "top3": [
     "FIX",
     "DXCM",
@@ -299,19 +299,19 @@
   },
   {
    "ym": "2024-11",
-   "top20": 0.0013,
-   "bottom20": 0.0873,
-   "consistentN": 35,
+   "top20": -0.0011,
+   "bottom20": 0.0876,
+   "consistentN": 34,
    "top3": [
     "AMD",
-    "NVDA",
-    "QCOM"
+    "QCOM",
+    "SMCI"
    ]
   },
   {
    "ym": "2024-12",
    "top20": -0.0139,
-   "bottom20": -0.0407,
+   "bottom20": -0.04,
    "consistentN": 35,
    "top3": [
     "OKTA",
@@ -321,8 +321,8 @@
   },
   {
    "ym": "2025-01",
-   "top20": 0.0255,
-   "bottom20": 0.023,
+   "top20": 0.0279,
+   "bottom20": 0.0197,
    "consistentN": 3,
    "top3": [
     "CVNA",
@@ -332,7 +332,7 @@
   },
   {
    "ym": "2025-02",
-   "top20": 0.0146,
+   "top20": 0.0045,
    "bottom20": -0.0185,
    "consistentN": 14,
    "top3": [
@@ -343,7 +343,7 @@
   },
   {
    "ym": "2025-03",
-   "top20": -0.0356,
+   "top20": -0.0245,
    "bottom20": -0.0157,
    "consistentN": 9,
    "top3": [
@@ -354,7 +354,7 @@
   },
   {
    "ym": "2025-04",
-   "top20": 0.0028,
+   "top20": 0.0029,
    "bottom20": 0.055,
    "consistentN": 8,
    "top3": [
@@ -365,19 +365,19 @@
   },
   {
    "ym": "2025-05",
-   "top20": 0.1059,
-   "bottom20": 0.0228,
-   "consistentN": 9,
+   "top20": 0.1021,
+   "bottom20": 0.0355,
+   "consistentN": 10,
    "top3": [
     "SMCI",
     "APP",
-    "NVDA"
+    "PLTR"
    ]
   },
   {
    "ym": "2025-06",
    "top20": 0.014,
-   "bottom20": 0.055,
+   "bottom20": 0.0641,
    "consistentN": 2,
    "top3": [
     "CVNA",
@@ -387,9 +387,9 @@
   },
   {
    "ym": "2025-07",
-   "top20": 0.0611,
+   "top20": 0.0497,
    "bottom20": 0.0233,
-   "consistentN": 9,
+   "consistentN": 10,
    "top3": [
     "CVNA",
     "MRNA",
@@ -410,7 +410,7 @@
   {
    "ym": "2025-09",
    "top20": 0.0564,
-   "bottom20": -0.0057,
+   "bottom20": -0.012,
    "consistentN": 8,
    "top3": [
     "CEG",
@@ -431,8 +431,8 @@
   },
   {
    "ym": "2025-11",
-   "top20": -0.0829,
-   "bottom20": 0.0491,
+   "top20": -0.0823,
+   "bottom20": 0.0411,
    "consistentN": 13,
    "top3": [
     "BE",
@@ -443,7 +443,7 @@
   {
    "ym": "2025-12",
    "top20": 0.0639,
-   "bottom20": -0.0001,
+   "bottom20": 0.0074,
    "consistentN": 2,
    "top3": [
     "AVGO",
@@ -454,7 +454,7 @@
   {
    "ym": "2026-01",
    "top20": 0.051,
-   "bottom20": 0.0969,
+   "bottom20": 0.1081,
    "consistentN": 9,
    "top3": [
     "CVNA",
@@ -464,7 +464,7 @@
   },
   {
    "ym": "2026-02",
-   "top20": 0.0122,
+   "top20": 0.0069,
    "bottom20": 0.0709,
    "consistentN": 8,
    "top3": [
@@ -475,9 +475,9 @@
   },
   {
    "ym": "2026-03",
-   "top20": 0.0231,
-   "bottom20": 0.0372,
-   "consistentN": 11,
+   "top20": 0.0313,
+   "bottom20": 0.036,
+   "consistentN": 12,
    "top3": [
     "KR",
     "NEM",
@@ -497,8 +497,8 @@
   },
   {
    "ym": "2026-05",
-   "top20": 0.1629,
-   "bottom20": -0.0351,
+   "top20": 0.1729,
+   "bottom20": -0.0213,
    "consistentN": 12,
    "top3": [
     "SMCI",
@@ -508,8 +508,8 @@
   },
   {
    "ym": "2026-06",
-   "top20": 0.0061,
-   "bottom20": 0.0048,
+   "top20": 0.0127,
+   "bottom20": -0.0012,
    "consistentN": 2,
    "top3": [
     "CVNA",
@@ -542,7 +542,7 @@
   {
    "ym": "2026-09",
    "top20": 0.0244,
-   "bottom20": -0.0694,
+   "bottom20": -0.0702,
    "consistentN": 6,
    "top3": [
     "APP",
@@ -553,7 +553,7 @@
   {
    "ym": "2026-10",
    "top20": -0.0115,
-   "bottom20": 0.0801,
+   "bottom20": 0.0802,
    "consistentN": 6,
    "top3": [
     "RDDT",
@@ -563,13 +563,24 @@
   },
   {
    "ym": "2026-11",
-   "top20": 0.0054,
-   "bottom20": -0.0074,
-   "consistentN": 14,
+   "top20": 0.0222,
+   "bottom20": 0.0006,
+   "consistentN": 22,
    "top3": [
     "BE",
     "EXPE",
     "FICO"
+   ]
+  },
+  {
+   "ym": "2026-12",
+   "top20": -0.0018,
+   "bottom20": 0.0074,
+   "consistentN": 2,
+   "top3": [
+    "AVGO",
+    "CIEN",
+    "TPR"
    ]
   }
  ]
