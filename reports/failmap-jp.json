@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:56:57.477Z",
+ "generatedAt": "2026-12-14T05:25:08.948Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -5081,6 +5081,1123 @@
        "mktDuringPct": 0.08,
        "vsMktPct": 0.44,
        "mktDownShare": 3.84
+      }
+     }
+    ]
+   },
+   "skipSim": {
+    "cuts": {
+     "yieldMaxPct": 1.47,
+     "atrMinPct": 3.21,
+     "gapMaxPct": -1.41,
+     "gapVsReactMinPct": 6.25
+    },
+    "base": {
+     "train": {
+      "n": 2510,
+      "lossPct": 49.24,
+      "bigLossPct": 15.7,
+      "avgPct": 0.3,
+      "medPct": 0.09,
+      "sumPct": 745.39
+     },
+     "test": {
+      "n": 2383,
+      "lossPct": 48.17,
+      "bigLossPct": 16.2,
+      "avgPct": 0.24,
+      "medPct": 0.18,
+      "sumPct": 581.28
+     }
+    },
+    "rows": [
+     {
+      "skip": "1 利回りが低い",
+      "kept": {
+       "train": {
+        "n": 2007,
+        "lossPct": 48.23,
+        "bigLossPct": 13.9,
+        "avgPct": 0.36,
+        "medPct": 0.17,
+        "sumPct": 730.07
+       },
+       "test": {
+        "n": 2022,
+        "lossPct": 46.39,
+        "bigLossPct": 13.85,
+        "avgPct": 0.39,
+        "medPct": 0.29,
+        "sumPct": 785.02
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 503,
+        "lossPct": 53.28,
+        "bigLossPct": 22.86,
+        "avgPct": 0.03,
+        "medPct": -0.2,
+        "sumPct": 15.32,
+        "wins": 235,
+        "bigLosses": 115,
+        "winSumPct": 858.19,
+        "lossSumPct": -842.87
+       },
+       "test": {
+        "n": 361,
+        "lossPct": 58.17,
+        "bigLossPct": 29.36,
+        "avgPct": -0.56,
+        "medPct": -0.36,
+        "sumPct": -203.74,
+        "wins": 151,
+        "bigLosses": 106,
+        "winSumPct": 558.56,
+        "lossSumPct": -762.31
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 567,
+         "lossPct": 50.26,
+         "bigLossPct": 15.17,
+         "avgPct": 0.29,
+         "medPct": -0.02,
+         "sumPct": 164.63
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 628,
+         "lossPct": 46.02,
+         "bigLossPct": 11.31,
+         "avgPct": 0.44,
+         "medPct": 0.23,
+         "sumPct": 277.03
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 824,
+         "lossPct": 48.54,
+         "bigLossPct": 15.17,
+         "avgPct": 0.35,
+         "medPct": 0.15,
+         "sumPct": 291.63
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 853,
+         "lossPct": 44.9,
+         "bigLossPct": 10.79,
+         "avgPct": 0.53,
+         "medPct": 0.34,
+         "sumPct": 455.37
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 1156,
+         "lossPct": 47.4,
+         "bigLossPct": 15.92,
+         "avgPct": 0.29,
+         "medPct": 0.24,
+         "sumPct": 331.03
+        }
+       }
+      }
+     },
+     {
+      "skip": "2 値動きが荒い",
+      "kept": {
+       "train": {
+        "n": 2009,
+        "lossPct": 48.53,
+        "bigLossPct": 13.79,
+        "avgPct": 0.27,
+        "medPct": 0.14,
+        "sumPct": 549.73
+       },
+       "test": {
+        "n": 1675,
+        "lossPct": 45.49,
+        "bigLossPct": 12.84,
+        "avgPct": 0.37,
+        "medPct": 0.32,
+        "sumPct": 620.84
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 501,
+        "lossPct": 52.1,
+        "bigLossPct": 23.35,
+        "avgPct": 0.39,
+        "medPct": -0.2,
+        "sumPct": 195.66,
+        "wins": 240,
+        "bigLosses": 117,
+        "winSumPct": 1088.34,
+        "lossSumPct": -892.68
+       },
+       "test": {
+        "n": 708,
+        "lossPct": 54.52,
+        "bigLossPct": 24.15,
+        "avgPct": -0.06,
+        "medPct": -0.2,
+        "sumPct": -39.56,
+        "wins": 322,
+        "bigLosses": 171,
+        "winSumPct": 1284.73,
+        "lossSumPct": -1324.29
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 0
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 554,
+         "lossPct": 50.18,
+         "bigLossPct": 14.98,
+         "avgPct": 0.26,
+         "medPct": -0.01,
+         "sumPct": 143.68
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 665,
+         "lossPct": 46.77,
+         "bigLossPct": 10.68,
+         "avgPct": 0.34,
+         "medPct": 0.22,
+         "sumPct": 225.51
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 801,
+         "lossPct": 49.06,
+         "bigLossPct": 15.86,
+         "avgPct": 0.21,
+         "medPct": 0.14,
+         "sumPct": 169.86
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 812,
+         "lossPct": 45.44,
+         "bigLossPct": 11.21,
+         "avgPct": 0.39,
+         "medPct": 0.29,
+         "sumPct": 313.91
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 852,
+         "lossPct": 45.31,
+         "bigLossPct": 14.08,
+         "avgPct": 0.37,
+         "medPct": 0.35,
+         "sumPct": 317.6
+        }
+       }
+      }
+     },
+     {
+      "skip": "3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 2007,
+        "lossPct": 48.68,
+        "bigLossPct": 15,
+        "avgPct": 0.34,
+        "medPct": 0.13,
+        "sumPct": 675.8
+       },
+       "test": {
+        "n": 1885,
+        "lossPct": 47.16,
+        "bigLossPct": 14.8,
+        "avgPct": 0.3,
+        "medPct": 0.25,
+        "sumPct": 558.03
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 503,
+        "lossPct": 51.49,
+        "bigLossPct": 18.49,
+        "avgPct": 0.14,
+        "medPct": -0.09,
+        "sumPct": 69.59,
+        "wins": 244,
+        "bigLosses": 93,
+        "winSumPct": 799.62,
+        "lossSumPct": -730.03
+       },
+       "test": {
+        "n": 498,
+        "lossPct": 52.01,
+        "bigLossPct": 21.49,
+        "avgPct": 0.05,
+        "medPct": -0.18,
+        "sumPct": 23.25,
+        "wins": 239,
+        "bigLosses": 107,
+        "winSumPct": 810.8,
+        "lossSumPct": -787.54
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 589,
+         "lossPct": 49.07,
+         "bigLossPct": 15.11,
+         "avgPct": 0.45,
+         "medPct": 0.08,
+         "sumPct": 265.31
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 647,
+         "lossPct": 48.22,
+         "bigLossPct": 13.14,
+         "avgPct": 0.28,
+         "medPct": 0.13,
+         "sumPct": 179.72
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 789,
+         "lossPct": 48.8,
+         "bigLossPct": 16.48,
+         "avgPct": 0.32,
+         "medPct": 0.14,
+         "sumPct": 252.94
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 817,
+         "lossPct": 45.41,
+         "bigLossPct": 12.12,
+         "avgPct": 0.43,
+         "medPct": 0.36,
+         "sumPct": 354.14
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 1049,
+         "lossPct": 48.43,
+         "bigLossPct": 16.78,
+         "avgPct": 0.18,
+         "medPct": 0.18,
+         "sumPct": 186.3
+        }
+       }
+      }
+     },
+     {
+      "skip": "4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 2009,
+        "lossPct": 48.53,
+        "bigLossPct": 14.78,
+        "avgPct": 0.29,
+        "medPct": 0.13,
+        "sumPct": 589.15
+       },
+       "test": {
+        "n": 1864,
+        "lossPct": 47.05,
+        "bigLossPct": 15.24,
+        "avgPct": 0.27,
+        "medPct": 0.24,
+        "sumPct": 498.94
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 501,
+        "lossPct": 52.1,
+        "bigLossPct": 19.36,
+        "avgPct": 0.31,
+        "medPct": -0.2,
+        "sumPct": 156.24,
+        "wins": 240,
+        "bigLosses": 97,
+        "winSumPct": 869.66,
+        "lossSumPct": -713.42
+       },
+       "test": {
+        "n": 519,
+        "lossPct": 52.22,
+        "bigLossPct": 19.65,
+        "avgPct": 0.16,
+        "medPct": -0.2,
+        "sumPct": 82.34,
+        "wins": 248,
+        "bigLosses": 102,
+        "winSumPct": 823.89,
+        "lossSumPct": -741.55
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 591,
+         "lossPct": 50.42,
+         "bigLossPct": 17.43,
+         "avgPct": 0.21,
+         "medPct": -0.03,
+         "sumPct": 122.15
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 661,
+         "lossPct": 48.11,
+         "bigLossPct": 12.1,
+         "avgPct": 0.27,
+         "medPct": 0.18,
+         "sumPct": 180.9
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 772,
+         "lossPct": 47.8,
+         "bigLossPct": 15.16,
+         "avgPct": 0.37,
+         "medPct": 0.22,
+         "sumPct": 284.33
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 798,
+         "lossPct": 46.12,
+         "bigLossPct": 12.53,
+         "avgPct": 0.37,
+         "medPct": 0.24,
+         "sumPct": 294.98
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 1050,
+         "lossPct": 47.43,
+         "bigLossPct": 17.14,
+         "avgPct": 0.2,
+         "medPct": 0.24,
+         "sumPct": 210.32
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 1639,
+        "lossPct": 47.71,
+        "bigLossPct": 13.85,
+        "avgPct": 0.4,
+        "medPct": 0.19,
+        "sumPct": 653.62
+       },
+       "test": {
+        "n": 1634,
+        "lossPct": 45.72,
+        "bigLossPct": 13.04,
+        "avgPct": 0.41,
+        "medPct": 0.34,
+        "sumPct": 668.88
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 871,
+        "lossPct": 52.12,
+        "bigLossPct": 19.17,
+        "avgPct": 0.11,
+        "medPct": -0.09,
+        "sumPct": 91.77,
+        "wins": 417,
+        "bigLosses": 167,
+        "winSumPct": 1402.52,
+        "lossSumPct": -1310.76
+       },
+       "test": {
+        "n": 749,
+        "lossPct": 53.54,
+        "bigLossPct": 23.1,
+        "avgPct": -0.12,
+        "medPct": -0.2,
+        "sumPct": -87.6,
+        "wins": 348,
+        "bigLosses": 173,
+        "winSumPct": 1192.4,
+        "lossSumPct": -1280
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 472,
+         "lossPct": 49.79,
+         "bigLossPct": 15.04,
+         "avgPct": 0.34,
+         "medPct": 0.02,
+         "sumPct": 162.72
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 512,
+         "lossPct": 45.9,
+         "bigLossPct": 11.33,
+         "avgPct": 0.46,
+         "medPct": 0.23,
+         "sumPct": 236.8
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 666,
+         "lossPct": 47.6,
+         "bigLossPct": 15.17,
+         "avgPct": 0.39,
+         "medPct": 0.19,
+         "sumPct": 259.56
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 713,
+         "lossPct": 44.18,
+         "bigLossPct": 10.66,
+         "avgPct": 0.52,
+         "medPct": 0.4,
+         "sumPct": 369
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 909,
+         "lossPct": 46.86,
+         "bigLossPct": 14.63,
+         "avgPct": 0.33,
+         "medPct": 0.29,
+         "sumPct": 299.02
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 1246,
+        "lossPct": 47.03,
+        "bigLossPct": 12.36,
+        "avgPct": 0.39,
+        "medPct": 0.2,
+        "sumPct": 481.48
+       },
+       "test": {
+        "n": 1210,
+        "lossPct": 44.05,
+        "bigLossPct": 11.49,
+        "avgPct": 0.46,
+        "medPct": 0.39,
+        "sumPct": 561.02
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 1264,
+        "lossPct": 51.42,
+        "bigLossPct": 18.99,
+        "avgPct": 0.21,
+        "medPct": -0.08,
+        "sumPct": 263.91,
+        "wins": 614,
+        "bigLosses": 240,
+        "winSumPct": 2086.82,
+        "lossSumPct": -1822.91
+       },
+       "test": {
+        "n": 1173,
+        "lossPct": 52.43,
+        "bigLossPct": 21.06,
+        "avgPct": 0.02,
+        "medPct": -0.2,
+        "sumPct": 20.26,
+        "wins": 558,
+        "bigLosses": 247,
+        "winSumPct": 1853.18,
+        "lossSumPct": -1832.92
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 373,
+         "lossPct": 50.13,
+         "bigLossPct": 15.28,
+         "avgPct": 0.24,
+         "medPct": -0.01,
+         "sumPct": 89.82
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 400,
+         "lossPct": 47,
+         "bigLossPct": 9.75,
+         "avgPct": 0.34,
+         "medPct": 0.2,
+         "sumPct": 135.28
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 480,
+         "lossPct": 44.58,
+         "bigLossPct": 12.29,
+         "avgPct": 0.56,
+         "medPct": 0.35,
+         "sumPct": 267.57
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 534,
+         "lossPct": 43.26,
+         "bigLossPct": 9.36,
+         "avgPct": 0.51,
+         "medPct": 0.4,
+         "sumPct": 271.12
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 668,
+         "lossPct": 44.61,
+         "bigLossPct": 13.02,
+         "avgPct": 0.42,
+         "medPct": 0.39,
+         "sumPct": 283.3
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・2 値動きが荒い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 1085,
+        "lossPct": 46.64,
+        "bigLossPct": 10.78,
+        "avgPct": 0.4,
+        "medPct": 0.21,
+        "sumPct": 433.73
+       },
+       "test": {
+        "n": 946,
+        "lossPct": 42.28,
+        "bigLossPct": 9.73,
+        "avgPct": 0.54,
+        "medPct": 0.47,
+        "sumPct": 512.72
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 1425,
+        "lossPct": 51.23,
+        "bigLossPct": 19.44,
+        "avgPct": 0.22,
+        "medPct": -0.06,
+        "sumPct": 311.66,
+        "wins": 695,
+        "bigLosses": 277,
+        "winSumPct": 2430.09,
+        "lossSumPct": -2118.43
+       },
+       "test": {
+        "n": 1437,
+        "lossPct": 52.05,
+        "bigLossPct": 20.46,
+        "avgPct": 0.05,
+        "medPct": -0.2,
+        "sumPct": 68.56,
+        "wins": 689,
+        "bigLosses": 294,
+        "winSumPct": 2311.27,
+        "lossSumPct": -2242.7
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -4.59,
+         "medPct": -4.59,
+         "sumPct": -4.59
+        },
+        "kept": {
+         "n": 0
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 50.07,
+         "bigLossPct": 16.69,
+         "avgPct": 0.33,
+         "medPct": -0.01,
+         "sumPct": 241.55
+        },
+        "kept": {
+         "n": 322,
+         "lossPct": 50.31,
+         "bigLossPct": 13.66,
+         "avgPct": 0.26,
+         "medPct": -0.02,
+         "sumPct": 82.89
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 47.89,
+         "bigLossPct": 13.31,
+         "avgPct": 0.31,
+         "medPct": 0.2,
+         "sumPct": 253.18
+        },
+        "kept": {
+         "n": 365,
+         "lossPct": 46.03,
+         "bigLossPct": 7.95,
+         "avgPct": 0.4,
+         "medPct": 0.21,
+         "sumPct": 144.19
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 49.9,
+         "bigLossPct": 17.07,
+         "avgPct": 0.26,
+         "medPct": 0.03,
+         "sumPct": 260.67
+        },
+        "kept": {
+         "n": 403,
+         "lossPct": 44.42,
+         "bigLossPct": 11.17,
+         "avgPct": 0.51,
+         "medPct": 0.34,
+         "sumPct": 205.28
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 46.59,
+         "bigLossPct": 13.25,
+         "avgPct": 0.4,
+         "medPct": 0.24,
+         "sumPct": 400.49
+        },
+        "kept": {
+         "n": 464,
+         "lossPct": 42.89,
+         "bigLossPct": 9.05,
+         "avgPct": 0.5,
+         "medPct": 0.4,
+         "sumPct": 230.33
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1350,
+         "lossPct": 49.19,
+         "bigLossPct": 18.22,
+         "avgPct": 0.13,
+         "medPct": 0.12,
+         "sumPct": 175.37
+        },
+        "kept": {
+         "n": 477,
+         "lossPct": 41.51,
+         "bigLossPct": 10.27,
+         "avgPct": 0.59,
+         "medPct": 0.56,
+         "sumPct": 283.75
+        }
+       }
       }
      }
     ]
@@ -10709,6 +11826,1123 @@
       }
      }
     ]
+   },
+   "skipSim": {
+    "cuts": {
+     "yieldMaxPct": 1.47,
+     "atrMinPct": 3.21,
+     "gapMaxPct": -1.41,
+     "gapVsReactMinPct": 6.25
+    },
+    "base": {
+     "train": {
+      "n": 2510,
+      "lossPct": 44.58,
+      "bigLossPct": 7.65,
+      "avgPct": 1.18,
+      "medPct": 0.72,
+      "sumPct": 2965.38
+     },
+     "test": {
+      "n": 2376,
+      "lossPct": 48.27,
+      "bigLossPct": 11.41,
+      "avgPct": 0.21,
+      "medPct": 0.24,
+      "sumPct": 505.58
+     }
+    },
+    "rows": [
+     {
+      "skip": "1 利回りが低い",
+      "kept": {
+       "train": {
+        "n": 2007,
+        "lossPct": 43,
+        "bigLossPct": 6.28,
+        "avgPct": 1.45,
+        "medPct": 0.88,
+        "sumPct": 2904.84
+       },
+       "test": {
+        "n": 2017,
+        "lossPct": 47.25,
+        "bigLossPct": 9.27,
+        "avgPct": 0.44,
+        "medPct": 0.35,
+        "sumPct": 888.45
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 503,
+        "lossPct": 50.89,
+        "bigLossPct": 13.12,
+        "avgPct": 0.12,
+        "medPct": -0.1,
+        "sumPct": 60.54,
+        "wins": 247,
+        "bigLosses": 66,
+        "winSumPct": 1414.58,
+        "lossSumPct": -1354.04
+       },
+       "test": {
+        "n": 359,
+        "lossPct": 54.04,
+        "bigLossPct": 23.4,
+        "avgPct": -1.07,
+        "medPct": -1.02,
+        "sumPct": -382.87,
+        "wins": 165,
+        "bigLosses": 84,
+        "winSumPct": 1032.77,
+        "lossSumPct": -1415.65
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 567,
+         "lossPct": 42.5,
+         "bigLossPct": 6,
+         "avgPct": 1.59,
+         "medPct": 0.8,
+         "sumPct": 903.1
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 628,
+         "lossPct": 38.69,
+         "bigLossPct": 4.78,
+         "avgPct": 1.75,
+         "medPct": 1.33,
+         "sumPct": 1099.21
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 824,
+         "lossPct": 46.6,
+         "bigLossPct": 7.65,
+         "avgPct": 1.13,
+         "medPct": 0.49,
+         "sumPct": 931.39
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 853,
+         "lossPct": 48.3,
+         "bigLossPct": 5.39,
+         "avgPct": 0.27,
+         "medPct": 0.18,
+         "sumPct": 227.68
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 1151,
+         "lossPct": 46.48,
+         "bigLossPct": 12.08,
+         "avgPct": 0.56,
+         "medPct": 0.44,
+         "sumPct": 640.91
+        }
+       }
+      }
+     },
+     {
+      "skip": "2 値動きが荒い",
+      "kept": {
+       "train": {
+        "n": 2009,
+        "lossPct": 44,
+        "bigLossPct": 5.57,
+        "avgPct": 1.1,
+        "medPct": 0.72,
+        "sumPct": 2210.97
+       },
+       "test": {
+        "n": 1673,
+        "lossPct": 45.55,
+        "bigLossPct": 5.74,
+        "avgPct": 0.64,
+        "medPct": 0.46,
+        "sumPct": 1069.9
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 501,
+        "lossPct": 46.91,
+        "bigLossPct": 15.97,
+        "avgPct": 1.51,
+        "medPct": 0.78,
+        "sumPct": 754.41,
+        "wins": 266,
+        "bigLosses": 80,
+        "winSumPct": 2155.26,
+        "lossSumPct": -1400.84
+       },
+       "test": {
+        "n": 703,
+        "lossPct": 54.77,
+        "bigLossPct": 24.89,
+        "avgPct": -0.8,
+        "medPct": -1.09,
+        "sumPct": -564.31,
+        "wins": 318,
+        "bigLosses": 175,
+        "winSumPct": 2365.93,
+        "lossSumPct": -2930.25
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 0
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 554,
+         "lossPct": 43.32,
+         "bigLossPct": 4.69,
+         "avgPct": 1.25,
+         "medPct": 0.72,
+         "sumPct": 692
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 665,
+         "lossPct": 38.65,
+         "bigLossPct": 4.06,
+         "avgPct": 1.44,
+         "medPct": 1.14,
+         "sumPct": 958.47
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 801,
+         "lossPct": 48.94,
+         "bigLossPct": 7.49,
+         "avgPct": 0.74,
+         "medPct": 0.15,
+         "sumPct": 590.4
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 812,
+         "lossPct": 49.26,
+         "bigLossPct": 5.05,
+         "avgPct": 0.17,
+         "medPct": 0.08,
+         "sumPct": 141.56
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 850,
+         "lossPct": 42,
+         "bigLossPct": 6.35,
+         "avgPct": 1.06,
+         "medPct": 1.06,
+         "sumPct": 898.43
+        }
+       }
+      }
+     },
+     {
+      "skip": "3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 2007,
+        "lossPct": 43.45,
+        "bigLossPct": 6.73,
+        "avgPct": 1.41,
+        "medPct": 0.83,
+        "sumPct": 2830.78
+       },
+       "test": {
+        "n": 1879,
+        "lossPct": 47.68,
+        "bigLossPct": 10.27,
+        "avgPct": 0.33,
+        "medPct": 0.31,
+        "sumPct": 616.11
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 503,
+        "lossPct": 49.11,
+        "bigLossPct": 11.33,
+        "avgPct": 0.27,
+        "medPct": 0.09,
+        "sumPct": 134.6,
+        "wins": 256,
+        "bigLosses": 57,
+        "winSumPct": 1346.65,
+        "lossSumPct": -1212.05
+       },
+       "test": {
+        "n": 497,
+        "lossPct": 50.5,
+        "bigLossPct": 15.69,
+        "avgPct": -0.22,
+        "medPct": -0.06,
+        "sumPct": -110.53,
+        "wins": 246,
+        "bigLosses": 78,
+        "winSumPct": 1324.42,
+        "lossSumPct": -1434.94
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 589,
+         "lossPct": 42.78,
+         "bigLossPct": 6.45,
+         "avgPct": 1.66,
+         "medPct": 0.94,
+         "sumPct": 977.18
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 647,
+         "lossPct": 39.1,
+         "bigLossPct": 5.26,
+         "avgPct": 1.66,
+         "medPct": 1.13,
+         "sumPct": 1076.79
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 789,
+         "lossPct": 47.4,
+         "bigLossPct": 8.11,
+         "avgPct": 1.08,
+         "medPct": 0.32,
+         "sumPct": 848.8
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 817,
+         "lossPct": 48.71,
+         "bigLossPct": 5.88,
+         "avgPct": 0.23,
+         "medPct": 0.12,
+         "sumPct": 186.9
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 1043,
+         "lossPct": 46.98,
+         "bigLossPct": 13.71,
+         "avgPct": 0.35,
+         "medPct": 0.4,
+         "sumPct": 366.21
+        }
+       }
+      }
+     },
+     {
+      "skip": "4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 2009,
+        "lossPct": 45.94,
+        "bigLossPct": 7.42,
+        "avgPct": 0.85,
+        "medPct": 0.48,
+        "sumPct": 1710.01
+       },
+       "test": {
+        "n": 1859,
+        "lossPct": 48.47,
+        "bigLossPct": 10.44,
+        "avgPct": 0.02,
+        "medPct": 0.23,
+        "sumPct": 31.05
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 501,
+        "lossPct": 39.12,
+        "bigLossPct": 8.58,
+        "avgPct": 2.51,
+        "medPct": 1.94,
+        "sumPct": 1255.37,
+        "wins": 305,
+        "bigLosses": 43,
+        "winSumPct": 2184.76,
+        "lossSumPct": -929.39
+       },
+       "test": {
+        "n": 517,
+        "lossPct": 47.58,
+        "bigLossPct": 14.89,
+        "avgPct": 0.92,
+        "medPct": 0.48,
+        "sumPct": 474.53,
+        "wins": 271,
+        "bigLosses": 77,
+        "winSumPct": 1891.8,
+        "lossSumPct": -1417.26
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 591,
+         "lossPct": 46.7,
+         "bigLossPct": 7.78,
+         "avgPct": 0.98,
+         "medPct": 0.34,
+         "sumPct": 579.89
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 661,
+         "lossPct": 41,
+         "bigLossPct": 6.05,
+         "avgPct": 1.08,
+         "medPct": 0.96,
+         "sumPct": 717.17
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 772,
+         "lossPct": 49.74,
+         "bigLossPct": 8.42,
+         "avgPct": 0.56,
+         "medPct": 0.05,
+         "sumPct": 435.43
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 798,
+         "lossPct": 49.62,
+         "bigLossPct": 6.27,
+         "avgPct": -0.02,
+         "medPct": 0.03,
+         "sumPct": -19.63
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 1045,
+         "lossPct": 47.46,
+         "bigLossPct": 13.49,
+         "avgPct": 0.04,
+         "medPct": 0.38,
+         "sumPct": 37.18
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 1639,
+        "lossPct": 42.65,
+        "bigLossPct": 5.98,
+        "avgPct": 1.53,
+        "medPct": 0.94,
+        "sumPct": 2514.52
+       },
+       "test": {
+        "n": 1630,
+        "lossPct": 47.24,
+        "bigLossPct": 8.53,
+        "avgPct": 0.49,
+        "medPct": 0.33,
+        "sumPct": 806.54
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 871,
+        "lossPct": 48.22,
+        "bigLossPct": 10.79,
+        "avgPct": 0.52,
+        "medPct": 0.19,
+        "sumPct": 450.87,
+        "wins": 451,
+        "bigLosses": 94,
+        "winSumPct": 2459.41,
+        "lossSumPct": -2008.55
+       },
+       "test": {
+        "n": 746,
+        "lossPct": 50.54,
+        "bigLossPct": 17.69,
+        "avgPct": -0.4,
+        "medPct": -0.08,
+        "sumPct": -300.96,
+        "wins": 369,
+        "bigLosses": 132,
+        "winSumPct": 2065.01,
+        "lossSumPct": -2365.97
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 472,
+         "lossPct": 42.58,
+         "bigLossPct": 5.72,
+         "avgPct": 1.77,
+         "medPct": 0.83,
+         "sumPct": 836.46
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 512,
+         "lossPct": 37.7,
+         "bigLossPct": 4.3,
+         "avgPct": 1.86,
+         "medPct": 1.28,
+         "sumPct": 954.39
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 666,
+         "lossPct": 46.4,
+         "bigLossPct": 7.36,
+         "avgPct": 1.14,
+         "medPct": 0.51,
+         "sumPct": 761.92
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 713,
+         "lossPct": 48.53,
+         "bigLossPct": 4.49,
+         "avgPct": 0.29,
+         "medPct": 0.13,
+         "sumPct": 205.52
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 905,
+         "lossPct": 46.3,
+         "bigLossPct": 11.71,
+         "avgPct": 0.63,
+         "medPct": 0.44,
+         "sumPct": 571.77
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 1246,
+        "lossPct": 44.14,
+        "bigLossPct": 5.38,
+        "avgPct": 1.21,
+        "medPct": 0.69,
+        "sumPct": 1509.75
+       },
+       "test": {
+        "n": 1208,
+        "lossPct": 47.27,
+        "bigLossPct": 7.04,
+        "avgPct": 0.27,
+        "medPct": 0.31,
+        "sumPct": 321.65
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 1264,
+        "lossPct": 45.02,
+        "bigLossPct": 9.89,
+        "avgPct": 1.15,
+        "medPct": 0.74,
+        "sumPct": 1455.63,
+        "wins": 695,
+        "bigLosses": 125,
+        "winSumPct": 4158.41,
+        "lossSumPct": -2702.78
+       },
+       "test": {
+        "n": 1168,
+        "lossPct": 49.32,
+        "bigLossPct": 15.92,
+        "avgPct": 0.16,
+        "medPct": 0.11,
+        "sumPct": 183.93,
+        "wins": 592,
+        "bigLosses": 186,
+        "winSumPct": 3588.47,
+        "lossSumPct": -3404.54
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 373,
+         "lossPct": 46.38,
+         "bigLossPct": 6.17,
+         "avgPct": 1.41,
+         "medPct": 0.45,
+         "sumPct": 525.42
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 400,
+         "lossPct": 38.25,
+         "bigLossPct": 3.25,
+         "avgPct": 1.51,
+         "medPct": 1.11,
+         "sumPct": 604.12
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 480,
+         "lossPct": 47.08,
+         "bigLossPct": 6.25,
+         "avgPct": 0.88,
+         "medPct": 0.32,
+         "sumPct": 420.23
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 534,
+         "lossPct": 49.06,
+         "bigLossPct": 3,
+         "avgPct": 0.12,
+         "medPct": 0.11,
+         "sumPct": 61.74
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 666,
+         "lossPct": 45.95,
+         "bigLossPct": 10.36,
+         "avgPct": 0.34,
+         "medPct": 0.43,
+         "sumPct": 228.89
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・2 値動きが荒い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 1085,
+        "lossPct": 43.96,
+        "bigLossPct": 4.15,
+        "avgPct": 1.17,
+        "medPct": 0.69,
+        "sumPct": 1266.02
+       },
+       "test": {
+        "n": 945,
+        "lossPct": 44.66,
+        "bigLossPct": 3.7,
+        "avgPct": 0.64,
+        "medPct": 0.49,
+        "sumPct": 606.17
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 1425,
+        "lossPct": 45.05,
+        "bigLossPct": 10.32,
+        "avgPct": 1.19,
+        "medPct": 0.74,
+        "sumPct": 1699.36,
+        "wins": 783,
+        "bigLosses": 147,
+        "winSumPct": 4788.58,
+        "lossSumPct": -3089.22
+       },
+       "test": {
+        "n": 1431,
+        "lossPct": 50.66,
+        "bigLossPct": 16.49,
+        "avgPct": -0.07,
+        "medPct": -0.08,
+        "sumPct": -100.59,
+        "wins": 706,
+        "bigLosses": 236,
+        "winSumPct": 4236.42,
+        "lossSumPct": -4337.01
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 0
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 725,
+         "lossPct": 44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.33,
+         "medPct": 0.72,
+         "sumPct": 966.72
+        },
+        "kept": {
+         "n": 322,
+         "lossPct": 46.89,
+         "bigLossPct": 4.35,
+         "avgPct": 1.2,
+         "medPct": 0.38,
+         "sumPct": 387.21
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 804,
+         "lossPct": 40.17,
+         "bigLossPct": 6.34,
+         "avgPct": 1.46,
+         "medPct": 1.15,
+         "sumPct": 1175.8
+        },
+        "kept": {
+         "n": 365,
+         "lossPct": 36.99,
+         "bigLossPct": 2.19,
+         "avgPct": 1.58,
+         "medPct": 1.13,
+         "sumPct": 577.2
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 1002,
+         "lossPct": 48.6,
+         "bigLossPct": 8.98,
+         "avgPct": 0.87,
+         "medPct": 0.19,
+         "sumPct": 874.36
+        },
+        "kept": {
+         "n": 403,
+         "lossPct": 47.89,
+         "bigLossPct": 5.71,
+         "avgPct": 0.8,
+         "medPct": 0.27,
+         "sumPct": 323.98
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 1011,
+         "lossPct": 49.16,
+         "bigLossPct": 7.12,
+         "avgPct": 0.16,
+         "medPct": 0.09,
+         "sumPct": 166.55
+        },
+        "kept": {
+         "n": 464,
+         "lossPct": 48.71,
+         "bigLossPct": 2.16,
+         "avgPct": 0.18,
+         "medPct": 0.12,
+         "sumPct": 82.33
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 1343,
+         "lossPct": 47.58,
+         "bigLossPct": 14.52,
+         "avgPct": 0.22,
+         "medPct": 0.39,
+         "sumPct": 296.52
+        },
+        "kept": {
+         "n": 476,
+         "lossPct": 40.76,
+         "bigLossPct": 5.25,
+         "avgPct": 1.05,
+         "medPct": 0.99,
+         "sumPct": 501.47
+        }
+       }
+      }
+     }
+    ]
    }
   },
   "s5divgap": {
@@ -16239,6 +18473,1123 @@
       }
      }
     ]
+   },
+   "skipSim": {
+    "cuts": {
+     "yieldMaxPct": 1.55,
+     "atrMinPct": 3.2,
+     "gapMaxPct": 1.23,
+     "gapVsReactMinPct": 8.66
+    },
+    "base": {
+     "train": {
+      "n": 1659,
+      "lossPct": 42.44,
+      "bigLossPct": 7.17,
+      "avgPct": 1.53,
+      "medPct": 1.02,
+      "sumPct": 2544.92
+     },
+     "test": {
+      "n": 1537,
+      "lossPct": 48.02,
+      "bigLossPct": 11.13,
+      "avgPct": 0.33,
+      "medPct": 0.31,
+      "sumPct": 513.24
+     }
+    },
+    "rows": [
+     {
+      "skip": "1 利回りが低い",
+      "kept": {
+       "train": {
+        "n": 1327,
+        "lossPct": 41.3,
+        "bigLossPct": 6.33,
+        "avgPct": 1.66,
+        "medPct": 1.16,
+        "sumPct": 2204.4
+       },
+       "test": {
+        "n": 1307,
+        "lossPct": 47.74,
+        "bigLossPct": 9.26,
+        "avgPct": 0.5,
+        "medPct": 0.32,
+        "sumPct": 654.33
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 332,
+        "lossPct": 46.99,
+        "bigLossPct": 10.54,
+        "avgPct": 1.03,
+        "medPct": 0.61,
+        "sumPct": 340.51,
+        "wins": 176,
+        "bigLosses": 35,
+        "winSumPct": 1075.97,
+        "lossSumPct": -735.46
+       },
+       "test": {
+        "n": 230,
+        "lossPct": 49.57,
+        "bigLossPct": 21.74,
+        "avgPct": -0.61,
+        "medPct": 0.06,
+        "sumPct": -141.1,
+        "wins": 116,
+        "bigLosses": 50,
+        "winSumPct": 732.08,
+        "lossSumPct": -873.18
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 388,
+         "lossPct": 40.46,
+         "bigLossPct": 6.19,
+         "avgPct": 1.96,
+         "medPct": 1.21,
+         "sumPct": 760.64
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 412,
+         "lossPct": 36.65,
+         "bigLossPct": 4.85,
+         "avgPct": 2.02,
+         "medPct": 1.53,
+         "sumPct": 830.72
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 537,
+         "lossPct": 45.44,
+         "bigLossPct": 7.45,
+         "avgPct": 1.2,
+         "medPct": 0.87,
+         "sumPct": 644.27
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 550,
+         "lossPct": 48.18,
+         "bigLossPct": 4.91,
+         "avgPct": 0.39,
+         "medPct": 0.23,
+         "sumPct": 216.46
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 746,
+         "lossPct": 47.45,
+         "bigLossPct": 12.47,
+         "avgPct": 0.56,
+         "medPct": 0.38,
+         "sumPct": 415.63
+        }
+       }
+      }
+     },
+     {
+      "skip": "2 値動きが荒い",
+      "kept": {
+       "train": {
+        "n": 1328,
+        "lossPct": 42.32,
+        "bigLossPct": 5.42,
+        "avgPct": 1.35,
+        "medPct": 0.94,
+        "sumPct": 1786.68
+       },
+       "test": {
+        "n": 1089,
+        "lossPct": 45.18,
+        "bigLossPct": 5.88,
+        "avgPct": 0.75,
+        "medPct": 0.53,
+        "sumPct": 820.59
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 331,
+        "lossPct": 42.9,
+        "bigLossPct": 14.2,
+        "avgPct": 2.29,
+        "medPct": 1.8,
+        "sumPct": 758.24,
+        "wins": 189,
+        "bigLosses": 47,
+        "winSumPct": 1547.18,
+        "lossSumPct": -788.94
+       },
+       "test": {
+        "n": 448,
+        "lossPct": 54.91,
+        "bigLossPct": 23.88,
+        "avgPct": -0.69,
+        "medPct": -1.06,
+        "sumPct": -307.36,
+        "wins": 202,
+        "bigLosses": 107,
+        "winSumPct": 1545.45,
+        "lossSumPct": -1852.81
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 0
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 375,
+         "lossPct": 40.53,
+         "bigLossPct": 4.27,
+         "avgPct": 1.78,
+         "medPct": 1.16,
+         "sumPct": 666.39
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 443,
+         "lossPct": 37.7,
+         "bigLossPct": 3.84,
+         "avgPct": 1.57,
+         "medPct": 1.26,
+         "sumPct": 693.61
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 518,
+         "lossPct": 47.49,
+         "bigLossPct": 7.53,
+         "avgPct": 0.88,
+         "medPct": 0.32,
+         "sumPct": 455.74
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 526,
+         "lossPct": 48.48,
+         "bigLossPct": 4.56,
+         "avgPct": 0.35,
+         "medPct": 0.19,
+         "sumPct": 185.54
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 555,
+         "lossPct": 42.16,
+         "bigLossPct": 7.21,
+         "avgPct": 1.09,
+         "medPct": 0.9,
+         "sumPct": 605.99
+        }
+       }
+      }
+     },
+     {
+      "skip": "3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 1326,
+        "lossPct": 42.91,
+        "bigLossPct": 8.22,
+        "avgPct": 1.56,
+        "medPct": 1.02,
+        "sumPct": 2063.81
+       },
+       "test": {
+        "n": 1160,
+        "lossPct": 47.59,
+        "bigLossPct": 11.47,
+        "avgPct": 0.57,
+        "medPct": 0.35,
+        "sumPct": 655.57
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 333,
+        "lossPct": 40.54,
+        "bigLossPct": 3,
+        "avgPct": 1.44,
+        "medPct": 0.98,
+        "sumPct": 481.1,
+        "wins": 198,
+        "bigLosses": 10,
+        "winSumPct": 874.01,
+        "lossSumPct": -392.9
+       },
+       "test": {
+        "n": 377,
+        "lossPct": 49.34,
+        "bigLossPct": 10.08,
+        "avgPct": -0.38,
+        "medPct": 0.08,
+        "sumPct": -142.33,
+        "wins": 191,
+        "bigLosses": 38,
+        "winSumPct": 700.82,
+        "lossSumPct": -843.15
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 396,
+         "lossPct": 40.91,
+         "bigLossPct": 7.58,
+         "avgPct": 1.92,
+         "medPct": 1.49,
+         "sumPct": 761.39
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 422,
+         "lossPct": 38.86,
+         "bigLossPct": 6.4,
+         "avgPct": 1.86,
+         "medPct": 1.3,
+         "sumPct": 784.17
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 520,
+         "lossPct": 47.5,
+         "bigLossPct": 9.81,
+         "avgPct": 1.13,
+         "medPct": 0.46,
+         "sumPct": 586.57
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 473,
+         "lossPct": 47.57,
+         "bigLossPct": 6.77,
+         "avgPct": 0.55,
+         "medPct": 0.28,
+         "sumPct": 259.22
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 674,
+         "lossPct": 47.77,
+         "bigLossPct": 14.99,
+         "avgPct": 0.5,
+         "medPct": 0.41,
+         "sumPct": 337.03
+        }
+       }
+      }
+     },
+     {
+      "skip": "4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 1328,
+        "lossPct": 43.15,
+        "bigLossPct": 6.7,
+        "avgPct": 1.22,
+        "medPct": 0.85,
+        "sumPct": 1618.43
+       },
+       "test": {
+        "n": 1193,
+        "lossPct": 48.03,
+        "bigLossPct": 9.05,
+        "avgPct": 0.14,
+        "medPct": 0.24,
+        "sumPct": 164.38
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 331,
+        "lossPct": 39.58,
+        "bigLossPct": 9.06,
+        "avgPct": 2.8,
+        "medPct": 1.95,
+        "sumPct": 926.49,
+        "wins": 200,
+        "bigLosses": 30,
+        "winSumPct": 1571.69,
+        "lossSumPct": -645.21
+       },
+       "test": {
+        "n": 344,
+        "lossPct": 47.97,
+        "bigLossPct": 18.31,
+        "avgPct": 1.01,
+        "medPct": 0.59,
+        "sumPct": 348.86,
+        "wins": 179,
+        "bigLosses": 63,
+        "winSumPct": 1427.68,
+        "lossSumPct": -1078.82
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 405,
+         "lossPct": 42.72,
+         "bigLossPct": 7.41,
+         "avgPct": 1.43,
+         "medPct": 0.82,
+         "sumPct": 580.13
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 443,
+         "lossPct": 38.83,
+         "bigLossPct": 4.97,
+         "avgPct": 1.47,
+         "medPct": 1.15,
+         "sumPct": 650.47
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 491,
+         "lossPct": 47.05,
+         "bigLossPct": 7.33,
+         "avgPct": 0.93,
+         "medPct": 0.32,
+         "sumPct": 457.51
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 515,
+         "lossPct": 48.35,
+         "bigLossPct": 5.44,
+         "avgPct": 0.09,
+         "medPct": 0.18,
+         "sumPct": 45.38
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 666,
+         "lossPct": 48.05,
+         "bigLossPct": 12.01,
+         "avgPct": 0.09,
+         "medPct": 0.32,
+         "sumPct": 58.31
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 1045,
+        "lossPct": 41.34,
+        "bigLossPct": 7.18,
+        "avgPct": 1.72,
+        "medPct": 1.27,
+        "sumPct": 1793.68
+       },
+       "test": {
+        "n": 974,
+        "lossPct": 47.23,
+        "bigLossPct": 9.55,
+        "avgPct": 0.75,
+        "medPct": 0.37,
+        "sumPct": 726.81
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 614,
+        "lossPct": 44.3,
+        "bigLossPct": 7.17,
+        "avgPct": 1.22,
+        "medPct": 0.77,
+        "sumPct": 751.24,
+        "wins": 342,
+        "bigLosses": 44,
+        "winSumPct": 1809.23,
+        "lossSumPct": -1057.99
+       },
+       "test": {
+        "n": 563,
+        "lossPct": 49.38,
+        "bigLossPct": 13.85,
+        "avgPct": -0.38,
+        "medPct": 0.11,
+        "sumPct": -213.58,
+        "wins": 285,
+        "bigLosses": 78,
+        "winSumPct": 1329.21,
+        "lossSumPct": -1542.79
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 301,
+         "lossPct": 39.87,
+         "bigLossPct": 6.31,
+         "avgPct": 2.16,
+         "medPct": 1.56,
+         "sumPct": 649.09
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 328,
+         "lossPct": 36.28,
+         "bigLossPct": 5.79,
+         "avgPct": 2.04,
+         "medPct": 1.55,
+         "sumPct": 670.24
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 424,
+         "lossPct": 46.23,
+         "bigLossPct": 8.49,
+         "avgPct": 1.2,
+         "medPct": 0.82,
+         "sumPct": 508.84
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 395,
+         "lossPct": 47.34,
+         "bigLossPct": 5.57,
+         "avgPct": 0.55,
+         "medPct": 0.28,
+         "sumPct": 215.67
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 570,
+         "lossPct": 47.19,
+         "bigLossPct": 12.46,
+         "avgPct": 0.85,
+         "medPct": 0.43,
+         "sumPct": 485.64
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 794,
+        "lossPct": 42.19,
+        "bigLossPct": 6.68,
+        "avgPct": 1.4,
+        "medPct": 1.02,
+        "sumPct": 1114.47
+       },
+       "test": {
+        "n": 712,
+        "lossPct": 47.19,
+        "bigLossPct": 7.3,
+        "avgPct": 0.48,
+        "medPct": 0.31,
+        "sumPct": 344.84
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 865,
+        "lossPct": 42.66,
+        "bigLossPct": 7.63,
+        "avgPct": 1.65,
+        "medPct": 1,
+        "sumPct": 1430.45,
+        "wins": 496,
+        "bigLosses": 66,
+        "winSumPct": 2980.1,
+        "lossSumPct": -1549.65
+       },
+       "test": {
+        "n": 825,
+        "lossPct": 48.73,
+        "bigLossPct": 14.42,
+        "avgPct": 0.2,
+        "medPct": 0.24,
+        "sumPct": 168.4,
+        "wins": 423,
+        "bigLosses": 119,
+        "winSumPct": 2439.05,
+        "lossSumPct": -2270.65
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 238,
+         "lossPct": 42.02,
+         "bigLossPct": 6.72,
+         "avgPct": 1.77,
+         "medPct": 1.03,
+         "sumPct": 420.83
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 262,
+         "lossPct": 35.88,
+         "bigLossPct": 4.96,
+         "avgPct": 1.72,
+         "medPct": 1.33,
+         "sumPct": 449.49
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 300,
+         "lossPct": 47.67,
+         "bigLossPct": 7.67,
+         "avgPct": 0.91,
+         "medPct": 0.32,
+         "sumPct": 273.22
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 297,
+         "lossPct": 47.14,
+         "bigLossPct": 4.04,
+         "avgPct": 0.36,
+         "medPct": 0.23,
+         "sumPct": 106.25
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 408,
+         "lossPct": 47.3,
+         "bigLossPct": 9.8,
+         "avgPct": 0.54,
+         "medPct": 0.38,
+         "sumPct": 218.5
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・2 値動きが荒い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 682,
+        "lossPct": 42.08,
+        "bigLossPct": 5.28,
+        "avgPct": 1.37,
+        "medPct": 1,
+        "sumPct": 936.88
+       },
+       "test": {
+        "n": 545,
+        "lossPct": 44.04,
+        "bigLossPct": 3.3,
+        "avgPct": 1.02,
+        "medPct": 0.54,
+        "sumPct": 555.68
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 977,
+        "lossPct": 42.68,
+        "bigLossPct": 8.5,
+        "avgPct": 1.65,
+        "medPct": 1.02,
+        "sumPct": 1608.04,
+        "wins": 560,
+        "bigLosses": 83,
+        "winSumPct": 3440.93,
+        "lossSumPct": -1832.89
+       },
+       "test": {
+        "n": 992,
+        "lossPct": 50.2,
+        "bigLossPct": 15.42,
+        "avgPct": -0.04,
+        "medPct": -0.01,
+        "sumPct": -42.44,
+        "wins": 494,
+        "bigLosses": 153,
+        "winSumPct": 2851.2,
+        "lossSumPct": -2893.65
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 1,
+         "lossPct": 100,
+         "bigLossPct": 100,
+         "avgPct": -8.99,
+         "medPct": -8.99,
+         "sumPct": -8.99
+        },
+        "kept": {
+         "n": 0
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 495,
+         "lossPct": 41.21,
+         "bigLossPct": 7.07,
+         "avgPct": 1.79,
+         "medPct": 1.21,
+         "sumPct": 886.19
+        },
+        "kept": {
+         "n": 197,
+         "lossPct": 42.64,
+         "bigLossPct": 4.57,
+         "avgPct": 1.77,
+         "medPct": 0.98,
+         "sumPct": 347.93
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 530,
+         "lossPct": 38.68,
+         "bigLossPct": 5.47,
+         "avgPct": 1.83,
+         "medPct": 1.31,
+         "sumPct": 971.81
+        },
+        "kept": {
+         "n": 237,
+         "lossPct": 33.76,
+         "bigLossPct": 3.8,
+         "avgPct": 1.64,
+         "medPct": 1.41,
+         "sumPct": 389.8
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 648,
+         "lossPct": 46.3,
+         "bigLossPct": 8.49,
+         "avgPct": 1.16,
+         "medPct": 0.57,
+         "sumPct": 751.97
+        },
+        "kept": {
+         "n": 254,
+         "lossPct": 49.21,
+         "bigLossPct": 7.09,
+         "avgPct": 0.88,
+         "medPct": 0.07,
+         "sumPct": 224.38
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 647,
+         "lossPct": 48.38,
+         "bigLossPct": 6.49,
+         "avgPct": 0.34,
+         "medPct": 0.19,
+         "sumPct": 221.08
+        },
+        "kept": {
+         "n": 253,
+         "lossPct": 47.04,
+         "bigLossPct": 3.16,
+         "avgPct": 0.38,
+         "medPct": 0.23,
+         "sumPct": 97.32
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 875,
+         "lossPct": 47.89,
+         "bigLossPct": 14.63,
+         "avgPct": 0.27,
+         "medPct": 0.38,
+         "sumPct": 236.09
+        },
+        "kept": {
+         "n": 286,
+         "lossPct": 41.61,
+         "bigLossPct": 3.5,
+         "avgPct": 1.51,
+         "medPct": 0.79,
+         "sumPct": 433.13
+        }
+       }
+      }
+     }
+    ]
    }
   },
   "s5earn": {
@@ -20809,6 +24160,1123 @@
        "mktDownShare": 13.65,
        "day1Pct": 0.34,
        "day2toEndPct": 0.93
+      }
+     }
+    ]
+   },
+   "skipSim": {
+    "cuts": {
+     "yieldMaxPct": null,
+     "atrMinPct": 3.63,
+     "gapMaxPct": -0.49,
+     "gapVsReactMinPct": 7.02
+    },
+    "base": {
+     "train": {
+      "n": 915,
+      "lossPct": 47.1,
+      "bigLossPct": 10.16,
+      "avgPct": 1.16,
+      "medPct": 0.44,
+      "sumPct": 1061.24
+     },
+     "test": {
+      "n": 828,
+      "lossPct": 45.29,
+      "bigLossPct": 14.01,
+      "avgPct": 1.07,
+      "medPct": 0.72,
+      "sumPct": 887.45
+     }
+    },
+    "rows": [
+     {
+      "skip": "1 利回りが低い",
+      "kept": {
+       "train": {
+        "n": 915,
+        "lossPct": 47.1,
+        "bigLossPct": 10.16,
+        "avgPct": 1.16,
+        "medPct": 0.44,
+        "sumPct": 1061.24
+       },
+       "test": {
+        "n": 828,
+        "lossPct": 45.29,
+        "bigLossPct": 14.01,
+        "avgPct": 1.07,
+        "medPct": 0.72,
+        "sumPct": 887.45
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 0,
+        "wins": 0,
+        "bigLosses": 0,
+        "winSumPct": 0,
+        "lossSumPct": 0
+       },
+       "test": {
+        "n": 0,
+        "wins": 0,
+        "bigLosses": 0,
+        "winSumPct": 0,
+        "lossSumPct": 0
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        }
+       }
+      }
+     },
+     {
+      "skip": "2 値動きが荒い",
+      "kept": {
+       "train": {
+        "n": 733,
+        "lossPct": 45.84,
+        "bigLossPct": 6.41,
+        "avgPct": 1.08,
+        "medPct": 0.52,
+        "sumPct": 794.01
+       },
+       "test": {
+        "n": 546,
+        "lossPct": 41.76,
+        "bigLossPct": 6.41,
+        "avgPct": 1.24,
+        "medPct": 1,
+        "sumPct": 678.16
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 182,
+        "lossPct": 52.2,
+        "bigLossPct": 25.27,
+        "avgPct": 1.47,
+        "medPct": -0.55,
+        "sumPct": 267.23,
+        "wins": 87,
+        "bigLosses": 46,
+        "winSumPct": 970.98,
+        "lossSumPct": -703.75
+       },
+       "test": {
+        "n": 282,
+        "lossPct": 52.13,
+        "bigLossPct": 28.72,
+        "avgPct": 0.74,
+        "medPct": -0.77,
+        "sumPct": 209.29,
+        "wins": 135,
+        "bigLosses": 81,
+        "winSumPct": 1505.58,
+        "lossSumPct": -1296.29
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 0,
+         "bigLossPct": 0,
+         "avgPct": 3.25,
+         "medPct": 3.25,
+         "sumPct": 3.25
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 224,
+         "lossPct": 39.73,
+         "bigLossPct": 5.8,
+         "avgPct": 1.95,
+         "medPct": 1.44,
+         "sumPct": 437.81
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 274,
+         "lossPct": 44.89,
+         "bigLossPct": 4.38,
+         "avgPct": 0.79,
+         "medPct": 0.48,
+         "sumPct": 216.15
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 240,
+         "lossPct": 52.08,
+         "bigLossPct": 9.58,
+         "avgPct": 0.63,
+         "medPct": -0.2,
+         "sumPct": 150.38
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 275,
+         "lossPct": 46.55,
+         "bigLossPct": 5.45,
+         "avgPct": 0.42,
+         "medPct": 0.4,
+         "sumPct": 116.37
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 265,
+         "lossPct": 37.36,
+         "bigLossPct": 7.17,
+         "avgPct": 2.07,
+         "medPct": 1.64,
+         "sumPct": 548.21
+        }
+       }
+      }
+     },
+     {
+      "skip": "3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 731,
+        "lossPct": 44.73,
+        "bigLossPct": 9.85,
+        "avgPct": 1.51,
+        "medPct": 0.7,
+        "sumPct": 1106.3
+       },
+       "test": {
+        "n": 652,
+        "lossPct": 44.48,
+        "bigLossPct": 13.65,
+        "avgPct": 1.38,
+        "medPct": 0.74,
+        "sumPct": 897.66
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 184,
+        "lossPct": 56.52,
+        "bigLossPct": 11.41,
+        "avgPct": -0.24,
+        "medPct": -0.56,
+        "sumPct": -45.06,
+        "wins": 80,
+        "bigLosses": 21,
+        "winSumPct": 434.67,
+        "lossSumPct": -479.73
+       },
+       "test": {
+        "n": 176,
+        "lossPct": 48.3,
+        "bigLossPct": 15.34,
+        "avgPct": -0.06,
+        "medPct": 0.46,
+        "sumPct": -10.21,
+        "wins": 91,
+        "bigLosses": 27,
+        "winSumPct": 526.66,
+        "lossSumPct": -536.87
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 235,
+         "lossPct": 39.15,
+         "bigLossPct": 11.06,
+         "avgPct": 2.29,
+         "medPct": 1.72,
+         "sumPct": 537.31
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 269,
+         "lossPct": 43.87,
+         "bigLossPct": 6.69,
+         "avgPct": 1.11,
+         "medPct": 0.63,
+         "sumPct": 299.22
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 234,
+         "lossPct": 50,
+         "bigLossPct": 11.97,
+         "avgPct": 1.38,
+         "medPct": -0.02,
+         "sumPct": 322.09
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 293,
+         "lossPct": 48.81,
+         "bigLossPct": 11.6,
+         "avgPct": 0.71,
+         "medPct": 0.22,
+         "sumPct": 207.58
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 349,
+         "lossPct": 41.55,
+         "bigLossPct": 15.19,
+         "avgPct": 1.89,
+         "medPct": 1.62,
+         "sumPct": 659.39
+        }
+       }
+      }
+     },
+     {
+      "skip": "4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 733,
+        "lossPct": 48.7,
+        "bigLossPct": 10.1,
+        "avgPct": 0.68,
+        "medPct": 0.18,
+        "sumPct": 495.54
+       },
+       "test": {
+        "n": 656,
+        "lossPct": 45.73,
+        "bigLossPct": 13.11,
+        "avgPct": 0.68,
+        "medPct": 0.65,
+        "sumPct": 447.62
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 182,
+        "lossPct": 40.66,
+        "bigLossPct": 10.44,
+        "avgPct": 3.11,
+        "medPct": 1.57,
+        "sumPct": 565.7,
+        "wins": 108,
+        "bigLosses": 19,
+        "winSumPct": 985.3,
+        "lossSumPct": -419.59
+       },
+       "test": {
+        "n": 172,
+        "lossPct": 43.6,
+        "bigLossPct": 17.44,
+        "avgPct": 2.56,
+        "medPct": 1.36,
+        "sumPct": 439.83,
+        "wins": 97,
+        "bigLosses": 30,
+        "winSumPct": 970.65,
+        "lossSumPct": -530.82
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 233,
+         "lossPct": 46.78,
+         "bigLossPct": 12.02,
+         "avgPct": 0.95,
+         "medPct": 0.63,
+         "sumPct": 221.6
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 270,
+         "lossPct": 44.81,
+         "bigLossPct": 7.41,
+         "avgPct": 0.53,
+         "medPct": 0.48,
+         "sumPct": 143.6
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 236,
+         "lossPct": 53.81,
+         "bigLossPct": 11.02,
+         "avgPct": 0.74,
+         "medPct": -0.5,
+         "sumPct": 175.48
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 299,
+         "lossPct": 47.16,
+         "bigLossPct": 10.03,
+         "avgPct": 0.41,
+         "medPct": 0.4,
+         "sumPct": 121.83
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 348,
+         "lossPct": 45.11,
+         "bigLossPct": 15.52,
+         "avgPct": 0.87,
+         "medPct": 0.99,
+         "sumPct": 302.28
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い",
+      "kept": {
+       "train": {
+        "n": 731,
+        "lossPct": 44.73,
+        "bigLossPct": 9.85,
+        "avgPct": 1.51,
+        "medPct": 0.7,
+        "sumPct": 1106.3
+       },
+       "test": {
+        "n": 652,
+        "lossPct": 44.48,
+        "bigLossPct": 13.65,
+        "avgPct": 1.38,
+        "medPct": 0.74,
+        "sumPct": 897.66
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 184,
+        "lossPct": 56.52,
+        "bigLossPct": 11.41,
+        "avgPct": -0.24,
+        "medPct": -0.56,
+        "sumPct": -45.06,
+        "wins": 80,
+        "bigLosses": 21,
+        "winSumPct": 434.67,
+        "lossSumPct": -479.73
+       },
+       "test": {
+        "n": 176,
+        "lossPct": 48.3,
+        "bigLossPct": 15.34,
+        "avgPct": -0.06,
+        "medPct": 0.46,
+        "sumPct": -10.21,
+        "wins": 91,
+        "bigLosses": 27,
+        "winSumPct": 526.66,
+        "lossSumPct": -536.87
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 235,
+         "lossPct": 39.15,
+         "bigLossPct": 11.06,
+         "avgPct": 2.29,
+         "medPct": 1.72,
+         "sumPct": 537.31
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 269,
+         "lossPct": 43.87,
+         "bigLossPct": 6.69,
+         "avgPct": 1.11,
+         "medPct": 0.63,
+         "sumPct": 299.22
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 234,
+         "lossPct": 50,
+         "bigLossPct": 11.97,
+         "avgPct": 1.38,
+         "medPct": -0.02,
+         "sumPct": 322.09
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 293,
+         "lossPct": 48.81,
+         "bigLossPct": 11.6,
+         "avgPct": 0.71,
+         "medPct": 0.22,
+         "sumPct": 207.58
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 349,
+         "lossPct": 41.55,
+         "bigLossPct": 15.19,
+         "avgPct": 1.89,
+         "medPct": 1.62,
+         "sumPct": 659.39
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 549,
+        "lossPct": 46.08,
+        "bigLossPct": 9.65,
+        "avgPct": 0.98,
+        "medPct": 0.48,
+        "sumPct": 540.6
+       },
+       "test": {
+        "n": 482,
+        "lossPct": 45.02,
+        "bigLossPct": 12.45,
+        "avgPct": 0.91,
+        "medPct": 0.65,
+        "sumPct": 437.41
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 366,
+        "lossPct": 48.63,
+        "bigLossPct": 10.93,
+        "avgPct": 1.42,
+        "medPct": 0.37,
+        "sumPct": 520.64,
+        "wins": 188,
+        "bigLosses": 40,
+        "winSumPct": 1419.96,
+        "lossSumPct": -899.32
+       },
+       "test": {
+        "n": 346,
+        "lossPct": 45.66,
+        "bigLossPct": 16.18,
+        "avgPct": 1.3,
+        "medPct": 0.82,
+        "sumPct": 450.04,
+        "wins": 188,
+        "bigLosses": 56,
+        "winSumPct": 1497.31,
+        "lossSumPct": -1047.27
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 179,
+         "lossPct": 42.46,
+         "bigLossPct": 10.61,
+         "avgPct": 1.51,
+         "medPct": 1.12,
+         "sumPct": 271.17
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 203,
+         "lossPct": 43.84,
+         "bigLossPct": 6.9,
+         "avgPct": 0.53,
+         "medPct": 0.46,
+         "sumPct": 108.34
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 172,
+         "lossPct": 50.58,
+         "bigLossPct": 11.05,
+         "avgPct": 1.25,
+         "medPct": -0.05,
+         "sumPct": 215.63
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 212,
+         "lossPct": 46.7,
+         "bigLossPct": 8.96,
+         "avgPct": 0.56,
+         "medPct": 0.36,
+         "sumPct": 119.56
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 262,
+         "lossPct": 44.66,
+         "bigLossPct": 15.27,
+         "avgPct": 1.09,
+         "medPct": 1.1,
+         "sumPct": 284.95
+        }
+       }
+      }
+     },
+     {
+      "skip": "1 利回りが低い・2 値動きが荒い・3 寄りが弱い・4 寄りが発表日より上げ過ぎ",
+      "kept": {
+       "train": {
+        "n": 467,
+        "lossPct": 44.54,
+        "bigLossPct": 6.64,
+        "avgPct": 0.91,
+        "medPct": 0.59,
+        "sumPct": 424
+       },
+       "test": {
+        "n": 353,
+        "lossPct": 41.93,
+        "bigLossPct": 7.08,
+        "avgPct": 1.13,
+        "medPct": 0.89,
+        "sumPct": 398.79
+       }
+      },
+      "skipped": {
+       "train": {
+        "n": 448,
+        "lossPct": 49.78,
+        "bigLossPct": 13.84,
+        "avgPct": 1.42,
+        "medPct": 0.04,
+        "sumPct": 637.24,
+        "wins": 225,
+        "bigLosses": 62,
+        "winSumPct": 1854.34,
+        "lossSumPct": -1217.1
+       },
+       "test": {
+        "n": 475,
+        "lossPct": 47.79,
+        "bigLossPct": 19.16,
+        "avgPct": 1.03,
+        "medPct": 0.42,
+        "sumPct": 488.66,
+        "wins": 248,
+        "bigLosses": 91,
+        "winSumPct": 2110.54,
+        "lossSumPct": -1621.87
+       }
+      },
+      "byYear": {
+       "2021": {
+        "base": {
+         "n": 3,
+         "lossPct": 66.67,
+         "bigLossPct": 66.67,
+         "avgPct": -7.21,
+         "medPct": -8.99,
+         "sumPct": -21.63
+        },
+        "kept": {
+         "n": 1,
+         "lossPct": 0,
+         "bigLossPct": 0,
+         "avgPct": 3.25,
+         "medPct": 3.25,
+         "sumPct": 3.25
+        }
+       },
+       "2022": {
+        "base": {
+         "n": 289,
+         "lossPct": 43.25,
+         "bigLossPct": 12.11,
+         "avgPct": 1.69,
+         "medPct": 1.12,
+         "sumPct": 487.75
+        },
+        "kept": {
+         "n": 151,
+         "lossPct": 38.41,
+         "bigLossPct": 6.62,
+         "avgPct": 1.79,
+         "medPct": 1.45,
+         "sumPct": 270.08
+        }
+       },
+       "2023": {
+        "base": {
+         "n": 336,
+         "lossPct": 44.64,
+         "bigLossPct": 7.14,
+         "avgPct": 1,
+         "medPct": 0.6,
+         "sumPct": 334.48
+        },
+        "kept": {
+         "n": 174,
+         "lossPct": 41.95,
+         "bigLossPct": 4.02,
+         "avgPct": 0.86,
+         "medPct": 0.6,
+         "sumPct": 149.2
+        }
+       },
+       "2024": {
+        "base": {
+         "n": 298,
+         "lossPct": 52.68,
+         "bigLossPct": 11.74,
+         "avgPct": 0.95,
+         "medPct": -0.2,
+         "sumPct": 281.94
+        },
+        "kept": {
+         "n": 145,
+         "lossPct": 53.1,
+         "bigLossPct": 9.66,
+         "avgPct": 0.12,
+         "medPct": -0.46,
+         "sumPct": 17.26
+        }
+       },
+       "2025": {
+        "base": {
+         "n": 382,
+         "lossPct": 48.95,
+         "bigLossPct": 12.04,
+         "avgPct": 0.5,
+         "medPct": 0.22,
+         "sumPct": 189.43
+        },
+        "kept": {
+         "n": 169,
+         "lossPct": 44.38,
+         "bigLossPct": 4.73,
+         "avgPct": 0.67,
+         "medPct": 0.54,
+         "sumPct": 113.19
+        }
+       },
+       "2026": {
+        "base": {
+         "n": 435,
+         "lossPct": 42.53,
+         "bigLossPct": 15.4,
+         "avgPct": 1.56,
+         "medPct": 1.54,
+         "sumPct": 676.71
+        },
+        "kept": {
+         "n": 180,
+         "lossPct": 40.56,
+         "bigLossPct": 9.44,
+         "avgPct": 1.5,
+         "medPct": 1.47,
+         "sumPct": 269.8
+        }
+       }
       }
      }
     ]
