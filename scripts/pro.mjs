@@ -887,7 +887,33 @@ try {
       pairs.push({ a: danger[a].name + '：' + danger[a].label, b: danger[b].name + '：' + danger[b].label, train: stats(x, st.ex, st.big), test: stats(y, st.ex, st.big) });
     }
     pairs.sort((x, y) => Math.min(y.train.bigLossPct, y.test.bigLossPct) - Math.min(x.train.bigLossPct, x.test.bigLossPct));
-    out.strategies[sk] = { name: st.name, bigLossLine: p2(st.big), base, losers, winners, danger: danger.map(({ flt, ...d }) => d), skipAny, byHits, pairs: pairs.slice(0, 15), features: feats };
+    // 2026-12-14 オーナーの依頼：負けやすい場面1〜4（利回り低い・値動き荒い・寄りが弱い・寄りが上げ過ぎ）を見送ったら。区切りは前半の5分位
+    const qcut = (fk, q) => { const v = tr.map((t) => t.f[fk]).filter(Number.isFinite).sort((x, y) => x - y); return v.length >= 200 ? v[Math.floor(v.length * q)] : NaN; };
+    const cYield = qcut('yield', 0.2), cAtr = qcut('atr', 0.8), cGap = qcut('gap', 0.2), cGvr = qcut('gapVsReact', 0.8);
+    const C4 = {
+      c1: { name: '1 利回りが低い', f: (t) => t.f.yield <= cYield },
+      c2: { name: '2 値動きが荒い', f: (t) => t.f.atr > cAtr },
+      c3: { name: '3 寄りが弱い', f: (t) => t.f.gap <= cGap },
+      c4: { name: '4 寄りが発表日より上げ過ぎ', f: (t) => t.f.gapVsReact > cGvr },
+    };
+    const combos = [['c1'], ['c2'], ['c3'], ['c4'], ['c1', 'c3'], ['c1', 'c3', 'c4'], ['c1', 'c2', 'c3', 'c4']];
+    const skipSim = { cuts: { yieldMaxPct: p2(cYield), atrMinPct: p2(cAtr), gapMaxPct: p2(cGap), gapVsReactMinPct: p2(cGvr) }, base, rows: [] };
+    for (const cb of combos) {
+      const hit = (t) => cb.some((k) => C4[k].f(t));
+      const row = { skip: cb.map((k) => C4[k].name).join('・'), kept: { train: stats(tr.filter((t) => !hit(t)), st.ex, st.big), test: stats(te.filter((t) => !hit(t)), st.ex, st.big) },
+        skipped: { train: stats(tr.filter(hit), st.ex, st.big), test: stats(te.filter(hit), st.ex, st.big) } };
+      // 見送った取引のうち、勝っていた取引の数（失う勝ち）と大負けの数（避けた大負け）
+      for (const h of ['train', 'test']) {
+        const S = (h === 'train' ? tr : te).filter(hit).map((t) => t.out[st.ex].ret);
+        row.skipped[h].wins = S.filter((x) => x > 0).length; row.skipped[h].bigLosses = S.filter((x) => x <= st.big).length;
+        row.skipped[h].winSumPct = p2(S.filter((x) => x > 0).reduce((a, x) => a + x, 0)); row.skipped[h].lossSumPct = p2(S.filter((x) => x < 0).reduce((a, x) => a + x, 0));
+      }
+      // 年ごと（見送り後と基準）
+      row.byYear = {};
+      for (const y of [...new Set(A.map((t) => t.year))].sort()) { const Y = A.filter((t) => t.year === y); row.byYear[y] = { base: stats(Y, st.ex, st.big), kept: stats(Y.filter((t) => !hit(t)), st.ex, st.big) }; }
+      skipSim.rows.push(row);
+    }
+    out.strategies[sk] = { name: st.name, bigLossLine: p2(st.big), base, losers, winners, danger: danger.map(({ flt, ...d }) => d), skipAny, byHits, pairs: pairs.slice(0, 15), features: feats, skipSim };
   }
   fs.writeFileSync(path.join(OUT, 'failmap-jp.json'), JSON.stringify({ generatedAt: new Date().toISOString(), periods: result.periods, vixDays: VX.size,
     note: '今のルールの負けを、買う時点で分かる条件で分けた。区切りは前半の5分位。危ない場面＝前半・後半とも、負けの割合が全体+5ポイント以上・大負け（デイトレ-3%以下、5日-7%以下）の割合が全体の1.3倍以上・平均が全体より低い（デイトレ0.2%、5日0.4%）。shape：寄り→高値・安値・引けの平均、mktDuringPct＝持っている間の市場全体、vsMktPct＝市場全体との差、mktDownShare＝持っている間に市場全体が-2%以下だった割合、day1Pct＝買った日の寄り→引け、day2toEndPct＝買った日の引け→売る日の引け。滑り0.1%込みの損益。',
