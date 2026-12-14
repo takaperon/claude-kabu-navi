@@ -210,6 +210,7 @@ try {
     if (t.kind !== 'div_up') continue; n++;
     const R = reasonsOf(t); t.reasons = R;
     Object.assign(t.f, divReasonFeatures(byCode.get(codes[t.i]) ?? [], dates[t.d], dates[Math.max(0, t.d - 3)], dates[Math.max(0, t.d - 300)], dates[Math.max(0, t.d - 200)], secRet(sec.get(codes[t.i]), t.d), t.f.withOther));
+    t.f.secRel = secRet(sec.get(codes[t.i]), t.d); // 業種の20日の動き − 市場全体（失敗の地図で使う）
     addR(DR, '全体', t.half, t);
     for (const [kk, v] of Object.entries(R)) if (v) addR((DR[kk] ??= {}), v, t.half, t) ;
     // 組み合わせ：利益の伴い方 × 上方修正 × 業種
@@ -785,6 +786,114 @@ try {
   }, null, 1));
   status.earlyexit = { trades: P.length, beats: out.beatsBothHalves.length };
 } catch (e) { status.earlyexitError = String(e.stack ?? e.message).slice(0, 300); }
+// ---------- 失敗の地図（2026-12-14〜、オーナー「ルールはそのままで解像度を上げて。これはこうで、その結果こうなるから、この買い方をする。成功を増やすより失敗を無くしたい」） ----------
+// 今のルール（増配デイトレ・増配5日・増配＋朝高5日・上方修正＋上向き5日）の負けを、買う時点で分かる条件で分ける。
+// 区切りは前半の5分位、後半にも同じ区切り。前半・後半の両方で「負けが多く・大負けが多く・平均も悪い」場面だけを「危ない場面」とする。
+// 負けの中身も分ける：寄り→高値・安値・引け（その日の値動きの形）、市場全体のせいか・その株だけか、何日目に下げたか。
+// 公開は集計値だけ（reports-out/failmap-jp.json）。個別銘柄の値段は出さない
+try {
+  const VX = new Map();
+  try {
+    const res = await fetch('https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS', { headers: { 'User-Agent': 'kabunavi-research' }, signal: AbortSignal.timeout(30000) });
+    for (const l of (await res.text()).trim().split('\n').slice(1)) { const [dt, v] = l.split(','); if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && +v > 0) VX.set(dt, +v); }
+  } catch (e) { status.failmapVixError = e.name; }
+  const vxd = [...VX.keys()].sort();
+  const vixAt = (jp) => { let lo = 0, hi = vxd.length; while (lo < hi) { const m = (lo + hi) >> 1; if (vxd[m] < jp) lo = m + 1; else hi = m; } return lo > 0 ? VX.get(vxd[lo - 1]) : NaN; };
+  const p2 = (x) => (Number.isFinite(x) ? Math.round(x * 10000) / 100 : null);
+  const avgOf = (a) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : NaN);
+  const medOf = (a) => { if (!a.length) return NaN; const b = a.slice().sort((x, y) => x - y); const m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+  const WD = ['日', '月', '火', '水', '木', '金', '土'];
+  // 買う日の追加の特徴（その日の朝までに分かるもの）
+  for (const t of T) {
+    const raw = at(RO, t.i, t.e) > 0 ? at(RO, t.i, t.e) : at(O, t.i, t.e);
+    t.f.price = raw > 0 ? Math.log10(raw) : NaN;              // 株価の水準（調整前の始値）
+    t.f.vix = vixAt(dates[t.e]);                              // 前夜のVIX
+    t.f.wday = WD[new Date(dates[t.e] + 'T00:00:00Z').getUTCDay()];
+    t.f.month = dates[t.e].slice(5, 7);
+    t.f.gapVsReact = Number.isFinite(t.f.react0) ? t.f.gap - t.f.react0 : NaN; // 寄りの上げ − 発表日の上げ
+  }
+  const NAMES = { ...FNAME, price: '株価の水準（1株の値段、log10）', vix: '前夜のVIX（恐怖指数）', wday: '買う日の曜日', month: '買う月', gapVsReact: '寄りの上げ − 発表日の上げ', secRel: '業種の20日の動き − 市場全体',
+    withOther: '上方修正と同時（1）', withDown: '同時に下方修正（1）', nextYear: '本決算での来期予想（1）', rProfit: '利益が伴う増配（1）', rStreak: '去年も増配（1）', rNotBadPolicy: '減益なのに増配ではない（1）', rNotOutlookDown: '来期減益の予想ではない（1）', rSectorOk: '業種が弱っていない（1）' };
+  const NUM = ['yield', 'size', 'react0', 'run5', 'run20', 'ma25', 'vol20', 'atr', 'liq', 'crowd', 'mkt1', 'mkt5', 'mktTrend', 'us1', 'gap', 'mgap', 'price', 'vix', 'gapVsReact', 'secRel'];
+  const CAT = ['timing', 'wday', 'month', 'withOther', 'withDown', 'nextYear', 'rProfit', 'rStreak', 'rNotBadPolicy', 'rNotOutlookDown', 'rSectorOk'];
+  const STR = {
+    dt: { name: '増配デイトレ（寄りで買って引けで売る）', f: (t) => t.kind === 'div_up', ex: 'dt', big: -0.03, days: 1 },
+    s5div: { name: '増配・5日保有', f: (t) => t.kind === 'div_up', ex: 'h5', big: -0.07, days: 5 },
+    s5divgap: { name: '増配＋朝高・5日保有', f: (t) => t.kind === 'div_up' && t.f.gap > 0, ex: 'h5', big: -0.07, days: 5 },
+    s5earn: { name: '上方修正＋上向き・5日保有', f: (t) => t.kind === 'earn_up' && t.f.ma25 > 0, ex: 'h5', big: -0.07, days: 5 },
+  };
+  const stats = (A, ex, big) => {
+    const r = A.map((t) => t.out[ex].ret);
+    if (!r.length) return { n: 0 };
+    return { n: r.length, lossPct: p2(r.filter((x) => x < 0).length / r.length), bigLossPct: p2(r.filter((x) => x <= big).length / r.length), avgPct: p2(avgOf(r)), medPct: p2(medOf(r)), sumPct: p2(r.reduce((s, x) => s + x, 0)) };
+  };
+  // その日の値動きの形（買った日の 寄り→高値／安値／引け）と、持っている間の市場全体の動き
+  const shape = (A, days) => {
+    if (!A.length) return null;
+    const hi = [], lo = [], cl = [], mk = [], ex = [], d1 = [], rest = [];
+    for (const t of A) {
+      const o = at(O, t.i, t.e); if (!(o > 0)) continue;
+      hi.push(at(H, t.i, t.e) / o - 1); lo.push(at(L, t.i, t.e) / o - 1); cl.push(at(C, t.i, t.e) / o - 1);
+      const k = t.e + days - 1; if (k >= D) continue;
+      const m = MKTI[k] / MKTI[t.e - 1] - 1; // 前日の引け→売る日の引けの市場全体
+      const own = at(C, t.i, k) / o - 1;
+      mk.push(m); ex.push(own - m);
+      if (days > 1 && at(C, t.i, k) > 0) { d1.push(at(C, t.i, t.e) / o - 1); rest.push(at(C, t.i, k) / at(C, t.i, t.e) - 1); }
+    }
+    return { openToHighPct: p2(avgOf(hi)), openToLowPct: p2(avgOf(lo)), openToClosePct: p2(avgOf(cl)), mktDuringPct: p2(avgOf(mk)), vsMktPct: p2(avgOf(ex)), mktDownShare: p2(mk.filter((x) => x <= -0.02).length / Math.max(1, mk.length)),
+      ...(days > 1 ? { day1Pct: p2(avgOf(d1)), day2toEndPct: p2(avgOf(rest)) } : {}) };
+  };
+  const out = { strategies: {} };
+  for (const [sk, st] of Object.entries(STR)) {
+    const A = T.filter((t) => st.f(t) && t.out[st.ex] && Number.isFinite(t.out[st.ex].ret));
+    const tr = A.filter((t) => t.half === 'train'), te = A.filter((t) => t.half === 'test');
+    const base = { train: stats(tr, st.ex, st.big), test: stats(te, st.ex, st.big) };
+    // 負けた取引・大負けの中身
+    const losers = { train: shape(tr.filter((t) => t.out[st.ex].ret <= st.big), st.days), test: shape(te.filter((t) => t.out[st.ex].ret <= st.big), st.days) };
+    const winners = { train: shape(tr.filter((t) => t.out[st.ex].ret > 0), st.days), test: shape(te.filter((t) => t.out[st.ex].ret > 0), st.days) };
+    const feats = {}, danger = [];
+    const add = (fk, label, flt, lo, hi) => {
+      const a = tr.filter(flt), b = te.filter(flt);
+      if (a.length < 40 || b.length < 20) return;
+      const v = { label, lo: lo ?? null, hi: hi ?? null, train: stats(a, st.ex, st.big), test: stats(b, st.ex, st.big), shapeTrain: shape(a, st.days), shapeTest: shape(b, st.days) };
+      (feats[fk] ??= []).push(v);
+      const worse = (h) => v[h].lossPct >= base[h].lossPct + 5 && v[h].bigLossPct >= base[h].bigLossPct * 1.3 && v[h].avgPct <= base[h].avgPct - (st.days === 1 ? 0.2 : 0.4);
+      if (worse('train') && worse('test')) danger.push({ f: fk, name: NAMES[fk] ?? fk, label, lo: v.lo, hi: v.hi, flt, train: v.train, test: v.test, shapeTest: v.shapeTest });
+    };
+    for (const fk of NUM) {
+      const vals = tr.map((t) => t.f[fk]).filter(Number.isFinite).sort((x, y) => x - y);
+      if (vals.length < 200) continue;
+      const cuts = [0.2, 0.4, 0.6, 0.8].map((q) => vals[Math.floor(vals.length * q)]).filter((v, k, a) => a.indexOf(v) === k);
+      const bin = (x) => { let b = 0; while (b < cuts.length && x > cuts[b]) b++; return b; };
+      for (let b = 0; b <= cuts.length; b++) {
+        const lo = b === 0 ? vals[0] : cuts[b - 1], hi = b === cuts.length ? vals.at(-1) : cuts[b];
+        add(fk, `第${b + 1}区分（${b === 0 ? '一番低い' : b === cuts.length ? '一番高い' : '中'}）`, (t) => Number.isFinite(t.f[fk]) && bin(t.f[fk]) === b, Math.round(lo * 10000) / 10000, Math.round(hi * 10000) / 10000);
+      }
+    }
+    for (const fk of CAT) for (const v of [...new Set(tr.map((t) => t.f[fk]).filter((x) => x != null))].sort()) add(fk, String(v), (t) => t.f[fk] === v);
+    danger.sort((x, y) => (y.test.bigLossPct - base.test.bigLossPct) + (y.train.bigLossPct - base.train.bigLossPct) - (x.test.bigLossPct - base.test.bigLossPct) - (x.train.bigLossPct - base.train.bigLossPct));
+    // 危ない場面を重ねたら（2つ以上に当てはまる）、どれか1つでも当てはまったら見送る、の成績
+    const hitN = (t) => danger.reduce((s, d) => s + (d.flt(t) ? 1 : 0), 0);
+    const skipAny = { train: stats(tr.filter((t) => hitN(t) === 0), st.ex, st.big), test: stats(te.filter((t) => hitN(t) === 0), st.ex, st.big), skippedTrain: stats(tr.filter((t) => hitN(t) > 0), st.ex, st.big), skippedTest: stats(te.filter((t) => hitN(t) > 0), st.ex, st.big) };
+    const byHits = {};
+    for (const h of [0, 1, 2, 3]) byHits[h === 3 ? '3以上' : String(h)] = { train: stats(tr.filter((t) => (h === 3 ? hitN(t) >= 3 : hitN(t) === h)), st.ex, st.big), test: stats(te.filter((t) => (h === 3 ? hitN(t) >= 3 : hitN(t) === h)), st.ex, st.big) };
+    // 危ない場面どうしの組み合わせ（両方に当てはまる時）
+    const pairs = [];
+    for (let a = 0; a < danger.length; a++) for (let b = a + 1; b < danger.length; b++) {
+      if (danger[a].f === danger[b].f) continue;
+      const f2 = (t) => danger[a].flt(t) && danger[b].flt(t);
+      const x = tr.filter(f2), y = te.filter(f2);
+      if (x.length < 20 || y.length < 10) continue;
+      pairs.push({ a: danger[a].name + '：' + danger[a].label, b: danger[b].name + '：' + danger[b].label, train: stats(x, st.ex, st.big), test: stats(y, st.ex, st.big) });
+    }
+    pairs.sort((x, y) => Math.min(y.train.bigLossPct, y.test.bigLossPct) - Math.min(x.train.bigLossPct, x.test.bigLossPct));
+    out.strategies[sk] = { name: st.name, bigLossLine: p2(st.big), base, losers, winners, danger: danger.map(({ flt, ...d }) => d), skipAny, byHits, pairs: pairs.slice(0, 15), features: feats };
+  }
+  fs.writeFileSync(path.join(OUT, 'failmap-jp.json'), JSON.stringify({ generatedAt: new Date().toISOString(), periods: result.periods, vixDays: VX.size,
+    note: '今のルールの負けを、買う時点で分かる条件で分けた。区切りは前半の5分位。危ない場面＝前半・後半とも、負けの割合が全体+5ポイント以上・大負け（デイトレ-3%以下、5日-7%以下）の割合が全体の1.3倍以上・平均が全体より低い（デイトレ0.2%、5日0.4%）。shape：寄り→高値・安値・引けの平均、mktDuringPct＝持っている間の市場全体、vsMktPct＝市場全体との差、mktDownShare＝持っている間に市場全体が-2%以下だった割合、day1Pct＝買った日の寄り→引け、day2toEndPct＝買った日の引け→売る日の引け。滑り0.1%込みの損益。',
+    names: NAMES, ...out }, null, 1));
+  status.failmap = Object.fromEntries(Object.entries(out.strategies).map(([k, v]) => [k, v.danger.length]));
+} catch (e) { status.failmapError = String(e.stack ?? e.message).slice(0, 300); }
 // 仮想売買（scripts/paper.mjs）が使う「効く特徴」の選び方を保存する（前半だけで選んだもの）
 try {
   fs.mkdirSync(path.join(DATA, 'paper'), { recursive: true });
