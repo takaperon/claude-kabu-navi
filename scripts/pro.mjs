@@ -664,12 +664,31 @@ try {
       capital.sims[`${pk}|${cap}|${maxN}`] = { train: one(31, split - 1), test: one(split, D - 1), last1y: one(recentFrom, D - 1) };
     }
   }
+  // 2026-12-14 負けやすい場面1〜4を見送った時、限られた資金（100株単位）で回すとどうなるか。区切りは前半の5分位（failmap と同じ）
+  const skip4 = {};
+  try {
+    const qc = (fk, q, f = (t) => t.f[fk]) => { const v = trDT.map(f).filter(Number.isFinite).sort((a, b) => a - b); return v[Math.floor(v.length * q)]; };
+    const gvr = (t) => (Number.isFinite(t.f.react0) ? t.f.gap - t.f.react0 : NaN);
+    const cY = qc('yield', 0.2), cA = qc('atr', 0.8), cG = qc('gap', 0.2), cV = qc('gvr', 0.8, gvr);
+    const CC = { c1: (t) => t.f.yield <= cY, c2: (t) => t.f.atr > cA, c3: (t) => t.f.gap <= cG, c4: (t) => gvr(t) > cV };
+    const COMBO = { none: [], c1: ['c1'], c2: ['c2'], c3: ['c3'], c13: ['c1', 'c3'], c134: ['c1', 'c3', 'c4'], c1234: ['c1', 'c2', 'c3', 'c4'] };
+    const KIND = { dt: (t) => t.cr[0], s5: (t) => (t.out.h5 && Number.isFinite(t.out.h5.ret) ? { ret: t.out.h5.ret, days: 5 } : null), s5gap: (t) => (t.f.gap > 0 && t.out.h5 && Number.isFinite(t.out.h5.ret) ? { ret: t.out.h5.ret, days: 5 } : null) };
+    for (const [kk, getO] of Object.entries(KIND)) for (const [ck, cl] of Object.entries(COMBO)) for (const pk of ['size', 'yield']) {
+      const m = new Map();
+      for (const t of DT) { const o = getO(t); if (!o || cl.some((c) => CC[c](t))) continue; if (!m.has(t.d)) m.set(t.d, []); m.get(t.d).push({ i: t.i, ret: o.ret, days: o.days, unit: t.unit, p: PRI[pk](t) }); }
+      for (const a of m.values()) a.sort((x, y) => y.p - x.p);
+      for (const [cap, maxN] of [[300000, 2], [300000, 3], [1000000, 2], [1000000, 3]]) {
+        const one = (f, to) => { const r = simX(m, f, to, { capital: cap, maxN, mode: 'fixed' }); delete r.byYearPct; return r; };
+        skip4[`${kk}|${ck}|${pk}|${cap / 10000}万x${maxN}`] = { train: one(31, split - 1), test: one(split, D - 1), last1y: one(recentFrom, D - 1) };
+      }
+    }
+  } catch (e) { status.skip4Error = String(e.stack ?? e.message).slice(0, 300); }
   fs.writeFileSync(path.join(OUT, 'dtrules-jp.json'), JSON.stringify({
     generatedAt: new Date().toISOString(), periods: result.periods, events: { train: trDT.length, test: DT.length - trDT.length },
     note: '増配デイトレの入る場面・順番・お金の割り振り・手じまい。キーは 見送り|順番|手じまい(hl0=その日の引け、hlN=マイナスなら最長N日持ち越し)|割り振り銘柄数。30万円・100株単位（調整前の始値）・滑り0.1%。exTop10Pct＝一番もうかった10回を除いた損益（元手比・複利なし）',
     exclusionRule: '前半の5分位で、悪い側の平均が全体より0.2%以上低く中央値も全体以下なら見送る（前半だけで決める）', baseTrain: baseTr,
     exclChosen: exclChosen.map((c) => ({ f: FNAME[c.key], key: c.key, side: c.side, cut: r4(c.cut), atOpen: c.open })), exclAll, single, perTrade,
-    base: BASE, base2: BASE2, beatsBothHalves: both, pickedByTrain: pickTrain, capital, sims,
+    base: BASE, base2: BASE2, beatsBothHalves: both, pickedByTrain: pickTrain, capital, sims, skip4,
   }, null, 1));
   status.dtrules = { events: DT.length, sims: Object.keys(sims).length, excl: exclChosen.length, beats: both.length };
 } catch (e) { status.dtrulesError = String(e.stack ?? e.message).slice(0, 300); }
