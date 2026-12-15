@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-15T17:07:51.062Z",
+  "updatedAt": "2026-12-15T22:48:19.870Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-15T17:07:45.781Z",
+    "chosenAt": "2026-12-15T22:48:16.548Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-14",
+  "lastDate": "2026-12-15",
   "capital": 300000,
-  "equityYen": 275240,
-  "returnPct": -8.3,
-  "spyReturnPct": -7.5,
-  "idleInSpyPct": 90.7,
-  "idlePct": 90.7,
+  "equityYen": 271902,
+  "returnPct": -9.4,
+  "spyReturnPct": -8.7,
+  "idleInSpyPct": 90.6,
+  "idlePct": 90.6,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,15 +27,21 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 10,
-      "daysLeft": 10,
-      "unrealPct": -11.5,
+      "daysHeld": 11,
+      "daysLeft": 9,
+      "unrealPct": -12.1,
       "costYen": 28964,
-      "valueYen": 25620
+      "valueYen": 25452
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "ORCL",
+      "name": "Oracle Corporation",
+      "date": "2026-12-15",
+      "rePct": 9.9
+    },
     {
       "t": "CIEN",
       "name": "Ciena",
@@ -176,16 +182,20 @@
     {
       "date": "2026-12-14",
       "value": 275240
+    },
+    {
+      "date": "2026-12-15",
+      "value": 271902
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-15T17:07:46.758Z",
+    "chosenAt": "2026-12-15T22:48:17.408Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 280137,
-    "returnPct": -6.6,
+    "equityYen": 277316,
+    "returnPct": -7.6,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -213,7 +223,13 @@
         "valueYen": 30949
       }
     ],
-    "nextBuys": [],
+    "nextBuys": [
+      {
+        "t": "ORCL",
+        "name": "Oracle Corporation",
+        "reason": "決算の翌日に+9.9%（2026-12-15）／点数4：50日線の近く・値幅が大きい・売買代金が大きい・S&P500が下げた日"
+      }
+    ],
     "recentClosed": [],
     "equityHistory": [
       {
@@ -299,6 +315,10 @@
       {
         "date": "2026-12-14",
         "value": 280137
+      },
+      {
+        "date": "2026-12-15",
+        "value": 277316
       }
     ]
   }
