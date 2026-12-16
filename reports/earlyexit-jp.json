@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:35:14.878Z",
+ "generatedAt": "2026-12-16T04:44:06.866Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -12,8 +12,8 @@
  },
  "trades": 7615,
  "dropped": 13,
- "vixDays": 9337,
- "spyDays": 2513,
+ "vixDays": 9338,
+ "spyDays": 2511,
  "note": "5日保有のスイングで途中で売る条件。条件は引けまで（または前夜の米国株・VIXは寄り前まで）に分かる情報だけ。|open＝次の朝の寄りで売る、|close＝その日の引けで売る（甘め）。diffPct＝今のルールとの1回あたりの差。hitPct＝条件が出た割合、hitDiffAvgPct＝出た取引だけの平均の差、hitHelpedPct＝出た取引のうち得した割合。滑り0.1%。",
  "rules": {
   "none": "今のルール（5日目の引けまで持つ）",
@@ -559,13 +559,13 @@
      "train": {
       "n": 2510,
       "avgPct": 1.08,
-      "medPct": 0.61,
+      "medPct": 0.62,
       "winPct": 54.86,
       "worstPct": -30.79,
       "diffPct": -0.1,
-      "hitPct": 12.71,
+      "hitPct": 12.75,
       "hitDiffAvgPct": -0.82,
-      "hitHelpedPct": 41.38
+      "hitHelpedPct": 41.56
      },
      "test": {
       "n": 2377,
@@ -1506,12 +1506,12 @@
       "n": 2510,
       "avgPct": 1.07,
       "medPct": 0.58,
-      "winPct": 54.74,
+      "winPct": 54.7,
       "worstPct": -30.79,
       "diffPct": -0.11,
-      "hitPct": 12.71,
+      "hitPct": 12.75,
       "hitDiffAvgPct": -0.89,
-      "hitHelpedPct": 42.95
+      "hitHelpedPct": 42.81
      },
      "test": {
       "n": 2377,
@@ -6868,9 +6868,9 @@
       "winPct": 56.96,
       "worstPct": -30.79,
       "diffPct": -0.12,
-      "hitPct": 11.03,
-      "hitDiffAvgPct": -1.06,
-      "hitHelpedPct": 39.89
+      "hitPct": 11.09,
+      "hitDiffAvgPct": -1.05,
+      "hitHelpedPct": 40.22
      },
      "test": {
       "n": 1538,
@@ -7811,12 +7811,12 @@
       "n": 1659,
       "avgPct": 1.41,
       "medPct": 0.93,
-      "winPct": 57.02,
+      "winPct": 56.96,
       "worstPct": -30.79,
-      "diffPct": -0.12,
-      "hitPct": 11.03,
+      "diffPct": -0.13,
+      "hitPct": 11.09,
       "hitDiffAvgPct": -1.13,
-      "hitHelpedPct": 42.62
+      "hitHelpedPct": 42.39
      },
      "test": {
       "n": 1538,
@@ -11703,9 +11703,9 @@
       "winPct": 52.51,
       "worstPct": -23.24,
       "diffPct": -0.05,
-      "hitPct": 12.23,
-      "hitDiffAvgPct": -0.42,
-      "hitHelpedPct": 44.64
+      "hitPct": 12.34,
+      "hitDiffAvgPct": -0.41,
+      "hitHelpedPct": 45.13
      },
      "test": {
       "n": 827,
@@ -12645,13 +12645,13 @@
      "train": {
       "n": 916,
       "avgPct": 1.08,
-      "medPct": 0.34,
-      "winPct": 52.18,
+      "medPct": 0.33,
+      "winPct": 52.07,
       "worstPct": -23.24,
       "diffPct": -0.08,
-      "hitPct": 12.23,
+      "hitPct": 12.34,
       "hitDiffAvgPct": -0.68,
-      "hitHelpedPct": 42.86
+      "hitHelpedPct": 42.48
      },
      "test": {
       "n": 827,
@@ -14644,13 +14644,13 @@
      "train": {
       "n": 667,
       "avgPct": 1.53,
-      "medPct": 0.57,
+      "medPct": 0.59,
       "winPct": 53.97,
       "worstPct": -20.82,
       "diffPct": -0.07,
-      "hitPct": 11.09,
-      "hitDiffAvgPct": -0.67,
-      "hitHelpedPct": 41.89
+      "hitPct": 11.24,
+      "hitDiffAvgPct": -0.66,
+      "hitHelpedPct": 42.67
      },
      "test": {
       "n": 593,
@@ -15591,12 +15591,12 @@
       "n": 667,
       "avgPct": 1.51,
       "medPct": 0.63,
-      "winPct": 54.57,
+      "winPct": 54.42,
       "worstPct": -20.82,
       "diffPct": -0.1,
-      "hitPct": 11.09,
-      "hitDiffAvgPct": -0.89,
-      "hitHelpedPct": 40.54
+      "hitPct": 11.24,
+      "hitDiffAvgPct": -0.88,
+      "hitHelpedPct": 40
      },
      "test": {
       "n": 593,
@@ -15623,7 +15623,7 @@
      "byYearDiffPct": {
       "2021": 0,
       "2022": -0.4,
-      "2023": 0.08,
+      "2023": 0.07,
       "2024": 0,
       "2025": -0.03,
       "2026": -0.13
