@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T10:53:18.521Z",
+  "updatedAt": "2026-12-16T22:49:39.585Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-16T10:53:13.876Z",
+    "chosenAt": "2026-12-16T22:49:34.583Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-15",
+  "lastDate": "2026-12-16",
   "capital": 300000,
-  "equityYen": 271902,
-  "returnPct": -9.4,
-  "spyReturnPct": -8.7,
-  "idleInSpyPct": 90.6,
-  "idlePct": 90.6,
+  "equityYen": 275564,
+  "returnPct": -8.1,
+  "spyReturnPct": -7.7,
+  "idleInSpyPct": 90.4,
+  "idlePct": 90.4,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,15 +27,21 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 11,
-      "daysLeft": 9,
-      "unrealPct": -12.1,
+      "daysHeld": 12,
+      "daysLeft": 8,
+      "unrealPct": -8.8,
       "costYen": 28964,
-      "valueYen": 25452
+      "valueYen": 26402
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "NDSN",
+      "name": "Nordson Corporation",
+      "date": "2026-12-16",
+      "rePct": 2
+    },
     {
       "t": "ORCL",
       "name": "Oracle Corporation",
@@ -65,36 +71,6 @@
       "name": "Adobe Inc.",
       "date": "2026-12-10",
       "rePct": -2
-    },
-    {
-      "t": "SNPS",
-      "name": "Synopsys",
-      "date": "2026-12-09",
-      "rePct": 8.9
-    },
-    {
-      "t": "LULU",
-      "name": "Lululemon Athletica",
-      "date": "2026-12-09",
-      "rePct": 3.7
-    },
-    {
-      "t": "CASY",
-      "name": "Casey's",
-      "date": "2026-12-09",
-      "rePct": 2.4
-    },
-    {
-      "t": "AZO",
-      "name": "AutoZone",
-      "date": "2026-12-09",
-      "rePct": 2
-    },
-    {
-      "t": "BR",
-      "name": "Broadridge Financial Solutions",
-      "date": "2026-12-09",
-      "rePct": -0.2
     }
   ],
   "recentClosed": [],
@@ -186,16 +162,20 @@
     {
       "date": "2026-12-15",
       "value": 271902
+    },
+    {
+      "date": "2026-12-16",
+      "value": 275564
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-16T10:53:15.058Z",
+    "chosenAt": "2026-12-16T22:49:35.766Z",
     "startDate": "2026-11-13",
     "capital": 300000,
-    "equityYen": 277316,
-    "returnPct": -7.6,
+    "equityYen": 279632,
+    "returnPct": -6.8,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -221,15 +201,20 @@
         "unrealPct": 7.4,
         "costYen": 28811,
         "valueYen": 30949
-      }
-    ],
-    "nextBuys": [
+      },
       {
         "t": "ORCL",
         "name": "Oracle Corporation",
-        "reason": "決算の翌日に+9.9%（2026-12-15）／点数4：50日線の近く・値幅が大きい・売買代金が大きい・S&P500が下げた日"
+        "reason": "決算の翌日に+9.9%（2026-12-15）／点数4：50日線の近く・値幅が大きい・売買代金が大きい・S&P500が下げた日",
+        "entryDate": "2026-12-16",
+        "daysHeld": 1,
+        "daysLeft": 39,
+        "unrealPct": -0.4,
+        "costYen": 27787,
+        "valueYen": 27689
       }
     ],
+    "nextBuys": [],
     "recentClosed": [],
     "equityHistory": [
       {
@@ -319,6 +304,10 @@
       {
         "date": "2026-12-15",
         "value": 277316
+      },
+      {
+        "date": "2026-12-16",
+        "value": 279632
       }
     ]
   }
