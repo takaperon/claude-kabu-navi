@@ -1,20 +1,20 @@
 {
-  "startedAt": "2026-12-16T22:47:51.072Z",
+  "startedAt": "2026-12-17T02:26:03.335Z",
   "keyPresent": true,
   "universe": 502,
   "tiingo": {
-    "requests": 20,
-    "updated": 15,
+    "requests": 70,
+    "updated": 60,
     "failed": 5,
-    "limitHits": 0,
-    "lastError": "{\"detail\": \"You have run over your 500 symbol look up for this month. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.\"}",
-    "priority": 10,
-    "needed": 20
+    "limitHits": 1,
+    "lastError": "429 {\"detail\":\"Error: You have run over your hourly request allocation. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.\"}",
+    "priority": 8,
+    "needed": 69
   },
   "sec": {
-    "requests": 505,
-    "submissions": 502,
-    "facts": 3,
+    "requests": 0,
+    "submissions": 0,
+    "facts": 0,
     "failed": 0,
     "lastError": null,
     "probe": [
@@ -23,8 +23,7 @@
         "status": 200,
         "body": "ok"
       }
-    ],
-    "newEarnings": 3
+    ]
   },
   "av": {
     "keyPresent": true,
@@ -36,7 +35,7 @@
     "needed": 0
   },
   "stoppedBy": "done",
-  "finishedAt": "2026-12-16T22:49:33.582Z",
+  "finishedAt": "2026-12-17T03:28:21.990Z",
   "pricesStored": 503,
   "secStored": 504
 }
