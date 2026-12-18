@@ -1072,6 +1072,80 @@ try {
       skippedBy: Object.keys(F).filter((fk) => fk !== 'all' && !F[fk].f(t.cx, recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {})) }));
   }
   out.beatsBothHalves.sort((a, b) => Math.min(b.diffTrainPct, b.diffTestPct) - Math.min(a.diffTrainPct, a.diffTestPct));
+  // ---- 金額の配分（2026-12-18〜、オーナー「それも検証して」）：dip1 の日だけ1銘柄に入れる金額を増やして、空くお金を減らす形 ----
+  // 1銘柄の割合 frac・最大銘柄数 maxN。全部買う日にも小さく買う形（今は10%、dip の日は20%）も比べる。
+  // 失敗を無くす方針なので、最大の減り・1回の取引で資産の何%を失ったか・同じ時期に持つ銘柄の偏り・大勝ちを除いた時も出す。
+  {
+    const SIZING = [
+      { key: 'all_10x10', name: '今のルール：全部買う・1銘柄10%・10銘柄まで', filter: 'all', frac: () => 0.1, maxN: 10 },
+      { key: 'dip_10x10', name: '下げた後だけ・1銘柄10%・10銘柄まで（いま試験中の形）', filter: 'dip1', frac: () => 0.1, maxN: 10 },
+      { key: 'dip_15x6', name: '下げた後だけ・1銘柄15%・6銘柄まで', filter: 'dip1', frac: () => 0.15, maxN: 6 },
+      { key: 'dip_20x5', name: '下げた後だけ・1銘柄20%・5銘柄まで', filter: 'dip1', frac: () => 0.2, maxN: 5 },
+      { key: 'dip_25x4', name: '下げた後だけ・1銘柄25%・4銘柄まで', filter: 'dip1', frac: () => 0.25, maxN: 4 },
+      { key: 'dip_33x3', name: '下げた後だけ・1銘柄33%・3銘柄まで', filter: 'dip1', frac: () => 1 / 3, maxN: 3 },
+      { key: 'dip_50x2', name: '下げた後だけ・1銘柄50%・2銘柄まで', filter: 'dip1', frac: () => 0.5, maxN: 2 },
+      { key: 'mix_5_20', name: '全部買うが、ふだんは1銘柄5%・下げた後は20%（10銘柄まで）', filter: 'all', frac: (t) => (t.cx.mkt5 <= -0.01 ? 0.2 : 0.05), maxN: 10 },
+      { key: 'mix_10_20', name: '全部買うが、ふだんは1銘柄10%・下げた後は20%（10銘柄まで）', filter: 'all', frac: (t) => (t.cx.mkt5 <= -0.01 ? 0.2 : 0.1), maxN: 10 },
+    ];
+    // 資金の動き。zero＝返す損益率を0にする取引（大勝ちを除いた時の確認用）
+    const simW = (A, fromD, toD, sz, zero) => {
+      const byDay = new Map();
+      for (const t of A) { if (t.d + 1 < fromD || t.d + 1 > toD) continue; if (!byDay.has(t.d)) byDay.set(t.d, []); byDay.get(t.d).push(t); }
+      for (const a of byDay.values()) a.sort((x, y) => (y.score ?? 0) - (x.score ?? 0));
+      let cash = 1_000_000, peak = cash, maxDD = 0, idleSum = 0, days = 0, worstTrade = 0, maxSame = 0;
+      const pos = [], taken = [];
+      const yearStart = {}; const yearEnd = {};
+      for (let d = fromD; d <= toD; d++) {
+        for (let k = pos.length - 1; k >= 0; k--) if (pos[k].exitD <= d) { cash += pos[k].size * (1 + pos[k].ret); pos.splice(k, 1); }
+        const eq = cash + pos.reduce((a, p) => a + p.size, 0);
+        for (const t of byDay.get(d - 1) ?? []) {
+          if (pos.length >= sz.maxN) break;
+          if (pos.some((p) => p.i === t.i)) continue;
+          const size = Math.min(cash, eq * sz.frac(t));
+          if (size < eq * sz.frac(t) * 0.5) break;
+          const ret = zero?.has(t) ? 0 : t.out.h5.ret;
+          cash -= size;
+          pos.push({ i: t.i, exitD: d + HOLD, ret, size, entryPx: at(O, t.i, d) * (1 + SLIP) });
+          taken.push({ t, pnlEq: (size * ret) / eq, pnl: size * ret });
+          worstTrade = Math.min(worstTrade, (size * ret) / eq);
+        }
+        const inv = pos.reduce((a, p) => { const c = at(C, p.i, d); return a + (c > 0 ? p.size * (c * (1 - SLIP)) / p.entryPx : p.size); }, 0);
+        const m = cash + inv;
+        // 同じ日に買った銘柄が資産に占める割合の最大（同じ時期にまとめて持つ偏り）
+        const byEntry = {}; for (const p of pos) byEntry[p.exitD] = (byEntry[p.exitD] ?? 0) + p.size; for (const v of Object.values(byEntry)) maxSame = Math.max(maxSame, v / m);
+        peak = Math.max(peak, m); maxDD = Math.max(maxDD, 1 - m / peak);
+        idleSum += cash / m; days++;
+        const y = dates[d].slice(0, 4); yearStart[y] ??= m; yearEnd[y] = m;
+      }
+      for (const p of pos) cash += p.size * (1 + p.ret);
+      const pnls = taken.map((x) => x.pnl).sort((a, b) => b - a), tot = pnls.reduce((a, b) => a + b, 0);
+      return { returnPct: p2(cash / 1_000_000 - 1), maxDDPct: p2(maxDD), trades: taken.length, idlePct: p2(idleSum / Math.max(1, days)), worstTradeEqPct: p2(worstTrade),
+        top5SharePct: tot > 0 ? p2(pnls.slice(0, 5).reduce((a, b) => a + b, 0) / tot) : null, maxSameEntryPct: p2(maxSame),
+        byYearPct: Object.fromEntries(Object.keys(yearStart).map((y) => [y, p2(yearEnd[y] / yearStart[y] - 1)])), taken };
+    };
+    const sizing = {};
+    for (const gk of ['div', 'div_gap', 'earn']) {
+      const A = P.filter(GROUPS[gk].f);
+      const keepOf = (fk) => (t) => F[fk].f(t.cx, recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {});
+      const G = (sizing[gk] = {});
+      for (const sz of SIZING) {
+        const K = A.filter(keepOf(sz.filter));
+        const row = { name: sz.name };
+        for (const [h, fromD, toD] of [['train', 30, split - 1], ['test', split, D - 1]]) {
+          const r = simW(K, fromD, toD, sz);
+          // 大勝ちを除いた時：その期間に実際に買った取引のうち、損益率の上位5%を0にしてやり直す
+          const top = r.taken.map((x) => x.t).sort((a, b) => b.out.h5.ret - a.out.h5.ret).slice(0, Math.max(1, Math.round(r.taken.length * 0.05)));
+          const r2 = simW(K, fromD, toD, sz, new Set(top));
+          const { taken, ...rest } = r;
+          row[h] = { ...rest, noTopReturnPct: r2.returnPct, noTopMaxDDPct: r2.maxDDPct };
+        }
+        // 直近（2026-11-01〜）
+        if (recentFrom >= 0) { const { taken, ...rest } = simW(K, recentFrom, D - 1, sz); row.recent = rest; }
+        G[sz.key] = row;
+      }
+    }
+    out.sizing = sizing;
+  }
   // 市場の様子（2026-10-27〜12-05）：買う日の朝までに分かった数字
   const market = [];
   for (let e = 30; e < D; e++) if (dates[e] >= '2026-10-27' && dates[e] <= '2026-12-05') { const c = ctx(e - 1, e); market.push({ buyDate: dates[e], ...Object.fromEntries(Object.entries(c).map(([k, v]) => [k, ['vix', 'y10', 'usDown'].includes(k) ? (Number.isFinite(v) ? Math.round(v * 100) / 100 : null) : p2(v)])), mktTodayPct: p2(MKT[e]) }); }
