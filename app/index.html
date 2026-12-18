@@ -279,7 +279,7 @@ section[hidden]{display:none}
       <svg class="guil" aria-hidden="true" id="guil-us"></svg>
       <div class="seal" aria-hidden="true">仮想<br>売買</div>
       <div class="inner">
-        <div class="kind">米国株・30万円</div>
+        <div class="kind" id="us-kind">米国株・100万円</div>
         <div class="gain num" id="us-gain">—</div>
         <div class="sub num" id="us-sub"></div>
         <div class="chart" id="us-chart"></div>
@@ -350,20 +350,20 @@ const STRATS = {
   swing_div_gap:  { name: '増配＋朝高い時だけ',  fam: 'div',  gap: true,  desc: '増配の会社のうち、次の朝に前の日より高く始まった時だけ買います。5日後に売ります。', test: 'ev_div_up_gap|hold5' },
   swing_earn:     { name: '上方修正で買う',      fam: 'earn', gap: false, desc: '「今年の利益は予想より多くなりそう」と発表し、株価も上向きの会社を次の朝に買って、5日後に売ります。', test: 'ev_earn_up_trend|hold5' },
   swing_earn_gap: { name: '上方修正＋朝高い時だけ', fam: 'earn', gap: true,  desc: '上方修正の会社のうち、次の朝に前の日より高く始まった時だけ買います。5日後に売ります。', test: 'ev_earn_up_trend_gap|hold5' },
-  real30_div_gap: { name: '本番想定（30万円）',  fam: 'div',  gap: true,  desc: 'ウィブルで本当にやる時と同じ条件です。資金30万円、日本株は100株単位でしか買えないので、増配＋朝高い時だけのルールで、同時に持つのは2銘柄まで。株価が高くて100株買えない銘柄は見送ります。', test: null },
-  real30_dt:      { name: '本番想定デイトレ（30万円）', fam: 'dt', gap: false, desc: 'ウィブルで本当にやる時と同じ条件のデイトレです。資金30万円・100株単位で、増配の銘柄を朝に最大3銘柄買い、その日の引けで売ります。', test: null },
-  real30_dt2: { name: '試験中：デイトレを2銘柄に（30万円）', fam: 'dt', gap: false, desc: '2026年12月6日から試験中。今の「本番想定デイトレ」は30万円を3銘柄に分けるので、1銘柄10万円＝1株1,000円より高い株は100株買えず、ほとんど見送りになっていました。過去5年の検証では、2銘柄に分けた方が前半・後半とも成績が良く（3銘柄 +75%/+39%、2銘柄 +133%/+137%）、そのかわり最大の減りは少し大きくなります（-9〜13% → -13〜22%）。', test: null },
-  real30_dt2_yield: { name: '試験中：デイトレ2銘柄・利回りの高い順（30万円）', fam: 'dt', gap: false, desc: '2026年12月11日から試験中。同じ日に増配の候補がいくつも出た時に、どれから買うかを「配当予想の引き上げ幅が大きい順」ではなく「引き上げ後の配当利回りが高い順」に変えたものです。資金30万円・100株単位・2銘柄まで。過去5年の検証では前半+253%・後半+171%（引き上げ幅の順は+133%・+137%）、最大の減りは-13%・-16%でした。成績が一部の取引だけに偏っていないかも確かめ済みですが、2025年だけは引き上げ幅の順の方が良かったので、仮想売買で様子を見ます。', test: null },
-  real30_dt2_yield_skiplow: { name: '試験中：利回り順デイトレ＋低利回りは見送る（30万円）', fam: 'dt', gap: false, desc: '2026年12月14日から試験中。負けを減らすための形です。過去5年の負けた取引を調べると、引き上げ後の配当利回りが低い（1.47%以下）増配は、寄りで買う人が一巡するとそのまま売られて大きく負けやすいと分かりました。そこで「利回りの高い順・2銘柄」から、利回り1.47%以下の増配だけ見送ります。過去5年の検証では前半+337%・後半+196%（見送らない形は+253%・+171%）、最大の減りは-10%・-9%（見送らない形は-13%・-16%）でした。', test: null },
-  real30_dt_pro_sec: { name: '試験中：プロの判断デイトレ＋業種チェック（30万円）', fam: 'dt', gap: false, desc: '2026年11月21日から試験中。上の「プロの判断デイトレ」と同じ選び方に、「その会社の業種が20日で市場より3%以上弱い時は見送る」を足したものです。過去の検証では、業種ごと売られている時の増配は伸びにくく、見送ると後半の1回あたりの成績が上がりました（前半はほぼ同じ）。', test: null },
-  real30_dt_pro:  { name: '試験中：プロの判断デイトレ（30万円）', fam: 'dt', gap: false, desc: '2026年11月17日から試験中。過去5年の検証で「効く」と分かった特徴（増配後の配当利回り・上方修正も同時・相場が下げた後・場中の発表など）に2つ以上当てはまる増配株だけを、朝に買います。引けでプラスなら売り、マイナスなら最長10日待って、買値に戻った日に売ります。資金30万円・100株単位・3銘柄まで。', test: null },
-  real30_div_pro: { name: '試験中：プロの判断スイング（30万円）', fam: 'div', gap: false, desc: '2026年11月17日から試験中。増配株のうち、検証で効くと分かった特徴に1つ以上当てはまるものだけを買い、5日後に売ります。どれにも当てはまらない増配株は、過去の後半で平均マイナスでした。資金30万円・100株単位・3銘柄まで。', test: null },
+  real100_div_gap: { name: '本番想定（100万円）',  fam: 'div',  gap: true,  desc: 'ウィブルで本当にやる時と同じ条件です。資金100万円、日本株は100株単位でしか買えないので、増配＋朝高い時だけのルールで、同時に持つのは2銘柄まで。株価が高くて100株買えない銘柄は見送ります。2026年12月18日から100万円で検証しています（それまでは30万円）。', test: null },
+  real100_dt:      { name: '本番想定デイトレ（100万円）', fam: 'dt', gap: false, desc: 'ウィブルで本当にやる時と同じ条件のデイトレです。資金100万円・100株単位で、増配の銘柄を朝に最大3銘柄買い、その日の引けで売ります。2026年12月18日から100万円で検証しています（それまでは30万円）。', test: null },
+  real100_dt2: { name: '試験中：デイトレを2銘柄に（100万円）', fam: 'dt', gap: false, desc: '資金を2銘柄に分ける増配デイトレです（1銘柄50万円まで）。30万円の時は3銘柄だと1株1,000円より高い株が100株買えず、ほとんど見送りになっていたので2銘柄を試していました。2026年12月18日から100万円で検証しています。', test: null },
+  real100_dt2_yield: { name: '試験中：デイトレ2銘柄・利回りの高い順（100万円）', fam: 'dt', gap: false, desc: '同じ日に増配の候補がいくつも出た時に、どれから買うかを「配当予想の引き上げ幅が大きい順」ではなく「引き上げ後の配当利回りが高い順」に変えたものです。資金100万円・100株単位・2銘柄まで。過去5年の検証（100万円・2銘柄）では前半+350%・後半+136%、最大の減りは-16%・-17%で、100株買える候補は8割台でした（30万円では2割前後）。2026年12月18日から100万円で検証しています。', test: null },
+  real100_dt2_yield_skiplow: { name: '試験中：利回り順デイトレ＋低利回りは見送る（100万円）', fam: 'dt', gap: false, desc: '負けを減らすための形です。過去5年の負けた取引を調べると、引き上げ後の配当利回りが低い（1.47%以下）増配は、寄りで買う人が一巡するとそのまま売られて大きく負けやすいと分かりました。そこで「利回りの高い順・2銘柄」から、利回り1.47%以下の増配だけ見送ります。資金100万円・100株単位。2026年12月18日から100万円で検証しています。', test: null },
+  real100_dt_pro_sec: { name: '試験中：プロの判断デイトレ＋業種チェック（100万円）', fam: 'dt', gap: false, desc: '「プロの判断デイトレ」と同じ選び方に、「その会社の業種が20日で市場より3%以上弱い時は見送る」を足したものです。過去の検証では、業種ごと売られている時の増配は伸びにくく、見送ると後半の1回あたりの成績が上がりました（前半はほぼ同じ）。資金100万円・100株単位・3銘柄まで。2026年12月18日から100万円で検証しています。', test: null },
+  real100_dt_pro:  { name: '試験中：プロの判断デイトレ（100万円）', fam: 'dt', gap: false, desc: '過去5年の検証で「効く」と分かった特徴（増配後の配当利回り・上方修正も同時・相場が下げた後・場中の発表など）に2つ以上当てはまる増配株だけを、朝に買います。引けでプラスなら売り、マイナスなら最長10日待って、買値に戻った日に売ります。資金100万円・100株単位・3銘柄まで。2026年12月18日から100万円で検証しています。', test: null },
+  real100_div_pro: { name: '試験中：プロの判断スイング（100万円）', fam: 'div', gap: false, desc: '増配株のうち、検証で効くと分かった特徴に1つ以上当てはまるものだけを買い、5日後に売ります。どれにも当てはまらない増配株は、過去の後半で平均マイナスでした。資金100万円・100株単位・3銘柄まで。2026年12月18日から100万円で検証しています。', test: null },
   dt_div:         { name: '増配デイトレ',        fam: 'dt',   gap: false, desc: '増配の会社を次の朝の寄り付きで買い、その日の引け（15時半）に売ります。夜をまたいで持ちません。', test: 'dt' },
 };
 const ORDER = ['swing_div', 'swing_div_gap', 'swing_earn', 'swing_earn_gap', 'dt_div'];
-const REAL = 'real30_div_gap';
-const REALS = ['real30_div_gap', 'real30_dt', 'real30_dt2', 'real30_dt2_yield', 'real30_dt2_yield_skiplow', 'real30_dt_pro', 'real30_dt_pro_sec', 'real30_div_pro'];
-const REAL_TITLE = { real30_div_gap: ['本番と同じ条件なら', '30万円・100株単位・2銘柄まで（増配＋朝高）。'], real30_dt: ['本番と同じ条件のデイトレなら', '30万円・100株単位・3銘柄まで（増配デイトレ）。'], real30_dt2: ['試験中：デイトレを2銘柄に', '30万円・100株単位・2銘柄まで（1銘柄15万円まで）。'], real30_dt2_yield: ['試験中：デイトレ・利回りの高い順', '30万円・100株単位・2銘柄まで。候補が多い日は配当利回りの高い順に買う。'], real30_dt2_yield_skiplow: ['試験中：利回り順＋低利回りは見送る', '上と同じ形で、引き上げ後の利回りが1.47%以下の増配は買わない。'], real30_dt_pro: ['試験中：プロの判断デイトレ', '点数2以上だけ・マイナスなら最長10日持ち越し（30万円・3銘柄）。'], real30_div_pro: ['試験中：プロの判断スイング', '点数1以上だけ・5日（30万円・3銘柄）。'], real30_dt_pro_sec: ['試験中：デイトレ＋業種チェック', '業種が弱っている時は見送る（30万円・3銘柄）。'] };
+const REAL = 'real100_div_gap';
+const REALS = ['real100_div_gap', 'real100_dt', 'real100_dt2', 'real100_dt2_yield', 'real100_dt2_yield_skiplow', 'real100_dt_pro', 'real100_dt_pro_sec', 'real100_div_pro'];
+const REAL_TITLE = { real100_div_gap: ['本番と同じ条件なら', '100万円・100株単位・2銘柄まで（増配＋朝高）。'], real100_dt: ['本番と同じ条件のデイトレなら', '100万円・100株単位・3銘柄まで（増配デイトレ）。'], real100_dt2: ['試験中：デイトレを2銘柄に', '100万円・100株単位・2銘柄まで（1銘柄50万円まで）。'], real100_dt2_yield: ['試験中：デイトレ・利回りの高い順', '100万円・100株単位・2銘柄まで。候補が多い日は配当利回りの高い順に買う。'], real100_dt2_yield_skiplow: ['試験中：利回り順＋低利回りは見送る', '上と同じ形で、引き上げ後の利回りが1.47%以下の増配は買わない。'], real100_dt_pro: ['試験中：プロの判断デイトレ', '点数2以上だけ・マイナスなら最長10日持ち越し（100万円・3銘柄）。'], real100_div_pro: ['試験中：プロの判断スイング', '点数1以上だけ・5日（100万円・3銘柄）。'], real100_dt_pro_sec: ['試験中：デイトレ＋業種チェック', '業種が弱っている時は見送る（100万円・3銘柄）。'] };
 const ALL = () => [...ORDER, ...REALS.filter((k) => paper.strategies[k])];
 const capOf = (k) => paper.strategies[k]?.capital ?? START;
 const RC = { div: 'var(--c-div)', earn: 'var(--c-earn)', dt: 'var(--c-dt)' };
@@ -572,7 +572,7 @@ function renderHome() {
     <button data-seg="hold"><span class="l">いま持っている</span><span class="n num">${hold.length}<small>銘柄</small></span><span class="x ${cls(unreal)}">${hold.length ? `平均 ${sign(unreal)}%` : 'なし'}</span></button>
     <button data-seg="sold"><span class="l">売った</span><span class="n num">${allSold.length}<small>回</small></span><span class="x flat">${allSold.length ? `勝率 ${Math.round(wins / allSold.length * 100)}%` : 'まだなし'}</span></button>`;
 
-  // 本番と同じ条件（30万円・100株単位）
+  // 本番と同じ条件（100万円・100株単位。2026-12-18 までは30万円）
   $('real').innerHTML = REALS.filter((k) => paper.strategies[k]).map((RK) => {
     const R = paper.strategies[RK];
     const cap = capOf(RK), d = R.equityYen - cap;
@@ -588,7 +588,7 @@ function renderHome() {
     const rows = [...I.holdings.map((h) => `<li ${ch('jp',h.code)}><span>${esc(nf(h.name))}<small>${h.shares}株・明日の朝に売る</small></span><span class="num flat">保有中</span></li>`),
       ...I.recentClosed.slice(0, 3).map((c) => `<li ${ch('jp',c.code)}><span>${esc(nf(c.name))}<small>${md(c.exitDate)}に売った</small></span><span class="num ${cls(c.retPct)}">${sign(c.retPct)}%</span></li>`)];
     return `<div class="real" style="border-top-color:var(--c-dt)">
-      <div class="hd"><b>IPO一晩持ちなら（30万円）</b><span class="num ${cls(d)}">${sign(I.returnPct)}%</span></div>
+      <div class="hd"><b>IPO一晩持ちなら（${man(I.capital)}円）</b><span class="num ${cls(d)}">${sign(I.returnPct)}%</span></div>
       <p>新しく上場した株を、上場初日の引けで買い、次の日の朝の寄りで売ります（100株単位・2銘柄まで）。過去5年の検証で、IPOの短期売買の中で唯一、前半・後半ともプラスでした。${I.trades ? `${I.trades}回売って勝率${I.winRatePct}%` : 'まだ上場がありません'}</p>
       ${rows.length ? `<ul>${rows.join('')}</ul>` : ''}</div>`;
   })();
@@ -628,7 +628,7 @@ function openUS() {
   const U = usPaper;
   const rr = (U.recentReactions ?? []).slice(0, 8).map((x) => `<li ${ch('us',x.t)}><span>${esc(x.name)}<small>${esc(x.t)}・${md(x.date)}</small></span><span class="num ${cls(x.rePct)}">${sign(x.rePct)}%</span></li>`).join('');
   openSheet('米国株：決算の反応で買う', `<p>アメリカの大企業（S&P500）が決算を発表したあと、最初の取引日に株価が+${usTh()}%以上上がったら、市場が「予想よりずっと良かった」と受け取ったサインと見て、次の取引日の寄り付きで買います。${usHold()}取引日たったら売ります。</p>
-    <p>買う機会は月に数回です。${usIdleText()}設定です。ウィブルは米国株を1ドル単位で買えるので、30万円でもこの通りにできます。</p>
+    <p>買う機会は月に数回です。${usIdleText()}設定です。ウィブルは米国株を1ドル単位で買えるので、金額が少なくてもこの通りにできます。</p>
     <p style="font-size:14px;color:var(--muted)">この設定は、しきい値（+5〜15%）×持つ日数（5〜40日）×空いているお金の置き方（3通り）の48通りを過去5年で試し、「前半・後半ともS&P500を上回り、途中の最大の減りが30%以内」の中で、悪い方の半分でも一番増えたものを自動で選んでいます。</p>
     ${rr ? `<p style="font-size:14px;margin-bottom:4px"><b>最近の決算の反応</b></p><div class="real" style="box-shadow:none;padding:0;margin:0;border:none"><ul>${rr}</ul></div>` : ''}`);
 }
@@ -646,7 +646,8 @@ function renderUS() {
   }
   const d = U.equityYen - U.capital;
   $('us-gain').innerHTML = `<span class="${cls(d)}">${d >= 0 ? '+' : '−'}${yen(Math.abs(d))}<span class="unit">円</span></span>`;
-  $('us-sub').innerHTML = `30万円 → <b>${yen(U.equityYen)}円</b>（<span class="${cls(d)}">${sign(U.returnPct)}%</span>）${U.spyReturnPct != null ? `・S&P500は <span class="${cls(U.spyReturnPct)}">${sign(U.spyReturnPct)}%</span>` : ''}`;
+  $('us-kind').textContent = `米国株・${man(U.capital)}円`;
+  $('us-sub').innerHTML = `${man(U.capital)}円 → <b>${yen(U.equityYen)}円</b>（<span class="${cls(d)}">${sign(U.returnPct)}%</span>）${U.spyReturnPct != null ? `・S&P500は <span class="${cls(U.spyReturnPct)}">${sign(U.spyReturnPct)}%</span>` : ''}`;
   $('us-chart').innerHTML = line(U.equityHistory.map((e) => e.value), U.capital, 300, 78, { fill: true, label: '米国株の資産の推移', empty: '記録がたまるとグラフになります' });
   const day = U.lastDate;
   const sold = U.recentClosed.filter((c) => c.exitDate === day), bought = U.holdings.filter((h) => h.entryDate === day);
@@ -682,7 +683,7 @@ function renderUS() {
     const rows = [...PR.holdings.map((h) => `<li ${ch('us',h.t)}><span>${esc(h.name || h.t)}<small>${esc(h.t)}・あと${h.daysLeft}日${h.reason?.includes('／') ? '・' + esc(h.reason.split('／')[1]) : ''}</small></span><span class="num ${cls(h.unrealPct)}">${sign(h.unrealPct)}%${amtS(h)}</span></li>`),
       ...PR.nextBuys.map((h) => `<li ${ch('us',h.t)}><span>${esc(h.name || h.t)}<small>${esc(h.t)}・今夜買う予定${h.reason?.includes('／') ? '・' + esc(h.reason.split('／')[1]) : ''}</small></span><span class="num flat">予定</span></li>`)].join('');
     return `<div class="real" style="border-top-color:var(--c-div)">
-      <div class="hd"><b>試験中：プロの判断（30万円）</b><span class="num ${cls(d)}">${sign(PR.returnPct)}%</span></div>
+      <div class="hd"><b>試験中：プロの判断（${man(PR.capital)}円）</b><span class="num ${cls(d)}">${sign(PR.returnPct)}%</span></div>
       <p>決算の翌日に+5%以上上がった株のうち、検証で「効く」と分かった特徴（出来高の急増・EPSや売上の大きな伸び・上げ幅の大きさなど）に3つ以上当てはまるものだけを買い、40日持ちます。いま <b class="num" style="color:var(--ink)">${yen(PR.equityYen)}円</b>${PR.trades ? `・${PR.trades}回売って勝率${PR.winRatePct}%` : ''}</p>
       ${rows ? `<ul>${rows}</ul>` : '<p style="margin:0">まだ当てはまる株は出ていません。</p>'}</div>`;
   })() : '';
@@ -799,12 +800,12 @@ function renderStocks() {
 function testFor(k) {
   if (!backtest) return null;
   const key = STRATS[k].test;
-  if (k === 'real30_dt') {
-    const g = backtest.lotSim?.daytrade?.['div_up|nostop|all']?.grid?.['300000|3']?.full;
+  if (k === 'real100_dt') {
+    const g = backtest.lotSim?.daytrade?.['div_up|nostop|all']?.grid?.['1000000|3']?.full;
     return g ? withTax({ dd: g.maxDDPct, yearly: g.yearly }) : null;
   }
   if (k === REAL) {
-    const g = backtest.lotSim?.results?.['ev_div_up_gap|hold5']?.grid?.['300000|2']?.full;
+    const g = backtest.lotSim?.results?.['ev_div_up_gap|hold5']?.grid?.['1000000|2']?.full;
     return g ? withTax({ dd: g.maxDDPct, yearly: g.yearly }) : null;
   }
   if (key === 'dt') {

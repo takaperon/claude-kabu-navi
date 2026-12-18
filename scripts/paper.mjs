@@ -39,20 +39,30 @@ const STRATS = {
   swing_earn_gap: { name: '上方修正＋上向き＋朝高く始まった時だけ（5日保有）', kinds: ['earn_up'], hold: 5, trend: true, gap: true, base: 'swing_earn' },
   swing_div_gap: { name: '配当予想の引き上げ＋朝高く始まった時だけ（5日保有）', kinds: ['div_up'], hold: 5, gap: true, base: 'swing_div' },
   // 本番と同じ条件（2026-11-12〜）：ウィブルは日本株を100株単位でしか買えないので、30万円・最大2銘柄・100株単位
-  real30_dt: { name: '本番想定：30万円・100株単位・3銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 3, lot: 100 },
-  real30_div_gap: { name: '本番想定：30万円・100株単位・2銘柄（増配＋朝高）', kinds: ['div_up'], hold: 5, gap: true, base: 'swing_div_gap', capital: 300_000, maxN: 2, lot: 100 },
+  real30_dt: { name: '本番想定：30万円・100株単位・3銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 3, lot: 100, retired: true },
+  real30_div_gap: { name: '本番想定：30万円・100株単位・2銘柄（増配＋朝高）', kinds: ['div_up'], hold: 5, gap: true, base: 'swing_div_gap', capital: 300_000, maxN: 2, lot: 100, retired: true },
   // 試験中（2026-11-17〜、オーナーの指示「もっと専門性を持って」）：プロの判断の検証（scripts/pro.mjs）で前半だけで選んだ「効く特徴」の点数で選ぶ
   // 2026-12-06 週次研究：30万円なら2銘柄の方が前半・後半とも良い（lotSim の div_up|nostop|all：3銘柄 +75%/+39%、2銘柄 +133%/+137%。3銘柄は1銘柄10万円で1株1,000円超を買えない）
-  real30_dt2: { name: '試験中：30万円・100株単位・2銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 2, lot: 100, trial: true },
+  real30_dt2: { name: '試験中：30万円・100株単位・2銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'dt_div', capital: 300_000, maxN: 2, lot: 100, trial: true, retired: true },
   // 2026-12-11 デイトレのルールを詰める（reports/dtrules-jp.json の none|yield|hl0|fixed2）：同じ日に候補が多い時、配当利回り（引き上げ後）の高い順に買う。
   // 30万円・2銘柄で 前半+253%/後半+171%（引き上げ幅の順は +133%/+137%）。最大の減り 12.8%/15.7%
-  real30_dt2_yield: { name: '試験中：30万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）', kinds: ['div_up'], hold: 1, capital: 300_000, maxN: 2, lot: 100, order: 'yield', trial: true },
+  real30_dt2_yield: { name: '試験中：30万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）', kinds: ['div_up'], hold: 1, capital: 300_000, maxN: 2, lot: 100, order: 'yield', trial: true, retired: true },
   // 2026-12-14 負けを減らす（オーナーの指示）：上の形から、引き上げ後の利回りが1.47%以下（前半の下位20%）の増配は見送る。
   // dtrules-jp.json の skip4 dt|c1|yield|30万x2：前半+337%/後半+196%（見送りなし+253%/+171%）、最大の減り 10.2%/9.2%（12.8%/15.7%）
-  real30_dt2_yield_skiplow: { name: '試験中：30万円・2銘柄の増配デイトレ（利回りの高い順・利回り1.47%以下は見送る）', kinds: ['div_up'], hold: 1, capital: 300_000, maxN: 2, lot: 100, order: 'yield', minYield: 0.0147, trial: true },
-  real30_dt_pro: { name: '試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2 }, trial: true },
-  real30_dt_pro_sec: { name: '試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2, skipWeakSector: true }, trial: true },
-  real30_div_pro: { name: '試験中：プロの判断のスイング（点数1以上・5日）', kinds: ['div_up'], hold: 5, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|h5', min: 1 }, trial: true },
+  real30_dt2_yield_skiplow: { name: '試験中：30万円・2銘柄の増配デイトレ（利回りの高い順・利回り1.47%以下は見送る）', kinds: ['div_up'], hold: 1, capital: 300_000, maxN: 2, lot: 100, order: 'yield', minYield: 0.0147, trial: true, retired: true },
+  real30_dt_pro: { name: '試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2 }, trial: true, retired: true },
+  real30_dt_pro_sec: { name: '試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）', kinds: ['div_up'], hold: 1, holdLosers: 10, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2, skipWeakSector: true }, trial: true, retired: true },
+  real30_div_pro: { name: '試験中：プロの判断のスイング（点数1以上・5日）', kinds: ['div_up'], hold: 5, capital: 300_000, maxN: 3, lot: 100, pro: { key: 'div_up|h5', min: 1 }, trial: true, retired: true },
+  // 2026-12-18 オーナーの指示「30万検証コース無くして100万検証にして」：上の30万円のコースは新しく買うのをやめ（retired）、持っている株を売り切ったら記録として paper.json の retired に残す。
+  // 同じルールを100万円で並べ直す（銘柄数・100株単位・選び方はそのまま。買い候補は30万円のコースから引き継ぐ）。過去5年の100株検証では100万円・2銘柄で100株買える候補が8割台（30万円は2割前後）
+  real100_dt: { name: '本番想定：100万円・100株単位・3銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'real30_dt', capital: 1_000_000, maxN: 3, lot: 100 },
+  real100_div_gap: { name: '本番想定：100万円・100株単位・2銘柄（増配＋朝高）', kinds: ['div_up'], hold: 5, gap: true, base: 'real30_div_gap', capital: 1_000_000, maxN: 2, lot: 100 },
+  real100_dt2: { name: '試験中：100万円・100株単位・2銘柄（増配デイトレ）', kinds: ['div_up'], hold: 1, base: 'real30_dt2', capital: 1_000_000, maxN: 2, lot: 100, trial: true },
+  real100_dt2_yield: { name: '試験中：100万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）', kinds: ['div_up'], hold: 1, base: 'real30_dt2_yield', capital: 1_000_000, maxN: 2, lot: 100, order: 'yield', trial: true },
+  real100_dt2_yield_skiplow: { name: '試験中：100万円・2銘柄の増配デイトレ（利回りの高い順・利回り1.47%以下は見送る）', kinds: ['div_up'], hold: 1, base: 'real30_dt2_yield_skiplow', capital: 1_000_000, maxN: 2, lot: 100, order: 'yield', minYield: 0.0147, trial: true },
+  real100_dt_pro: { name: '試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し・100万円）', kinds: ['div_up'], hold: 1, holdLosers: 10, base: 'real30_dt_pro', capital: 1_000_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2 }, trial: true },
+  real100_dt_pro_sec: { name: '試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（100万円）', kinds: ['div_up'], hold: 1, holdLosers: 10, base: 'real30_dt_pro_sec', capital: 1_000_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2, skipWeakSector: true }, trial: true },
+  real100_div_pro: { name: '試験中：プロの判断のスイング（点数1以上・5日・100万円）', kinds: ['div_up'], hold: 5, base: 'real30_div_pro', capital: 1_000_000, maxN: 3, lot: 100, pro: { key: 'div_up|h5', min: 1 }, trial: true },
 };
 const choiceF = path.join(DATA, 'paper', 'pro-choice.json');
 const PRO = fs.existsSync(choiceF) ? JSON.parse(fs.readFileSync(choiceF, 'utf8')) : null;
@@ -135,6 +145,10 @@ if (!state) {
   for (const e of events) if (e.dd < latest) state.seen[evKey(e)] = 1;
 }
 for (const [k, cfg] of Object.entries(STRATS)) {
+  if (cfg.retired) { // やめたコース：無ければ作らない。やめた日（最後に買えた日）を1回だけ記録
+    if (state.strategies[k]) state.strategies[k].retiredAt ??= state.lastDate;
+    continue;
+  }
   if (!state.strategies[k]) {
     const cap = cfg.capital ?? START;
     state.strategies[k] = { cash: cap, positions: [], pending: [], closed: [], equity: [{ date: state.lastDate, value: cap }] };
@@ -143,12 +157,16 @@ for (const [k, cfg] of Object.entries(STRATS)) {
   }
 }
 
+// IPO一晩持ち：100万円（2026-12-18〜）。30万円の分はやめた日を記録
+state.ipoNight100 ??= { cash: 1_000_000, positions: [], closed: [], tax: {}, equity: [{ date: state.lastDate, value: 1_000_000 }] };
+if (state.ipoNight) state.ipoNight.retiredAt ??= state.lastDate;
+
 // 株式分割・併合（2026-11-20〜）：fetch.mjs が分割前の日の値段を分割後の基準に書き直すので、持っている銘柄の買値・株数も同じ基準にそろえる
 // factor は J-Quants の調整係数（1株→5株なら 0.2）。分割の日より前に買ったものだけ、1回だけ直す
 {
   const spf = path.join(DATA, 'splits.json');
   const splits = fs.existsSync(spf) ? JSON.parse(fs.readFileSync(spf, 'utf8')) : [];
-  const books = [...Object.values(state.strategies), ...(state.ipoNight ? [state.ipoNight] : [])];
+  const books = [...Object.values(state.strategies), ...[state.ipoNight, state.ipoNight100].filter(Boolean)];
   for (const sp of splits) for (const b of books) for (const pos of b.positions ?? []) {
     const key = sp.code + '|' + sp.date;
     if (pos.code !== sp.code || pos.entryDate >= sp.date || (pos.splitDone ?? []).includes(key)) continue;
@@ -176,6 +194,8 @@ for (const T of newDates) {
   const px = pricesOn(T);
   for (const [k, cfg] of Object.entries(STRATS)) {
     const st = state.strategies[k];
+    if (!st) continue;
+    if (cfg.retired) { st.pending = []; if (!st.positions.length) continue; } // やめたコースは新しく買わず、持っている株だけ売り切る
     const basis = () => st.cash + st.positions.reduce((a, p) => a + p.size, 0);
     // 始値で購入
     for (const pd of st.pending.sort((a, b) => b.score - a.score)) {
@@ -231,9 +251,10 @@ for (const T of newDates) {
     const mark = st.cash + st.positions.reduce((a, p) => a + p.size * ((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx, 0);
     st.equity.push({ date: T, value: Math.round(mark) });
   }
-  // ---------- IPO一晩持ち（2026-11-16〜）：上場初日（初値がついた日）の引けで買い、次の日の寄りで売る。30万円・100株単位・最大2銘柄 ----------
-  {
-    const st = (state.ipoNight ??= { cash: 300_000, positions: [], closed: [], tax: {}, equity: [{ date: state.lastDate, value: 300_000 }] });
+  // ---------- IPO一晩持ち（2026-11-16〜）：上場初日（初値がついた日）の引けで買い、次の日の寄りで売る。100株単位・最大2銘柄 ----------
+  // 2026-12-18〜 100万円（state.ipoNight100）。30万円（state.ipoNight）は新しく買わず、持っている分を売ったら記録として残す
+  for (const [st, canBuy] of [[state.ipoNight, false], [state.ipoNight100, true]]) {
+    if (!st || (!canBuy && !st.positions.length)) continue;
     const k = idxOf.get(T);
     // 1) 前の日の引けで買ったものを、今日の寄りで売る
     for (const pos of st.positions.splice(0)) {
@@ -258,7 +279,7 @@ for (const T of newDates) {
     }
     firsts.sort((a, b) => (b.p.va ?? 0) - (a.p.va ?? 0)); // 売買代金の大きい順
     const eq = st.cash;
-    for (const { code, p } of firsts) {
+    for (const { code, p } of canBuy ? firsts : []) {
       if (st.positions.length >= 2) break;
       const raw = rawOn(T).get(code) ?? p.o;
       const rawC = raw * (p.c / p.o); // 調整前の終値（rawは始値なので比で換算）
@@ -326,6 +347,7 @@ for (const e of events) {
   if (k < 0) continue;
   const late = k < lastK; // シグナル日を過ぎてから見つかった（夜遅い開示など）
   for (const [sk, cfg] of Object.entries(STRATS)) {
+    if (cfg.retired || !state.strategies[sk]) continue;
     if (!cfg.kinds.includes(e.kind)) continue;
     if (!eligibleAt(e.c, k)) continue;
     if (cfg.trend && !aboveMA25(e.c, k)) continue;
@@ -371,9 +393,23 @@ function afterExit(list) {
   const last = pricesOn(state.lastDate);
   return list.map((c) => { if (!c.exitDate || c.exitDate >= state.lastDate || !idxOf.has(c.exitDate)) return c; const a = pricesOn(c.exitDate).get(c.code)?.c, b = last.get(c.code)?.c; return a > 0 && b > 0 ? { ...c, afterExitPct: pct(b / a - 1), afterExitTo: state.lastDate } : c; });
 }
-const out = { updatedAt: new Date().toISOString(), startDate: state.startDate, lastDate: state.lastDate, strategies: {} };
+const out = { updatedAt: new Date().toISOString(), startDate: state.startDate, lastDate: state.lastDate, strategies: {}, retired: {} };
+// やめたコース（2026-12-18〜、30万円）：成績の記録だけ残す。売り切るまでは holdings が残る
+function retiredSummary(name, capital, st) {
+  const eqNow = st.equity.at(-1).value, rets = st.closed.map((c) => c.retPct);
+  return {
+    name, capital, startDate: st.equity[0]?.date ?? null, retiredAt: st.retiredAt ?? null, lastDate: st.equity.at(-1).date, finished: !st.positions.length,
+    equityYen: eqNow, returnPct: pct(eqNow / capital - 1), taxYen: Object.values(st.tax ?? {}).reduce((a, b) => a + b, 0),
+    trades: st.closed.length, winRatePct: rets.length ? pct(rets.filter((r) => r > 0).length / rets.length) : null,
+    avgRetPct: rets.length ? Math.round((rets.reduce((a, b) => a + b, 0) / rets.length) * 100) / 100 : null,
+    holdings: st.positions.map((p) => ({ code: p.code, name: nameOf(p.code), entryDate: p.entryDate, shares: p.shares })),
+    closed: st.closed.slice().reverse(), equityHistory: st.equity,
+  };
+}
 for (const [k, cfg] of Object.entries(STRATS)) {
   const st = state.strategies[k];
+  if (!st) continue;
+  if (cfg.retired) { out.retired[k] = retiredSummary(cfg.name, cfg.capital ?? START, st); continue; }
   const eqNow = st.equity.at(-1).value;
   const rets = st.closed.map((c) => c.retPct);
   out.strategies[k] = {
@@ -398,11 +434,12 @@ for (const [k, cfg] of Object.entries(STRATS)) {
     equityHistory: st.equity,
   };
 }
-if (state.ipoNight) {
-  const st = state.ipoNight, eqNow = st.equity.at(-1).value, rets = st.closed.map((c) => c.retPct);
+if (state.ipoNight) out.retired.ipoNight30 = retiredSummary('IPO一晩持ち（30万円・100株単位・2銘柄まで）', 300_000, state.ipoNight);
+if (state.ipoNight100) {
+  const st = state.ipoNight100, eqNow = st.equity.at(-1).value, rets = st.closed.map((c) => c.retPct);
   out.ipoNight = {
-    name: 'IPO一晩持ち：上場初日の引けで買い、次の日の寄りで売る（30万円・100株単位・2銘柄まで）',
-    capital: 300_000, equityYen: eqNow, returnPct: pct(eqNow / 300_000 - 1), taxYen: Object.values(st.tax).reduce((a, b) => a + b, 0),
+    name: 'IPO一晩持ち：上場初日の引けで買い、次の日の寄りで売る（100万円・100株単位・2銘柄まで）',
+    capital: 1_000_000, startDate: st.equity[0]?.date ?? null, equityYen: eqNow, returnPct: pct(eqNow / 1_000_000 - 1), taxYen: Object.values(st.tax).reduce((a, b) => a + b, 0),
     trades: st.closed.length, winRatePct: rets.length ? pct(rets.filter((r) => r > 0).length / rets.length) : null,
     holdings: st.positions.map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, entryDate: p.entryDate, shares: p.shares })),
     recentClosed: afterExit(st.closed.slice(-30).reverse()), equityHistory: st.equity,

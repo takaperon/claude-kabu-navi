@@ -14,7 +14,7 @@ const args = Object.fromEntries(
 const DATA = args.data ?? 'data-us';
 const OUT = args.out ?? 'reports-out';
 const SLIP = 0.001;
-const START = 300_000; // 円換算の元手（為替は考えない）
+const START = 1_000_000; // 円換算の元手（為替は考えない）。2026-12-18 オーナーの指示で30万円→100万円
 const TAX = 0.20315;
 // 設定は検証（backtest.mjs）が自動で選んだもの（data-us/choice.json）を使う。無ければ既定値
 const choiceF = path.join(DATA, 'choice.json');
@@ -69,7 +69,21 @@ function reactions(u) {
 // ---------- 状態 ----------
 const statePath = path.join(DATA, 'paper', 'state.json');
 let st = fs.existsSync(statePath) ? load(statePath) : null;
-if (!st) st = { startDate: latest, lastDate: latest, cash: START, positions: [], pending: [], closed: [], seen: {}, tax: {}, equity: [{ date: latest, value: START }] };
+if (!st) st = { startDate: latest, lastDate: latest, cash: START, positions: [], pending: [], closed: [], seen: {}, tax: {}, equity: [{ date: latest, value: START }], cap1m: 1 };
+// 30万円→100万円の切り替え（2026-12-18）：端株・1銘柄10%なので、金額は元手に比例する（損益率・売買は同じ）。
+// これまでの金額（現金・持ち株の買付額・損益・税金・資産の推移）を 100万/30万 倍にして、最初から100万円で動かした形にそろえる
+if (!st.cap1m) {
+  const f = START / 300_000;
+  for (const b of [st, st.pro].filter(Boolean)) {
+    b.cash *= f;
+    for (const p of b.positions) p.size *= f;
+    for (const c of b.closed) c.profitYen = Math.round(c.profitYen * f);
+    for (const y of Object.keys(b.tax ?? {})) b.tax[y] = Math.round(b.tax[y] * f);
+    for (const e of b.equity) e.value = Math.round(e.value * f);
+  }
+  st.cap1m = 1;
+  console.log('us-paper: 元手を100万円に切り替え');
+}
 
 const yearOf = (d) => d.slice(0, 4);
 const taxDue = (date) => {
