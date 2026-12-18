@@ -1194,7 +1194,11 @@ try {
           const row = { name: ex.name };
           for (const h of ['train', 'test']) {
             const S = R.filter((r) => r.t.half === h);
-            row[h] = { ...wl(S.map((r) => r.x.ret)), avgDays: Math.round(avgOf(S.map((r) => r.x.days)) * 10) / 10 };
+            const rs = S.map((r) => r.x.ret), srt = rs.slice().sort((x, y) => y - x), cut = Math.ceil(srt.length * 0.05);
+            const mk = S.map((r) => MKTI[r.t.e + r.x.days - 1] / MKTI[r.t.e - 1] - 1);
+            row[h] = { ...wl(rs), avgDays: Math.round(avgOf(S.map((r) => r.x.days)) * 10) / 10,
+              medPct: p2(medOf(rs)), noTop5Pct: p2(avgOf(srt.slice(cut))), mktPct: p2(avgOf(mk)), vsMktPct: p2(avgOf(rs) - avgOf(mk)),
+              perDayPct: Math.round((avgOf(rs) / avgOf(S.map((r) => r.x.days))) * 100000) / 1000 };
           }
           // 資金：1銘柄10%・10銘柄まで、と 20%・5銘柄まで
           for (const [sk, frac, maxN] of [['sim10x10', 0.1, 10], ['sim20x5', 0.2, 5]]) {
@@ -1207,6 +1211,7 @@ try {
             }
           }
           if (recentFrom >= 0) row.recent = wl(R.filter((r) => r.t.e >= recentFrom).map((r) => r.x.ret));
+          { const by = {}; for (const r of R) (by[dates[r.t.e].slice(0, 4)] ??= []).push(r.x.ret); row.byYearPct = Object.fromEntries(Object.entries(by).map(([y, a]) => [y, p2(avgOf(a))])); }
           G[xk] = row;
         }
       }
