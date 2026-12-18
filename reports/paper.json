@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:06:48.761Z",
+  "updatedAt": "2026-12-18T08:14:08.380Z",
   "startDate": "2026-11-05",
   "lastDate": "2026-12-18",
   "strategies": {
@@ -2438,7 +2438,7 @@
     "real100_dt_pro": {
       "name": "試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し・100万円）",
       "trial": true,
-      "proChosenAt": "2026-12-18T08:00:37.355Z",
+      "proChosenAt": "2026-12-18T08:07:08.529Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2470,7 +2470,7 @@
     "real100_dt_pro_sec": {
       "name": "試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（100万円）",
       "trial": true,
-      "proChosenAt": "2026-12-18T08:00:37.355Z",
+      "proChosenAt": "2026-12-18T08:07:08.529Z",
       "hold": 1,
       "gap": false,
       "kinds": [
@@ -2502,7 +2502,7 @@
     "real100_div_pro": {
       "name": "試験中：プロの判断のスイング（点数1以上・5日・100万円）",
       "trial": true,
-      "proChosenAt": "2026-12-18T08:00:37.355Z",
+      "proChosenAt": "2026-12-18T08:07:08.529Z",
       "hold": 5,
       "gap": false,
       "kinds": [
@@ -2545,6 +2545,33 @@
     },
     "swing_div_dip": {
       "name": "試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）",
+      "trial": true,
+      "hold": 5,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-18",
+          "value": 1000000
+        }
+      ]
+    },
+    "swing_div_dip_run": {
+      "name": "試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う・5日目にプラスなら伸ばす（最高値から-8%で売る・最長20日）",
       "trial": true,
       "hold": 5,
       "gap": false,
