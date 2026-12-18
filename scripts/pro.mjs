@@ -1146,6 +1146,73 @@ try {
     }
     out.sizing = sizing;
   }
+  // ---- 売り方（2026-12-18〜、オーナー「勝ちを大きく、負けを小さく」）：損切りの位置と、勝っている時は5日で切らずに伸ばす形 ----
+  // 判断は引けの値段で、売るのは次の朝の寄り（損切り・伸ばした後の手じまいとも）。平均の勝ち・平均の負け・その比（勝ち÷負け）を出す。
+  {
+    const EX = {
+      h5: { name: '今のルール：5日目の引けで売る' },
+      stop5: { name: '買値から-5%で引けたら次の朝に売る（それ以外は5日目）', stop: 0.05 },
+      stop7: { name: '買値から-7%で引けたら次の朝に売る', stop: 0.07 },
+      stop10: { name: '買値から-10%で引けたら次の朝に売る', stop: 0.1 },
+      h10: { name: '10日目の引けで売る', max: 10, plain: true },
+      run10: { name: '5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）', run: 0, trail: 0.05, max: 10 },
+      run20: { name: '5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）', run: 0, trail: 0.05, max: 20 },
+      run20t8: { name: '5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）', run: 0, trail: 0.08, max: 20 },
+      run20p5: { name: '5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）', run: 0.05, trail: 0.05, max: 20 },
+      stop7run20: { name: '-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）', stop: 0.07, run: 0, trail: 0.05, max: 20 },
+    };
+    const exitOf = (t, ex) => {
+      const { i, e } = t; const entry = at(O, i, e) * (1 + SLIP); const sell = (px) => (px * (1 - SLIP)) / entry - 1;
+      const max = ex.max ?? HOLD; if (e + max >= D) return null;
+      for (let k = e; k < e + max; k++) if (!(at(C, i, k) > 0 && at(O, i, k + 1) > 0)) return null;
+      let hi = 0;
+      for (let k = e; k < e + max; k++) {
+        const c = at(C, i, k); hi = Math.max(hi, c); const day = k - e + 1;
+        if (ex.plain) { if (day === max) return { ret: sell(c), days: day }; continue; }
+        if (ex.stop && day < max && c / entry - 1 <= -ex.stop) return { ret: sell(at(O, i, k + 1)), days: day + 1 };
+        if (day === HOLD) { if (!(ex.run != null && sell(c) > ex.run)) return { ret: sell(c), days: day }; }
+        if (day > HOLD) { if (c / hi - 1 <= -ex.trail) return { ret: sell(at(O, i, k + 1)), days: day + 1 }; if (day === max) return { ret: sell(c), days: day }; }
+        if (day === max) return { ret: sell(c), days: day };
+      }
+      return null;
+    };
+    const wl = (rs) => {
+      if (!rs.length) return { n: 0 };
+      const w = rs.filter((x) => x > 0), l = rs.filter((x) => x <= 0);
+      const aw = avgOf(w), al = avgOf(l);
+      return { n: rs.length, avgPct: p2(avgOf(rs)), winPct: p2(w.length / rs.length), avgWinPct: p2(aw), avgLossPct: p2(al), payoff: Number.isFinite(aw / -al) ? Math.round((aw / -al) * 100) / 100 : null,
+        bigLossPct: p2(rs.filter((x) => x <= -0.07).length / rs.length), worstPct: p2(Math.min(...rs)) };
+    };
+    const exits = {};
+    for (const gk of ['div', 'div_gap', 'earn']) {
+      const A0 = P.filter(GROUPS[gk].f);
+      for (const fk of ['all', 'dip1']) {
+        const A = A0.filter((t) => F[fk].f(t.cx, recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {}));
+        const G = ((exits[gk] ??= {})[fk] = {});
+        for (const [xk, ex] of Object.entries(EX)) {
+          const R = A.map((t) => ({ t, x: exitOf(t, ex) })).filter((r) => r.x);
+          const row = { name: ex.name };
+          for (const h of ['train', 'test']) {
+            const S = R.filter((r) => r.t.half === h);
+            row[h] = { ...wl(S.map((r) => r.x.ret)), avgDays: Math.round(avgOf(S.map((r) => r.x.days)) * 10) / 10 };
+          }
+          // 資金：1銘柄10%・10銘柄まで、と 20%・5銘柄まで
+          for (const [sk, frac, maxN] of [['sim10x10', 0.1, 10], ['sim20x5', 0.2, 5]]) {
+            for (const [h, fromD, toD] of [['train', 30, split - 1], ['test', split, D - 1]]) {
+              const m = new Map();
+              for (const r of R) { if (r.t.d + 1 < fromD || r.t.d + 1 > toD) continue; if (!m.has(r.t.d)) m.set(r.t.d, []); m.get(r.t.d).push({ i: r.t.i, ret: r.x.ret, days: r.x.days, score: r.t.score ?? 0 }); }
+              for (const a of m.values()) a.sort((x, y) => y.score - x.score);
+              const s = sim(m, fromD, toD, { capital: 1_000_000, maxN });
+              row[sk + '_' + h] = { returnPct: s.returnPct, maxDDPct: s.maxDDPct, trades: s.trades };
+            }
+          }
+          if (recentFrom >= 0) row.recent = wl(R.filter((r) => r.t.e >= recentFrom).map((r) => r.x.ret));
+          G[xk] = row;
+        }
+      }
+    }
+    out.exits = exits;
+  }
   // 市場の様子（2026-10-27〜12-05）：買う日の朝までに分かった数字
   const market = [];
   for (let e = 30; e < D; e++) if (dates[e] >= '2026-10-27' && dates[e] <= '2026-12-05') { const c = ctx(e - 1, e); market.push({ buyDate: dates[e], ...Object.fromEntries(Object.entries(c).map(([k, v]) => [k, ['vix', 'y10', 'usDown'].includes(k) ? (Number.isFinite(v) ? Math.round(v * 100) / 100 : null) : p2(v)])), mktTodayPct: p2(MKT[e]) }); }
