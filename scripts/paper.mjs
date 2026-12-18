@@ -67,6 +67,7 @@ const STRATS = {
   // シグナル日までの5日で-1%以下の時だけ買う。過去5年の1回あたり：増配 前半+2.14%/後半+2.58%（全部買うと+1.18%/+0.21%）、勝率61/65%、-7%以下の大負け6.0/4.0%（7.7/11.4%）。
   // 上方修正＋上向き 前半+2.82%/後半+2.42%（+1.17%/+1.06%）。買う回数が2割ほどに減るので、お金全体の増え方は今のルールより小さい（増配 100万円・10銘柄で後半+34.7%、今のルール+37.2%）
   swing_div_dip: { name: '試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）', kinds: ['div_up'], hold: 5, dip: -0.01, trial: true },
+  swing_div_dip_run: { name: '試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う・5日目にプラスなら伸ばす（最高値から-8%で売る・最長20日）', kinds: ['div_up'], hold: 5, dip: -0.01, run: { trail: 0.08, max: 20 }, trial: true },
   swing_earn_dip: { name: '試験中：上方修正＋上向きスイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）', kinds: ['earn_up'], hold: 5, trend: true, dip: -0.01, trial: true },
 };
 const choiceF = path.join(DATA, 'paper', 'pro-choice.json');
@@ -239,6 +240,27 @@ for (const T of newDates) {
       pos.held++;
       pos.lastPx = p.c;
       const rNow = (p.c * (1 - SLIP)) / pos.entryPx - 1;
+      // 2026-12-18〜 勝ちを伸ばす形（cfg.run）：5日目の引けでプラスなら売らずに持ち、引けが最高値（引け）から trail 下がったら次の朝の寄りで売る（最長 max 日）
+      if (cfg.run) {
+        let px0 = null;
+        if (pos.sellOpen) px0 = p.o > 0 ? p.o : p.c;
+        else {
+          pos.hi = Math.max(pos.hi ?? 0, p.c);
+          if (pos.held === cfg.hold && rNow <= 0) px0 = p.c;
+          else if (pos.held >= cfg.run.max) px0 = p.c;
+          else if (pos.held > cfg.hold && p.c <= pos.hi * (1 - cfg.run.trail)) pos.sellOpen = true;
+        }
+        if (px0 == null) continue;
+        const r = (px0 * (1 - SLIP)) / pos.entryPx - 1;
+        st.cash += pos.size * (1 + r);
+        st.closed.push({ code: pos.code, name: nameOf(pos.code), reason: pos.reason, entryDate: pos.entryDate, exitDate: T, retPct: pct(r), profitYen: Math.round(pos.size * r) });
+        st.positions.splice(j, 1);
+        st.tax ??= {};
+        const y = yearOf(T), due = taxDueAt(st, T);
+        st.cash -= due - (st.tax[y] ?? 0);
+        st.tax[y] = due;
+        continue;
+      }
       // マイナスで引けたら持ち越し、買値以上で引けた日に売る（最長 hold + holdLosers 日）
       const keep = cfg.holdLosers && pos.held >= cfg.hold && rNow < 0 && pos.held < cfg.hold + cfg.holdLosers;
       if (pos.held >= cfg.hold && !keep) {
@@ -437,7 +459,7 @@ for (const [k, cfg] of Object.entries(STRATS)) {
     trades: st.closed.length,
     winRatePct: rets.length ? pct(rets.filter((r) => r > 0).length / rets.length) : null,
     avgRetPct: rets.length ? Math.round((rets.reduce((a, b) => a + b, 0) / rets.length) * 100) / 100 : null,
-    holdings: st.positions.map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, entryDate: p.entryDate, daysHeld: p.held, shares: p.shares, unrealPct: pct(((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx - 1), costYen: Math.round(p.size), valueYen: Math.round(p.size * ((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx) })),
+    holdings: st.positions.map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, entryDate: p.entryDate, daysHeld: p.held, shares: p.shares, ...(cfg.run && p.held >= cfg.hold ? { running: true, sellNextOpen: !!p.sellOpen, maxDays: cfg.run.max } : {}), unrealPct: pct(((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx - 1), costYen: Math.round(p.size), valueYen: Math.round(p.size * ((p.lastPx ?? p.entryPx) * (1 - SLIP)) / p.entryPx) })),
     nextBuys: st.pending.sort((a, b) => b.score - a.score).slice(0, 10).map((p) => ({ code: p.code, name: nameOf(p.code), reason: p.reason, late: p.late })),
     recentClosed: afterExit(st.closed.slice(-30).reverse()),
     proSkips: (st.proSkips ?? []).slice().reverse(),
