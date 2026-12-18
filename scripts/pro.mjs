@@ -939,6 +939,148 @@ try {
     names: NAMES, ...out }, null, 1));
   status.failmap = Object.fromEntries(Object.entries(out.strategies).map(([k, v]) => [k, v.danger.length]));
 } catch (e) { status.failmapError = String(e.stack ?? e.message).slice(0, 300); }
+// ---------- スイングの見直し（2026-12-18〜、オーナー「スイングを見直して」「情報戦だと思う」） ----------
+// 11/13〜16に買ったスイングが市場全体の急落と重なって全敗した。買う前に分かる情報（日本の市場全体の流れ・米国株・VIX・米金利・為替・
+// このやり方の直近の成績）で「買う／見送る」を決めたら、過去5年でどうだったかを前半・後半で確かめる。売り方は今のルール（5日目の引け）のまま。
+// 公開は集計値・市場全体の数字・直近の取引の損益率だけ（個別銘柄の値段は出さない）。reports-out/swingrules-jp.json
+try {
+  const fred = async (id) => {
+    const m = new Map();
+    try {
+      const res = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`, { headers: { 'User-Agent': 'kabunavi-research' }, signal: AbortSignal.timeout(30000) });
+      for (const l of (await res.text()).trim().split('\n').slice(1)) { const [dt, v] = l.split(','); if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && Number.isFinite(+v) && v !== '.') m.set(dt, +v); }
+    } catch (e) { status['swingFred_' + id] = e.name; }
+    return m;
+  };
+  const S = { vix: await fred('VIXCLS'), y10: await fred('DGS10'), jpy: await fred('DEXJPUS'), ndx: await fred('NASDAQCOM') };
+  const keysOf = Object.fromEntries(Object.entries(S).map(([k, m]) => [k, [...m.keys()].sort()]));
+  // jpDate の朝までに分かる値（jpDate より前の最後の日）。back＝そこから何営業日前
+  const before = (k, jpDate, back = 0) => { const ks = keysOf[k]; let lo = 0, hi = ks.length; while (lo < hi) { const m = (lo + hi) >> 1; if (ks[m] < jpDate) lo = m + 1; else hi = m; } const j = lo - 1 - back; return j >= 0 ? S[k].get(ks[j]) : NaN; };
+  // 米国株（S&P500）の指数：日々の上げ下げを積み上げる
+  const usIdx = new Map(); { let v = 1; for (const dt of usDates) { v *= 1 + US.get(dt); usIdx.set(dt, v); } }
+  const usAt = (jpDate, back = 0) => { let lo = 0, hi = usDates.length; while (lo < hi) { const m = (lo + hi) >> 1; if (usDates[m] < jpDate) lo = m + 1; else hi = m; } const j = lo - 1 - back; return j >= 0 ? usIdx.get(usDates[j]) : NaN; };
+  const usMA = (jpDate, n) => { let s = 0; for (let b = 0; b < n; b++) { const v = usAt(jpDate, b); if (!Number.isFinite(v)) return NaN; s += v; } return s / n; };
+  const HOLD = 5;
+  const GROUPS = {
+    div: { name: '増配（5日）', f: (t) => t.kind === 'div_up' },
+    div_gap: { name: '増配＋朝高（5日）', f: (t) => t.kind === 'div_up' && t.f.gap > 0 },
+    earn: { name: '上方修正＋上向き（5日）', f: (t) => t.kind === 'earn_up' && t.f.ma25 > 0 },
+    earn_gap: { name: '上方修正＋上向き＋朝高（5日）', f: (t) => t.kind === 'earn_up' && t.f.ma25 > 0 && t.f.gap > 0 },
+  };
+  // 買う日の朝までに分かる情報（市場全体はシグナル日 d の引けまで、米国・VIX・金利・為替は前夜まで）
+  const ctx = (d, e) => {
+    const jd = dates[e];
+    const vix = before('vix', jd), vix5 = before('vix', jd, 5);
+    const y10 = before('y10', jd), y10m1 = before('y10', jd, 21), y10m3 = before('y10', jd, 63);
+    const jpy = before('jpy', jd), jpy20 = before('jpy', jd, 20);
+    const ndx = before('ndx', jd), ndx5 = before('ndx', jd, 5);
+    const us = usAt(jd), us5 = usAt(jd, 5);
+    let usDown = 0; for (let b = 0; b < 10; b++) { const a = usAt(jd, b), p = usAt(jd, b + 1); if (a < p) usDown++; else break; }
+    return {
+      mkt1: MKT[d], mkt5: MKTI[d] / MKTI[d - 5] - 1, mkt20: MKTI[d] / MKTI[d - 20] - 1, mktTrend: MKTI[d] / mktMA(d, 25) - 1,
+      vix, vixChg5: vix / vix5 - 1, y10, y10Chg1m: y10 - y10m1, y10Chg3m: y10 - y10m3, jpy20: jpy / jpy20 - 1,
+      ndx5: ndx / ndx5 - 1, us5: us / us5 - 1, us200: us / usMA(jd, 200) - 1, usDown,
+    };
+  };
+  // 取引（5日目の引けまで持てたもの）
+  const P = [];
+  for (const t of T) {
+    if (!t.out.h5 || t.e + HOLD - 1 >= D) continue;
+    t.cx = ctx(t.d, t.e);
+    t.mktHold = MKTI[t.e + HOLD - 1] / MKTI[t.e - 1] - 1; // 持っている間の市場全体（前日の引け→売る日の引け）
+    P.push(t);
+  }
+  // このやり方の直近の成績（シグナル日 d の引けまでに売り終わった取引の損益率の平均）
+  const recentOf = new Map();
+  for (const [gk, g] of Object.entries(GROUPS)) {
+    const A = P.filter(g.f).slice().sort((a, b) => a.e - b.e);
+    const doneBy = A.map((t) => ({ x: t.e + HOLD - 1, r: t.out.h5.ret })).sort((a, b) => a.x - b.x);
+    let j = 0; const done = [];
+    for (const t of A.slice().sort((a, b) => a.d - b.d)) {
+      while (j < doneBy.length && doneBy[j].x <= t.d) done.push(doneBy[j++].r);
+      const last = (n) => (done.length >= n ? done.slice(-n).reduce((s, x) => s + x, 0) / n : NaN);
+      recentOf.set(gk + '|' + t.i + '|' + t.e, { r10: last(10), r20: last(20) });
+    }
+  }
+  // 買う条件（true＝買う）。今のルールは all
+  const F = {
+    all: { name: '今のルール（全部買う）', f: () => true },
+    dip1: { name: '日本の市場全体が直前5日で-1%以下の時だけ買う', f: (c) => c.mkt5 <= -0.01 },
+    dip0: { name: '日本の市場全体が直前5日でマイナスの時だけ買う', f: (c) => c.mkt5 < 0 },
+    dip2: { name: '日本の市場全体が直前5日で-2%以下の時だけ買う', f: (c) => c.mkt5 <= -0.02 },
+    noHot5: { name: '日本の市場全体が直前5日で+1.5%以上なら見送る', f: (c) => c.mkt5 < 0.015 },
+    noHot25: { name: '日本の市場全体が25日平均より+2%以上上なら見送る（過熱）', f: (c) => c.mktTrend < 0.02 },
+    noHot20: { name: '日本の市場全体が直前20日で+5%以上なら見送る', f: (c) => c.mkt20 < 0.05 },
+    above25: { name: '日本の市場全体が25日平均より上の時だけ買う（2026-11 不採用の確認）', f: (c) => c.mktTrend > 0 },
+    noDrop1: { name: '前日に日本の市場全体が-1.5%以下なら見送る（不採用の確認）', f: (c) => c.mkt1 > -0.015 },
+    vix25: { name: 'VIXが25以上なら見送る', f: (c) => !(c.vix >= 25) },
+    vixUp: { name: 'VIXが5日で+20%以上上がっていたら見送る', f: (c) => !(c.vixChg5 >= 0.2) },
+    us5: { name: '米国株（S&P500）が直前5日で-2%以下なら見送る', f: (c) => !(c.us5 <= -0.02) },
+    usDown3: { name: '米国株が3日以上続落中なら見送る', f: (c) => !(c.usDown >= 3) },
+    us200: { name: '米国株が200日平均より下なら見送る', f: (c) => !(c.us200 < 0) },
+    ndx5: { name: 'ナスダックが直前5日で-3%以下なら見送る', f: (c) => !(c.ndx5 <= -0.03) },
+    y10m1: { name: '米10年金利が1か月で+0.25%以上上がっていたら見送る', f: (c) => !(c.y10Chg1m >= 0.25) },
+    y10m3: { name: '米10年金利が3か月で+0.5%以上上がっていたら見送る', f: (c) => !(c.y10Chg3m >= 0.5) },
+    yen3: { name: '円が20日で3%以上高くなっていたら見送る', f: (c) => !(c.jpy20 <= -0.03) },
+    usRisk: { name: '米国の不安（VIX5日+20%以上・S&P500の5日-2%以下・米10年金利1か月+0.25%以上のどれか）なら見送る', f: (c) => !(c.vixChg5 >= 0.2 || c.us5 <= -0.02 || c.y10Chg1m >= 0.25) },
+    rec10: { name: 'このやり方の直近10件の平均がマイナスなら見送る', f: (c, rc) => !(rc.r10 < 0) },
+    rec20: { name: 'このやり方の直近20件の平均がマイナスなら見送る', f: (c, rc) => !(rc.r20 < 0) },
+    dip1orRec: { name: '市場全体が直前5日で-1%以下、または直近20件の平均がプラスの時だけ買う', f: (c, rc) => c.mkt5 <= -0.01 || rc.r20 >= 0 },
+  };
+  const p2 = (x) => (Number.isFinite(x) ? Math.round(x * 10000) / 100 : null);
+  const avgOf = (a) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : NaN);
+  const medOf = (a) => { if (!a.length) return NaN; const b = a.slice().sort((x, y) => x - y); const m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+  const st = (A) => {
+    const r = A.map((t) => t.out.h5.ret); if (!r.length) return { n: 0 };
+    const s = r.slice().sort((a, b) => b - a); const top = Math.max(1, Math.round(r.length * 0.05));
+    return { n: r.length, avgPct: p2(avgOf(r)), medPct: p2(medOf(r)), winPct: p2(r.filter((x) => x > 0).length / r.length), bigLossPct: p2(r.filter((x) => x <= -0.07).length / r.length),
+      avgNoTop5Pct: p2(avgOf(s.slice(top))), mktHoldPct: p2(avgOf(A.map((t) => t.mktHold))), vsMktPct: p2(avgOf(A.map((t) => t.out.h5.ret - t.mktHold))) };
+  };
+  const simOf = (A, fromD, toD) => {
+    const m = new Map();
+    for (const t of A) { if (!m.has(t.d)) m.set(t.d, []); m.get(t.d).push({ i: t.i, ret: t.out.h5.ret, days: HOLD, score: t.score ?? 0 }); }
+    for (const a of m.values()) a.sort((x, y) => y.score - x.score);
+    return sim(m, fromD, toD, { capital: 1_000_000, maxN: 10 });
+  };
+  const recentFrom = dates.findIndex((x) => x >= '2026-11-01');
+  const out = { groups: {}, beatsBothHalves: [] };
+  for (const [gk, g] of Object.entries(GROUPS)) {
+    const A = P.filter(g.f);
+    const res = {};
+    for (const [fk, fl] of Object.entries(F)) {
+      const keep = (t) => fl.f(t.cx, recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {});
+      const K = A.filter(keep), Sk = A.filter((t) => !keep(t));
+      const byYear = {};
+      for (const y of [...new Set(A.map((t) => t.year))].sort()) { const Y = K.filter((t) => t.year === y); byYear[y] = { n: Y.length, avgPct: p2(avgOf(Y.map((t) => t.out.h5.ret))) }; }
+      res[fk] = {
+        train: st(K.filter((t) => t.half === 'train')), test: st(K.filter((t) => t.half === 'test')),
+        skippedTrain: st(Sk.filter((t) => t.half === 'train')), skippedTest: st(Sk.filter((t) => t.half === 'test')),
+        simTrain: simOf(K, 30, split - 1), simTest: simOf(K, split, D - 1), byYear,
+        recent: recentFrom >= 0 ? st(K.filter((t) => t.e >= recentFrom)) : null,
+      };
+    }
+    out.groups[gk] = { name: g.name, results: res };
+    const b = res.all;
+    for (const [fk, v] of Object.entries(res)) {
+      if (fk === 'all' || !v.test.n || !v.train.n) continue;
+      const dTr = v.train.avgPct - b.train.avgPct, dTe = v.test.avgPct - b.test.avgPct;
+      if (dTr >= 0.1 && dTe >= 0.1 && v.test.n >= 100) out.beatsBothHalves.push({ group: gk, filter: fk, name: F[fk].name, diffTrainPct: p2(dTr / 100), diffTestPct: p2(dTe / 100), keptTest: v.test.n, allTest: b.test.n,
+        simTrain: v.simTrain.returnPct, simTest: v.simTest.returnPct, baseSimTrain: b.simTrain.returnPct, baseSimTest: b.simTest.returnPct, ddTest: v.simTest.maxDDPct, baseDdTest: b.simTest.maxDDPct });
+    }
+    // 直近（2026-11-01〜に買った分）：どの条件なら見送っていたか
+    if (recentFrom >= 0) out.groups[gk].recentTrades = A.filter((t) => t.e >= recentFrom).map((t) => ({ code: codes[t.i].slice(0, 4), entry: dates[t.e], retPct: p2(t.out.h5.ret), mktHoldPct: p2(t.mktHold),
+      skippedBy: Object.keys(F).filter((fk) => fk !== 'all' && !F[fk].f(t.cx, recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {})) }));
+  }
+  out.beatsBothHalves.sort((a, b) => Math.min(b.diffTrainPct, b.diffTestPct) - Math.min(a.diffTrainPct, a.diffTestPct));
+  // 市場の様子（2026-10-27〜12-05）：買う日の朝までに分かった数字
+  const market = [];
+  for (let e = 30; e < D; e++) if (dates[e] >= '2026-10-27' && dates[e] <= '2026-12-05') { const c = ctx(e - 1, e); market.push({ buyDate: dates[e], ...Object.fromEntries(Object.entries(c).map(([k, v]) => [k, ['vix', 'y10', 'usDown'].includes(k) ? (Number.isFinite(v) ? Math.round(v * 100) / 100 : null) : p2(v)])), mktTodayPct: p2(MKT[e]) }); }
+  fs.writeFileSync(path.join(OUT, 'swingrules-jp.json'), JSON.stringify({ generatedAt: new Date().toISOString(), periods: result.periods, trades: P.length,
+    sources: Object.fromEntries(Object.entries(S).map(([k, m]) => [k, m.size])), spyDays: US.size, spySource: status.spySource ?? 'Stooq',
+    note: '5日保有のスイングで「買う／見送る」の条件。条件は買う日の朝までに分かる情報だけ（日本の市場全体はシグナル日の引けまで、米国・VIX・米10年金利・円ドルは前夜まで）。avgNoTop5Pct＝上位5%の大勝ちを除いた平均、mktHoldPct＝持っている間の市場全体、vsMktPct＝市場全体との差。sim＝100万円・最大10銘柄・各10%（端株可）。滑り0.1%。',
+    filters: Object.fromEntries(Object.entries(F).map(([k, v]) => [k, v.name])), market, ...out }, null, 1));
+  status.swingrules = { trades: P.length, beats: out.beatsBothHalves.length };
+} catch (e) { status.swingrulesError = String(e.stack ?? e.message).slice(0, 300); }
 // 仮想売買（scripts/paper.mjs）が使う「効く特徴」の選び方を保存する（前半だけで選んだもの）
 try {
   fs.mkdirSync(path.join(DATA, 'paper'), { recursive: true });
