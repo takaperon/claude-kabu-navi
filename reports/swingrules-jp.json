@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:14:33.105Z",
+ "generatedAt": "2026-12-18T16:12:16.569Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -12,12 +12,12 @@
  },
  "trades": 7624,
  "sources": {
-  "vix": 9340,
+  "vix": 9341,
   "y10": 16224,
   "jpy": 14022,
   "ndx": 14086
  },
- "spyDays": 2511,
+ "spyDays": 2512,
  "spySource": "FRED SP500",
  "note": "5日保有のスイングで「買う／見送る」の条件。条件は買う日の朝までに分かる情報だけ（日本の市場全体はシグナル日の引けまで、米国・VIX・米10年金利・円ドルは前夜まで）。avgNoTop5Pct＝上位5%の大勝ちを除いた平均、mktHoldPct＝持っている間の市場全体、vsMktPct＝市場全体との差。sim＝100万円・最大10銘柄・各10%（端株可）。滑り0.1%。",
  "filters": {
@@ -49,7 +49,7 @@
    "buyDate": "2026-10-27",
    "mkt1": 0.32,
    "mkt5": -2.46,
-   "mkt20": -4.07,
+   "mkt20": -4.08,
    "mktTrend": -2.33,
    "vix": 18.39,
    "vixChg5": -0.27,
@@ -68,7 +68,7 @@
    "mkt1": 0.76,
    "mkt5": 0.45,
    "mkt20": -2.83,
-   "mktTrend": -1.53,
+   "mktTrend": -1.54,
    "vix": 17.52,
    "vixChg5": 1.21,
    "y10": 4.99,
@@ -121,8 +121,8 @@
    "buyDate": "2026-11-02",
    "mkt1": -0.86,
    "mkt5": -0.6,
-   "mkt20": -4.06,
-   "mktTrend": -2.75,
+   "mkt20": -4.07,
+   "mktTrend": -2.76,
    "vix": 19.42,
    "vixChg5": -0.15,
    "y10": 4.94,
@@ -714,14 +714,14 @@
       "vsMktPct": 0.61
      },
      "test": {
-      "n": 740,
-      "avgPct": 1.18,
-      "medPct": 0.9,
-      "winPct": 57.57,
-      "bigLossPct": 9.19,
-      "avgNoTop5Pct": 0.13,
-      "mktHoldPct": 0.6,
-      "vsMktPct": 0.57
+      "n": 737,
+      "avgPct": 1.2,
+      "medPct": 0.91,
+      "winPct": 57.8,
+      "bigLossPct": 9.09,
+      "avgNoTop5Pct": 0.15,
+      "mktHoldPct": 0.62,
+      "vsMktPct": 0.58
      },
      "skippedTrain": {
       "n": 1536,
@@ -734,14 +734,14 @@
       "vsMktPct": 0.81
      },
      "skippedTest": {
-      "n": 1642,
+      "n": 1645,
       "avgPct": -0.23,
       "medPct": -0.09,
-      "winPct": 49.03,
-      "bigLossPct": 12.42,
-      "avgNoTop5Pct": -1.08,
-      "mktHoldPct": -0.03,
-      "vsMktPct": -0.19
+      "winPct": 48.94,
+      "bigLossPct": 12.46,
+      "avgNoTop5Pct": -1.09,
+      "mktHoldPct": -0.04,
+      "vsMktPct": -0.2
      },
      "simTrain": {
       "returnPct": 96.9,
@@ -750,7 +750,7 @@
       "noMoney": 0
      },
      "simTest": {
-      "returnPct": 43.5,
+      "returnPct": 47.8,
       "maxDDPct": 8.4,
       "trades": 298,
       "noMoney": 0
@@ -773,8 +773,8 @@
        "avgPct": 2.33
       },
       "2025": {
-       "n": 222,
-       "avgPct": 0.9
+       "n": 219,
+       "avgPct": 0.98
       },
       "2026": {
        "n": 512,
@@ -1551,7 +1551,7 @@
       "bigLossPct": 2.26,
       "avgNoTop5Pct": 2.76,
       "mktHoldPct": 1.43,
-      "vsMktPct": 2.58
+      "vsMktPct": 2.57
      },
      "simTrain": {
       "returnPct": 111.2,
@@ -5762,14 +5762,14 @@
       "vsMktPct": 0.82
      },
      "test": {
-      "n": 479,
-      "avgPct": 1.07,
+      "n": 477,
+      "avgPct": 1.1,
       "medPct": 0.54,
-      "winPct": 55.53,
-      "bigLossPct": 9.19,
-      "avgNoTop5Pct": 0.01,
-      "mktHoldPct": 0.73,
-      "vsMktPct": 0.34
+      "winPct": 55.77,
+      "bigLossPct": 9.01,
+      "avgNoTop5Pct": 0.04,
+      "mktHoldPct": 0.74,
+      "vsMktPct": 0.35
      },
      "skippedTrain": {
       "n": 1002,
@@ -5782,13 +5782,13 @@
       "vsMktPct": 1.03
      },
      "skippedTest": {
-      "n": 1063,
-      "avgPct": -0.01,
-      "medPct": 0.07,
-      "winPct": 50.24,
-      "bigLossPct": 12.04,
-      "avgNoTop5Pct": -0.95,
-      "mktHoldPct": 0,
+      "n": 1065,
+      "avgPct": -0.02,
+      "medPct": 0.02,
+      "winPct": 50.14,
+      "bigLossPct": 12.11,
+      "avgNoTop5Pct": -0.96,
+      "mktHoldPct": -0.01,
       "vsMktPct": -0.01
      },
      "simTrain": {
@@ -5798,9 +5798,9 @@
       "noMoney": 0
      },
      "simTest": {
-      "returnPct": 32.9,
+      "returnPct": 34.5,
       "maxDDPct": 7.3,
-      "trades": 244,
+      "trades": 242,
       "noMoney": 0
      },
      "byYear": {
@@ -5821,8 +5821,8 @@
        "avgPct": 2.76
       },
       "2025": {
-       "n": 149,
-       "avgPct": 0.63
+       "n": 147,
+       "avgPct": 0.72
       },
       "2026": {
        "n": 327,
@@ -7409,7 +7409,7 @@
       "bigLossPct": 12.38,
       "avgNoTop5Pct": -1.03,
       "mktHoldPct": 0.14,
-      "vsMktPct": -0.32
+      "vsMktPct": -0.33
      },
      "simTrain": {
       "returnPct": 138.3,
@@ -15284,11 +15284,11 @@
    "filter": "dip0",
    "name": "日本の市場全体が直前5日でマイナスの時だけ買う",
    "diffTrainPct": 0.34,
-   "diffTestPct": 0.97,
-   "keptTest": 740,
+   "diffTestPct": 0.99,
+   "keptTest": 737,
    "allTest": 2382,
    "simTrain": 96.9,
-   "simTest": 43.5,
+   "simTest": 47.8,
    "baseSimTrain": 134.4,
    "baseSimTest": 37.2,
    "ddTest": 8.4,
@@ -15299,11 +15299,11 @@
    "filter": "dip0",
    "name": "日本の市場全体が直前5日でマイナスの時だけ買う",
    "diffTrainPct": 0.32,
-   "diffTestPct": 0.75,
-   "keptTest": 479,
+   "diffTestPct": 0.78,
+   "keptTest": 477,
    "allTest": 1542,
    "simTrain": 79.7,
-   "simTest": 32.9,
+   "simTest": 34.5,
    "baseSimTrain": 166.9,
    "baseSimTest": 37.6,
    "ddTest": 7.3,

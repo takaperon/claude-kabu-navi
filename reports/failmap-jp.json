@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:14:32.012Z",
+ "generatedAt": "2026-12-18T16:12:15.400Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -10,7 +10,7 @@
    "2026-12-18"
   ]
  },
- "vixDays": 9340,
+ "vixDays": 9341,
  "note": "今のルールの負けを、買う時点で分かる条件で分けた。区切りは前半の5分位。危ない場面＝前半・後半とも、負けの割合が全体+5ポイント以上・大負け（デイトレ-3%以下、5日-7%以下）の割合が全体の1.3倍以上・平均が全体より低い（デイトレ0.2%、5日0.4%）。shape：寄り→高値・安値・引けの平均、mktDuringPct＝持っている間の市場全体、vsMktPct＝市場全体との差、mktDownShare＝持っている間に市場全体が-2%以下だった割合、day1Pct＝買った日の寄り→引け、day2toEndPct＝買った日の引け→売る日の引け。滑り0.1%込みの損益。",
  "names": {
   "rProfit": "利益が伴う増配（1）",
@@ -432,7 +432,7 @@
        "openToHighPct": 2.95,
        "openToLowPct": -2.39,
        "openToClosePct": 0.54,
-       "mktDuringPct": 0.13,
+       "mktDuringPct": 0.14,
        "vsMktPct": 0.4,
        "mktDownShare": 3.79
       }
@@ -3695,14 +3695,14 @@
      {
       "label": "第1区分（一番低い）",
       "lo": -0.089,
-      "hi": -0.0117,
+      "hi": -0.0118,
       "train": {
        "n": 503,
        "lossPct": 51.49,
-       "bigLossPct": 17.1,
+       "bigLossPct": 16.9,
        "avgPct": 0.14,
        "medPct": -0.06,
-       "sumPct": 69.97
+       "sumPct": 72.9
       },
       "test": {
        "n": 880,
@@ -3714,8 +3714,8 @@
       },
       "shapeTrain": {
        "openToHighPct": 2.86,
-       "openToLowPct": -2.62,
-       "openToClosePct": 0.34,
+       "openToLowPct": -2.61,
+       "openToClosePct": 0.35,
        "mktDuringPct": 0.09,
        "vsMktPct": 0.25,
        "mktDownShare": 1.39
@@ -3731,39 +3731,39 @@
      },
      {
       "label": "第2区分（中）",
-      "lo": -0.0117,
+      "lo": -0.0118,
       "hi": -0.0008,
       "train": {
-       "n": 502,
-       "lossPct": 50.8,
-       "bigLossPct": 16.73,
-       "avgPct": 0.11,
-       "medPct": -0.04,
-       "sumPct": 55.99
+       "n": 503,
+       "lossPct": 51.09,
+       "bigLossPct": 17.1,
+       "avgPct": 0.06,
+       "medPct": -0.05,
+       "sumPct": 31.92
       },
       "test": {
-       "n": 313,
-       "lossPct": 48.88,
-       "bigLossPct": 13.1,
-       "avgPct": 0.35,
+       "n": 317,
+       "lossPct": 48.9,
+       "bigLossPct": 12.93,
+       "avgPct": 0.34,
        "medPct": 0.22,
-       "sumPct": 109.33
+       "sumPct": 107.89
       },
       "shapeTrain": {
-       "openToHighPct": 2.69,
-       "openToLowPct": -2.4,
-       "openToClosePct": 0.31,
+       "openToHighPct": 2.66,
+       "openToLowPct": -2.42,
+       "openToClosePct": 0.26,
        "mktDuringPct": 0.1,
-       "vsMktPct": 0.22,
+       "vsMktPct": 0.17,
        "mktDownShare": 1.59
       },
       "shapeTest": {
        "openToHighPct": 2.9,
-       "openToLowPct": -2.38,
-       "openToClosePct": 0.55,
+       "openToLowPct": -2.4,
+       "openToClosePct": 0.54,
        "mktDuringPct": 0.22,
-       "vsMktPct": 0.33,
-       "mktDownShare": 1.92
+       "vsMktPct": 0.32,
+       "mktDownShare": 1.89
       }
      },
      {
@@ -3771,36 +3771,36 @@
       "lo": -0.0008,
       "hi": 0.0084,
       "train": {
-       "n": 502,
-       "lossPct": 50.4,
-       "bigLossPct": 16.14,
-       "avgPct": 0.31,
-       "medPct": -0.01,
-       "sumPct": 153.91
+       "n": 501,
+       "lossPct": 50.1,
+       "bigLossPct": 15.97,
+       "avgPct": 0.35,
+       "medPct": 0,
+       "sumPct": 175.04
       },
       "test": {
-       "n": 301,
-       "lossPct": 48.5,
-       "bigLossPct": 13.62,
-       "avgPct": 0.4,
-       "medPct": 0.2,
-       "sumPct": 121.07
+       "n": 292,
+       "lossPct": 48.29,
+       "bigLossPct": 13.7,
+       "avgPct": 0.42,
+       "medPct": 0.21,
+       "sumPct": 121.32
       },
       "shapeTrain": {
-       "openToHighPct": 2.95,
-       "openToLowPct": -2.47,
-       "openToClosePct": 0.51,
+       "openToHighPct": 2.98,
+       "openToLowPct": -2.45,
+       "openToClosePct": 0.55,
        "mktDuringPct": 0.06,
-       "vsMktPct": 0.45,
-       "mktDownShare": 2.39
+       "vsMktPct": 0.49,
+       "mktDownShare": 2.4
       },
       "shapeTest": {
-       "openToHighPct": 2.94,
-       "openToLowPct": -2.41,
-       "openToClosePct": 0.6,
+       "openToHighPct": 2.93,
+       "openToLowPct": -2.39,
+       "openToClosePct": 0.62,
        "mktDuringPct": -0.14,
-       "vsMktPct": 0.74,
-       "mktDownShare": 5.32
+       "vsMktPct": 0.76,
+       "mktDownShare": 5.48
       }
      },
      {
@@ -3816,12 +3816,12 @@
        "sumPct": 159.95
       },
       "test": {
-       "n": 357,
-       "lossPct": 42.58,
-       "bigLossPct": 12.89,
+       "n": 362,
+       "lossPct": 42.82,
+       "bigLossPct": 12.98,
        "avgPct": 0.64,
-       "medPct": 0.5,
-       "sumPct": 229.54
+       "medPct": 0.48,
+       "sumPct": 230.73
       },
       "shapeTrain": {
        "openToHighPct": 2.96,
@@ -3832,12 +3832,12 @@
        "mktDownShare": 2.99
       },
       "shapeTest": {
-       "openToHighPct": 3.25,
+       "openToHighPct": 3.26,
        "openToLowPct": -2.42,
        "openToClosePct": 0.84,
-       "mktDuringPct": 0.09,
+       "mktDuringPct": 0.08,
        "vsMktPct": 0.76,
-       "mktDownShare": 3.92
+       "mktDownShare": 3.87
       }
      },
      {
@@ -10289,14 +10289,14 @@
      {
       "label": "第1区分（一番低い）",
       "lo": -0.089,
-      "hi": -0.0117,
+      "hi": -0.0118,
       "train": {
        "n": 503,
        "lossPct": 44.93,
        "bigLossPct": 8.35,
        "avgPct": 0.97,
        "medPct": 0.65,
-       "sumPct": 487.07
+       "sumPct": 489.15
       },
       "test": {
        "n": 879,
@@ -10308,13 +10308,13 @@
       },
       "shapeTrain": {
        "openToHighPct": 2.86,
-       "openToLowPct": -2.62,
-       "openToClosePct": 0.34,
-       "mktDuringPct": 0.53,
-       "vsMktPct": 0.64,
+       "openToLowPct": -2.61,
+       "openToClosePct": 0.35,
+       "mktDuringPct": 0.52,
+       "vsMktPct": 0.65,
        "mktDownShare": 8.75,
-       "day1Pct": 0.34,
-       "day2toEndPct": 0.86
+       "day1Pct": 0.35,
+       "day2toEndPct": 0.85
       },
       "shapeTest": {
        "openToHighPct": 2.92,
@@ -10329,43 +10329,43 @@
      },
      {
       "label": "第2区分（中）",
-      "lo": -0.0117,
+      "lo": -0.0118,
       "hi": -0.0008,
       "train": {
-       "n": 502,
-       "lossPct": 45.82,
-       "bigLossPct": 8.37,
-       "avgPct": 0.92,
+       "n": 503,
+       "lossPct": 45.92,
+       "bigLossPct": 8.55,
+       "avgPct": 0.93,
        "medPct": 0.56,
-       "sumPct": 460.88
+       "sumPct": 466.83
       },
       "test": {
-       "n": 312,
-       "lossPct": 50.32,
-       "bigLossPct": 11.54,
-       "avgPct": -0.03,
-       "medPct": -0.04,
-       "sumPct": -8.11
+       "n": 316,
+       "lossPct": 50,
+       "bigLossPct": 11.39,
+       "avgPct": 0.16,
+       "medPct": 0,
+       "sumPct": 49.99
       },
       "shapeTrain": {
-       "openToHighPct": 2.69,
-       "openToLowPct": -2.4,
-       "openToClosePct": 0.31,
-       "mktDuringPct": 0.35,
-       "vsMktPct": 0.77,
-       "mktDownShare": 7.37,
-       "day1Pct": 0.31,
-       "day2toEndPct": 0.81
+       "openToHighPct": 2.66,
+       "openToLowPct": -2.42,
+       "openToClosePct": 0.26,
+       "mktDuringPct": 0.4,
+       "vsMktPct": 0.73,
+       "mktDownShare": 7.36,
+       "day1Pct": 0.26,
+       "day2toEndPct": 0.87
       },
       "shapeTest": {
-       "openToHighPct": 2.91,
-       "openToLowPct": -2.38,
-       "openToClosePct": 0.56,
-       "mktDuringPct": 0.52,
-       "vsMktPct": -0.35,
-       "mktDownShare": 6.73,
-       "day1Pct": 0.56,
-       "day2toEndPct": -0.38
+       "openToHighPct": 2.9,
+       "openToLowPct": -2.4,
+       "openToClosePct": 0.55,
+       "mktDuringPct": 0.54,
+       "vsMktPct": -0.18,
+       "mktDownShare": 6.65,
+       "day1Pct": 0.55,
+       "day2toEndPct": -0.19
       }
      },
      {
@@ -10373,40 +10373,40 @@
       "lo": -0.0008,
       "hi": 0.0084,
       "train": {
-       "n": 502,
-       "lossPct": 47.21,
-       "bigLossPct": 9.16,
-       "avgPct": 1.14,
-       "medPct": 0.31,
-       "sumPct": 570.93
+       "n": 501,
+       "lossPct": 47.11,
+       "bigLossPct": 8.98,
+       "avgPct": 1.12,
+       "medPct": 0.32,
+       "sumPct": 562.9
       },
       "test": {
-       "n": 300,
-       "lossPct": 43.67,
-       "bigLossPct": 9,
-       "avgPct": 1.14,
-       "medPct": 0.83,
-       "sumPct": 341.95
+       "n": 291,
+       "lossPct": 43.64,
+       "bigLossPct": 8.93,
+       "avgPct": 1.03,
+       "medPct": 0.78,
+       "sumPct": 298.36
       },
       "shapeTrain": {
-       "openToHighPct": 2.95,
-       "openToLowPct": -2.47,
-       "openToClosePct": 0.51,
-       "mktDuringPct": 0.33,
-       "vsMktPct": 1.01,
-       "mktDownShare": 7.37,
-       "day1Pct": 0.51,
-       "day2toEndPct": 0.82
+       "openToHighPct": 2.98,
+       "openToLowPct": -2.45,
+       "openToClosePct": 0.55,
+       "mktDuringPct": 0.29,
+       "vsMktPct": 1.04,
+       "mktDownShare": 7.39,
+       "day1Pct": 0.55,
+       "day2toEndPct": 0.77
       },
       "shapeTest": {
-       "openToHighPct": 2.93,
-       "openToLowPct": -2.42,
-       "openToClosePct": 0.6,
-       "mktDuringPct": -0.11,
-       "vsMktPct": 1.45,
-       "mktDownShare": 13.67,
-       "day1Pct": 0.6,
-       "day2toEndPct": 0.72
+       "openToHighPct": 2.92,
+       "openToLowPct": -2.4,
+       "openToClosePct": 0.61,
+       "mktDuringPct": -0.1,
+       "vsMktPct": 1.33,
+       "mktDownShare": 12.37,
+       "day1Pct": 0.61,
+       "day2toEndPct": 0.59
       }
      },
      {
@@ -10422,12 +10422,12 @@
        "sumPct": 634.06
       },
       "test": {
-       "n": 354,
-       "lossPct": 48.02,
-       "bigLossPct": 11.58,
-       "avgPct": 0.2,
-       "medPct": 0.32,
-       "sumPct": 69.21
+       "n": 359,
+       "lossPct": 48.19,
+       "bigLossPct": 11.7,
+       "avgPct": 0.15,
+       "medPct": 0.31,
+       "sumPct": 54.7
       },
       "shapeTrain": {
        "openToHighPct": 2.96,
@@ -10440,14 +10440,14 @@
        "day2toEndPct": 0.97
       },
       "shapeTest": {
-       "openToHighPct": 3.24,
+       "openToHighPct": 3.25,
        "openToLowPct": -2.42,
        "openToClosePct": 0.83,
-       "mktDuringPct": 0.19,
-       "vsMktPct": 0.21,
-       "mktDownShare": 18.64,
+       "mktDuringPct": 0.15,
+       "vsMktPct": 0.2,
+       "mktDownShare": 19.78,
        "day1Pct": 0.83,
-       "day2toEndPct": -0.41
+       "day2toEndPct": -0.45
       }
      },
      {
@@ -11567,7 +11567,7 @@
        "openToLowPct": -2.4,
        "openToClosePct": 0.52,
        "mktDuringPct": 0.16,
-       "vsMktPct": 0.45,
+       "vsMktPct": 0.44,
        "mktDownShare": 15.04,
        "day1Pct": 0.52,
        "day2toEndPct": 0.08
@@ -16982,119 +16982,119 @@
        "n": 333,
        "lossPct": 42.04,
        "bigLossPct": 7.21,
-       "avgPct": 1.55,
+       "avgPct": 1.56,
        "medPct": 1.28,
-       "sumPct": 517.81
+       "sumPct": 521.03
       },
       "test": {
-       "n": 561,
-       "lossPct": 51.34,
-       "bigLossPct": 13.37,
-       "avgPct": -0.43,
-       "medPct": -0.24,
-       "sumPct": -243.62
+       "n": 560,
+       "lossPct": 51.25,
+       "bigLossPct": 13.21,
+       "avgPct": -0.42,
+       "medPct": -0.18,
+       "sumPct": -232.62
       },
       "shapeTrain": {
-       "openToHighPct": 2.87,
-       "openToLowPct": -2.64,
+       "openToHighPct": 2.86,
+       "openToLowPct": -2.63,
        "openToClosePct": 0.35,
-       "mktDuringPct": 0.85,
+       "mktDuringPct": 0.86,
        "vsMktPct": 0.9,
        "mktDownShare": 6.61,
        "day1Pct": 0.35,
-       "day2toEndPct": 1.43
+       "day2toEndPct": 1.44
       },
       "shapeTest": {
        "openToHighPct": 2.75,
-       "openToLowPct": -2.57,
-       "openToClosePct": 0.17,
+       "openToLowPct": -2.56,
+       "openToClosePct": 0.18,
        "mktDuringPct": -0.13,
-       "vsMktPct": -0.1,
-       "mktDownShare": 19.43,
-       "day1Pct": 0.17,
-       "day2toEndPct": -0.43
+       "vsMktPct": -0.09,
+       "mktDownShare": 19.29,
+       "day1Pct": 0.18,
+       "day2toEndPct": -0.41
       }
      },
      {
       "label": "第2区分（中）",
       "lo": -0.0122,
-      "hi": -0.0011,
+      "hi": -0.0009,
       "train": {
        "n": 332,
        "lossPct": 43.07,
        "bigLossPct": 7.53,
-       "avgPct": 1.37,
-       "medPct": 0.98,
-       "sumPct": 455.62
+       "avgPct": 1.33,
+       "medPct": 0.96,
+       "sumPct": 442.98
       },
       "test": {
-       "n": 204,
-       "lossPct": 51.47,
-       "bigLossPct": 10.78,
-       "avgPct": 0.19,
-       "medPct": -0.09,
-       "sumPct": 38.45
+       "n": 208,
+       "lossPct": 52.4,
+       "bigLossPct": 11.54,
+       "avgPct": 0.08,
+       "medPct": -0.35,
+       "sumPct": 16.89
       },
       "shapeTrain": {
-       "openToHighPct": 2.8,
-       "openToLowPct": -2.27,
-       "openToClosePct": 0.49,
-       "mktDuringPct": 0.45,
-       "vsMktPct": 1.12,
+       "openToHighPct": 2.74,
+       "openToLowPct": -2.3,
+       "openToClosePct": 0.41,
+       "mktDuringPct": 0.46,
+       "vsMktPct": 1.07,
        "mktDownShare": 6.93,
-       "day1Pct": 0.49,
-       "day2toEndPct": 1.09
+       "day1Pct": 0.41,
+       "day2toEndPct": 1.13
       },
       "shapeTest": {
-       "openToHighPct": 2.93,
-       "openToLowPct": -2.41,
-       "openToClosePct": 0.69,
-       "mktDuringPct": 0.51,
-       "vsMktPct": -0.12,
-       "mktDownShare": 7.84,
-       "day1Pct": 0.69,
-       "day2toEndPct": -0.29
+       "openToHighPct": 2.9,
+       "openToLowPct": -2.43,
+       "openToClosePct": 0.65,
+       "mktDuringPct": 0.49,
+       "vsMktPct": -0.2,
+       "mktDownShare": 8.17,
+       "day1Pct": 0.65,
+       "day2toEndPct": -0.35
       }
      },
      {
       "label": "第3区分（中）",
-      "lo": -0.0011,
+      "lo": -0.0009,
       "hi": 0.0085,
       "train": {
        "n": 332,
        "lossPct": 47.59,
        "bigLossPct": 9.64,
-       "avgPct": 1.12,
-       "medPct": 0.28,
-       "sumPct": 370.91
+       "avgPct": 1.15,
+       "medPct": 0.31,
+       "sumPct": 380.34
       },
       "test": {
-       "n": 191,
-       "lossPct": 43.98,
-       "bigLossPct": 8.38,
-       "avgPct": 1.49,
-       "medPct": 0.78,
-       "sumPct": 284.01
+       "n": 185,
+       "lossPct": 42.7,
+       "bigLossPct": 7.57,
+       "avgPct": 1.69,
+       "medPct": 0.96,
+       "sumPct": 312.86
       },
       "shapeTrain": {
-       "openToHighPct": 2.8,
-       "openToLowPct": -2.55,
-       "openToClosePct": 0.37,
-       "mktDuringPct": 0.38,
-       "vsMktPct": 0.94,
+       "openToHighPct": 2.87,
+       "openToLowPct": -2.53,
+       "openToClosePct": 0.45,
+       "mktDuringPct": 0.36,
+       "vsMktPct": 0.99,
        "mktDownShare": 6.93,
-       "day1Pct": 0.37,
-       "day2toEndPct": 0.95
+       "day1Pct": 0.45,
+       "day2toEndPct": 0.9
       },
       "shapeTest": {
        "openToHighPct": 2.89,
-       "openToLowPct": -2.28,
-       "openToClosePct": 0.66,
-       "mktDuringPct": -0.02,
-       "vsMktPct": 1.71,
-       "mktDownShare": 13.09,
-       "day1Pct": 0.66,
-       "day2toEndPct": 0.99
+       "openToLowPct": -2.24,
+       "openToClosePct": 0.71,
+       "mktDuringPct": 0.03,
+       "vsMktPct": 1.87,
+       "mktDownShare": 11.89,
+       "day1Pct": 0.71,
+       "day2toEndPct": 1.15
       }
      },
      {
@@ -17110,12 +17110,12 @@
        "sumPct": 503.16
       },
       "test": {
-       "n": 225,
-       "lossPct": 44.44,
-       "bigLossPct": 11.11,
-       "avgPct": 0.53,
+       "n": 228,
+       "lossPct": 44.74,
+       "bigLossPct": 11.4,
+       "avgPct": 0.44,
        "medPct": 0.43,
-       "sumPct": 119.25
+       "sumPct": 100.95
       },
       "shapeTrain": {
        "openToHighPct": 3.03,
@@ -17128,14 +17128,14 @@
        "day2toEndPct": 1.11
       },
       "shapeTest": {
-       "openToHighPct": 3.21,
-       "openToLowPct": -2.36,
-       "openToClosePct": 1.04,
-       "mktDuringPct": 0.3,
-       "vsMktPct": 0.43,
-       "mktDownShare": 18.22,
-       "day1Pct": 1.04,
-       "day2toEndPct": -0.28
+       "openToHighPct": 3.22,
+       "openToLowPct": -2.39,
+       "openToClosePct": 1.02,
+       "mktDuringPct": 0.26,
+       "vsMktPct": 0.38,
+       "mktDownShare": 19.3,
+       "day1Pct": 1.02,
+       "day2toEndPct": -0.36
       }
      },
      {
@@ -17877,7 +17877,7 @@
        "openToHighPct": 2.86,
        "openToLowPct": -2.38,
        "openToClosePct": 0.57,
-       "mktDuringPct": 0.25,
+       "mktDuringPct": 0.26,
        "vsMktPct": 0.32,
        "mktDownShare": 12.34,
        "day1Pct": 0.57,
@@ -23241,7 +23241,7 @@
        "openToHighPct": 3.98,
        "openToLowPct": -3.03,
        "openToClosePct": 0.28,
-       "mktDuringPct": 0.63,
+       "mktDuringPct": 0.64,
        "vsMktPct": -0.15,
        "mktDownShare": 11.54,
        "day1Pct": 0.28,
