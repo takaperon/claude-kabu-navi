@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:56:28.460Z",
+ "generatedAt": "2026-12-18T08:00:37.352Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -16669,6 +16669,3326 @@
      "maxSameEntryPct": 53.17,
      "byYearPct": {
       "2026": -3.49
+     }
+    }
+   }
+  }
+ },
+ "exits": {
+  "div": {
+   "all": {
+    "h5": {
+     "name": "今のルール：5日目の引けで売る",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.18,
+      "winPct": 55.44,
+      "avgWinPct": 5.38,
+      "avgLossPct": -4.04,
+      "payoff": 1.33,
+      "bigLossPct": 7.65,
+      "worstPct": -30.79,
+      "avgDays": 5
+     },
+     "test": {
+      "n": 2382,
+      "avgPct": 0.21,
+      "winPct": 51.68,
+      "avgWinPct": 5.08,
+      "avgLossPct": -5,
+      "payoff": 1.02,
+      "bigLossPct": 11.42,
+      "worstPct": -26.04,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 134.4,
+      "maxDDPct": 25.1,
+      "trades": 831
+     },
+     "sim10x10_test": {
+      "returnPct": 37.2,
+      "maxDDPct": 12.9,
+      "trades": 635
+     },
+     "sim20x5_train": {
+      "returnPct": 249,
+      "maxDDPct": 30.8,
+      "trades": 537
+     },
+     "sim20x5_test": {
+      "returnPct": 53.5,
+      "maxDDPct": 27.1,
+      "trades": 379
+     },
+     "recent": {
+      "n": 226,
+      "avgPct": -2.6,
+      "winPct": 34.51,
+      "avgWinPct": 6.57,
+      "avgLossPct": -7.44,
+      "payoff": 0.88,
+      "bigLossPct": 28.32,
+      "worstPct": -22.43
+     }
+    },
+    "stop5": {
+     "name": "買値から-5%で引けたら次の朝に売る（それ以外は5日目）",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.07,
+      "winPct": 54.24,
+      "avgWinPct": 5.43,
+      "avgLossPct": -4.09,
+      "payoff": 1.33,
+      "bigLossPct": 8.04,
+      "worstPct": -20.33,
+      "avgDays": 4.7
+     },
+     "test": {
+      "n": 2382,
+      "avgPct": 0.35,
+      "winPct": 50.38,
+      "avgWinPct": 5.13,
+      "avgLossPct": -4.49,
+      "payoff": 1.14,
+      "bigLossPct": 8.82,
+      "worstPct": -28.34,
+      "avgDays": 4.6
+     },
+     "sim10x10_train": {
+      "returnPct": 139.8,
+      "maxDDPct": 23.1,
+      "trades": 877
+     },
+     "sim10x10_test": {
+      "returnPct": 28.7,
+      "maxDDPct": 16.6,
+      "trades": 665
+     },
+     "sim20x5_train": {
+      "returnPct": 250.2,
+      "maxDDPct": 27.7,
+      "trades": 574
+     },
+     "sim20x5_test": {
+      "returnPct": 20.5,
+      "maxDDPct": 26,
+      "trades": 402
+     },
+     "recent": {
+      "n": 226,
+      "avgPct": -1.82,
+      "winPct": 33.19,
+      "avgWinPct": 6.73,
+      "avgLossPct": -6.07,
+      "payoff": 1.11,
+      "bigLossPct": 20.35,
+      "worstPct": -27.28
+     }
+    },
+    "stop7": {
+     "name": "買値から-7%で引けたら次の朝に売る",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.11,
+      "winPct": 54.84,
+      "avgWinPct": 5.39,
+      "avgLossPct": -4.08,
+      "payoff": 1.32,
+      "bigLossPct": 10.08,
+      "worstPct": -20.33,
+      "avgDays": 4.8
+     },
+     "test": {
+      "n": 2382,
+      "avgPct": 0.29,
+      "winPct": 51.26,
+      "avgWinPct": 5.1,
+      "avgLossPct": -4.77,
+      "payoff": 1.07,
+      "bigLossPct": 12.55,
+      "worstPct": -28.34,
+      "avgDays": 4.8
+     },
+     "sim10x10_train": {
+      "returnPct": 128.9,
+      "maxDDPct": 24.2,
+      "trades": 858
+     },
+     "sim10x10_test": {
+      "returnPct": 28.9,
+      "maxDDPct": 18.2,
+      "trades": 649
+     },
+     "sim20x5_train": {
+      "returnPct": 216.9,
+      "maxDDPct": 32.8,
+      "trades": 558
+     },
+     "sim20x5_test": {
+      "returnPct": 42.8,
+      "maxDDPct": 26.7,
+      "trades": 388
+     },
+     "recent": {
+      "n": 226,
+      "avgPct": -2.26,
+      "winPct": 34.07,
+      "avgWinPct": 6.64,
+      "avgLossPct": -6.86,
+      "payoff": 0.97,
+      "bigLossPct": 27.88,
+      "worstPct": -27.28
+     }
+    },
+    "stop10": {
+     "name": "買値から-10%で引けたら次の朝に売る",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.14,
+      "winPct": 55.16,
+      "avgWinPct": 5.38,
+      "avgLossPct": -4.07,
+      "payoff": 1.32,
+      "bigLossPct": 8.4,
+      "worstPct": -24.36,
+      "avgDays": 4.9
+     },
+     "test": {
+      "n": 2382,
+      "avgPct": 0.25,
+      "winPct": 51.64,
+      "avgWinPct": 5.08,
+      "avgLossPct": -4.9,
+      "payoff": 1.04,
+      "bigLossPct": 11.75,
+      "worstPct": -29.2,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 128.2,
+      "maxDDPct": 23.2,
+      "trades": 845
+     },
+     "sim10x10_test": {
+      "returnPct": 32.1,
+      "maxDDPct": 14.7,
+      "trades": 640
+     },
+     "sim20x5_train": {
+      "returnPct": 226.4,
+      "maxDDPct": 33.1,
+      "trades": 546
+     },
+     "sim20x5_test": {
+      "returnPct": 41,
+      "maxDDPct": 28.9,
+      "trades": 382
+     },
+     "recent": {
+      "n": 226,
+      "avgPct": -2.68,
+      "winPct": 34.51,
+      "avgWinPct": 6.57,
+      "avgLossPct": -7.56,
+      "payoff": 0.87,
+      "bigLossPct": 29.2,
+      "worstPct": -29.2
+     }
+    },
+    "h10": {
+     "name": "10日目の引けで売る",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.53,
+      "winPct": 56.83,
+      "avgWinPct": 6.59,
+      "avgLossPct": -5.12,
+      "payoff": 1.29,
+      "bigLossPct": 10.47,
+      "worstPct": -31.98,
+      "avgDays": 10
+     },
+     "test": {
+      "n": 2373,
+      "avgPct": 0.61,
+      "winPct": 51.92,
+      "avgWinPct": 6.68,
+      "avgLossPct": -5.94,
+      "payoff": 1.13,
+      "bigLossPct": 15.47,
+      "worstPct": -32.97,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 149.6,
+      "maxDDPct": 20.1,
+      "trades": 570
+     },
+     "sim10x10_test": {
+      "returnPct": 20.1,
+      "maxDDPct": 19.9,
+      "trades": 403
+     },
+     "sim20x5_train": {
+      "returnPct": 196.6,
+      "maxDDPct": 26.6,
+      "trades": 318
+     },
+     "sim20x5_test": {
+      "returnPct": 24.7,
+      "maxDDPct": 24.5,
+      "trades": 220
+     },
+     "recent": {
+      "n": 217,
+      "avgPct": -4.51,
+      "winPct": 27.19,
+      "avgWinPct": 5.68,
+      "avgLossPct": -8.31,
+      "payoff": 0.68,
+      "bigLossPct": 37.79,
+      "worstPct": -30.2
+     }
+    },
+    "run10": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.29,
+      "winPct": 46.4,
+      "avgWinPct": 7.1,
+      "avgLossPct": -3.75,
+      "payoff": 1.9,
+      "bigLossPct": 8.04,
+      "worstPct": -30.79,
+      "avgDays": 7.6
+     },
+     "test": {
+      "n": 2373,
+      "avgPct": 0.33,
+      "winPct": 41.09,
+      "avgWinPct": 7.32,
+      "avgLossPct": -4.54,
+      "payoff": 1.61,
+      "bigLossPct": 11.76,
+      "worstPct": -26.04,
+      "avgDays": 7.3
+     },
+     "sim10x10_train": {
+      "returnPct": 114.4,
+      "maxDDPct": 24.1,
+      "trades": 676
+     },
+     "sim10x10_test": {
+      "returnPct": 21,
+      "maxDDPct": 16.8,
+      "trades": 503
+     },
+     "sim20x5_train": {
+      "returnPct": 131.1,
+      "maxDDPct": 37.8,
+      "trades": 401
+     },
+     "sim20x5_test": {
+      "returnPct": 29.9,
+      "maxDDPct": 21.5,
+      "trades": 280
+     },
+     "recent": {
+      "n": 217,
+      "avgPct": -3.92,
+      "winPct": 22.58,
+      "avgWinPct": 6.39,
+      "avgLossPct": -6.92,
+      "payoff": 0.92,
+      "bigLossPct": 29.95,
+      "worstPct": -22.43
+     }
+    },
+    "run20": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.67,
+      "winPct": 42.89,
+      "avgWinPct": 8.85,
+      "avgLossPct": -3.73,
+      "payoff": 2.37,
+      "bigLossPct": 8.08,
+      "worstPct": -30.79,
+      "avgDays": 11
+     },
+     "test": {
+      "n": 2366,
+      "avgPct": 0.49,
+      "winPct": 37.53,
+      "avgWinPct": 8.79,
+      "avgLossPct": -4.5,
+      "payoff": 1.95,
+      "bigLossPct": 11.92,
+      "worstPct": -26.04,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 142,
+      "maxDDPct": 22.8,
+      "trades": 552
+     },
+     "sim10x10_test": {
+      "returnPct": 24.8,
+      "maxDDPct": 14.1,
+      "trades": 402
+     },
+     "sim20x5_train": {
+      "returnPct": 190,
+      "maxDDPct": 16.6,
+      "trades": 301
+     },
+     "sim20x5_test": {
+      "returnPct": 23,
+      "maxDDPct": 20.8,
+      "trades": 210
+     },
+     "recent": {
+      "n": 210,
+      "avgPct": -4.02,
+      "winPct": 20.95,
+      "avgWinPct": 6.92,
+      "avgLossPct": -6.92,
+      "payoff": 1,
+      "bigLossPct": 30.48,
+      "worstPct": -22.43
+     }
+    },
+    "run20t8": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.89,
+      "winPct": 41.74,
+      "avgWinPct": 9.97,
+      "avgLossPct": -3.9,
+      "payoff": 2.55,
+      "bigLossPct": 9.04,
+      "worstPct": -30.79,
+      "avgDays": 12.4
+     },
+     "test": {
+      "n": 2366,
+      "avgPct": 0.58,
+      "winPct": 36.64,
+      "avgWinPct": 9.7,
+      "avgLossPct": -4.69,
+      "payoff": 2.07,
+      "bigLossPct": 13.19,
+      "worstPct": -26.04,
+      "avgDays": 11.4
+     },
+     "sim10x10_train": {
+      "returnPct": 132.8,
+      "maxDDPct": 18,
+      "trades": 501
+     },
+     "sim10x10_test": {
+      "returnPct": 30.1,
+      "maxDDPct": 12.4,
+      "trades": 374
+     },
+     "sim20x5_train": {
+      "returnPct": 157,
+      "maxDDPct": 22.4,
+      "trades": 268
+     },
+     "sim20x5_test": {
+      "returnPct": 37.6,
+      "maxDDPct": 22.3,
+      "trades": 186
+     },
+     "recent": {
+      "n": 210,
+      "avgPct": -4.23,
+      "winPct": 19.52,
+      "avgWinPct": 7.22,
+      "avgLossPct": -7,
+      "payoff": 1.03,
+      "bigLossPct": 31.9,
+      "worstPct": -22.43
+     }
+    },
+    "run20p5": {
+     "name": "5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.35,
+      "winPct": 54.04,
+      "avgWinPct": 5.88,
+      "avgLossPct": -3.98,
+      "payoff": 1.48,
+      "bigLossPct": 7.73,
+      "worstPct": -30.79,
+      "avgDays": 7.3
+     },
+     "test": {
+      "n": 2366,
+      "avgPct": 0.23,
+      "winPct": 50.46,
+      "avgWinPct": 5.3,
+      "avgLossPct": -4.94,
+      "payoff": 1.07,
+      "bigLossPct": 11.45,
+      "worstPct": -26.04,
+      "avgDays": 6.6
+     },
+     "sim10x10_train": {
+      "returnPct": 152.9,
+      "maxDDPct": 21.5,
+      "trades": 689
+     },
+     "sim10x10_test": {
+      "returnPct": 26,
+      "maxDDPct": 13.8,
+      "trades": 525
+     },
+     "sim20x5_train": {
+      "returnPct": 203.3,
+      "maxDDPct": 21.9,
+      "trades": 398
+     },
+     "sim20x5_test": {
+      "returnPct": 39.3,
+      "maxDDPct": 21.3,
+      "trades": 298
+     },
+     "recent": {
+      "n": 210,
+      "avgPct": -3.63,
+      "winPct": 30.48,
+      "avgWinPct": 5.11,
+      "avgLossPct": -7.45,
+      "payoff": 0.68,
+      "bigLossPct": 30,
+      "worstPct": -22.43
+     }
+    },
+    "stop7run20": {
+     "name": "-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 2511,
+      "avgPct": 1.56,
+      "winPct": 42.53,
+      "avgWinPct": 8.78,
+      "avgLossPct": -3.78,
+      "payoff": 2.32,
+      "bigLossPct": 10.35,
+      "worstPct": -20.33,
+      "avgDays": 10.7
+     },
+     "test": {
+      "n": 2366,
+      "avgPct": 0.58,
+      "winPct": 37.36,
+      "avgWinPct": 8.78,
+      "avgLossPct": -4.32,
+      "payoff": 2.04,
+      "bigLossPct": 12.6,
+      "worstPct": -28.34,
+      "avgDays": 9.8
+     },
+     "sim10x10_train": {
+      "returnPct": 147.7,
+      "maxDDPct": 23.3,
+      "trades": 556
+     },
+     "sim10x10_test": {
+      "returnPct": 16.2,
+      "maxDDPct": 21.7,
+      "trades": 411
+     },
+     "sim20x5_train": {
+      "returnPct": 191.9,
+      "maxDDPct": 21.4,
+      "trades": 302
+     },
+     "sim20x5_test": {
+      "returnPct": 18.2,
+      "maxDDPct": 25,
+      "trades": 213
+     },
+     "recent": {
+      "n": 210,
+      "avgPct": -3.57,
+      "winPct": 20.95,
+      "avgWinPct": 6.92,
+      "avgLossPct": -6.35,
+      "payoff": 1.09,
+      "bigLossPct": 28.1,
+      "worstPct": -27.28
+     }
+    }
+   },
+   "dip1": {
+    "h5": {
+     "name": "今のルール：5日目の引けで売る",
+     "train": {
+      "n": 534,
+      "avgPct": 2.14,
+      "winPct": 61.05,
+      "avgWinPct": 5.99,
+      "avgLossPct": -3.9,
+      "payoff": 1.54,
+      "bigLossPct": 5.99,
+      "worstPct": -30.79,
+      "avgDays": 5
+     },
+     "test": {
+      "n": 429,
+      "avgPct": 2.58,
+      "winPct": 65.03,
+      "avgWinPct": 6.01,
+      "avgLossPct": -3.81,
+      "payoff": 1.58,
+      "bigLossPct": 3.96,
+      "worstPct": -22.61,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 75.8,
+      "maxDDPct": 12.6,
+      "trades": 268
+     },
+     "sim10x10_test": {
+      "returnPct": 34.7,
+      "maxDDPct": 10.4,
+      "trades": 206
+     },
+     "sim20x5_train": {
+      "returnPct": 99.1,
+      "maxDDPct": 21.7,
+      "trades": 182
+     },
+     "sim20x5_test": {
+      "returnPct": 26,
+      "maxDDPct": 11.9,
+      "trades": 129
+     },
+     "recent": {
+      "n": 68,
+      "avgPct": 4.81,
+      "winPct": 70.59,
+      "avgWinPct": 8.39,
+      "avgLossPct": -3.78,
+      "payoff": 2.22,
+      "bigLossPct": 2.94,
+      "worstPct": -14.11
+     }
+    },
+    "stop5": {
+     "name": "買値から-5%で引けたら次の朝に売る（それ以外は5日目）",
+     "train": {
+      "n": 534,
+      "avgPct": 1.91,
+      "winPct": 59.36,
+      "avgWinPct": 6.05,
+      "avgLossPct": -4.13,
+      "payoff": 1.47,
+      "bigLossPct": 6.55,
+      "worstPct": -19.79,
+      "avgDays": 4.7
+     },
+     "test": {
+      "n": 429,
+      "avgPct": 2.24,
+      "winPct": 63.17,
+      "avgWinPct": 6.1,
+      "avgLossPct": -4.39,
+      "payoff": 1.39,
+      "bigLossPct": 5.36,
+      "worstPct": -26.57,
+      "avgDays": 4.7
+     },
+     "sim10x10_train": {
+      "returnPct": 71.2,
+      "maxDDPct": 11.7,
+      "trades": 276
+     },
+     "sim10x10_test": {
+      "returnPct": 26.4,
+      "maxDDPct": 10.1,
+      "trades": 219
+     },
+     "sim20x5_train": {
+      "returnPct": 85.5,
+      "maxDDPct": 21.6,
+      "trades": 191
+     },
+     "sim20x5_test": {
+      "returnPct": 23.6,
+      "maxDDPct": 13,
+      "trades": 139
+     },
+     "recent": {
+      "n": 68,
+      "avgPct": 3.75,
+      "winPct": 67.65,
+      "avgWinPct": 8.62,
+      "avgLossPct": -6.41,
+      "payoff": 1.34,
+      "bigLossPct": 7.35,
+      "worstPct": -26.57
+     }
+    },
+    "stop7": {
+     "name": "買値から-7%で引けたら次の朝に売る",
+     "train": {
+      "n": 534,
+      "avgPct": 2,
+      "winPct": 59.93,
+      "avgWinPct": 6.01,
+      "avgLossPct": -4.01,
+      "payoff": 1.5,
+      "bigLossPct": 8.05,
+      "worstPct": -19.79,
+      "avgDays": 4.8
+     },
+     "test": {
+      "n": 429,
+      "avgPct": 2.33,
+      "winPct": 64.57,
+      "avgWinPct": 6.04,
+      "avgLossPct": -4.41,
+      "payoff": 1.37,
+      "bigLossPct": 6.76,
+      "worstPct": -26.57,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 68.5,
+      "maxDDPct": 11.7,
+      "trades": 274
+     },
+     "sim10x10_test": {
+      "returnPct": 29.1,
+      "maxDDPct": 10.8,
+      "trades": 213
+     },
+     "sim20x5_train": {
+      "returnPct": 79.2,
+      "maxDDPct": 21.6,
+      "trades": 188
+     },
+     "sim20x5_test": {
+      "returnPct": 23.8,
+      "maxDDPct": 15.3,
+      "trades": 135
+     },
+     "recent": {
+      "n": 68,
+      "avgPct": 3.84,
+      "winPct": 69.12,
+      "avgWinPct": 8.54,
+      "avgLossPct": -6.67,
+      "payoff": 1.28,
+      "bigLossPct": 10.29,
+      "worstPct": -26.57
+     }
+    },
+    "stop10": {
+     "name": "買値から-10%で引けたら次の朝に売る",
+     "train": {
+      "n": 534,
+      "avgPct": 2.11,
+      "winPct": 60.67,
+      "avgWinPct": 5.98,
+      "avgLossPct": -3.86,
+      "payoff": 1.55,
+      "bigLossPct": 6.55,
+      "worstPct": -19.79,
+      "avgDays": 4.9
+     },
+     "test": {
+      "n": 429,
+      "avgPct": 2.52,
+      "winPct": 65.03,
+      "avgWinPct": 6.01,
+      "avgLossPct": -3.99,
+      "payoff": 1.51,
+      "bigLossPct": 4.43,
+      "worstPct": -26.57,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 74.7,
+      "maxDDPct": 11.7,
+      "trades": 269
+     },
+     "sim10x10_test": {
+      "returnPct": 33.6,
+      "maxDDPct": 10.4,
+      "trades": 211
+     },
+     "sim20x5_train": {
+      "returnPct": 86.5,
+      "maxDDPct": 21.6,
+      "trades": 184
+     },
+     "sim20x5_test": {
+      "returnPct": 29.2,
+      "maxDDPct": 13.2,
+      "trades": 134
+     },
+     "recent": {
+      "n": 68,
+      "avgPct": 4.26,
+      "winPct": 70.59,
+      "avgWinPct": 8.39,
+      "avgLossPct": -5.67,
+      "payoff": 1.48,
+      "bigLossPct": 5.88,
+      "worstPct": -26.57
+     }
+    },
+    "h10": {
+     "name": "10日目の引けで売る",
+     "train": {
+      "n": 534,
+      "avgPct": 2.43,
+      "winPct": 60.11,
+      "avgWinPct": 7.36,
+      "avgLossPct": -5.01,
+      "payoff": 1.47,
+      "bigLossPct": 9.36,
+      "worstPct": -24.76,
+      "avgDays": 10
+     },
+     "test": {
+      "n": 429,
+      "avgPct": 2.15,
+      "winPct": 59.44,
+      "avgWinPct": 7.41,
+      "avgLossPct": -5.56,
+      "payoff": 1.33,
+      "bigLossPct": 11.19,
+      "worstPct": -29.93,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 48.9,
+      "maxDDPct": 18.2,
+      "trades": 244
+     },
+     "sim10x10_test": {
+      "returnPct": 26.6,
+      "maxDDPct": 14.5,
+      "trades": 177
+     },
+     "sim20x5_train": {
+      "returnPct": 34.8,
+      "maxDDPct": 27.1,
+      "trades": 154
+     },
+     "sim20x5_test": {
+      "returnPct": 27.4,
+      "maxDDPct": 25.3,
+      "trades": 105
+     },
+     "recent": {
+      "n": 68,
+      "avgPct": -0.76,
+      "winPct": 42.65,
+      "avgWinPct": 7.05,
+      "avgLossPct": -6.57,
+      "payoff": 1.07,
+      "bigLossPct": 20.59,
+      "worstPct": -23.99
+     }
+    },
+    "run10": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）",
+     "train": {
+      "n": 534,
+      "avgPct": 2.26,
+      "winPct": 50.94,
+      "avgWinPct": 7.99,
+      "avgLossPct": -3.69,
+      "payoff": 2.16,
+      "bigLossPct": 7.12,
+      "worstPct": -30.79,
+      "avgDays": 7.9
+     },
+     "test": {
+      "n": 429,
+      "avgPct": 2.42,
+      "winPct": 51.28,
+      "avgWinPct": 8.02,
+      "avgLossPct": -3.48,
+      "payoff": 2.31,
+      "bigLossPct": 4.2,
+      "worstPct": -22.61,
+      "avgDays": 8
+     },
+     "sim10x10_train": {
+      "returnPct": 58.2,
+      "maxDDPct": 17.3,
+      "trades": 257
+     },
+     "sim10x10_test": {
+      "returnPct": 36.3,
+      "maxDDPct": 11.3,
+      "trades": 196
+     },
+     "sim20x5_train": {
+      "returnPct": 67.7,
+      "maxDDPct": 25.8,
+      "trades": 171
+     },
+     "sim20x5_test": {
+      "returnPct": 53.6,
+      "maxDDPct": 16.2,
+      "trades": 119
+     },
+     "recent": {
+      "n": 68,
+      "avgPct": 1.82,
+      "winPct": 47.06,
+      "avgWinPct": 7.52,
+      "avgLossPct": -3.26,
+      "payoff": 2.31,
+      "bigLossPct": 2.94,
+      "worstPct": -14.11
+     }
+    },
+    "run20": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）",
+     "train": {
+      "n": 534,
+      "avgPct": 3.32,
+      "winPct": 48.13,
+      "avgWinPct": 10.82,
+      "avgLossPct": -3.63,
+      "payoff": 2.98,
+      "bigLossPct": 7.12,
+      "worstPct": -30.79,
+      "avgDays": 11.6
+     },
+     "test": {
+      "n": 428,
+      "avgPct": 3.05,
+      "winPct": 49.07,
+      "avgWinPct": 9.83,
+      "avgLossPct": -3.48,
+      "payoff": 2.83,
+      "bigLossPct": 4.21,
+      "worstPct": -22.61,
+      "avgDays": 11.1
+     },
+     "sim10x10_train": {
+      "returnPct": 62.2,
+      "maxDDPct": 16.1,
+      "trades": 234
+     },
+     "sim10x10_test": {
+      "returnPct": 37.7,
+      "maxDDPct": 10.9,
+      "trades": 183
+     },
+     "sim20x5_train": {
+      "returnPct": 96.4,
+      "maxDDPct": 25.5,
+      "trades": 152
+     },
+     "sim20x5_test": {
+      "returnPct": 44.7,
+      "maxDDPct": 15.3,
+      "trades": 108
+     },
+     "recent": {
+      "n": 67,
+      "avgPct": 1.77,
+      "winPct": 46.27,
+      "avgWinPct": 7.6,
+      "avgLossPct": -3.25,
+      "payoff": 2.34,
+      "bigLossPct": 2.99,
+      "worstPct": -14.11
+     }
+    },
+    "run20t8": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）",
+     "train": {
+      "n": 534,
+      "avgPct": 3.73,
+      "winPct": 48.13,
+      "avgWinPct": 11.91,
+      "avgLossPct": -3.86,
+      "payoff": 3.09,
+      "bigLossPct": 7.68,
+      "worstPct": -30.79,
+      "avgDays": 13.1
+     },
+     "test": {
+      "n": 428,
+      "avgPct": 3.35,
+      "winPct": 47.43,
+      "avgWinPct": 11.34,
+      "avgLossPct": -3.86,
+      "payoff": 2.94,
+      "bigLossPct": 7.01,
+      "worstPct": -22.61,
+      "avgDays": 12.9
+     },
+     "sim10x10_train": {
+      "returnPct": 74.7,
+      "maxDDPct": 16.6,
+      "trades": 216
+     },
+     "sim10x10_test": {
+      "returnPct": 45.3,
+      "maxDDPct": 7.6,
+      "trades": 173
+     },
+     "sim20x5_train": {
+      "returnPct": 78.2,
+      "maxDDPct": 26.9,
+      "trades": 139
+     },
+     "sim20x5_test": {
+      "returnPct": 56.2,
+      "maxDDPct": 11.6,
+      "trades": 100
+     },
+     "recent": {
+      "n": 67,
+      "avgPct": 0.86,
+      "winPct": 41.79,
+      "avgWinPct": 7.49,
+      "avgLossPct": -3.9,
+      "payoff": 1.92,
+      "bigLossPct": 7.46,
+      "worstPct": -14.11
+     }
+    },
+    "run20p5": {
+     "name": "5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 534,
+      "avgPct": 2.67,
+      "winPct": 57.87,
+      "avgWinPct": 7.37,
+      "avgLossPct": -3.79,
+      "payoff": 1.94,
+      "bigLossPct": 6.18,
+      "worstPct": -30.79,
+      "avgDays": 7.9
+     },
+     "test": {
+      "n": 428,
+      "avgPct": 2.64,
+      "winPct": 63.08,
+      "avgWinPct": 6.35,
+      "avgLossPct": -3.69,
+      "payoff": 1.72,
+      "bigLossPct": 3.97,
+      "worstPct": -22.61,
+      "avgDays": 7.2
+     },
+     "sim10x10_train": {
+      "returnPct": 80,
+      "maxDDPct": 13.3,
+      "trades": 249
+     },
+     "sim10x10_test": {
+      "returnPct": 29.1,
+      "maxDDPct": 10.8,
+      "trades": 197
+     },
+     "sim20x5_train": {
+      "returnPct": 94.1,
+      "maxDDPct": 23.1,
+      "trades": 162
+     },
+     "sim20x5_test": {
+      "returnPct": 15,
+      "maxDDPct": 18.3,
+      "trades": 121
+     },
+     "recent": {
+      "n": 67,
+      "avgPct": 2.64,
+      "winPct": 62.69,
+      "avgWinPct": 6.19,
+      "avgLossPct": -3.31,
+      "payoff": 1.87,
+      "bigLossPct": 2.99,
+      "worstPct": -14.11
+     }
+    },
+    "stop7run20": {
+     "name": "-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 534,
+      "avgPct": 3.16,
+      "winPct": 47.57,
+      "avgWinPct": 10.76,
+      "avgLossPct": -3.73,
+      "payoff": 2.88,
+      "bigLossPct": 8.99,
+      "worstPct": -19.79,
+      "avgDays": 11.3
+     },
+     "test": {
+      "n": 428,
+      "avgPct": 2.84,
+      "winPct": 49.07,
+      "avgWinPct": 9.83,
+      "avgLossPct": -3.89,
+      "payoff": 2.52,
+      "bigLossPct": 7.01,
+      "worstPct": -26.57,
+      "avgDays": 11
+     },
+     "sim10x10_train": {
+      "returnPct": 65.9,
+      "maxDDPct": 16.8,
+      "trades": 239
+     },
+     "sim10x10_test": {
+      "returnPct": 34.8,
+      "maxDDPct": 10.6,
+      "trades": 189
+     },
+     "sim20x5_train": {
+      "returnPct": 91,
+      "maxDDPct": 28.1,
+      "trades": 159
+     },
+     "sim20x5_test": {
+      "returnPct": 31.1,
+      "maxDDPct": 21.4,
+      "trades": 114
+     },
+     "recent": {
+      "n": 67,
+      "avgPct": 0.9,
+      "winPct": 46.27,
+      "avgWinPct": 7.6,
+      "avgLossPct": -4.86,
+      "payoff": 1.56,
+      "bigLossPct": 10.45,
+      "worstPct": -26.57
+     }
+    }
+   }
+  },
+  "div_gap": {
+   "all": {
+    "h5": {
+     "name": "今のルール：5日目の引けで売る",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.54,
+      "winPct": 57.59,
+      "avgWinPct": 5.58,
+      "avgLossPct": -3.95,
+      "payoff": 1.41,
+      "bigLossPct": 7.17,
+      "worstPct": -30.79,
+      "avgDays": 5
+     },
+     "test": {
+      "n": 1542,
+      "avgPct": 0.32,
+      "winPct": 51.88,
+      "avgWinPct": 5.23,
+      "avgLossPct": -4.97,
+      "payoff": 1.05,
+      "bigLossPct": 11.15,
+      "worstPct": -26.04,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 166.9,
+      "maxDDPct": 17.8,
+      "trades": 697
+     },
+     "sim10x10_test": {
+      "returnPct": 37.6,
+      "maxDDPct": 13,
+      "trades": 536
+     },
+     "sim20x5_train": {
+      "returnPct": 311.1,
+      "maxDDPct": 25.1,
+      "trades": 470
+     },
+     "sim20x5_test": {
+      "returnPct": 77.7,
+      "maxDDPct": 18.2,
+      "trades": 339
+     },
+     "recent": {
+      "n": 155,
+      "avgPct": -3.38,
+      "winPct": 32.26,
+      "avgWinPct": 4.99,
+      "avgLossPct": -7.37,
+      "payoff": 0.68,
+      "bigLossPct": 28.39,
+      "worstPct": -21.64
+     }
+    },
+    "stop5": {
+     "name": "買値から-5%で引けたら次の朝に売る（それ以外は5日目）",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.42,
+      "winPct": 56.51,
+      "avgWinPct": 5.62,
+      "avgLossPct": -4.04,
+      "payoff": 1.39,
+      "bigLossPct": 7.11,
+      "worstPct": -19.79,
+      "avgDays": 4.7
+     },
+     "test": {
+      "n": 1542,
+      "avgPct": 0.47,
+      "winPct": 50.71,
+      "avgWinPct": 5.27,
+      "avgLossPct": -4.47,
+      "payoff": 1.18,
+      "bigLossPct": 8.88,
+      "worstPct": -27.28,
+      "avgDays": 4.6
+     },
+     "sim10x10_train": {
+      "returnPct": 159.4,
+      "maxDDPct": 14.5,
+      "trades": 720
+     },
+     "sim10x10_test": {
+      "returnPct": 43.6,
+      "maxDDPct": 13.6,
+      "trades": 562
+     },
+     "sim20x5_train": {
+      "returnPct": 327,
+      "maxDDPct": 16.9,
+      "trades": 493
+     },
+     "sim20x5_test": {
+      "returnPct": 48.6,
+      "maxDDPct": 20.1,
+      "trades": 354
+     },
+     "recent": {
+      "n": 155,
+      "avgPct": -2.69,
+      "winPct": 30.97,
+      "avgWinPct": 5.09,
+      "avgLossPct": -6.19,
+      "payoff": 0.82,
+      "bigLossPct": 21.29,
+      "worstPct": -27.28
+     }
+    },
+    "stop7": {
+     "name": "買値から-7%で引けたら次の朝に売る",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.45,
+      "winPct": 57.05,
+      "avgWinPct": 5.58,
+      "avgLossPct": -4.03,
+      "payoff": 1.39,
+      "bigLossPct": 9.22,
+      "worstPct": -19.79,
+      "avgDays": 4.8
+     },
+     "test": {
+      "n": 1542,
+      "avgPct": 0.42,
+      "winPct": 51.56,
+      "avgWinPct": 5.24,
+      "avgLossPct": -4.71,
+      "payoff": 1.11,
+      "bigLossPct": 12.06,
+      "worstPct": -27.28,
+      "avgDays": 4.8
+     },
+     "sim10x10_train": {
+      "returnPct": 149.4,
+      "maxDDPct": 16.4,
+      "trades": 707
+     },
+     "sim10x10_test": {
+      "returnPct": 36.8,
+      "maxDDPct": 13.4,
+      "trades": 551
+     },
+     "sim20x5_train": {
+      "returnPct": 271.6,
+      "maxDDPct": 23,
+      "trades": 483
+     },
+     "sim20x5_test": {
+      "returnPct": 64.6,
+      "maxDDPct": 20.7,
+      "trades": 344
+     },
+     "recent": {
+      "n": 155,
+      "avgPct": -2.97,
+      "winPct": 32.26,
+      "avgWinPct": 4.99,
+      "avgLossPct": -6.77,
+      "payoff": 0.74,
+      "bigLossPct": 27.1,
+      "worstPct": -27.28
+     }
+    },
+    "stop10": {
+     "name": "買値から-10%で引けたら次の朝に売る",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.5,
+      "winPct": 57.41,
+      "avgWinPct": 5.58,
+      "avgLossPct": -3.99,
+      "payoff": 1.4,
+      "bigLossPct": 7.83,
+      "worstPct": -19.79,
+      "avgDays": 4.9
+     },
+     "test": {
+      "n": 1542,
+      "avgPct": 0.38,
+      "winPct": 51.88,
+      "avgWinPct": 5.23,
+      "avgLossPct": -4.85,
+      "payoff": 1.08,
+      "bigLossPct": 11.41,
+      "worstPct": -27.28,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 162.3,
+      "maxDDPct": 14.5,
+      "trades": 701
+     },
+     "sim10x10_test": {
+      "returnPct": 42,
+      "maxDDPct": 13.7,
+      "trades": 541
+     },
+     "sim20x5_train": {
+      "returnPct": 274.1,
+      "maxDDPct": 24.2,
+      "trades": 476
+     },
+     "sim20x5_test": {
+      "returnPct": 76.3,
+      "maxDDPct": 20.9,
+      "trades": 340
+     },
+     "recent": {
+      "n": 155,
+      "avgPct": -3.38,
+      "winPct": 32.26,
+      "avgWinPct": 4.99,
+      "avgLossPct": -7.36,
+      "payoff": 0.68,
+      "bigLossPct": 29.68,
+      "worstPct": -27.28
+     }
+    },
+    "h10": {
+     "name": "10日目の引けで売る",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.88,
+      "winPct": 58.86,
+      "avgWinPct": 6.69,
+      "avgLossPct": -5,
+      "payoff": 1.34,
+      "bigLossPct": 9.82,
+      "worstPct": -25.8,
+      "avgDays": 10
+     },
+     "test": {
+      "n": 1534,
+      "avgPct": 0.63,
+      "winPct": 51.24,
+      "avgWinPct": 7.08,
+      "avgLossPct": -6.14,
+      "payoff": 1.15,
+      "bigLossPct": 16.1,
+      "worstPct": -32.97,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 161.9,
+      "maxDDPct": 13.4,
+      "trades": 508
+     },
+     "sim10x10_test": {
+      "returnPct": 37.3,
+      "maxDDPct": 14.8,
+      "trades": 373
+     },
+     "sim20x5_train": {
+      "returnPct": 192.6,
+      "maxDDPct": 24.6,
+      "trades": 293
+     },
+     "sim20x5_test": {
+      "returnPct": 23.3,
+      "maxDDPct": 21.3,
+      "trades": 211
+     },
+     "recent": {
+      "n": 147,
+      "avgPct": -5.48,
+      "winPct": 21.09,
+      "avgWinPct": 4.76,
+      "avgLossPct": -8.22,
+      "payoff": 0.58,
+      "bigLossPct": 40.82,
+      "worstPct": -28.96
+     }
+    },
+    "run10": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.68,
+      "winPct": 48.73,
+      "avgWinPct": 7.31,
+      "avgLossPct": -3.67,
+      "payoff": 1.99,
+      "bigLossPct": 7.59,
+      "worstPct": -30.79,
+      "avgDays": 7.7
+     },
+     "test": {
+      "n": 1534,
+      "avgPct": 0.5,
+      "winPct": 41.07,
+      "avgWinPct": 7.69,
+      "avgLossPct": -4.5,
+      "payoff": 1.71,
+      "bigLossPct": 11.41,
+      "worstPct": -26.04,
+      "avgDays": 7.4
+     },
+     "sim10x10_train": {
+      "returnPct": 124.5,
+      "maxDDPct": 15.9,
+      "trades": 589
+     },
+     "sim10x10_test": {
+      "returnPct": 46.1,
+      "maxDDPct": 8.8,
+      "trades": 441
+     },
+     "sim20x5_train": {
+      "returnPct": 203.2,
+      "maxDDPct": 22.7,
+      "trades": 361
+     },
+     "sim20x5_test": {
+      "returnPct": 32.7,
+      "maxDDPct": 11.5,
+      "trades": 268
+     },
+     "recent": {
+      "n": 147,
+      "avgPct": -4.55,
+      "winPct": 21.09,
+      "avgWinPct": 4.43,
+      "avgLossPct": -6.96,
+      "payoff": 0.64,
+      "bigLossPct": 29.93,
+      "worstPct": -21.64
+     }
+    },
+    "run20": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）",
+     "train": {
+      "n": 1660,
+      "avgPct": 2.1,
+      "winPct": 44.76,
+      "avgWinPct": 9.18,
+      "avgLossPct": -3.63,
+      "payoff": 2.53,
+      "bigLossPct": 7.59,
+      "worstPct": -30.79,
+      "avgDays": 11.2
+     },
+     "test": {
+      "n": 1528,
+      "avgPct": 0.61,
+      "winPct": 38.02,
+      "avgWinPct": 8.9,
+      "avgLossPct": -4.47,
+      "payoff": 1.99,
+      "bigLossPct": 11.65,
+      "worstPct": -26.04,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 137.8,
+      "maxDDPct": 16.9,
+      "trades": 496
+     },
+     "sim10x10_test": {
+      "returnPct": 53.9,
+      "maxDDPct": 9.4,
+      "trades": 361
+     },
+     "sim20x5_train": {
+      "returnPct": 241.6,
+      "maxDDPct": 20.2,
+      "trades": 279
+     },
+     "sim20x5_test": {
+      "returnPct": 53.3,
+      "maxDDPct": 12.6,
+      "trades": 201
+     },
+     "recent": {
+      "n": 141,
+      "avgPct": -4.61,
+      "winPct": 19.15,
+      "avgWinPct": 5.27,
+      "avgLossPct": -6.95,
+      "payoff": 0.76,
+      "bigLossPct": 30.5,
+      "worstPct": -21.64
+     }
+    },
+    "run20t8": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）",
+     "train": {
+      "n": 1660,
+      "avgPct": 2.26,
+      "winPct": 43.19,
+      "avgWinPct": 10.27,
+      "avgLossPct": -3.84,
+      "payoff": 2.68,
+      "bigLossPct": 8.8,
+      "worstPct": -30.79,
+      "avgDays": 12.6
+     },
+     "test": {
+      "n": 1528,
+      "avgPct": 0.7,
+      "winPct": 36.85,
+      "avgWinPct": 9.92,
+      "avgLossPct": -4.68,
+      "payoff": 2.12,
+      "bigLossPct": 13.02,
+      "worstPct": -26.04,
+      "avgDays": 11.3
+     },
+     "sim10x10_train": {
+      "returnPct": 129.7,
+      "maxDDPct": 16.7,
+      "trades": 452
+     },
+     "sim10x10_test": {
+      "returnPct": 47.3,
+      "maxDDPct": 10,
+      "trades": 335
+     },
+     "sim20x5_train": {
+      "returnPct": 210.2,
+      "maxDDPct": 22.2,
+      "trades": 250
+     },
+     "sim20x5_test": {
+      "returnPct": 31.7,
+      "maxDDPct": 13.6,
+      "trades": 185
+     },
+     "recent": {
+      "n": 141,
+      "avgPct": -4.64,
+      "winPct": 17.73,
+      "avgWinPct": 6.51,
+      "avgLossPct": -7.04,
+      "payoff": 0.92,
+      "bigLossPct": 31.91,
+      "worstPct": -21.64
+     }
+    },
+    "run20p5": {
+     "name": "5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 1660,
+      "avgPct": 1.75,
+      "winPct": 55.6,
+      "avgWinPct": 6.23,
+      "avgLossPct": -3.87,
+      "payoff": 1.61,
+      "bigLossPct": 7.29,
+      "worstPct": -30.79,
+      "avgDays": 7.6
+     },
+     "test": {
+      "n": 1528,
+      "avgPct": 0.34,
+      "winPct": 50.72,
+      "avgWinPct": 5.45,
+      "avgLossPct": -4.91,
+      "payoff": 1.11,
+      "bigLossPct": 11.19,
+      "worstPct": -26.04,
+      "avgDays": 6.6
+     },
+     "sim10x10_train": {
+      "returnPct": 154.1,
+      "maxDDPct": 21.4,
+      "trades": 593
+     },
+     "sim10x10_test": {
+      "returnPct": 35.1,
+      "maxDDPct": 13,
+      "trades": 452
+     },
+     "sim20x5_train": {
+      "returnPct": 193.7,
+      "maxDDPct": 27.3,
+      "trades": 361
+     },
+     "sim20x5_test": {
+      "returnPct": 29.9,
+      "maxDDPct": 16.4,
+      "trades": 276
+     },
+     "recent": {
+      "n": 141,
+      "avgPct": -4.3,
+      "winPct": 28.37,
+      "avgWinPct": 3.79,
+      "avgLossPct": -7.5,
+      "payoff": 0.51,
+      "bigLossPct": 30.5,
+      "worstPct": -21.64
+     }
+    },
+    "stop7run20": {
+     "name": "-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 1660,
+      "avgPct": 2.01,
+      "winPct": 44.4,
+      "avgWinPct": 9.17,
+      "avgLossPct": -3.71,
+      "payoff": 2.47,
+      "bigLossPct": 9.46,
+      "worstPct": -19.79,
+      "avgDays": 11
+     },
+     "test": {
+      "n": 1528,
+      "avgPct": 0.72,
+      "winPct": 37.89,
+      "avgWinPct": 8.87,
+      "avgLossPct": -4.26,
+      "payoff": 2.08,
+      "bigLossPct": 12.11,
+      "worstPct": -27.28,
+      "avgDays": 9.8
+     },
+     "sim10x10_train": {
+      "returnPct": 121.5,
+      "maxDDPct": 16.8,
+      "trades": 499
+     },
+     "sim10x10_test": {
+      "returnPct": 36.7,
+      "maxDDPct": 13.7,
+      "trades": 365
+     },
+     "sim20x5_train": {
+      "returnPct": 158.6,
+      "maxDDPct": 22.6,
+      "trades": 284
+     },
+     "sim20x5_test": {
+      "returnPct": 48.5,
+      "maxDDPct": 14.7,
+      "trades": 199
+     },
+     "recent": {
+      "n": 141,
+      "avgPct": -4.14,
+      "winPct": 19.15,
+      "avgWinPct": 5.27,
+      "avgLossPct": -6.37,
+      "payoff": 0.83,
+      "bigLossPct": 27.66,
+      "worstPct": -27.28
+     }
+    }
+   },
+   "dip1": {
+    "h5": {
+     "name": "今のルール：5日目の引けで売る",
+     "train": {
+      "n": 371,
+      "avgPct": 2.42,
+      "winPct": 62.53,
+      "avgWinPct": 6.1,
+      "avgLossPct": -3.72,
+      "payoff": 1.64,
+      "bigLossPct": 5.93,
+      "worstPct": -30.79,
+      "avgDays": 5
+     },
+     "test": {
+      "n": 289,
+      "avgPct": 2.22,
+      "winPct": 61.59,
+      "avgWinPct": 6.03,
+      "avgLossPct": -3.88,
+      "payoff": 1.55,
+      "bigLossPct": 4.5,
+      "worstPct": -22.61,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 77.2,
+      "maxDDPct": 6.3,
+      "trades": 215
+     },
+     "sim10x10_test": {
+      "returnPct": 24.4,
+      "maxDDPct": 8.6,
+      "trades": 169
+     },
+     "sim20x5_train": {
+      "returnPct": 109.8,
+      "maxDDPct": 12.5,
+      "trades": 164
+     },
+     "sim20x5_test": {
+      "returnPct": 25.7,
+      "maxDDPct": 11.5,
+      "trades": 116
+     },
+     "recent": {
+      "n": 43,
+      "avgPct": 3.25,
+      "winPct": 67.44,
+      "avgWinPct": 6.42,
+      "avgLossPct": -3.31,
+      "payoff": 1.94,
+      "bigLossPct": 2.33,
+      "worstPct": -9.18
+     }
+    },
+    "stop5": {
+     "name": "買値から-5%で引けたら次の朝に売る（それ以外は5日目）",
+     "train": {
+      "n": 371,
+      "avgPct": 2.23,
+      "winPct": 60.92,
+      "avgWinPct": 6.16,
+      "avgLossPct": -3.91,
+      "payoff": 1.58,
+      "bigLossPct": 5.39,
+      "worstPct": -19.79,
+      "avgDays": 4.7
+     },
+     "test": {
+      "n": 289,
+      "avgPct": 1.79,
+      "winPct": 59.17,
+      "avgWinPct": 6.18,
+      "avgLossPct": -4.56,
+      "payoff": 1.35,
+      "bigLossPct": 6.23,
+      "worstPct": -26.57,
+      "avgDays": 4.7
+     },
+     "sim10x10_train": {
+      "returnPct": 69.4,
+      "maxDDPct": 5.8,
+      "trades": 218
+     },
+     "sim10x10_test": {
+      "returnPct": 16.1,
+      "maxDDPct": 10.7,
+      "trades": 177
+     },
+     "sim20x5_train": {
+      "returnPct": 99,
+      "maxDDPct": 11.5,
+      "trades": 169
+     },
+     "sim20x5_test": {
+      "returnPct": 16.6,
+      "maxDDPct": 14.7,
+      "trades": 128
+     },
+     "recent": {
+      "n": 43,
+      "avgPct": 1.79,
+      "winPct": 62.79,
+      "avgWinPct": 6.71,
+      "avgLossPct": -6.5,
+      "payoff": 1.03,
+      "bigLossPct": 9.3,
+      "worstPct": -26.57
+     }
+    },
+    "stop7": {
+     "name": "買値から-7%で引けたら次の朝に売る",
+     "train": {
+      "n": 371,
+      "avgPct": 2.29,
+      "winPct": 61.46,
+      "avgWinPct": 6.12,
+      "avgLossPct": -3.82,
+      "payoff": 1.6,
+      "bigLossPct": 7.55,
+      "worstPct": -19.79,
+      "avgDays": 4.8
+     },
+     "test": {
+      "n": 289,
+      "avgPct": 2,
+      "winPct": 61.25,
+      "avgWinPct": 6.04,
+      "avgLossPct": -4.39,
+      "payoff": 1.38,
+      "bigLossPct": 6.92,
+      "worstPct": -26.57,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 71.7,
+      "maxDDPct": 6.2,
+      "trades": 216
+     },
+     "sim10x10_test": {
+      "returnPct": 20.2,
+      "maxDDPct": 10.7,
+      "trades": 173
+     },
+     "sim20x5_train": {
+      "returnPct": 97.3,
+      "maxDDPct": 12.1,
+      "trades": 166
+     },
+     "sim20x5_test": {
+      "returnPct": 23.7,
+      "maxDDPct": 14.9,
+      "trades": 122
+     },
+     "recent": {
+      "n": 43,
+      "avgPct": 2.39,
+      "winPct": 67.44,
+      "avgWinPct": 6.42,
+      "avgLossPct": -5.96,
+      "payoff": 1.08,
+      "bigLossPct": 9.3,
+      "worstPct": -26.57
+     }
+    },
+    "stop10": {
+     "name": "買値から-10%で引けたら次の朝に売る",
+     "train": {
+      "n": 371,
+      "avgPct": 2.38,
+      "winPct": 61.99,
+      "avgWinPct": 6.09,
+      "avgLossPct": -3.67,
+      "payoff": 1.66,
+      "bigLossPct": 6.47,
+      "worstPct": -19.79,
+      "avgDays": 4.9
+     },
+     "test": {
+      "n": 289,
+      "avgPct": 2.14,
+      "winPct": 61.59,
+      "avgWinPct": 6.03,
+      "avgLossPct": -4.09,
+      "payoff": 1.47,
+      "bigLossPct": 5.19,
+      "worstPct": -26.57,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 75.7,
+      "maxDDPct": 5.4,
+      "trades": 215
+     },
+     "sim10x10_test": {
+      "returnPct": 22.8,
+      "maxDDPct": 9.4,
+      "trades": 172
+     },
+     "sim20x5_train": {
+      "returnPct": 105.2,
+      "maxDDPct": 10.7,
+      "trades": 164
+     },
+     "sim20x5_test": {
+      "returnPct": 25.6,
+      "maxDDPct": 12.5,
+      "trades": 121
+     },
+     "recent": {
+      "n": 43,
+      "avgPct": 2.62,
+      "winPct": 67.44,
+      "avgWinPct": 6.42,
+      "avgLossPct": -5.25,
+      "payoff": 1.22,
+      "bigLossPct": 6.98,
+      "worstPct": -26.57
+     }
+    },
+    "h10": {
+     "name": "10日目の引けで売る",
+     "train": {
+      "n": 371,
+      "avgPct": 2.76,
+      "winPct": 61.99,
+      "avgWinPct": 7.49,
+      "avgLossPct": -4.95,
+      "payoff": 1.51,
+      "bigLossPct": 9.43,
+      "worstPct": -24.76,
+      "avgDays": 10
+     },
+     "test": {
+      "n": 289,
+      "avgPct": 1.87,
+      "winPct": 57.79,
+      "avgWinPct": 7.59,
+      "avgLossPct": -5.95,
+      "payoff": 1.28,
+      "bigLossPct": 12.11,
+      "worstPct": -29.93,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 59.1,
+      "maxDDPct": 11.1,
+      "trades": 199
+     },
+     "sim10x10_test": {
+      "returnPct": 31.3,
+      "maxDDPct": 10.8,
+      "trades": 155
+     },
+     "sim20x5_train": {
+      "returnPct": 32,
+      "maxDDPct": 19.2,
+      "trades": 141
+     },
+     "sim20x5_test": {
+      "returnPct": 40.1,
+      "maxDDPct": 12.8,
+      "trades": 96
+     },
+     "recent": {
+      "n": 43,
+      "avgPct": -2.86,
+      "winPct": 30.23,
+      "avgWinPct": 5.29,
+      "avgLossPct": -6.39,
+      "payoff": 0.83,
+      "bigLossPct": 23.26,
+      "worstPct": -23.99
+     }
+    },
+    "run10": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）",
+     "train": {
+      "n": 371,
+      "avgPct": 2.57,
+      "winPct": 52.02,
+      "avgWinPct": 8.18,
+      "avgLossPct": -3.51,
+      "payoff": 2.33,
+      "bigLossPct": 7.01,
+      "worstPct": -30.79,
+      "avgDays": 7.9
+     },
+     "test": {
+      "n": 289,
+      "avgPct": 2.16,
+      "winPct": 48.44,
+      "avgWinPct": 8.29,
+      "avgLossPct": -3.61,
+      "payoff": 2.3,
+      "bigLossPct": 4.84,
+      "worstPct": -22.61,
+      "avgDays": 7.8
+     },
+     "sim10x10_train": {
+      "returnPct": 64.5,
+      "maxDDPct": 10.2,
+      "trades": 203
+     },
+     "sim10x10_test": {
+      "returnPct": 32.3,
+      "maxDDPct": 8.1,
+      "trades": 166
+     },
+     "sim20x5_train": {
+      "returnPct": 69.8,
+      "maxDDPct": 18.5,
+      "trades": 152
+     },
+     "sim20x5_test": {
+      "returnPct": 45.7,
+      "maxDDPct": 11.6,
+      "trades": 110
+     },
+     "recent": {
+      "n": 43,
+      "avgPct": 0.26,
+      "winPct": 41.86,
+      "avgWinPct": 4.73,
+      "avgLossPct": -2.96,
+      "payoff": 1.6,
+      "bigLossPct": 2.33,
+      "worstPct": -9.18
+     }
+    },
+    "run20": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）",
+     "train": {
+      "n": 371,
+      "avgPct": 3.79,
+      "winPct": 48.52,
+      "avgWinPct": 11.45,
+      "avgLossPct": -3.44,
+      "payoff": 3.33,
+      "bigLossPct": 7.01,
+      "worstPct": -30.79,
+      "avgDays": 11.7
+     },
+     "test": {
+      "n": 288,
+      "avgPct": 2.54,
+      "winPct": 47.57,
+      "avgWinPct": 9.31,
+      "avgLossPct": -3.6,
+      "payoff": 2.59,
+      "bigLossPct": 4.86,
+      "worstPct": -22.61,
+      "avgDays": 10.8
+     },
+     "sim10x10_train": {
+      "returnPct": 82.6,
+      "maxDDPct": 9.6,
+      "trades": 193
+     },
+     "sim10x10_test": {
+      "returnPct": 30.3,
+      "maxDDPct": 10,
+      "trades": 160
+     },
+     "sim20x5_train": {
+      "returnPct": 95.5,
+      "maxDDPct": 17.2,
+      "trades": 137
+     },
+     "sim20x5_test": {
+      "returnPct": 49,
+      "maxDDPct": 8.5,
+      "trades": 102
+     },
+     "recent": {
+      "n": 42,
+      "avgPct": 0.34,
+      "winPct": 40.48,
+      "avgWinPct": 5.18,
+      "avgLossPct": -2.95,
+      "payoff": 1.76,
+      "bigLossPct": 2.38,
+      "worstPct": -9.18
+     }
+    },
+    "run20t8": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）",
+     "train": {
+      "n": 371,
+      "avgPct": 4.25,
+      "winPct": 49.33,
+      "avgWinPct": 12.46,
+      "avgLossPct": -3.75,
+      "payoff": 3.33,
+      "bigLossPct": 8.09,
+      "worstPct": -30.79,
+      "avgDays": 13.2
+     },
+     "test": {
+      "n": 288,
+      "avgPct": 2.91,
+      "winPct": 46.18,
+      "avgWinPct": 10.84,
+      "avgLossPct": -3.9,
+      "payoff": 2.78,
+      "bigLossPct": 6.6,
+      "worstPct": -22.61,
+      "avgDays": 12.4
+     },
+     "sim10x10_train": {
+      "returnPct": 80.5,
+      "maxDDPct": 10,
+      "trades": 183
+     },
+     "sim10x10_test": {
+      "returnPct": 42.4,
+      "maxDDPct": 8.1,
+      "trades": 153
+     },
+     "sim20x5_train": {
+      "returnPct": 113.4,
+      "maxDDPct": 15.2,
+      "trades": 125
+     },
+     "sim20x5_test": {
+      "returnPct": 49.9,
+      "maxDDPct": 9.7,
+      "trades": 95
+     },
+     "recent": {
+      "n": 42,
+      "avgPct": -0.31,
+      "winPct": 35.71,
+      "avgWinPct": 5.62,
+      "avgLossPct": -3.6,
+      "payoff": 1.56,
+      "bigLossPct": 7.14,
+      "worstPct": -10.04
+     }
+    },
+    "run20p5": {
+     "name": "5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 371,
+      "avgPct": 3.01,
+      "winPct": 58.22,
+      "avgWinPct": 7.75,
+      "avgLossPct": -3.59,
+      "payoff": 2.16,
+      "bigLossPct": 6.2,
+      "worstPct": -30.79,
+      "avgDays": 8
+     },
+     "test": {
+      "n": 288,
+      "avgPct": 2.08,
+      "winPct": 60.07,
+      "avgWinPct": 5.98,
+      "avgLossPct": -3.8,
+      "payoff": 1.58,
+      "bigLossPct": 4.51,
+      "worstPct": -22.61,
+      "avgDays": 7.1
+     },
+     "sim10x10_train": {
+      "returnPct": 77.3,
+      "maxDDPct": 8.3,
+      "trades": 201
+     },
+     "sim10x10_test": {
+      "returnPct": 24.3,
+      "maxDDPct": 9.3,
+      "trades": 165
+     },
+     "sim20x5_train": {
+      "returnPct": 94.6,
+      "maxDDPct": 15.9,
+      "trades": 146
+     },
+     "sim20x5_test": {
+      "returnPct": 24.6,
+      "maxDDPct": 10,
+      "trades": 110
+     },
+     "recent": {
+      "n": 42,
+      "avgPct": 1.36,
+      "winPct": 59.52,
+      "avgWinPct": 4.29,
+      "avgLossPct": -2.94,
+      "payoff": 1.46,
+      "bigLossPct": 2.38,
+      "worstPct": -9.18
+     }
+    },
+    "stop7run20": {
+     "name": "-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 371,
+      "avgPct": 3.66,
+      "winPct": 47.98,
+      "avgWinPct": 11.47,
+      "avgLossPct": -3.54,
+      "payoff": 3.24,
+      "bigLossPct": 8.36,
+      "worstPct": -19.79,
+      "avgDays": 11.5
+     },
+     "test": {
+      "n": 288,
+      "avgPct": 2.34,
+      "winPct": 47.57,
+      "avgWinPct": 9.31,
+      "avgLossPct": -3.98,
+      "payoff": 2.34,
+      "bigLossPct": 7.29,
+      "worstPct": -26.57,
+      "avgDays": 10.7
+     },
+     "sim10x10_train": {
+      "returnPct": 80.1,
+      "maxDDPct": 10.8,
+      "trades": 196
+     },
+     "sim10x10_test": {
+      "returnPct": 29.4,
+      "maxDDPct": 9.7,
+      "trades": 164
+     },
+     "sim20x5_train": {
+      "returnPct": 83.2,
+      "maxDDPct": 20,
+      "trades": 141
+     },
+     "sim20x5_test": {
+      "returnPct": 42.8,
+      "maxDDPct": 11.3,
+      "trades": 106
+     },
+     "recent": {
+      "n": 42,
+      "avgPct": -0.54,
+      "winPct": 40.48,
+      "avgWinPct": 5.18,
+      "avgLossPct": -4.44,
+      "payoff": 1.17,
+      "bigLossPct": 9.52,
+      "worstPct": -26.57
+     }
+    }
+   }
+  },
+  "earn": {
+   "all": {
+    "h5": {
+     "name": "今のルール：5日目の引けで売る",
+     "train": {
+      "n": 917,
+      "avgPct": 1.17,
+      "winPct": 53,
+      "avgWinPct": 6.36,
+      "avgLossPct": -4.69,
+      "payoff": 1.36,
+      "bigLossPct": 10.14,
+      "worstPct": -27.33,
+      "avgDays": 5
+     },
+     "test": {
+      "n": 826,
+      "avgPct": 1.06,
+      "winPct": 54.6,
+      "avgWinPct": 6.77,
+      "avgLossPct": -5.82,
+      "payoff": 1.16,
+      "bigLossPct": 14.04,
+      "worstPct": -34.81,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 67.8,
+      "maxDDPct": 18,
+      "trades": 505
+     },
+     "sim10x10_test": {
+      "returnPct": 39.8,
+      "maxDDPct": 15.5,
+      "trades": 389
+     },
+     "sim20x5_train": {
+      "returnPct": 75.5,
+      "maxDDPct": 29.6,
+      "trades": 362
+     },
+     "sim20x5_test": {
+      "returnPct": 23.3,
+      "maxDDPct": 26.6,
+      "trades": 261
+     },
+     "recent": {
+      "n": 61,
+      "avgPct": -2.75,
+      "winPct": 32.79,
+      "avgWinPct": 4.81,
+      "avgLossPct": -6.44,
+      "payoff": 0.75,
+      "bigLossPct": 26.23,
+      "worstPct": -21.71
+     }
+    },
+    "stop5": {
+     "name": "買値から-5%で引けたら次の朝に売る（それ以外は5日目）",
+     "train": {
+      "n": 917,
+      "avgPct": 0.97,
+      "winPct": 51.15,
+      "avgWinPct": 6.29,
+      "avgLossPct": -4.61,
+      "payoff": 1.37,
+      "bigLossPct": 10.8,
+      "worstPct": -20.33,
+      "avgDays": 4.6
+     },
+     "test": {
+      "n": 826,
+      "avgPct": 1.26,
+      "winPct": 53.15,
+      "avgWinPct": 6.82,
+      "avgLossPct": -5.05,
+      "payoff": 1.35,
+      "bigLossPct": 10.17,
+      "worstPct": -23.07,
+      "avgDays": 4.5
+     },
+     "sim10x10_train": {
+      "returnPct": 57.8,
+      "maxDDPct": 16.2,
+      "trades": 518
+     },
+     "sim10x10_test": {
+      "returnPct": 61.4,
+      "maxDDPct": 9,
+      "trades": 400
+     },
+     "sim20x5_train": {
+      "returnPct": 68.2,
+      "maxDDPct": 26.4,
+      "trades": 374
+     },
+     "sim20x5_test": {
+      "returnPct": 65.5,
+      "maxDDPct": 17.2,
+      "trades": 276
+     },
+     "recent": {
+      "n": 61,
+      "avgPct": -1.95,
+      "winPct": 32.79,
+      "avgWinPct": 4.81,
+      "avgLossPct": -5.24,
+      "payoff": 0.92,
+      "bigLossPct": 16.39,
+      "worstPct": -13.3
+     }
+    },
+    "stop7": {
+     "name": "買値から-7%で引けたら次の朝に売る",
+     "train": {
+      "n": 917,
+      "avgPct": 1,
+      "winPct": 51.8,
+      "avgWinPct": 6.39,
+      "avgLossPct": -4.79,
+      "payoff": 1.33,
+      "bigLossPct": 14.18,
+      "worstPct": -20.33,
+      "avgDays": 4.8
+     },
+     "test": {
+      "n": 826,
+      "avgPct": 1.16,
+      "winPct": 54.12,
+      "avgWinPct": 6.8,
+      "avgLossPct": -5.49,
+      "payoff": 1.24,
+      "bigLossPct": 15.5,
+      "worstPct": -27.6,
+      "avgDays": 4.7
+     },
+     "sim10x10_train": {
+      "returnPct": 62.1,
+      "maxDDPct": 16.9,
+      "trades": 516
+     },
+     "sim10x10_test": {
+      "returnPct": 53.6,
+      "maxDDPct": 11.2,
+      "trades": 396
+     },
+     "sim20x5_train": {
+      "returnPct": 65.4,
+      "maxDDPct": 28.5,
+      "trades": 370
+     },
+     "sim20x5_test": {
+      "returnPct": 76.7,
+      "maxDDPct": 16.4,
+      "trades": 271
+     },
+     "recent": {
+      "n": 61,
+      "avgPct": -2.31,
+      "winPct": 32.79,
+      "avgWinPct": 4.81,
+      "avgLossPct": -5.79,
+      "payoff": 0.83,
+      "bigLossPct": 26.23,
+      "worstPct": -13.3
+     }
+    },
+    "stop10": {
+     "name": "買値から-10%で引けたら次の朝に売る",
+     "train": {
+      "n": 917,
+      "avgPct": 1.08,
+      "winPct": 52.56,
+      "avgWinPct": 6.34,
+      "avgLossPct": -4.76,
+      "payoff": 1.33,
+      "bigLossPct": 11.34,
+      "worstPct": -20.49,
+      "avgDays": 4.9
+     },
+     "test": {
+      "n": 826,
+      "avgPct": 1.13,
+      "winPct": 54.48,
+      "avgWinPct": 6.78,
+      "avgLossPct": -5.65,
+      "payoff": 1.2,
+      "bigLossPct": 14.77,
+      "worstPct": -31.01,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 57.5,
+      "maxDDPct": 16.5,
+      "trades": 509
+     },
+     "sim10x10_test": {
+      "returnPct": 46.9,
+      "maxDDPct": 13.1,
+      "trades": 393
+     },
+     "sim20x5_train": {
+      "returnPct": 59.3,
+      "maxDDPct": 27.4,
+      "trades": 367
+     },
+     "sim20x5_test": {
+      "returnPct": 54.7,
+      "maxDDPct": 20.9,
+      "trades": 269
+     },
+     "recent": {
+      "n": 61,
+      "avgPct": -2.58,
+      "winPct": 32.79,
+      "avgWinPct": 4.81,
+      "avgLossPct": -6.18,
+      "payoff": 0.78,
+      "bigLossPct": 27.87,
+      "worstPct": -18.61
+     }
+    },
+    "h10": {
+     "name": "10日目の引けで売る",
+     "train": {
+      "n": 917,
+      "avgPct": 1.55,
+      "winPct": 54.2,
+      "avgWinPct": 7.88,
+      "avgLossPct": -5.95,
+      "payoff": 1.32,
+      "bigLossPct": 13.96,
+      "worstPct": -31.85,
+      "avgDays": 10
+     },
+     "test": {
+      "n": 825,
+      "avgPct": 1.81,
+      "winPct": 57.21,
+      "avgWinPct": 8.68,
+      "avgLossPct": -7.37,
+      "payoff": 1.18,
+      "bigLossPct": 17.45,
+      "worstPct": -39.97,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 18.9,
+      "maxDDPct": 21.8,
+      "trades": 392
+     },
+     "sim10x10_test": {
+      "returnPct": 35.5,
+      "maxDDPct": 16.4,
+      "trades": 285
+     },
+     "sim20x5_train": {
+      "returnPct": 0.6,
+      "maxDDPct": 36.6,
+      "trades": 250
+     },
+     "sim20x5_test": {
+      "returnPct": 20.3,
+      "maxDDPct": 30.3,
+      "trades": 175
+     },
+     "recent": {
+      "n": 60,
+      "avgPct": -2.78,
+      "winPct": 28.33,
+      "avgWinPct": 5.69,
+      "avgLossPct": -6.13,
+      "payoff": 0.93,
+      "bigLossPct": 21.67,
+      "worstPct": -29.1
+     }
+    },
+    "run10": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）",
+     "train": {
+      "n": 917,
+      "avgPct": 1.32,
+      "winPct": 43.18,
+      "avgWinPct": 8.65,
+      "avgLossPct": -4.25,
+      "payoff": 2.03,
+      "bigLossPct": 10.36,
+      "worstPct": -27.33,
+      "avgDays": 7.4
+     },
+     "test": {
+      "n": 825,
+      "avgPct": 1.46,
+      "winPct": 46.18,
+      "avgWinPct": 9.37,
+      "avgLossPct": -5.33,
+      "payoff": 1.76,
+      "bigLossPct": 14.55,
+      "worstPct": -34.81,
+      "avgDays": 7.4
+     },
+     "sim10x10_train": {
+      "returnPct": 45.4,
+      "maxDDPct": 20.7,
+      "trades": 429
+     },
+     "sim10x10_test": {
+      "returnPct": 48,
+      "maxDDPct": 13.4,
+      "trades": 319
+     },
+     "sim20x5_train": {
+      "returnPct": 49.8,
+      "maxDDPct": 36.1,
+      "trades": 289
+     },
+     "sim20x5_test": {
+      "returnPct": 44.9,
+      "maxDDPct": 25.6,
+      "trades": 205
+     },
+     "recent": {
+      "n": 60,
+      "avgPct": -3.16,
+      "winPct": 23.33,
+      "avgWinPct": 6.14,
+      "avgLossPct": -6,
+      "payoff": 1.02,
+      "bigLossPct": 26.67,
+      "worstPct": -21.71
+     }
+    },
+    "run20": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）",
+     "train": {
+      "n": 917,
+      "avgPct": 1.38,
+      "winPct": 39.48,
+      "avgWinPct": 9.99,
+      "avgLossPct": -4.24,
+      "payoff": 2.36,
+      "bigLossPct": 10.58,
+      "worstPct": -27.33,
+      "avgDays": 10.2
+     },
+     "test": {
+      "n": 824,
+      "avgPct": 1.54,
+      "winPct": 43.33,
+      "avgWinPct": 10.36,
+      "avgLossPct": -5.2,
+      "payoff": 1.99,
+      "bigLossPct": 14.68,
+      "worstPct": -34.81,
+      "avgDays": 9.9
+     },
+     "sim10x10_train": {
+      "returnPct": 37.8,
+      "maxDDPct": 22.7,
+      "trades": 381
+     },
+     "sim10x10_test": {
+      "returnPct": 38.7,
+      "maxDDPct": 12.9,
+      "trades": 271
+     },
+     "sim20x5_train": {
+      "returnPct": 31.6,
+      "maxDDPct": 33.9,
+      "trades": 251
+     },
+     "sim20x5_test": {
+      "returnPct": 17.5,
+      "maxDDPct": 29.5,
+      "trades": 169
+     },
+     "recent": {
+      "n": 59,
+      "avgPct": -3.54,
+      "winPct": 20.34,
+      "avgWinPct": 5.39,
+      "avgLossPct": -5.82,
+      "payoff": 0.93,
+      "bigLossPct": 27.12,
+      "worstPct": -21.71
+     }
+    },
+    "run20t8": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）",
+     "train": {
+      "n": 917,
+      "avgPct": 1.6,
+      "winPct": 37.84,
+      "avgWinPct": 11.44,
+      "avgLossPct": -4.39,
+      "payoff": 2.61,
+      "bigLossPct": 11.56,
+      "worstPct": -27.33,
+      "avgDays": 11.6
+     },
+     "test": {
+      "n": 824,
+      "avgPct": 1.71,
+      "winPct": 41.02,
+      "avgWinPct": 11.69,
+      "avgLossPct": -5.23,
+      "payoff": 2.23,
+      "bigLossPct": 15.29,
+      "worstPct": -34.81,
+      "avgDays": 11.3
+     },
+     "sim10x10_train": {
+      "returnPct": 30.8,
+      "maxDDPct": 25.3,
+      "trades": 364
+     },
+     "sim10x10_test": {
+      "returnPct": 51,
+      "maxDDPct": 16.3,
+      "trades": 252
+     },
+     "sim20x5_train": {
+      "returnPct": 25.2,
+      "maxDDPct": 34,
+      "trades": 232
+     },
+     "sim20x5_test": {
+      "returnPct": 20,
+      "maxDDPct": 27.8,
+      "trades": 153
+     },
+     "recent": {
+      "n": 59,
+      "avgPct": -3.19,
+      "winPct": 18.64,
+      "avgWinPct": 8.23,
+      "avgLossPct": -5.81,
+      "payoff": 1.42,
+      "bigLossPct": 27.12,
+      "worstPct": -21.71
+     }
+    },
+    "run20p5": {
+     "name": "5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 917,
+      "avgPct": 1.28,
+      "winPct": 51.69,
+      "avgWinPct": 6.8,
+      "avgLossPct": -4.63,
+      "payoff": 1.47,
+      "bigLossPct": 10.14,
+      "worstPct": -27.33,
+      "avgDays": 7.2
+     },
+     "test": {
+      "n": 824,
+      "avgPct": 0.76,
+      "winPct": 53.03,
+      "avgWinPct": 6.48,
+      "avgLossPct": -5.68,
+      "payoff": 1.14,
+      "bigLossPct": 14.08,
+      "worstPct": -34.81,
+      "avgDays": 6.9
+     },
+     "sim10x10_train": {
+      "returnPct": 62.9,
+      "maxDDPct": 20.6,
+      "trades": 456
+     },
+     "sim10x10_test": {
+      "returnPct": 16.2,
+      "maxDDPct": 14.7,
+      "trades": 336
+     },
+     "sim20x5_train": {
+      "returnPct": 85.3,
+      "maxDDPct": 31.3,
+      "trades": 316
+     },
+     "sim20x5_test": {
+      "returnPct": 6.1,
+      "maxDDPct": 26.2,
+      "trades": 214
+     },
+     "recent": {
+      "n": 59,
+      "avgPct": -3.13,
+      "winPct": 32.2,
+      "avgWinPct": 3.82,
+      "avgLossPct": -6.44,
+      "payoff": 0.59,
+      "bigLossPct": 27.12,
+      "worstPct": -21.71
+     }
+    },
+    "stop7run20": {
+     "name": "-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 917,
+      "avgPct": 1.17,
+      "winPct": 38.6,
+      "avgWinPct": 9.92,
+      "avgLossPct": -4.32,
+      "payoff": 2.29,
+      "bigLossPct": 14.39,
+      "worstPct": -20.33,
+      "avgDays": 9.9
+     },
+     "test": {
+      "n": 824,
+      "avgPct": 1.64,
+      "winPct": 42.96,
+      "avgWinPct": 10.33,
+      "avgLossPct": -4.91,
+      "payoff": 2.11,
+      "bigLossPct": 15.41,
+      "worstPct": -27.6,
+      "avgDays": 9.6
+     },
+     "sim10x10_train": {
+      "returnPct": 33.6,
+      "maxDDPct": 21.6,
+      "trades": 387
+     },
+     "sim10x10_test": {
+      "returnPct": 39,
+      "maxDDPct": 11.6,
+      "trades": 276
+     },
+     "sim20x5_train": {
+      "returnPct": -4.1,
+      "maxDDPct": 35.8,
+      "trades": 263
+     },
+     "sim20x5_test": {
+      "returnPct": 33.5,
+      "maxDDPct": 18.8,
+      "trades": 170
+     },
+     "recent": {
+      "n": 59,
+      "avgPct": -2.98,
+      "winPct": 20.34,
+      "avgWinPct": 5.39,
+      "avgLossPct": -5.12,
+      "payoff": 1.05,
+      "bigLossPct": 20.34,
+      "worstPct": -13.3
+     }
+    }
+   },
+   "dip1": {
+    "h5": {
+     "name": "今のルール：5日目の引けで売る",
+     "train": {
+      "n": 101,
+      "avgPct": 2.82,
+      "winPct": 62.38,
+      "avgWinPct": 7.73,
+      "avgLossPct": -5.32,
+      "payoff": 1.45,
+      "bigLossPct": 11.88,
+      "worstPct": -23.24,
+      "avgDays": 5
+     },
+     "test": {
+      "n": 145,
+      "avgPct": 2.42,
+      "winPct": 57.93,
+      "avgWinPct": 7.98,
+      "avgLossPct": -5.24,
+      "payoff": 1.52,
+      "bigLossPct": 9.66,
+      "worstPct": -28.33,
+      "avgDays": 5
+     },
+     "sim10x10_train": {
+      "returnPct": 32.2,
+      "maxDDPct": 4.8,
+      "trades": 100
+     },
+     "sim10x10_test": {
+      "returnPct": 27.8,
+      "maxDDPct": 3.7,
+      "trades": 89
+     },
+     "sim20x5_train": {
+      "returnPct": 67.7,
+      "maxDDPct": 9.5,
+      "trades": 90
+     },
+     "sim20x5_test": {
+      "returnPct": 30.3,
+      "maxDDPct": 10,
+      "trades": 65
+     },
+     "recent": {
+      "n": 14,
+      "avgPct": 2.69,
+      "winPct": 64.29,
+      "avgWinPct": 6.88,
+      "avgLossPct": -4.83,
+      "payoff": 1.42,
+      "bigLossPct": 7.14,
+      "worstPct": -14.84
+     }
+    },
+    "stop5": {
+     "name": "買値から-5%で引けたら次の朝に売る（それ以外は5日目）",
+     "train": {
+      "n": 101,
+      "avgPct": 2.43,
+      "winPct": 57.43,
+      "avgWinPct": 7.83,
+      "avgLossPct": -4.86,
+      "payoff": 1.61,
+      "bigLossPct": 12.87,
+      "worstPct": -13.85,
+      "avgDays": 4.6
+     },
+     "test": {
+      "n": 145,
+      "avgPct": 2.39,
+      "winPct": 56.55,
+      "avgWinPct": 8.03,
+      "avgLossPct": -4.96,
+      "payoff": 1.62,
+      "bigLossPct": 5.52,
+      "worstPct": -23.07,
+      "avgDays": 4.6
+     },
+     "sim10x10_train": {
+      "returnPct": 27.2,
+      "maxDDPct": 4.4,
+      "trades": 100
+     },
+     "sim10x10_test": {
+      "returnPct": 31.1,
+      "maxDDPct": 3.7,
+      "trades": 94
+     },
+     "sim20x5_train": {
+      "returnPct": 53.5,
+      "maxDDPct": 8.7,
+      "trades": 91
+     },
+     "sim20x5_test": {
+      "returnPct": 35.3,
+      "maxDDPct": 12.6,
+      "trades": 71
+     },
+     "recent": {
+      "n": 14,
+      "avgPct": 2.63,
+      "winPct": 64.29,
+      "avgWinPct": 6.88,
+      "avgLossPct": -5.02,
+      "payoff": 1.37,
+      "bigLossPct": 7.14,
+      "worstPct": -11.36
+     }
+    },
+    "stop7": {
+     "name": "買値から-7%で引けたら次の朝に売る",
+     "train": {
+      "n": 101,
+      "avgPct": 2.35,
+      "winPct": 59.41,
+      "avgWinPct": 7.62,
+      "avgLossPct": -5.36,
+      "payoff": 1.42,
+      "bigLossPct": 18.81,
+      "worstPct": -13.85,
+      "avgDays": 4.7
+     },
+     "test": {
+      "n": 145,
+      "avgPct": 2.48,
+      "winPct": 57.93,
+      "avgWinPct": 7.98,
+      "avgLossPct": -5.1,
+      "payoff": 1.56,
+      "bigLossPct": 9.66,
+      "worstPct": -23.07,
+      "avgDays": 4.8
+     },
+     "sim10x10_train": {
+      "returnPct": 26.2,
+      "maxDDPct": 4.4,
+      "trades": 100
+     },
+     "sim10x10_test": {
+      "returnPct": 30.9,
+      "maxDDPct": 3.7,
+      "trades": 93
+     },
+     "sim20x5_train": {
+      "returnPct": 51.3,
+      "maxDDPct": 8.4,
+      "trades": 91
+     },
+     "sim20x5_test": {
+      "returnPct": 35.7,
+      "maxDDPct": 11,
+      "trades": 69
+     },
+     "recent": {
+      "n": 14,
+      "avgPct": 2.63,
+      "winPct": 64.29,
+      "avgWinPct": 6.88,
+      "avgLossPct": -5.02,
+      "payoff": 1.37,
+      "bigLossPct": 7.14,
+      "worstPct": -11.36
+     }
+    },
+    "stop10": {
+     "name": "買値から-10%で引けたら次の朝に売る",
+     "train": {
+      "n": 101,
+      "avgPct": 2.64,
+      "winPct": 61.39,
+      "avgWinPct": 7.44,
+      "avgLossPct": -4.98,
+      "payoff": 1.49,
+      "bigLossPct": 13.86,
+      "worstPct": -13.85,
+      "avgDays": 4.8
+     },
+     "test": {
+      "n": 145,
+      "avgPct": 2.51,
+      "winPct": 57.93,
+      "avgWinPct": 7.98,
+      "avgLossPct": -5.02,
+      "payoff": 1.59,
+      "bigLossPct": 9.66,
+      "worstPct": -23.07,
+      "avgDays": 4.9
+     },
+     "sim10x10_train": {
+      "returnPct": 30,
+      "maxDDPct": 4.2,
+      "trades": 100
+     },
+     "sim10x10_test": {
+      "returnPct": 31.2,
+      "maxDDPct": 3.7,
+      "trades": 91
+     },
+     "sim20x5_train": {
+      "returnPct": 58.6,
+      "maxDDPct": 8.4,
+      "trades": 91
+     },
+     "sim20x5_test": {
+      "returnPct": 37.3,
+      "maxDDPct": 8.8,
+      "trades": 67
+     },
+     "recent": {
+      "n": 14,
+      "avgPct": 2.82,
+      "winPct": 64.29,
+      "avgWinPct": 6.88,
+      "avgLossPct": -4.49,
+      "payoff": 1.53,
+      "bigLossPct": 7.14,
+      "worstPct": -13.12
+     }
+    },
+    "h10": {
+     "name": "10日目の引けで売る",
+     "train": {
+      "n": 101,
+      "avgPct": 2.12,
+      "winPct": 57.43,
+      "avgWinPct": 8.8,
+      "avgLossPct": -6.91,
+      "payoff": 1.27,
+      "bigLossPct": 15.84,
+      "worstPct": -24.76,
+      "avgDays": 10
+     },
+     "test": {
+      "n": 145,
+      "avgPct": 3.72,
+      "winPct": 64.83,
+      "avgWinPct": 9.71,
+      "avgLossPct": -7.33,
+      "payoff": 1.32,
+      "bigLossPct": 13.1,
+      "worstPct": -34.53,
+      "avgDays": 10
+     },
+     "sim10x10_train": {
+      "returnPct": 22.3,
+      "maxDDPct": 8.1,
+      "trades": 98
+     },
+     "sim10x10_test": {
+      "returnPct": 26.1,
+      "maxDDPct": 8.8,
+      "trades": 88
+     },
+     "sim20x5_train": {
+      "returnPct": 37.7,
+      "maxDDPct": 15,
+      "trades": 85
+     },
+     "sim20x5_test": {
+      "returnPct": 20.3,
+      "maxDDPct": 14,
+      "trades": 63
+     },
+     "recent": {
+      "n": 14,
+      "avgPct": 0.69,
+      "winPct": 50,
+      "avgWinPct": 5.37,
+      "avgLossPct": -3.99,
+      "payoff": 1.35,
+      "bigLossPct": 7.14,
+      "worstPct": -12.65
+     }
+    },
+    "run10": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長10日）",
+     "train": {
+      "n": 101,
+      "avgPct": 2.21,
+      "winPct": 45.54,
+      "avgWinPct": 10.09,
+      "avgLossPct": -4.39,
+      "payoff": 2.3,
+      "bigLossPct": 11.88,
+      "worstPct": -23.24,
+      "avgDays": 7.8
+     },
+     "test": {
+      "n": 145,
+      "avgPct": 3.4,
+      "winPct": 50.34,
+      "avgWinPct": 11.41,
+      "avgLossPct": -4.72,
+      "payoff": 2.42,
+      "bigLossPct": 10.34,
+      "worstPct": -28.33,
+      "avgDays": 7.7
+     },
+     "sim10x10_train": {
+      "returnPct": 25,
+      "maxDDPct": 6.7,
+      "trades": 99
+     },
+     "sim10x10_test": {
+      "returnPct": 31.4,
+      "maxDDPct": 4.1,
+      "trades": 89
+     },
+     "sim20x5_train": {
+      "returnPct": 37.1,
+      "maxDDPct": 12.7,
+      "trades": 86
+     },
+     "sim20x5_test": {
+      "returnPct": 29.6,
+      "maxDDPct": 8.1,
+      "trades": 64
+     },
+     "recent": {
+      "n": 14,
+      "avgPct": 1.02,
+      "winPct": 50,
+      "avgWinPct": 6.23,
+      "avgLossPct": -4.2,
+      "payoff": 1.48,
+      "bigLossPct": 7.14,
+      "worstPct": -14.84
+     }
+    },
+    "run20": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-5%で売る（最長20日）",
+     "train": {
+      "n": 101,
+      "avgPct": 2.65,
+      "winPct": 40.59,
+      "avgWinPct": 12.9,
+      "avgLossPct": -4.35,
+      "payoff": 2.97,
+      "bigLossPct": 12.87,
+      "worstPct": -23.24,
+      "avgDays": 10.9
+     },
+     "test": {
+      "n": 144,
+      "avgPct": 3.85,
+      "winPct": 50.69,
+      "avgWinPct": 12.18,
+      "avgLossPct": -4.72,
+      "payoff": 2.58,
+      "bigLossPct": 10.42,
+      "worstPct": -28.33,
+      "avgDays": 10.8
+     },
+     "sim10x10_train": {
+      "returnPct": 29.8,
+      "maxDDPct": 6,
+      "trades": 99
+     },
+     "sim10x10_test": {
+      "returnPct": 28.5,
+      "maxDDPct": 4.6,
+      "trades": 87
+     },
+     "sim20x5_train": {
+      "returnPct": 44.7,
+      "maxDDPct": 12.4,
+      "trades": 83
+     },
+     "sim20x5_test": {
+      "returnPct": 31,
+      "maxDDPct": 8.8,
+      "trades": 62
+     },
+     "recent": {
+      "n": 13,
+      "avgPct": 0.85,
+      "winPct": 53.85,
+      "avgWinPct": 5.1,
+      "avgLossPct": -4.1,
+      "payoff": 1.24,
+      "bigLossPct": 7.69,
+      "worstPct": -14.84
+     }
+    },
+    "run20t8": {
+     "name": "5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）",
+     "train": {
+      "n": 101,
+      "avgPct": 3.27,
+      "winPct": 44.55,
+      "avgWinPct": 13.22,
+      "avgLossPct": -4.72,
+      "payoff": 2.8,
+      "bigLossPct": 12.87,
+      "worstPct": -23.24,
+      "avgDays": 12.4
+     },
+     "test": {
+      "n": 144,
+      "avgPct": 4.47,
+      "winPct": 48.61,
+      "avgWinPct": 14.16,
+      "avgLossPct": -4.7,
+      "payoff": 3.01,
+      "bigLossPct": 10.42,
+      "worstPct": -28.33,
+      "avgDays": 12.1
+     },
+     "sim10x10_train": {
+      "returnPct": 36.5,
+      "maxDDPct": 5.7,
+      "trades": 97
+     },
+     "sim10x10_test": {
+      "returnPct": 26.6,
+      "maxDDPct": 5.4,
+      "trades": 84
+     },
+     "sim20x5_train": {
+      "returnPct": 69.3,
+      "maxDDPct": 10.5,
+      "trades": 80
+     },
+     "sim20x5_test": {
+      "returnPct": 26.6,
+      "maxDDPct": 8.1,
+      "trades": 57
+     },
+     "recent": {
+      "n": 13,
+      "avgPct": 1.58,
+      "winPct": 38.46,
+      "avgWinPct": 9.38,
+      "avgLossPct": -3.3,
+      "payoff": 2.84,
+      "bigLossPct": 7.69,
+      "worstPct": -14.84
+     }
+    },
+    "run20p5": {
+     "name": "5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 101,
+      "avgPct": 2.47,
+      "winPct": 57.43,
+      "avgWinPct": 8.06,
+      "avgLossPct": -5.08,
+      "payoff": 1.59,
+      "bigLossPct": 11.88,
+      "worstPct": -23.24,
+      "avgDays": 7.2
+     },
+     "test": {
+      "n": 144,
+      "avgPct": 2.83,
+      "winPct": 57.64,
+      "avgWinPct": 8.7,
+      "avgLossPct": -5.16,
+      "payoff": 1.68,
+      "bigLossPct": 9.72,
+      "worstPct": -28.33,
+      "avgDays": 7.8
+     },
+     "sim10x10_train": {
+      "returnPct": 27.5,
+      "maxDDPct": 5.6,
+      "trades": 100
+     },
+     "sim10x10_test": {
+      "returnPct": 25.1,
+      "maxDDPct": 4.5,
+      "trades": 88
+     },
+     "sim20x5_train": {
+      "returnPct": 46.8,
+      "maxDDPct": 10.9,
+      "trades": 87
+     },
+     "sim20x5_test": {
+      "returnPct": 32.2,
+      "maxDDPct": 10.2,
+      "trades": 63
+     },
+     "recent": {
+      "n": 13,
+      "avgPct": 2.37,
+      "winPct": 69.23,
+      "avgWinPct": 5.57,
+      "avgLossPct": -4.84,
+      "payoff": 1.15,
+      "bigLossPct": 7.69,
+      "worstPct": -14.84
+     }
+    },
+    "stop7run20": {
+     "name": "-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）",
+     "train": {
+      "n": 101,
+      "avgPct": 2.12,
+      "winPct": 37.62,
+      "avgWinPct": 13.03,
+      "avgLossPct": -4.46,
+      "payoff": 2.92,
+      "bigLossPct": 19.8,
+      "worstPct": -13.85,
+      "avgDays": 10.3
+     },
+     "test": {
+      "n": 144,
+      "avgPct": 3.92,
+      "winPct": 50.69,
+      "avgWinPct": 12.18,
+      "avgLossPct": -4.57,
+      "payoff": 2.66,
+      "bigLossPct": 10.42,
+      "worstPct": -23.07,
+      "avgDays": 10.6
+     },
+     "sim10x10_train": {
+      "returnPct": 23.2,
+      "maxDDPct": 7.2,
+      "trades": 99
+     },
+     "sim10x10_test": {
+      "returnPct": 30.5,
+      "maxDDPct": 5.1,
+      "trades": 91
+     },
+     "sim20x5_train": {
+      "returnPct": 35.3,
+      "maxDDPct": 11.6,
+      "trades": 83
+     },
+     "sim20x5_test": {
+      "returnPct": 33.3,
+      "maxDDPct": 10.6,
+      "trades": 66
+     },
+     "recent": {
+      "n": 13,
+      "avgPct": 0.78,
+      "winPct": 53.85,
+      "avgWinPct": 5.1,
+      "avgLossPct": -4.26,
+      "payoff": 1.2,
+      "bigLossPct": 7.69,
+      "worstPct": -11.36
      }
     }
    }
