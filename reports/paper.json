@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:29:14.089Z",
+  "updatedAt": "2026-12-18T05:36:38.377Z",
   "startDate": "2026-11-05",
   "lastDate": "2026-12-17",
   "strategies": {
@@ -2233,21 +2233,21 @@
         }
       ]
     },
-    "real30_dt": {
-      "name": "本番想定：30万円・100株単位・3銘柄（増配デイトレ）",
+    "real100_dt": {
+      "name": "本番想定：100万円・100株単位・3銘柄（増配デイトレ）",
       "trial": false,
       "hold": 1,
       "gap": false,
       "kinds": [
         "div_up"
       ],
-      "equityYen": 288965,
+      "equityYen": 1000000,
       "taxYen": 0,
-      "capital": 300000,
-      "returnPct": -3.7,
-      "trades": 8,
-      "winRatePct": 50,
-      "avgRetPct": -1.71,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
       "holdings": [],
       "nextBuys": [
         {
@@ -2257,7 +2257,253 @@
           "late": false
         }
       ],
-      "recentClosed": [
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_div_gap": {
+      "name": "本番想定：100万円・100株単位・2銘柄（増配＋朝高）",
+      "trial": false,
+      "hold": 5,
+      "gap": true,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [
+        {
+          "code": "153A0",
+          "name": "カウリス",
+          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）",
+          "late": false
+        }
+      ],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_dt2": {
+      "name": "試験中：100万円・100株単位・2銘柄（増配デイトレ）",
+      "trial": true,
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [
+        {
+          "code": "153A0",
+          "name": "カウリス",
+          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）",
+          "late": false
+        }
+      ],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_dt2_yield": {
+      "name": "試験中：100万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）",
+      "trial": true,
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [
+        {
+          "code": "153A0",
+          "name": "カウリス",
+          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）／利回り0.3%",
+          "late": false
+        }
+      ],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_dt2_yield_skiplow": {
+      "name": "試験中：100万円・2銘柄の増配デイトレ（利回りの高い順・利回り1.47%以下は見送る）",
+      "trial": true,
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_dt_pro": {
+      "name": "試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し・100万円）",
+      "trial": true,
+      "proChosenAt": "2026-12-17T16:29:29.687Z",
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_dt_pro_sec": {
+      "name": "試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（100万円）",
+      "trial": true,
+      "proChosenAt": "2026-12-17T16:29:29.687Z",
+      "hold": 1,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    },
+    "real100_div_pro": {
+      "name": "試験中：プロの判断のスイング（点数1以上・5日・100万円）",
+      "trial": true,
+      "proChosenAt": "2026-12-17T16:29:29.687Z",
+      "hold": 5,
+      "gap": false,
+      "kinds": [
+        "div_up"
+      ],
+      "equityYen": 1000000,
+      "taxYen": 0,
+      "capital": 1000000,
+      "returnPct": 0,
+      "trades": 0,
+      "winRatePct": null,
+      "avgRetPct": null,
+      "holdings": [],
+      "nextBuys": [
+        {
+          "code": "153A0",
+          "name": "カウリス",
+          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）／点数1：場中の発表（利回り0.3%）",
+          "late": false
+        }
+      ],
+      "recentClosed": [],
+      "proSkips": [],
+      "lotSkips": [],
+      "equityHistory": [
+        {
+          "date": "2026-12-17",
+          "value": 1000000
+        }
+      ]
+    }
+  },
+  "retired": {
+    "real30_dt": {
+      "name": "本番想定：30万円・100株単位・3銘柄（増配デイトレ）",
+      "capital": 300000,
+      "startDate": "2026-11-12",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 288965,
+      "returnPct": -3.7,
+      "taxYen": 0,
+      "trades": 8,
+      "winRatePct": 50,
+      "avgRetPct": -1.71,
+      "holdings": [],
+      "closed": [
         {
           "code": "42930",
           "name": "セプテーニ・ホールディングス",
@@ -2265,9 +2511,7 @@
           "entryDate": "2026-12-11",
           "exitDate": "2026-12-11",
           "retPct": -1.4,
-          "profitYen": -698,
-          "afterExitPct": -0.6,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -698
         },
         {
           "code": "69660",
@@ -2276,9 +2520,7 @@
           "entryDate": "2026-12-11",
           "exitDate": "2026-12-11",
           "retPct": 4.9,
-          "profitYen": 3553,
-          "afterExitPct": 4.1,
-          "afterExitTo": "2026-12-17"
+          "profitYen": 3553
         },
         {
           "code": "53810",
@@ -2287,9 +2529,7 @@
           "entryDate": "2026-11-16",
           "exitDate": "2026-11-16",
           "retPct": -3.8,
-          "profitYen": -3479,
-          "afterExitPct": 6,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -3479
         },
         {
           "code": "21460",
@@ -2298,9 +2538,7 @@
           "entryDate": "2026-11-16",
           "exitDate": "2026-11-16",
           "retPct": 0.2,
-          "profitYen": 213,
-          "afterExitPct": 3.4,
-          "afterExitTo": "2026-12-17"
+          "profitYen": 213
         },
         {
           "code": "67420",
@@ -2309,9 +2547,7 @@
           "entryDate": "2026-11-16",
           "exitDate": "2026-11-16",
           "retPct": -11.3,
-          "profitYen": -11085,
-          "afterExitPct": 6.8,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -11085
         },
         {
           "code": "39680",
@@ -2320,9 +2556,7 @@
           "entryDate": "2026-11-13",
           "exitDate": "2026-11-13",
           "retPct": 4.4,
-          "profitYen": 3823,
-          "afterExitPct": 8.1,
-          "afterExitTo": "2026-12-17"
+          "profitYen": 3823
         },
         {
           "code": "78030",
@@ -2331,9 +2565,7 @@
           "entryDate": "2026-11-13",
           "exitDate": "2026-11-13",
           "retPct": -7,
-          "profitYen": -3600,
-          "afterExitPct": 6,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -3600
         },
         {
           "code": "29820",
@@ -2342,110 +2574,7 @@
           "entryDate": "2026-11-13",
           "exitDate": "2026-11-13",
           "retPct": 0.3,
-          "profitYen": 237,
-          "afterExitPct": -4.7,
-          "afterExitTo": "2026-12-17"
-        }
-      ],
-      "proSkips": [],
-      "lotSkips": [
-        {
-          "code": "68380",
-          "name": "多摩川ホールディングス",
-          "date": "2026-12-16",
-          "need": 96797,
-          "limit": 96322
-        },
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-16",
-          "need": 346846,
-          "limit": 96322
-        },
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-16",
-          "need": 310310,
-          "limit": 96322
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-16",
-          "need": 195195,
-          "limit": 96322
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-15",
-          "need": 280180,
-          "limit": 96322
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-15",
-          "need": 338338,
-          "limit": 96322
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-15",
-          "need": 165165,
-          "limit": 96322
-        },
-        {
-          "code": "34910",
-          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-          "date": "2026-12-11",
-          "need": 143343,
-          "limit": 95370
-        },
-        {
-          "code": "79360",
-          "name": "アシックス",
-          "date": "2026-12-10",
-          "need": 424924,
-          "limit": 95370
-        },
-        {
-          "code": "50320",
-          "name": "ＡＮＹＣＯＬＯＲ",
-          "date": "2026-12-10",
-          "need": 328328,
-          "limit": 95370
-        },
-        {
-          "code": "98240",
-          "name": "泉州電業",
-          "date": "2026-12-09",
-          "need": 686686,
-          "limit": 95370
-        },
-        {
-          "code": "40710",
-          "name": "プラスアルファ・コンサルティング",
-          "date": "2026-12-08",
-          "need": 186386,
-          "limit": 95370
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "date": "2026-12-07",
-          "need": 215215,
-          "limit": 95370
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "date": "2026-12-07",
-          "need": 580580,
-          "limit": 95370
+          "profitYen": 237
         }
       ],
       "equityHistory": [
@@ -2553,29 +2682,19 @@
     },
     "real30_div_gap": {
       "name": "本番想定：30万円・100株単位・2銘柄（増配＋朝高）",
-      "trial": false,
-      "hold": 5,
-      "gap": true,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 280867,
-      "taxYen": 0,
       "capital": 300000,
+      "startDate": "2026-11-12",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 280867,
       "returnPct": -6.4,
+      "taxYen": 0,
       "trades": 3,
       "winRatePct": 0,
       "avgRetPct": -7.03,
       "holdings": [],
-      "nextBuys": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）",
-          "late": false
-        }
-      ],
-      "recentClosed": [
+      "closed": [
         {
           "code": "42930",
           "name": "セプテーニ・ホールディングス",
@@ -2592,9 +2711,7 @@
           "entryDate": "2026-11-16",
           "exitDate": "2026-11-20",
           "retPct": -12.7,
-          "profitYen": -11571,
-          "afterExitPct": 16.8,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -11571
         },
         {
           "code": "39680",
@@ -2603,89 +2720,7 @@
           "entryDate": "2026-11-13",
           "exitDate": "2026-11-19",
           "retPct": -6.4,
-          "profitYen": -5567,
-          "afterExitPct": 20.6,
-          "afterExitTo": "2026-12-17"
-        }
-      ],
-      "proSkips": [],
-      "lotSkips": [
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-16",
-          "need": 346846,
-          "limit": 141431
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-16",
-          "need": 195195,
-          "limit": 141431
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-15",
-          "need": 280180,
-          "limit": 141431
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-15",
-          "need": 165165,
-          "limit": 141431
-        },
-        {
-          "code": "34910",
-          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-          "date": "2026-12-11",
-          "need": 143343,
-          "limit": 141431
-        },
-        {
-          "code": "79360",
-          "name": "アシックス",
-          "date": "2026-12-10",
-          "need": 424924,
-          "limit": 141431
-        },
-        {
-          "code": "50320",
-          "name": "ＡＮＹＣＯＬＯＲ",
-          "date": "2026-12-10",
-          "need": 328328,
-          "limit": 141431
-        },
-        {
-          "code": "98240",
-          "name": "泉州電業",
-          "date": "2026-12-09",
-          "need": 686686,
-          "limit": 141431
-        },
-        {
-          "code": "40710",
-          "name": "プラスアルファ・コンサルティング",
-          "date": "2026-12-08",
-          "need": 186386,
-          "limit": 141431
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "date": "2026-12-07",
-          "need": 215215,
-          "limit": 141431
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "date": "2026-12-07",
-          "need": 580580,
-          "limit": 141431
+          "profitYen": -5567
         }
       ],
       "equityHistory": [
@@ -2793,29 +2828,19 @@
     },
     "real30_dt2": {
       "name": "試験中：30万円・100株単位・2銘柄（増配デイトレ）",
-      "trial": true,
-      "hold": 1,
-      "gap": false,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 289036,
-      "taxYen": 0,
       "capital": 300000,
+      "startDate": "2026-12-04",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 289036,
       "returnPct": -3.7,
+      "taxYen": 0,
       "trades": 3,
       "winRatePct": 0,
       "avgRetPct": -2.97,
       "holdings": [],
-      "nextBuys": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）",
-          "late": false
-        }
-      ],
-      "recentClosed": [
+      "closed": [
         {
           "code": "68380",
           "name": "多摩川ホールディングス",
@@ -2823,9 +2848,7 @@
           "entryDate": "2026-12-16",
           "exitDate": "2026-12-16",
           "retPct": -4,
-          "profitYen": -3890,
-          "afterExitPct": 1.2,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -3890
         },
         {
           "code": "34910",
@@ -2834,9 +2857,7 @@
           "entryDate": "2026-12-11",
           "exitDate": "2026-12-11",
           "retPct": -3.5,
-          "profitYen": -4982,
-          "afterExitPct": 1.1,
-          "afterExitTo": "2026-12-17"
+          "profitYen": -4982
         },
         {
           "code": "42930",
@@ -2845,96 +2866,7 @@
           "entryDate": "2026-12-11",
           "exitDate": "2026-12-11",
           "retPct": -1.4,
-          "profitYen": -2093,
-          "afterExitPct": -0.6,
-          "afterExitTo": "2026-12-17"
-        }
-      ],
-      "proSkips": [],
-      "lotSkips": [
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-16",
-          "need": 346846,
-          "limit": 146463
-        },
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-16",
-          "need": 310310,
-          "limit": 146463
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-16",
-          "need": 195195,
-          "limit": 146463
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-15",
-          "need": 280180,
-          "limit": 146463
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-15",
-          "need": 338338,
-          "limit": 146463
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-15",
-          "need": 165165,
-          "limit": 146463
-        },
-        {
-          "code": "79360",
-          "name": "アシックス",
-          "date": "2026-12-10",
-          "need": 424924,
-          "limit": 150000
-        },
-        {
-          "code": "50320",
-          "name": "ＡＮＹＣＯＬＯＲ",
-          "date": "2026-12-10",
-          "need": 328328,
-          "limit": 150000
-        },
-        {
-          "code": "98240",
-          "name": "泉州電業",
-          "date": "2026-12-09",
-          "need": 686686,
-          "limit": 150000
-        },
-        {
-          "code": "40710",
-          "name": "プラスアルファ・コンサルティング",
-          "date": "2026-12-08",
-          "need": 186386,
-          "limit": 150000
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "date": "2026-12-07",
-          "need": 215215,
-          "limit": 150000
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "date": "2026-12-07",
-          "need": 580580,
-          "limit": 150000
+          "profitYen": -2093
         }
       ],
       "equityHistory": [
@@ -2982,29 +2914,19 @@
     },
     "real30_dt2_yield": {
       "name": "試験中：30万円・2銘柄の増配デイトレ（配当利回りの高い順に買う）",
-      "trial": true,
-      "hold": 1,
-      "gap": false,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 296110,
-      "taxYen": 0,
       "capital": 300000,
+      "startDate": "2026-12-11",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 296110,
       "returnPct": -1.3,
+      "taxYen": 0,
       "trades": 1,
       "winRatePct": 0,
       "avgRetPct": -4,
       "holdings": [],
-      "nextBuys": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）／利回り0.3%",
-          "late": false
-        }
-      ],
-      "recentClosed": [
+      "closed": [
         {
           "code": "68380",
           "name": "多摩川ホールディングス",
@@ -3012,54 +2934,7 @@
           "entryDate": "2026-12-16",
           "exitDate": "2026-12-16",
           "retPct": -4,
-          "profitYen": -3890,
-          "afterExitPct": 1.2,
-          "afterExitTo": "2026-12-17"
-        }
-      ],
-      "proSkips": [],
-      "lotSkips": [
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-16",
-          "need": 346846,
-          "limit": 150000
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-16",
-          "need": 195195,
-          "limit": 150000
-        },
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-16",
-          "need": 310310,
-          "limit": 150000
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-15",
-          "need": 280180,
-          "limit": 150000
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-15",
-          "need": 338338,
-          "limit": 150000
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-15",
-          "need": 165165,
-          "limit": 150000
+          "profitYen": -3890
         }
       ],
       "equityHistory": [
@@ -3087,82 +2962,19 @@
     },
     "real30_dt2_yield_skiplow": {
       "name": "試験中：30万円・2銘柄の増配デイトレ（利回りの高い順・利回り1.47%以下は見送る）",
-      "trial": true,
-      "hold": 1,
-      "gap": false,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 300000,
-      "taxYen": 0,
       "capital": 300000,
+      "startDate": "2026-12-11",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 300000,
       "returnPct": 0,
+      "taxYen": 0,
       "trades": 0,
       "winRatePct": null,
       "avgRetPct": null,
       "holdings": [],
-      "nextBuys": [],
-      "recentClosed": [],
-      "proSkips": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "date": "2026-12-17",
-          "score": null,
-          "why": "利回り0.3%（1.5%以下は見送る）"
-        },
-        {
-          "code": "68380",
-          "name": "多摩川ホールディングス",
-          "date": "2026-12-15",
-          "score": null,
-          "why": "利回り1.1%（1.5%以下は見送る）"
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-14",
-          "score": null,
-          "why": "利回り1.3%（1.5%以下は見送る）"
-        }
-      ],
-      "lotSkips": [
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-16",
-          "need": 346846,
-          "limit": 150000
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-16",
-          "need": 195195,
-          "limit": 150000
-        },
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-16",
-          "need": 310310,
-          "limit": 150000
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-15",
-          "need": 338338,
-          "limit": 150000
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-15",
-          "need": 165165,
-          "limit": 150000
-        }
-      ],
+      "closed": [],
       "equityHistory": [
         {
           "date": "2026-12-11",
@@ -3188,174 +3000,19 @@
     },
     "real30_dt_pro": {
       "name": "試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し）",
-      "trial": true,
-      "proChosenAt": "2026-12-16T19:54:28.813Z",
-      "hold": 1,
-      "gap": false,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 300000,
-      "taxYen": 0,
       "capital": 300000,
+      "startDate": "2026-11-16",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 300000,
       "returnPct": 0,
+      "taxYen": 0,
       "trades": 0,
       "winRatePct": null,
       "avgRetPct": null,
       "holdings": [],
-      "nextBuys": [],
-      "recentClosed": [],
-      "proSkips": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "date": "2026-12-17",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-15",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "68380",
-          "name": "多摩川ホールディングス",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-14",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-14",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-14",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "34910",
-          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-          "date": "2026-12-10",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "42930",
-          "name": "セプテーニ・ホールディングス",
-          "date": "2026-12-10",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "69660",
-          "name": "三井ハイテック",
-          "date": "2026-12-10",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "50320",
-          "name": "ＡＮＹＣＯＬＯＲ",
-          "date": "2026-12-09",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "79360",
-          "name": "アシックス",
-          "date": "2026-12-09",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "98240",
-          "name": "泉州電業",
-          "date": "2026-12-08",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "40710",
-          "name": "プラスアルファ・コンサルティング",
-          "date": "2026-12-07",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "date": "2026-12-04",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "94010",
-          "name": "ＴＢＳホールディングス",
-          "date": "2026-12-03",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "46580",
-          "name": "日本空調サービス",
-          "date": "2026-12-02",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "141A0",
-          "name": "トライアルホールディングス",
-          "date": "2026-12-01",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "25930",
-          "name": "伊藤園",
-          "date": "2026-12-01",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        }
-      ],
-      "lotSkips": [
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "date": "2026-12-07",
-          "need": 215215,
-          "limit": 100000
-        }
-      ],
+      "closed": [],
       "equityHistory": [
         {
           "date": "2026-11-16",
@@ -3453,174 +3110,19 @@
     },
     "real30_dt_pro_sec": {
       "name": "試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（2026-11-21〜）",
-      "trial": true,
-      "proChosenAt": "2026-12-16T19:54:28.813Z",
-      "hold": 1,
-      "gap": false,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 300000,
-      "taxYen": 0,
       "capital": 300000,
+      "startDate": "2026-11-20",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 300000,
       "returnPct": 0,
+      "taxYen": 0,
       "trades": 0,
       "winRatePct": null,
       "avgRetPct": null,
       "holdings": [],
-      "nextBuys": [],
-      "recentClosed": [],
-      "proSkips": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "date": "2026-12-17",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-15",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "68380",
-          "name": "多摩川ホールディングス",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-14",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-14",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-14",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "34910",
-          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-          "date": "2026-12-10",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "42930",
-          "name": "セプテーニ・ホールディングス",
-          "date": "2026-12-10",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "69660",
-          "name": "三井ハイテック",
-          "date": "2026-12-10",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "50320",
-          "name": "ＡＮＹＣＯＬＯＲ",
-          "date": "2026-12-09",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "79360",
-          "name": "アシックス",
-          "date": "2026-12-09",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "98240",
-          "name": "泉州電業",
-          "date": "2026-12-08",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "40710",
-          "name": "プラスアルファ・コンサルティング",
-          "date": "2026-12-07",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "date": "2026-12-04",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "94010",
-          "name": "ＴＢＳホールディングス",
-          "date": "2026-12-03",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "46580",
-          "name": "日本空調サービス",
-          "date": "2026-12-02",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        },
-        {
-          "code": "141A0",
-          "name": "トライアルホールディングス",
-          "date": "2026-12-01",
-          "score": 0,
-          "why": "点数0（2以上で買う）"
-        },
-        {
-          "code": "25930",
-          "name": "伊藤園",
-          "date": "2026-12-01",
-          "score": 1,
-          "why": "点数1（2以上で買う）"
-        }
-      ],
-      "lotSkips": [
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "date": "2026-12-07",
-          "need": 215215,
-          "limit": 100000
-        }
-      ],
+      "closed": [],
       "equityHistory": [
         {
           "date": "2026-11-20",
@@ -3702,30 +3204,19 @@
     },
     "real30_div_pro": {
       "name": "試験中：プロの判断のスイング（点数1以上・5日）",
-      "trial": true,
-      "proChosenAt": "2026-12-16T19:54:28.813Z",
-      "hold": 5,
-      "gap": false,
-      "kinds": [
-        "div_up"
-      ],
-      "equityYen": 305298,
-      "taxYen": 1351,
       "capital": 300000,
+      "startDate": "2026-11-16",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": true,
+      "equityYen": 305298,
       "returnPct": 1.8,
+      "taxYen": 1351,
       "trades": 1,
       "winRatePct": 100,
       "avgRetPct": 9.2,
       "holdings": [],
-      "nextBuys": [
-        {
-          "code": "153A0",
-          "name": "カウリス",
-          "reason": "配当予想を+12.7%引き上げ（2026-12-17発表）／点数1：場中の発表（利回り0.3%）",
-          "late": false
-        }
-      ],
-      "recentClosed": [
+      "closed": [
         {
           "code": "69660",
           "name": "三井ハイテック",
@@ -3734,122 +3225,6 @@
           "exitDate": "2026-12-17",
           "retPct": 9.2,
           "profitYen": 6649
-        }
-      ],
-      "proSkips": [
-        {
-          "code": "68380",
-          "name": "多摩川ホールディングス",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（1以上で買う）"
-        },
-        {
-          "code": "52180",
-          "name": "オハラ",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（1以上で買う）"
-        },
-        {
-          "code": "212A0",
-          "name": "フィットイージー",
-          "date": "2026-12-15",
-          "score": 0,
-          "why": "点数0（1以上で買う）"
-        },
-        {
-          "code": "71310",
-          "name": "のむら産業",
-          "date": "2026-12-14",
-          "score": 0,
-          "why": "点数0（1以上で買う）"
-        },
-        {
-          "code": "42930",
-          "name": "セプテーニ・ホールディングス",
-          "date": "2026-12-10",
-          "score": 0,
-          "why": "点数0（1以上で買う）"
-        },
-        {
-          "code": "94010",
-          "name": "ＴＢＳホールディングス",
-          "date": "2026-12-03",
-          "score": 0,
-          "why": "点数0（1以上で買う）"
-        }
-      ],
-      "lotSkips": [
-        {
-          "code": "34490",
-          "name": "テクノフレックス",
-          "date": "2026-12-16",
-          "need": 310310,
-          "limit": 100000
-        },
-        {
-          "code": "30380",
-          "name": "神戸物産",
-          "date": "2026-12-15",
-          "need": 280180,
-          "limit": 100000
-        },
-        {
-          "code": "23010",
-          "name": "学情",
-          "date": "2026-12-15",
-          "need": 165165,
-          "limit": 100000
-        },
-        {
-          "code": "34910",
-          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-          "date": "2026-12-11",
-          "need": 143343,
-          "limit": 100000
-        },
-        {
-          "code": "79360",
-          "name": "アシックス",
-          "date": "2026-12-10",
-          "need": 424924,
-          "limit": 100000
-        },
-        {
-          "code": "50320",
-          "name": "ＡＮＹＣＯＬＯＲ",
-          "date": "2026-12-10",
-          "need": 328328,
-          "limit": 100000
-        },
-        {
-          "code": "98240",
-          "name": "泉州電業",
-          "date": "2026-12-09",
-          "need": 686686,
-          "limit": 100000
-        },
-        {
-          "code": "40710",
-          "name": "プラスアルファ・コンサルティング",
-          "date": "2026-12-08",
-          "need": 186386,
-          "limit": 100000
-        },
-        {
-          "code": "96780",
-          "name": "カナモト",
-          "date": "2026-12-07",
-          "need": 580580,
-          "limit": 100000
-        },
-        {
-          "code": "55920",
-          "name": "くすりの窓口",
-          "date": "2026-12-07",
-          "need": 215215,
-          "limit": 100000
         }
       ],
       "equityHistory": [
@@ -3946,195 +3321,205 @@
           "value": 305298
         }
       ]
+    },
+    "ipoNight30": {
+      "name": "IPO一晩持ち（30万円・100株単位・2銘柄まで）",
+      "capital": 300000,
+      "startDate": "2026-11-13",
+      "retiredAt": "2026-12-17",
+      "lastDate": "2026-12-17",
+      "finished": false,
+      "equityYen": 296735,
+      "returnPct": -1.1,
+      "taxYen": 0,
+      "trades": 6,
+      "winRatePct": 33.3,
+      "avgRetPct": -0.77,
+      "holdings": [
+        {
+          "code": "677A0",
+          "name": "ＦＯＬＩＯホールディングス",
+          "entryDate": "2026-12-17",
+          "shares": 200
+        }
+      ],
+      "closed": [
+        {
+          "code": "676A0",
+          "name": "スマートニュース",
+          "reason": "2026-12-15に新規上場（初日の引けで購入）",
+          "entryDate": "2026-12-15",
+          "exitDate": "2026-12-16",
+          "retPct": -5,
+          "profitYen": -5515,
+          "shares": 100
+        },
+        {
+          "code": "673A0",
+          "name": "ＮＯＴＡ",
+          "reason": "2026-12-09に新規上場（初日の引けで購入）",
+          "entryDate": "2026-12-09",
+          "exitDate": "2026-12-10",
+          "retPct": 2.3,
+          "profitYen": 2762,
+          "shares": 100
+        },
+        {
+          "code": "669A0",
+          "name": "Ｍ＆Ａロイヤルアドバイザリー",
+          "reason": "2026-12-03に新規上場（初日の引けで購入）",
+          "entryDate": "2026-12-03",
+          "exitDate": "2026-12-04",
+          "retPct": -4.4,
+          "profitYen": -6280,
+          "shares": 600
+        },
+        {
+          "code": "667A0",
+          "name": "ジャパンホームシールド",
+          "reason": "2026-11-30に新規上場（初日の引けで購入）",
+          "entryDate": "2026-11-30",
+          "exitDate": "2026-12-01",
+          "retPct": -4.7,
+          "profitYen": -4697,
+          "shares": 100
+        },
+        {
+          "code": "664A0",
+          "name": "ＴＯＫＩＵＭ",
+          "reason": "2026-11-25に新規上場（初日の引けで購入）",
+          "entryDate": "2026-11-25",
+          "exitDate": "2026-11-26",
+          "retPct": -1.5,
+          "profitYen": -1841,
+          "shares": 100
+        },
+        {
+          "code": "657A0",
+          "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ",
+          "reason": "2026-11-20に新規上場（初日の引けで購入）",
+          "entryDate": "2026-11-20",
+          "exitDate": "2026-11-24",
+          "retPct": 8.7,
+          "profitYen": 12306,
+          "shares": 300
+        }
+      ],
+      "equityHistory": [
+        {
+          "date": "2026-11-13",
+          "value": 300000
+        },
+        {
+          "date": "2026-11-16",
+          "value": 300000
+        },
+        {
+          "date": "2026-11-17",
+          "value": 300000
+        },
+        {
+          "date": "2026-11-18",
+          "value": 300000
+        },
+        {
+          "date": "2026-11-19",
+          "value": 300000
+        },
+        {
+          "date": "2026-11-20",
+          "value": 300000
+        },
+        {
+          "date": "2026-11-24",
+          "value": 309806
+        },
+        {
+          "date": "2026-11-25",
+          "value": 309806
+        },
+        {
+          "date": "2026-11-26",
+          "value": 308339
+        },
+        {
+          "date": "2026-11-27",
+          "value": 308339
+        },
+        {
+          "date": "2026-11-30",
+          "value": 308339
+        },
+        {
+          "date": "2026-12-01",
+          "value": 304596
+        },
+        {
+          "date": "2026-12-02",
+          "value": 304596
+        },
+        {
+          "date": "2026-12-03",
+          "value": 304596
+        },
+        {
+          "date": "2026-12-04",
+          "value": 299488
+        },
+        {
+          "date": "2026-12-07",
+          "value": 299488
+        },
+        {
+          "date": "2026-12-08",
+          "value": 299488
+        },
+        {
+          "date": "2026-12-09",
+          "value": 299488
+        },
+        {
+          "date": "2026-12-10",
+          "value": 301793
+        },
+        {
+          "date": "2026-12-11",
+          "value": 301793
+        },
+        {
+          "date": "2026-12-14",
+          "value": 301793
+        },
+        {
+          "date": "2026-12-15",
+          "value": 301793
+        },
+        {
+          "date": "2026-12-16",
+          "value": 296735
+        },
+        {
+          "date": "2026-12-17",
+          "value": 296735
+        }
+      ]
     }
   },
   "ipoNight": {
-    "name": "IPO一晩持ち：上場初日の引けで買い、次の日の寄りで売る（30万円・100株単位・2銘柄まで）",
-    "capital": 300000,
-    "equityYen": 296735,
-    "returnPct": -1.1,
+    "name": "IPO一晩持ち：上場初日の引けで買い、次の日の寄りで売る（100万円・100株単位・2銘柄まで）",
+    "capital": 1000000,
+    "startDate": "2026-12-17",
+    "equityYen": 1000000,
+    "returnPct": 0,
     "taxYen": 0,
-    "trades": 6,
-    "winRatePct": 33.3,
-    "holdings": [
-      {
-        "code": "677A0",
-        "name": "ＦＯＬＩＯホールディングス",
-        "reason": "2026-12-17に新規上場（初日の引けで購入）",
-        "entryDate": "2026-12-17",
-        "shares": 200
-      }
-    ],
-    "recentClosed": [
-      {
-        "code": "676A0",
-        "name": "スマートニュース",
-        "reason": "2026-12-15に新規上場（初日の引けで購入）",
-        "entryDate": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "retPct": -5,
-        "profitYen": -5515,
-        "shares": 100,
-        "afterExitPct": -8.9,
-        "afterExitTo": "2026-12-17"
-      },
-      {
-        "code": "673A0",
-        "name": "ＮＯＴＡ",
-        "reason": "2026-12-09に新規上場（初日の引けで購入）",
-        "entryDate": "2026-12-09",
-        "exitDate": "2026-12-10",
-        "retPct": 2.3,
-        "profitYen": 2762,
-        "shares": 100,
-        "afterExitPct": -9,
-        "afterExitTo": "2026-12-17"
-      },
-      {
-        "code": "669A0",
-        "name": "Ｍ＆Ａロイヤルアドバイザリー",
-        "reason": "2026-12-03に新規上場（初日の引けで購入）",
-        "entryDate": "2026-12-03",
-        "exitDate": "2026-12-04",
-        "retPct": -4.4,
-        "profitYen": -6280,
-        "shares": 600,
-        "afterExitPct": 7.1,
-        "afterExitTo": "2026-12-17"
-      },
-      {
-        "code": "667A0",
-        "name": "ジャパンホームシールド",
-        "reason": "2026-11-30に新規上場（初日の引けで購入）",
-        "entryDate": "2026-11-30",
-        "exitDate": "2026-12-01",
-        "retPct": -4.7,
-        "profitYen": -4697,
-        "shares": 100,
-        "afterExitPct": 7.9,
-        "afterExitTo": "2026-12-17"
-      },
-      {
-        "code": "664A0",
-        "name": "ＴＯＫＩＵＭ",
-        "reason": "2026-11-25に新規上場（初日の引けで購入）",
-        "entryDate": "2026-11-25",
-        "exitDate": "2026-11-26",
-        "retPct": -1.5,
-        "profitYen": -1841,
-        "shares": 100,
-        "afterExitPct": -17.8,
-        "afterExitTo": "2026-12-17"
-      },
-      {
-        "code": "657A0",
-        "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ",
-        "reason": "2026-11-20に新規上場（初日の引けで購入）",
-        "entryDate": "2026-11-20",
-        "exitDate": "2026-11-24",
-        "retPct": 8.7,
-        "profitYen": 12306,
-        "shares": 300,
-        "afterExitPct": 91.5,
-        "afterExitTo": "2026-12-17"
-      }
-    ],
+    "trades": 0,
+    "winRatePct": null,
+    "holdings": [],
+    "recentClosed": [],
     "equityHistory": [
       {
-        "date": "2026-11-13",
-        "value": 300000
-      },
-      {
-        "date": "2026-11-16",
-        "value": 300000
-      },
-      {
-        "date": "2026-11-17",
-        "value": 300000
-      },
-      {
-        "date": "2026-11-18",
-        "value": 300000
-      },
-      {
-        "date": "2026-11-19",
-        "value": 300000
-      },
-      {
-        "date": "2026-11-20",
-        "value": 300000
-      },
-      {
-        "date": "2026-11-24",
-        "value": 309806
-      },
-      {
-        "date": "2026-11-25",
-        "value": 309806
-      },
-      {
-        "date": "2026-11-26",
-        "value": 308339
-      },
-      {
-        "date": "2026-11-27",
-        "value": 308339
-      },
-      {
-        "date": "2026-11-30",
-        "value": 308339
-      },
-      {
-        "date": "2026-12-01",
-        "value": 304596
-      },
-      {
-        "date": "2026-12-02",
-        "value": 304596
-      },
-      {
-        "date": "2026-12-03",
-        "value": 304596
-      },
-      {
-        "date": "2026-12-04",
-        "value": 299488
-      },
-      {
-        "date": "2026-12-07",
-        "value": 299488
-      },
-      {
-        "date": "2026-12-08",
-        "value": 299488
-      },
-      {
-        "date": "2026-12-09",
-        "value": 299488
-      },
-      {
-        "date": "2026-12-10",
-        "value": 301793
-      },
-      {
-        "date": "2026-12-11",
-        "value": 301793
-      },
-      {
-        "date": "2026-12-14",
-        "value": 301793
-      },
-      {
-        "date": "2026-12-15",
-        "value": 301793
-      },
-      {
-        "date": "2026-12-16",
-        "value": 296735
-      },
-      {
         "date": "2026-12-17",
-        "value": 296735
+        "value": 1000000
       }
     ]
   },
