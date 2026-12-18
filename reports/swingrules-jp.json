@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:48:46.785Z",
+ "generatedAt": "2026-12-18T07:56:28.460Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -15369,5 +15369,1309 @@
    "ddTest": 11.8,
    "baseDdTest": 13.7
   }
- ]
+ ],
+ "sizing": {
+  "div": {
+   "all_10x10": {
+    "name": "今のルール：全部買う・1銘柄10%・10銘柄まで",
+    "train": {
+     "returnPct": 134.4,
+     "maxDDPct": 25.15,
+     "trades": 831,
+     "idlePct": 42.52,
+     "worstTradeEqPct": -3.08,
+     "top5SharePct": 17.77,
+     "maxSameEntryPct": 61.7,
+     "byYearPct": {
+      "2021": -0.9,
+      "2022": 52.22,
+      "2023": 35.52,
+      "2024": 15.8
+     },
+     "noTopReturnPct": 9.45,
+     "noTopMaxDDPct": 29.8
+    },
+    "test": {
+     "returnPct": 37.18,
+     "maxDDPct": 12.93,
+     "trades": 635,
+     "idlePct": 36.79,
+     "worstTradeEqPct": -2.6,
+     "top5SharePct": 54.02,
+     "maxSameEntryPct": 83.89,
+     "byYearPct": {
+      "2024": 3.95,
+      "2025": 9.31,
+      "2026": 21.48
+     },
+     "noTopReturnPct": -24.01,
+     "noTopMaxDDPct": 33.13
+    },
+    "recent": {
+     "returnPct": -8.69,
+     "maxDDPct": 10.29,
+     "trades": 41,
+     "idlePct": 37.91,
+     "worstTradeEqPct": -2.24,
+     "top5SharePct": null,
+     "maxSameEntryPct": 109.51,
+     "byYearPct": {
+      "2026": -9.35
+     }
+    }
+   },
+   "dip_10x10": {
+    "name": "下げた後だけ・1銘柄10%・10銘柄まで（いま試験中の形）",
+    "train": {
+     "returnPct": 75.78,
+     "maxDDPct": 12.58,
+     "trades": 268,
+     "idlePct": 81.39,
+     "worstTradeEqPct": -1.9,
+     "top5SharePct": 23.58,
+     "maxSameEntryPct": 103.32,
+     "byYearPct": {
+      "2021": -0.9,
+      "2022": 16.89,
+      "2023": 24.16,
+      "2024": 22.22
+     },
+     "noTopReturnPct": 32.18,
+     "noTopMaxDDPct": 12.58
+    },
+    "test": {
+     "returnPct": 34.73,
+     "maxDDPct": 10.36,
+     "trades": 206,
+     "idlePct": 79.4,
+     "worstTradeEqPct": -2.26,
+     "top5SharePct": 46.91,
+     "maxSameEntryPct": 98.65,
+     "byYearPct": {
+      "2024": 2.37,
+      "2025": 10.7,
+      "2026": 18.88
+     },
+     "noTopReturnPct": 10.02,
+     "noTopMaxDDPct": 11.81
+    },
+    "recent": {
+     "returnPct": -3.71,
+     "maxDDPct": 9.82,
+     "trades": 12,
+     "idlePct": 81.86,
+     "worstTradeEqPct": -1.41,
+     "top5SharePct": null,
+     "maxSameEntryPct": 66.53,
+     "byYearPct": {
+      "2026": -3.71
+     }
+    }
+   },
+   "dip_15x6": {
+    "name": "下げた後だけ・1銘柄15%・6銘柄まで",
+    "train": {
+     "returnPct": 84.57,
+     "maxDDPct": 17.95,
+     "trades": 204,
+     "idlePct": 78.71,
+     "worstTradeEqPct": -2.85,
+     "top5SharePct": 32,
+     "maxSameEntryPct": 92.74,
+     "byYearPct": {
+      "2021": -1.35,
+      "2022": 26.74,
+      "2023": 22.55,
+      "2024": 20.46
+     },
+     "noTopReturnPct": 30.94,
+     "noTopMaxDDPct": 17.95
+    },
+    "test": {
+     "returnPct": 23.44,
+     "maxDDPct": 11.06,
+     "trades": 147,
+     "idlePct": 77.97,
+     "worstTradeEqPct": -3.39,
+     "top5SharePct": 94.78,
+     "maxSameEntryPct": 99.11,
+     "byYearPct": {
+      "2024": 3.56,
+      "2025": 2.75,
+      "2026": 16
+     },
+     "noTopReturnPct": -1.97,
+     "noTopMaxDDPct": 16.56
+    },
+    "recent": {
+     "returnPct": -4.73,
+     "maxDDPct": 9.19,
+     "trades": 8,
+     "idlePct": 81.97,
+     "worstTradeEqPct": -2.12,
+     "top5SharePct": null,
+     "maxSameEntryPct": 99.11,
+     "byYearPct": {
+      "2026": -4.73
+     }
+    }
+   },
+   "dip_20x5": {
+    "name": "下げた後だけ・1銘柄20%・5銘柄まで",
+    "train": {
+     "returnPct": 99.1,
+     "maxDDPct": 21.74,
+     "trades": 182,
+     "idlePct": 74.74,
+     "worstTradeEqPct": -3.8,
+     "top5SharePct": 38.21,
+     "maxSameEntryPct": 103.52,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 34.88,
+      "2023": 24.69,
+      "2024": 20.56
+     },
+     "noTopReturnPct": 30.54,
+     "noTopMaxDDPct": 21.74
+    },
+    "test": {
+     "returnPct": 26.01,
+     "maxDDPct": 11.91,
+     "trades": 129,
+     "idlePct": 74.24,
+     "worstTradeEqPct": -4.52,
+     "top5SharePct": 112.78,
+     "maxSameEntryPct": 110.67,
+     "byYearPct": {
+      "2024": 4.75,
+      "2025": 1.1,
+      "2026": 18.98
+     },
+     "noTopReturnPct": -4.28,
+     "noTopMaxDDPct": 20.11
+    },
+    "recent": {
+     "returnPct": -4.47,
+     "maxDDPct": 9.65,
+     "trades": 7,
+     "idlePct": 78.87,
+     "worstTradeEqPct": -2.82,
+     "top5SharePct": null,
+     "maxSameEntryPct": 110.67,
+     "byYearPct": {
+      "2026": -4.47
+     }
+    }
+   },
+   "dip_25x4": {
+    "name": "下げた後だけ・1銘柄25%・4銘柄まで",
+    "train": {
+     "returnPct": 126.49,
+     "maxDDPct": 22.58,
+     "trades": 154,
+     "idlePct": 73.29,
+     "worstTradeEqPct": -4.75,
+     "top5SharePct": 40.06,
+     "maxSameEntryPct": 104.35,
+     "byYearPct": {
+      "2021": -2.25,
+      "2022": 42.37,
+      "2023": 29.03,
+      "2024": 26.13
+     },
+     "noTopReturnPct": 40.14,
+     "noTopMaxDDPct": 22.89
+    },
+    "test": {
+     "returnPct": 33.93,
+     "maxDDPct": 13.79,
+     "trades": 107,
+     "idlePct": 73.3,
+     "worstTradeEqPct": -5.65,
+     "top5SharePct": 112.49,
+     "maxSameEntryPct": 110.77,
+     "byYearPct": {
+      "2024": 5.94,
+      "2025": 3.43,
+      "2026": 22.23
+     },
+     "noTopReturnPct": -1.8,
+     "noTopMaxDDPct": 23.03
+    },
+    "recent": {
+     "returnPct": -4.68,
+     "maxDDPct": 9.72,
+     "trades": 6,
+     "idlePct": 77.37,
+     "worstTradeEqPct": -3.53,
+     "top5SharePct": null,
+     "maxSameEntryPct": 110.77,
+     "byYearPct": {
+      "2026": -4.68
+     }
+    }
+   },
+   "dip_33x3": {
+    "name": "下げた後だけ・1銘柄33%・3銘柄まで",
+    "train": {
+     "returnPct": 156.37,
+     "maxDDPct": 20.71,
+     "trades": 125,
+     "idlePct": 71.13,
+     "worstTradeEqPct": -6.34,
+     "top5SharePct": 40.99,
+     "maxSameEntryPct": 105.49,
+     "byYearPct": {
+      "2021": -3,
+      "2022": 50.89,
+      "2023": 34.28,
+      "2024": 30.44
+     },
+     "noTopReturnPct": 64.79,
+     "noTopMaxDDPct": 20.71
+    },
+    "test": {
+     "returnPct": 36.65,
+     "maxDDPct": 19.31,
+     "trades": 85,
+     "idlePct": 71.71,
+     "worstTradeEqPct": -7.54,
+     "top5SharePct": 116.83,
+     "maxSameEntryPct": 112.11,
+     "byYearPct": {
+      "2024": 7.91,
+      "2025": 7.75,
+      "2026": 17.52
+     },
+     "noTopReturnPct": 0.42,
+     "noTopMaxDDPct": 25.55
+    },
+    "recent": {
+     "returnPct": -6.18,
+     "maxDDPct": 10.8,
+     "trades": 5,
+     "idlePct": 74.87,
+     "worstTradeEqPct": -4.7,
+     "top5SharePct": null,
+     "maxSameEntryPct": 112.11,
+     "byYearPct": {
+      "2026": -6.18
+     }
+    }
+   },
+   "dip_50x2": {
+    "name": "下げた後だけ・1銘柄50%・2銘柄まで",
+    "train": {
+     "returnPct": 156.85,
+     "maxDDPct": 25.97,
+     "trades": 94,
+     "idlePct": 67.44,
+     "worstTradeEqPct": -9.5,
+     "top5SharePct": 53.63,
+     "maxSameEntryPct": 108.39,
+     "byYearPct": {
+      "2021": -4.49,
+      "2022": 66.28,
+      "2023": 20.68,
+      "2024": 34.02
+     },
+     "noTopReturnPct": 63.03,
+     "noTopMaxDDPct": 29.2
+    },
+    "test": {
+     "returnPct": 78.12,
+     "maxDDPct": 25.65,
+     "trades": 62,
+     "idlePct": 68.99,
+     "worstTradeEqPct": -11.31,
+     "top5SharePct": 89.85,
+     "maxSameEntryPct": 128.25,
+     "byYearPct": {
+      "2024": 11.87,
+      "2025": 15.59,
+      "2026": 37.74
+     },
+     "noTopReturnPct": 20.32,
+     "noTopMaxDDPct": 27.67
+    },
+    "recent": {
+     "returnPct": -2.29,
+     "maxDDPct": 5.27,
+     "trades": 4,
+     "idlePct": 69.83,
+     "worstTradeEqPct": -3.28,
+     "top5SharePct": null,
+     "maxSameEntryPct": 105.56,
+     "byYearPct": {
+      "2026": -2.29
+     }
+    }
+   },
+   "mix_5_20": {
+    "name": "全部買うが、ふだんは1銘柄5%・下げた後は20%（10銘柄まで）",
+    "train": {
+     "returnPct": 144.39,
+     "maxDDPct": 22.87,
+     "trades": 795,
+     "idlePct": 55.08,
+     "worstTradeEqPct": -3.8,
+     "top5SharePct": 29.98,
+     "maxSameEntryPct": 71.43,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 55.33,
+      "2023": 26.77,
+      "2024": 27.01
+     },
+     "noTopReturnPct": 6.25,
+     "noTopMaxDDPct": 25.39
+    },
+    "test": {
+     "returnPct": 51.01,
+     "maxDDPct": 11.71,
+     "trades": 593,
+     "idlePct": 54.49,
+     "worstTradeEqPct": -4.52,
+     "top5SharePct": 63.98,
+     "maxSameEntryPct": 80.49,
+     "byYearPct": {
+      "2024": 5.55,
+      "2025": 14.17,
+      "2026": 25.69
+     },
+     "noTopReturnPct": -7.59,
+     "noTopMaxDDPct": 18.15
+    },
+    "recent": {
+     "returnPct": -4.5,
+     "maxDDPct": 6.88,
+     "trades": 36,
+     "idlePct": 57,
+     "worstTradeEqPct": -1.12,
+     "top5SharePct": null,
+     "maxSameEntryPct": 99.27,
+     "byYearPct": {
+      "2026": -4.85
+     }
+    }
+   },
+   "mix_10_20": {
+    "name": "全部買うが、ふだんは1銘柄10%・下げた後は20%（10銘柄まで）",
+    "train": {
+     "returnPct": 177.54,
+     "maxDDPct": 24.19,
+     "trades": 755,
+     "idlePct": 37.06,
+     "worstTradeEqPct": -3.8,
+     "top5SharePct": 23.55,
+     "maxSameEntryPct": 65.36,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 57.36,
+      "2023": 38.49,
+      "2024": 30.98
+     },
+     "noTopReturnPct": 13.07,
+     "noTopMaxDDPct": 29.15
+    },
+    "test": {
+     "returnPct": 26.84,
+     "maxDDPct": 19.52,
+     "trades": 566,
+     "idlePct": 34.81,
+     "worstTradeEqPct": -4.52,
+     "top5SharePct": 114.64,
+     "maxSameEntryPct": 90.74,
+     "byYearPct": {
+      "2024": 6.35,
+      "2025": 9.25,
+      "2026": 9.84
+     },
+     "noTopReturnPct": -29.11,
+     "noTopMaxDDPct": 36.4
+    },
+    "recent": {
+     "returnPct": -9,
+     "maxDDPct": 10.84,
+     "trades": 36,
+     "idlePct": 34.88,
+     "worstTradeEqPct": -2.24,
+     "top5SharePct": null,
+     "maxSameEntryPct": 109.51,
+     "byYearPct": {
+      "2026": -9.66
+     }
+    }
+   }
+  },
+  "div_gap": {
+   "all_10x10": {
+    "name": "今のルール：全部買う・1銘柄10%・10銘柄まで",
+    "train": {
+     "returnPct": 166.89,
+     "maxDDPct": 17.78,
+     "trades": 697,
+     "idlePct": 51.79,
+     "worstTradeEqPct": -1.99,
+     "top5SharePct": 16.55,
+     "maxSameEntryPct": 60.84,
+     "byYearPct": {
+      "2021": -0.9,
+      "2022": 54,
+      "2023": 50.28,
+      "2024": 17.53
+     },
+     "noTopReturnPct": 42.55,
+     "noTopMaxDDPct": 23.12
+    },
+    "test": {
+     "returnPct": 37.59,
+     "maxDDPct": 13.03,
+     "trades": 536,
+     "idlePct": 46.57,
+     "worstTradeEqPct": -2.6,
+     "top5SharePct": 54.59,
+     "maxSameEntryPct": 71.76,
+     "byYearPct": {
+      "2024": 5.12,
+      "2025": 20.46,
+      "2026": 9.33
+     },
+     "noTopReturnPct": -19.08,
+     "noTopMaxDDPct": 31.04
+    },
+    "recent": {
+     "returnPct": -7.65,
+     "maxDDPct": 11.26,
+     "trades": 34,
+     "idlePct": 48.44,
+     "worstTradeEqPct": -1.93,
+     "top5SharePct": null,
+     "maxSameEntryPct": 111.36,
+     "byYearPct": {
+      "2026": -8.74
+     }
+    }
+   },
+   "dip_10x10": {
+    "name": "下げた後だけ・1銘柄10%・10銘柄まで（いま試験中の形）",
+    "train": {
+     "returnPct": 77.24,
+     "maxDDPct": 6.31,
+     "trades": 215,
+     "idlePct": 85.03,
+     "worstTradeEqPct": -1.9,
+     "top5SharePct": 21.24,
+     "maxSameEntryPct": 101.98,
+     "byYearPct": {
+      "2021": -0.9,
+      "2022": 21.07,
+      "2023": 28.21,
+      "2024": 15.22
+     },
+     "noTopReturnPct": 42.32,
+     "noTopMaxDDPct": 7.07
+    },
+    "test": {
+     "returnPct": 24.44,
+     "maxDDPct": 8.59,
+     "trades": 169,
+     "idlePct": 83.05,
+     "worstTradeEqPct": -2.26,
+     "top5SharePct": 62.44,
+     "maxSameEntryPct": 90.48,
+     "byYearPct": {
+      "2024": 2.37,
+      "2025": 7.95,
+      "2026": 12.6
+     },
+     "noTopReturnPct": 4.07,
+     "noTopMaxDDPct": 12.52
+    },
+    "recent": {
+     "returnPct": -1.52,
+     "maxDDPct": 7.86,
+     "trades": 11,
+     "idlePct": 83.32,
+     "worstTradeEqPct": -0.92,
+     "top5SharePct": null,
+     "maxSameEntryPct": 54.27,
+     "byYearPct": {
+      "2026": -1.52
+     }
+    }
+   },
+   "dip_15x6": {
+    "name": "下げた後だけ・1銘柄15%・6銘柄まで",
+    "train": {
+     "returnPct": 89.95,
+     "maxDDPct": 9.43,
+     "trades": 177,
+     "idlePct": 81.52,
+     "worstTradeEqPct": -2.85,
+     "top5SharePct": 28.35,
+     "maxSameEntryPct": 92.39,
+     "byYearPct": {
+      "2021": -1.35,
+      "2022": 25.9,
+      "2023": 28.47,
+      "2024": 19.04
+     },
+     "noTopReturnPct": 43.17,
+     "noTopMaxDDPct": 10.23
+    },
+    "test": {
+     "returnPct": 24.02,
+     "maxDDPct": 11.71,
+     "trades": 131,
+     "idlePct": 80.3,
+     "worstTradeEqPct": -3.39,
+     "top5SharePct": 97.45,
+     "maxSameEntryPct": 89.8,
+     "byYearPct": {
+      "2024": 3.56,
+      "2025": 11.18,
+      "2026": 7.71
+     },
+     "noTopReturnPct": -3.03,
+     "noTopMaxDDPct": 17.86
+    },
+    "recent": {
+     "returnPct": -2.61,
+     "maxDDPct": 9.08,
+     "trades": 7,
+     "idlePct": 84.17,
+     "worstTradeEqPct": -1.38,
+     "top5SharePct": null,
+     "maxSameEntryPct": 82.49,
+     "byYearPct": {
+      "2026": -2.61
+     }
+    }
+   },
+   "dip_20x5": {
+    "name": "下げた後だけ・1銘柄20%・5銘柄まで",
+    "train": {
+     "returnPct": 109.8,
+     "maxDDPct": 12.52,
+     "trades": 164,
+     "idlePct": 77.23,
+     "worstTradeEqPct": -3.8,
+     "top5SharePct": 32.71,
+     "maxSameEntryPct": 102.81,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 29.93,
+      "2023": 33.18,
+      "2024": 23.46
+     },
+     "noTopReturnPct": 49.37,
+     "noTopMaxDDPct": 12.76
+    },
+    "test": {
+     "returnPct": 25.65,
+     "maxDDPct": 11.45,
+     "trades": 116,
+     "idlePct": 76.79,
+     "worstTradeEqPct": -4.52,
+     "top5SharePct": 115.94,
+     "maxSameEntryPct": 108.56,
+     "byYearPct": {
+      "2024": 4.75,
+      "2025": 5.62,
+      "2026": 13.57
+     },
+     "noTopReturnPct": -4.94,
+     "noTopMaxDDPct": 18.35
+    },
+    "recent": {
+     "returnPct": -2.63,
+     "maxDDPct": 7.88,
+     "trades": 6,
+     "idlePct": 81.82,
+     "worstTradeEqPct": -1.84,
+     "top5SharePct": null,
+     "maxSameEntryPct": 108.56,
+     "byYearPct": {
+      "2026": -2.63
+     }
+    }
+   },
+   "dip_25x4": {
+    "name": "下げた後だけ・1銘柄25%・4銘柄まで",
+    "train": {
+     "returnPct": 117.8,
+     "maxDDPct": 15.66,
+     "trades": 144,
+     "idlePct": 75.04,
+     "worstTradeEqPct": -4.75,
+     "top5SharePct": 39.05,
+     "maxSameEntryPct": 102.82,
+     "byYearPct": {
+      "2021": -2.25,
+      "2022": 29.35,
+      "2023": 39.32,
+      "2024": 23.64
+     },
+     "noTopReturnPct": 48.64,
+     "noTopMaxDDPct": 16.5
+    },
+    "test": {
+     "returnPct": 20.11,
+     "maxDDPct": 12.17,
+     "trades": 99,
+     "idlePct": 75.24,
+     "worstTradeEqPct": -5.65,
+     "top5SharePct": 169.48,
+     "maxSameEntryPct": 107.08,
+     "byYearPct": {
+      "2024": 5.94,
+      "2025": 0.45,
+      "2026": 12.87
+     },
+     "noTopReturnPct": -11.75,
+     "noTopMaxDDPct": 21.41
+    },
+    "recent": {
+     "returnPct": -0.99,
+     "maxDDPct": 6.59,
+     "trades": 5,
+     "idlePct": 81.06,
+     "worstTradeEqPct": -1.64,
+     "top5SharePct": null,
+     "maxSameEntryPct": 107.06,
+     "byYearPct": {
+      "2026": -0.99
+     }
+    }
+   },
+   "dip_33x3": {
+    "name": "下げた後だけ・1銘柄33%・3銘柄まで",
+    "train": {
+     "returnPct": 158.37,
+     "maxDDPct": 19.86,
+     "trades": 116,
+     "idlePct": 73.18,
+     "worstTradeEqPct": -6.34,
+     "top5SharePct": 42.41,
+     "maxSameEntryPct": 106.45,
+     "byYearPct": {
+      "2021": -3,
+      "2022": 39.71,
+      "2023": 41.33,
+      "2024": 34.89
+     },
+     "noTopReturnPct": 65.63,
+     "noTopMaxDDPct": 19.89
+    },
+    "test": {
+     "returnPct": 8.59,
+     "maxDDPct": 15.74,
+     "trades": 79,
+     "idlePct": 73.69,
+     "worstTradeEqPct": -7.54,
+     "top5SharePct": 435.33,
+     "maxSameEntryPct": 106.02,
+     "byYearPct": {
+      "2024": 7.91,
+      "2025": -4.08,
+      "2026": 4.91
+     },
+     "noTopReturnPct": -21.77,
+     "noTopMaxDDPct": 31.55
+    },
+    "recent": {
+     "returnPct": -0.1,
+     "maxDDPct": 5.76,
+     "trades": 4,
+     "idlePct": 79.79,
+     "worstTradeEqPct": -2.18,
+     "top5SharePct": null,
+     "maxSameEntryPct": 106.02,
+     "byYearPct": {
+      "2026": -0.1
+     }
+    }
+   },
+   "dip_50x2": {
+    "name": "下げた後だけ・1銘柄50%・2銘柄まで",
+    "train": {
+     "returnPct": 180.47,
+     "maxDDPct": 20.38,
+     "trades": 87,
+     "idlePct": 69.86,
+     "worstTradeEqPct": -9.5,
+     "top5SharePct": 48.55,
+     "maxSameEntryPct": 108.41,
+     "byYearPct": {
+      "2021": -4.49,
+      "2022": 51.33,
+      "2023": 33.63,
+      "2024": 45.21
+     },
+     "noTopReturnPct": 89.6,
+     "noTopMaxDDPct": 23.98
+    },
+    "test": {
+     "returnPct": 24.76,
+     "maxDDPct": 19.76,
+     "trades": 57,
+     "idlePct": 71.52,
+     "worstTradeEqPct": -11.31,
+     "top5SharePct": 238.97,
+     "maxSameEntryPct": 105.56,
+     "byYearPct": {
+      "2024": 11.87,
+      "2025": -2.63,
+      "2026": 14.54
+     },
+     "noTopReturnPct": -18.18,
+     "noTopMaxDDPct": 31.5
+    },
+    "recent": {
+     "returnPct": -0.08,
+     "maxDDPct": 5.27,
+     "trades": 3,
+     "idlePct": 77.27,
+     "worstTradeEqPct": -3.28,
+     "top5SharePct": null,
+     "maxSameEntryPct": 105.56,
+     "byYearPct": {
+      "2026": -0.08
+     }
+    }
+   },
+   "mix_5_20": {
+    "name": "全部買うが、ふだんは1銘柄5%・下げた後は20%（10銘柄まで）",
+    "train": {
+     "returnPct": 156.85,
+     "maxDDPct": 14.73,
+     "trades": 660,
+     "idlePct": 61.5,
+     "worstTradeEqPct": -3.8,
+     "top5SharePct": 26.9,
+     "maxSameEntryPct": 69.38,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 45.02,
+      "2023": 44.05,
+      "2024": 25.83
+     },
+     "noTopReturnPct": 39.73,
+     "noTopMaxDDPct": 18.69
+    },
+    "test": {
+     "returnPct": 46.71,
+     "maxDDPct": 10.21,
+     "trades": 506,
+     "idlePct": 59.4,
+     "worstTradeEqPct": -4.52,
+     "top5SharePct": 70.45,
+     "maxSameEntryPct": 78.86,
+     "byYearPct": {
+      "2024": 6.13,
+      "2025": 17.25,
+      "2026": 18.25
+     },
+     "noTopReturnPct": -9.93,
+     "noTopMaxDDPct": 20.36
+    },
+    "recent": {
+     "returnPct": -3.63,
+     "maxDDPct": 5.66,
+     "trades": 29,
+     "idlePct": 64.54,
+     "worstTradeEqPct": -0.96,
+     "top5SharePct": null,
+     "maxSameEntryPct": 99.94,
+     "byYearPct": {
+      "2026": -4.21
+     }
+    }
+   },
+   "mix_10_20": {
+    "name": "全部買うが、ふだんは1銘柄10%・下げた後は20%（10銘柄まで）",
+    "train": {
+     "returnPct": 239.4,
+     "maxDDPct": 18.82,
+     "trades": 638,
+     "idlePct": 46.11,
+     "worstTradeEqPct": -3.8,
+     "top5SharePct": 22.31,
+     "maxSameEntryPct": 66.39,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 65.5,
+      "2023": 62.02,
+      "2024": 30.18
+     },
+     "noTopReturnPct": 52.42,
+     "noTopMaxDDPct": 24.61
+    },
+    "test": {
+     "returnPct": 41.69,
+     "maxDDPct": 14.2,
+     "trades": 477,
+     "idlePct": 43.4,
+     "worstTradeEqPct": -4.52,
+     "top5SharePct": 84.08,
+     "maxSameEntryPct": 78.86,
+     "byYearPct": {
+      "2024": 7.52,
+      "2025": 23.13,
+      "2026": 7.68
+     },
+     "noTopReturnPct": -19.33,
+     "noTopMaxDDPct": 32.54
+    },
+    "recent": {
+     "returnPct": -8.23,
+     "maxDDPct": 11.26,
+     "trades": 29,
+     "idlePct": 46.93,
+     "worstTradeEqPct": -1.93,
+     "top5SharePct": null,
+     "maxSameEntryPct": 111.36,
+     "byYearPct": {
+      "2026": -9.32
+     }
+    }
+   }
+  },
+  "earn": {
+   "all_10x10": {
+    "name": "今のルール：全部買う・1銘柄10%・10銘柄まで",
+    "train": {
+     "returnPct": 67.83,
+     "maxDDPct": 18.02,
+     "trades": 505,
+     "idlePct": 65.15,
+     "worstTradeEqPct": -2.73,
+     "top5SharePct": 54.33,
+     "maxSameEntryPct": 69.74,
+     "byYearPct": {
+      "2021": -1.82,
+      "2022": 22.74,
+      "2023": 21.77,
+      "2024": 14.38
+     },
+     "noTopReturnPct": -15.43,
+     "noTopMaxDDPct": 26.78
+    },
+    "test": {
+     "returnPct": 39.82,
+     "maxDDPct": 15.46,
+     "trades": 389,
+     "idlePct": 61.23,
+     "worstTradeEqPct": -2.83,
+     "top5SharePct": 74.82,
+     "maxSameEntryPct": 69.96,
+     "byYearPct": {
+      "2024": 1.03,
+      "2025": 18.45,
+      "2026": 16.73
+     },
+     "noTopReturnPct": -18.71,
+     "noTopMaxDDPct": 26.25
+    },
+    "recent": {
+     "returnPct": -4.5,
+     "maxDDPct": 5.2,
+     "trades": 23,
+     "idlePct": 65.6,
+     "worstTradeEqPct": -2.17,
+     "top5SharePct": null,
+     "maxSameEntryPct": 52.24,
+     "byYearPct": {
+      "2026": -3.78
+     }
+    }
+   },
+   "dip_10x10": {
+    "name": "下げた後だけ・1銘柄10%・10銘柄まで（いま試験中の形）",
+    "train": {
+     "returnPct": 32.24,
+     "maxDDPct": 4.81,
+     "trades": 100,
+     "idlePct": 93.01,
+     "worstTradeEqPct": -2.32,
+     "top5SharePct": 67.16,
+     "maxSameEntryPct": 70.64,
+     "byYearPct": {
+      "2021": -0.9,
+      "2022": 9.39,
+      "2023": 7.21,
+      "2024": 13.78
+     },
+     "noTopReturnPct": 10.16,
+     "noTopMaxDDPct": 8.56
+    },
+    "test": {
+     "returnPct": 27.84,
+     "maxDDPct": 3.68,
+     "trades": 89,
+     "idlePct": 91.05,
+     "worstTradeEqPct": -2.83,
+     "top5SharePct": 69.23,
+     "maxSameEntryPct": 61.32,
+     "byYearPct": {
+      "2024": 2.37,
+      "2025": 1.59,
+      "2026": 22.92
+     },
+     "noTopReturnPct": 10.18,
+     "noTopMaxDDPct": 7.6
+    },
+    "recent": {
+     "returnPct": 3.01,
+     "maxDDPct": 2.8,
+     "trades": 11,
+     "idlePct": 83.27,
+     "worstTradeEqPct": -1.48,
+     "top5SharePct": 152.57,
+     "maxSameEntryPct": 41.14,
+     "byYearPct": {
+      "2026": 3.01
+     }
+    }
+   },
+   "dip_15x6": {
+    "name": "下げた後だけ・1銘柄15%・6銘柄まで",
+    "train": {
+     "returnPct": 48.71,
+     "maxDDPct": 7.18,
+     "trades": 94,
+     "idlePct": 90.17,
+     "worstTradeEqPct": -3.49,
+     "top5SharePct": 70.75,
+     "maxSameEntryPct": 91.09,
+     "byYearPct": {
+      "2021": -1.35,
+      "2022": 16.31,
+      "2023": 7.08,
+      "2024": 21.03
+     },
+     "noTopReturnPct": 13.49,
+     "noTopMaxDDPct": 12.63
+    },
+    "test": {
+     "returnPct": 25.54,
+     "maxDDPct": 5.15,
+     "trades": 71,
+     "idlePct": 89.31,
+     "worstTradeEqPct": -4.25,
+     "top5SharePct": 110.83,
+     "maxSameEntryPct": 91.69,
+     "byYearPct": {
+      "2024": 3.56,
+      "2025": 1.01,
+      "2026": 20.01
+     },
+     "noTopReturnPct": 0.52,
+     "noTopMaxDDPct": 10.75
+    },
+    "recent": {
+     "returnPct": 0.32,
+     "maxDDPct": 3.84,
+     "trades": 7,
+     "idlePct": 84.06,
+     "worstTradeEqPct": -2.23,
+     "top5SharePct": 1022.34,
+     "maxSameEntryPct": 46.77,
+     "byYearPct": {
+      "2026": 0.32
+     }
+    }
+   },
+   "dip_20x5": {
+    "name": "下げた後だけ・1銘柄20%・5銘柄まで",
+    "train": {
+     "returnPct": 67.7,
+     "maxDDPct": 9.54,
+     "trades": 90,
+     "idlePct": 87.48,
+     "worstTradeEqPct": -4.65,
+     "top5SharePct": 72.31,
+     "maxSameEntryPct": 101.26,
+     "byYearPct": {
+      "2021": -1.8,
+      "2022": 23.52,
+      "2023": 7.57,
+      "2024": 28.52
+     },
+     "noTopReturnPct": 17.53,
+     "noTopMaxDDPct": 16.55
+    },
+    "test": {
+     "returnPct": 30.3,
+     "maxDDPct": 9.96,
+     "trades": 65,
+     "idlePct": 86.97,
+     "worstTradeEqPct": -5.67,
+     "top5SharePct": 123.19,
+     "maxSameEntryPct": 106.77,
+     "byYearPct": {
+      "2024": 4.75,
+      "2025": 1.21,
+      "2026": 22.9
+     },
+     "noTopReturnPct": 2.26,
+     "noTopMaxDDPct": 13.07
+    },
+    "recent": {
+     "returnPct": 0.98,
+     "maxDDPct": 4.16,
+     "trades": 6,
+     "idlePct": 81.75,
+     "worstTradeEqPct": -2.97,
+     "top5SharePct": 402.09,
+     "maxSameEntryPct": 41.71,
+     "byYearPct": {
+      "2026": 0.98
+     }
+    }
+   },
+   "dip_25x4": {
+    "name": "下げた後だけ・1銘柄25%・4銘柄まで",
+    "train": {
+     "returnPct": 87.36,
+     "maxDDPct": 11.87,
+     "trades": 84,
+     "idlePct": 85.38,
+     "worstTradeEqPct": -5.81,
+     "top5SharePct": 74.52,
+     "maxSameEntryPct": 101.34,
+     "byYearPct": {
+      "2021": -2.25,
+      "2022": 28.36,
+      "2023": 10.09,
+      "2024": 35.64
+     },
+     "noTopReturnPct": 26.22,
+     "noTopMaxDDPct": 18.74
+    },
+    "test": {
+     "returnPct": 29.74,
+     "maxDDPct": 12.29,
+     "trades": 57,
+     "idlePct": 85.73,
+     "worstTradeEqPct": -7.08,
+     "top5SharePct": 152.17,
+     "maxSameEntryPct": 106.56,
+     "byYearPct": {
+      "2024": 5.94,
+      "2025": -2.5,
+      "2026": 25.61
+     },
+     "noTopReturnPct": -3.74,
+     "noTopMaxDDPct": 16.11
+    },
+    "recent": {
+     "returnPct": -0.66,
+     "maxDDPct": 5.42,
+     "trades": 5,
+     "idlePct": 81,
+     "worstTradeEqPct": -3.71,
+     "top5SharePct": null,
+     "maxSameEntryPct": 52.82,
+     "byYearPct": {
+      "2026": -0.66
+     }
+    }
+   },
+   "dip_33x3": {
+    "name": "下げた後だけ・1銘柄33%・3銘柄まで",
+    "train": {
+     "returnPct": 83.55,
+     "maxDDPct": 20.45,
+     "trades": 73,
+     "idlePct": 83.08,
+     "worstTradeEqPct": -7.75,
+     "top5SharePct": 83.52,
+     "maxSameEntryPct": 105.14,
+     "byYearPct": {
+      "2021": -3,
+      "2022": 31.79,
+      "2023": 15.56,
+      "2024": 24.24
+     },
+     "noTopReturnPct": 19.92,
+     "noTopMaxDDPct": 25.09
+    },
+    "test": {
+     "returnPct": 39.48,
+     "maxDDPct": 11.8,
+     "trades": 47,
+     "idlePct": 84.34,
+     "worstTradeEqPct": -9.44,
+     "top5SharePct": 158.53,
+     "maxSameEntryPct": 104.11,
+     "byYearPct": {
+      "2024": 7.91,
+      "2025": -0.47,
+      "2026": 29.86
+     },
+     "noTopReturnPct": 2.75,
+     "noTopMaxDDPct": 20.82
+    },
+    "recent": {
+     "returnPct": -2.52,
+     "maxDDPct": 7.5,
+     "trades": 4,
+     "idlePct": 79.76,
+     "worstTradeEqPct": -4.95,
+     "top5SharePct": null,
+     "maxSameEntryPct": 72,
+     "byYearPct": {
+      "2026": -2.52
+     }
+    }
+   },
+   "dip_50x2": {
+    "name": "下げた後だけ・1銘柄50%・2銘柄まで",
+    "train": {
+     "returnPct": 154.7,
+     "maxDDPct": 18.23,
+     "trades": 59,
+     "idlePct": 79.48,
+     "worstTradeEqPct": -9.5,
+     "top5SharePct": 79.18,
+     "maxSameEntryPct": 107.51,
+     "byYearPct": {
+      "2021": -4.49,
+      "2022": 48.13,
+      "2023": 27.01,
+      "2024": 41.74
+     },
+     "noTopReturnPct": 51.49,
+     "noTopMaxDDPct": 25.62
+    },
+    "test": {
+     "returnPct": 19.69,
+     "maxDDPct": 19.42,
+     "trades": 34,
+     "idlePct": 83.02,
+     "worstTradeEqPct": -14.17,
+     "top5SharePct": 346.03,
+     "maxSameEntryPct": 105.86,
+     "byYearPct": {
+      "2024": 11.87,
+      "2025": -2.07,
+      "2026": 9.26
+     },
+     "noTopReturnPct": -14.68,
+     "noTopMaxDDPct": 29.64
+    },
+    "recent": {
+     "returnPct": -3.2,
+     "maxDDPct": 7.62,
+     "trades": 3,
+     "idlePct": 77.17,
+     "worstTradeEqPct": -7.42,
+     "top5SharePct": null,
+     "maxSameEntryPct": 54.04,
+     "byYearPct": {
+      "2026": -3.2
+     }
+    }
+   },
+   "mix_5_20": {
+    "name": "全部買うが、ふだんは1銘柄5%・下げた後は20%（10銘柄まで）",
+    "train": {
+     "returnPct": 84.54,
+     "maxDDPct": 13.79,
+     "trades": 499,
+     "idlePct": 74.19,
+     "worstTradeEqPct": -4.65,
+     "top5SharePct": 62.88,
+     "maxSameEntryPct": 79.54,
+     "byYearPct": {
+      "2021": -2.26,
+      "2022": 31.07,
+      "2023": 12.04,
+      "2024": 28.58
+     },
+     "noTopReturnPct": -6.73,
+     "noTopMaxDDPct": 26.97
+    },
+    "test": {
+     "returnPct": 37.59,
+     "maxDDPct": 10.13,
+     "trades": 371,
+     "idlePct": 72.38,
+     "worstTradeEqPct": -5.67,
+     "top5SharePct": 108.44,
+     "maxSameEntryPct": 86.36,
+     "byYearPct": {
+      "2024": 4.07,
+      "2025": 10.13,
+      "2026": 20
+     },
+     "noTopReturnPct": -18.11,
+     "noTopMaxDDPct": 23.68
+    },
+    "recent": {
+     "returnPct": -2.64,
+     "maxDDPct": 5.44,
+     "trades": 22,
+     "idlePct": 70.65,
+     "worstTradeEqPct": -2.97,
+     "top5SharePct": null,
+     "maxSameEntryPct": 42.3,
+     "byYearPct": {
+      "2026": -2.28
+     }
+    }
+   },
+   "mix_10_20": {
+    "name": "全部買うが、ふだんは1銘柄10%・下げた後は20%（10銘柄まで）",
+    "train": {
+     "returnPct": 109.2,
+     "maxDDPct": 20.9,
+     "trades": 494,
+     "idlePct": 60.55,
+     "worstTradeEqPct": -4.65,
+     "top5SharePct": 58.85,
+     "maxSameEntryPct": 69.71,
+     "byYearPct": {
+      "2021": -2.72,
+      "2022": 38.37,
+      "2023": 21.56,
+      "2024": 27.87
+     },
+     "noTopReturnPct": -16.19,
+     "noTopMaxDDPct": 34.24
+    },
+    "test": {
+     "returnPct": 42.79,
+     "maxDDPct": 21.23,
+     "trades": 362,
+     "idlePct": 58.21,
+     "worstTradeEqPct": -5.67,
+     "top5SharePct": 108.95,
+     "maxSameEntryPct": 80.2,
+     "byYearPct": {
+      "2024": 3.38,
+      "2025": 21.41,
+      "2026": 13.66
+     },
+     "noTopReturnPct": -28.57,
+     "noTopMaxDDPct": 37.68
+    },
+    "recent": {
+     "returnPct": -4.21,
+     "maxDDPct": 5.96,
+     "trades": 19,
+     "idlePct": 64.21,
+     "worstTradeEqPct": -2.97,
+     "top5SharePct": null,
+     "maxSameEntryPct": 53.17,
+     "byYearPct": {
+      "2026": -3.49
+     }
+    }
+   }
+  }
+ }
 }
