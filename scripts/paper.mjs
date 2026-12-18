@@ -63,6 +63,11 @@ const STRATS = {
   real100_dt_pro: { name: '試験中：プロの判断のデイトレ（点数2以上だけ・マイナスで引けたら最長10日持ち越し・100万円）', kinds: ['div_up'], hold: 1, holdLosers: 10, base: 'real30_dt_pro', capital: 1_000_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2 }, trial: true },
   real100_dt_pro_sec: { name: '試験中：プロの判断のデイトレ＋業種が弱っている時は見送る（100万円）', kinds: ['div_up'], hold: 1, holdLosers: 10, base: 'real30_dt_pro_sec', capital: 1_000_000, maxN: 3, lot: 100, pro: { key: 'div_up|hl10', min: 2, skipWeakSector: true }, trial: true },
   real100_div_pro: { name: '試験中：プロの判断のスイング（点数1以上・5日・100万円）', kinds: ['div_up'], hold: 5, base: 'real30_div_pro', capital: 1_000_000, maxN: 3, lot: 100, pro: { key: 'div_up|h5', min: 1 }, trial: true },
+  // 2026-12-18 スイングの見直し（オーナー「スイングを見直して」）：reports/swingrules-jp.json の dip1。日本の市場全体（流動性のある全銘柄の平均）が
+  // シグナル日までの5日で-1%以下の時だけ買う。過去5年の1回あたり：増配 前半+2.14%/後半+2.58%（全部買うと+1.18%/+0.21%）、勝率61/65%、-7%以下の大負け6.0/4.0%（7.7/11.4%）。
+  // 上方修正＋上向き 前半+2.82%/後半+2.42%（+1.17%/+1.06%）。買う回数が2割ほどに減るので、お金全体の増え方は今のルールより小さい（増配 100万円・10銘柄で後半+34.7%、今のルール+37.2%）
+  swing_div_dip: { name: '試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）', kinds: ['div_up'], hold: 5, dip: -0.01, trial: true },
+  swing_earn_dip: { name: '試験中：上方修正＋上向きスイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）', kinds: ['earn_up'], hold: 5, trend: true, dip: -0.01, trial: true },
 };
 const choiceF = path.join(DATA, 'paper', 'pro-choice.json');
 const PRO = fs.existsSync(choiceF) ? JSON.parse(fs.readFileSync(choiceF, 'utf8')) : null;
@@ -357,6 +362,12 @@ for (const e of events) {
       ? `配当予想を${e.detail.nextYear ? '来期' : ''}+${pct(e.score)}%引き上げ（${e.dd}発表）`
       : `営業利益予想を+${pct(e.score)}%上方修正（${e.dd}発表）`;
     let score = e.score;
+    if (cfg.dip != null) { // 市場全体がシグナル日までの5日で下げた時だけ買う（2026-12-18〜 試験中）
+      if (!mktByK.has(k)) mktByK.set(k, mktFor(k));
+      const m = mktByK.get(k), m5 = m.idx(k) / m.idx(k - 5) - 1;
+      if (!(m5 <= cfg.dip)) { (st.proSkips ??= []).push({ code: e.c, name: nameOf(e.c), date: dates[k], score: null, why: `市場全体の5日の動き${m5 >= 0 ? '+' : ''}${pct(m5)}%（${pct(cfg.dip)}%以下の時だけ買う）` }); st.proSkips = st.proSkips.slice(-20); continue; }
+      reason += `／市場全体の5日${pct(m5)}%`;
+    }
     if (cfg.order === 'yield') { // 配当利回り（引き上げ後の配当÷シグナル日の調整前の始値）の高い順。分からなければ最後
       const f = proOf(e, k);
       score = Number.isFinite(f.yield) ? f.yield : -1;

@@ -948,7 +948,7 @@ try {
     const m = new Map();
     try {
       const res = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`, { headers: { 'User-Agent': 'kabunavi-research' }, signal: AbortSignal.timeout(30000) });
-      for (const l of (await res.text()).trim().split('\n').slice(1)) { const [dt, v] = l.split(','); if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && Number.isFinite(+v) && v !== '.') m.set(dt, +v); }
+      for (const l of (await res.text()).trim().split('\n').slice(1)) { const [dt, v] = l.split(','); if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && v !== '' && v !== '.' && Number.isFinite(+v)) m.set(dt, +v); /* 休場日は空欄（0 にしない） */ }
     } catch (e) { status['swingFred_' + id] = e.name; }
     return m;
   };
