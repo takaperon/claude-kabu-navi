@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-18T05:36:52.162Z",
+  "updatedAt": "2026-12-19T05:26:17.084Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-18T05:36:48.075Z",
+    "chosenAt": "2026-12-19T05:26:13.735Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-17",
+  "lastDate": "2026-12-18",
   "capital": 1000000,
-  "equityYen": 947900,
-  "returnPct": -5.2,
-  "spyReturnPct": -4.7,
-  "idleInSpyPct": 90.5,
-  "idlePct": 90.5,
+  "equityYen": 963229,
+  "returnPct": -3.7,
+  "spyReturnPct": -3.3,
+  "idleInSpyPct": 90.4,
+  "idlePct": 90.4,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,15 +27,51 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 13,
-      "daysLeft": 7,
-      "unrealPct": -6.9,
+      "daysHeld": 14,
+      "daysLeft": 6,
+      "unrealPct": -4.1,
       "costYen": 96547,
-      "valueYen": 89930
+      "valueYen": 92630
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "ACN",
+      "name": "Accenture",
+      "date": "2026-12-18",
+      "rePct": 3.8
+    },
+    {
+      "t": "FDS",
+      "name": "FactSet",
+      "date": "2026-12-18",
+      "rePct": 2.8
+    },
+    {
+      "t": "CTAS",
+      "name": "Cintas",
+      "date": "2026-12-18",
+      "rePct": -0.4
+    },
+    {
+      "t": "GIS",
+      "name": "General Mills",
+      "date": "2026-12-18",
+      "rePct": -2.8
+    },
+    {
+      "t": "MU",
+      "name": "Micron Technology",
+      "date": "2026-12-18",
+      "rePct": -6.2
+    },
+    {
+      "t": "NKE",
+      "name": "Nike, Inc.",
+      "date": "2026-12-18",
+      "rePct": -6.6
+    },
     {
       "t": "JBL",
       "name": "Jabil",
@@ -59,18 +95,6 @@
       "name": "Oracle Corporation",
       "date": "2026-12-15",
       "rePct": 9.9
-    },
-    {
-      "t": "CIEN",
-      "name": "Ciena",
-      "date": "2026-12-11",
-      "rePct": 4
-    },
-    {
-      "t": "COST",
-      "name": "Costco",
-      "date": "2026-12-11",
-      "rePct": -1.6
     }
   ],
   "recentClosed": [],
@@ -170,16 +194,20 @@
     {
       "date": "2026-12-17",
       "value": 947900
+    },
+    {
+      "date": "2026-12-18",
+      "value": 963229
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-18T05:36:49.187Z",
+    "chosenAt": "2026-12-19T05:26:14.599Z",
     "startDate": "2026-11-13",
     "capital": 1000000,
-    "equityYen": 959677,
-    "returnPct": -4,
+    "equityYen": 1002677,
+    "returnPct": 0.3,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -189,33 +217,33 @@
         "name": "Palo Alto Networks",
         "reason": "決算の翌日に+6.4%（2026-11-19）／点数4：50日線の近く・値幅が大きい・売買代金が大きい・S&P500が下げた日",
         "entryDate": "2026-11-20",
-        "daysHeld": 4,
-        "daysLeft": 36,
-        "unrealPct": -1,
+        "daysHeld": 5,
+        "daysLeft": 35,
+        "unrealPct": 35.5,
         "costYen": 91442,
-        "valueYen": 90522
+        "valueYen": 123898
       },
       {
         "t": "ADI",
         "name": "Analog Devices",
         "reason": "決算の翌日に+6.4%（2026-11-25）／点数4：EPSが大きく伸びた・50日線の近く・値幅が大きい・売買代金が大きい",
         "entryDate": "2026-11-27",
-        "daysHeld": 3,
-        "daysLeft": 37,
-        "unrealPct": 7.4,
+        "daysHeld": 4,
+        "daysLeft": 36,
+        "unrealPct": 6.8,
         "costYen": 96036,
-        "valueYen": 103163
+        "valueYen": 102593
       },
       {
         "t": "ORCL",
         "name": "Oracle Corporation",
         "reason": "決算の翌日に+9.9%（2026-12-15）／点数4：50日線の近く・値幅が大きい・売買代金が大きい・S&P500が下げた日",
         "entryDate": "2026-12-16",
-        "daysHeld": 2,
-        "daysLeft": 38,
-        "unrealPct": 6.4,
+        "daysHeld": 3,
+        "daysLeft": 37,
+        "unrealPct": 6.8,
         "costYen": 92622,
-        "valueYen": 98529
+        "valueYen": 98899
       }
     ],
     "nextBuys": [],
@@ -316,6 +344,10 @@
       {
         "date": "2026-12-17",
         "value": 959677
+      },
+      {
+        "date": "2026-12-18",
+        "value": 1002677
       }
     ]
   }
