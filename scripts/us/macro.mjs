@@ -26,13 +26,20 @@ if (!fs.existsSync(spyF)) { write({ ok: false, reason: 'SPY のデータが無�
 const spy = JSON.parse(fs.readFileSync(spyF, 'utf8'));
 const dates = spy.map((r) => r[0]), D = dates.length, di = new Map(dates.map((d, k) => [d, k]));
 const SO = spy.map((r) => r[1]), SC = spy.map((r) => r[4]);
+// FRED は時々取れない（2026-12-20 に DFF が0件の回があった）ので3回まで取り直す
 async function fred(id) {
-  try {
-    const r = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`, { headers: { 'User-Agent': 'kabunavi-research' } });
-    if (!r.ok) return null; const m = new Map();
-    for (const line of (await r.text()).trim().split('\n').slice(1)) { const [d, v] = line.split(','); const x = Number(v); if (/^\d{4}-\d{2}-\d{2}$/.test(d) && Number.isFinite(x)) m.set(d, x); }
-    return m;
-  } catch { return null; }
+  for (let a = 0; a < 3; a++) {
+    try {
+      const r = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`, { headers: { 'User-Agent': 'kabunavi-research' } });
+      if (r.ok) {
+        const m = new Map();
+        for (const line of (await r.text()).trim().split('\n').slice(1)) { const [d, v] = line.split(','); const x = Number(v); if (/^\d{4}-\d{2}-\d{2}$/.test(d) && Number.isFinite(x)) m.set(d, x); }
+        if (m.size) return m;
+      }
+    } catch {}
+    await new Promise((res) => setTimeout(res, 5000 * (a + 1)));
+  }
+  return null;
 }
 const TGT = await fred('DFEDTARU'), DFF = await fred('DFF');
 const before = (m, d) => { if (!m) return NaN; let best = null; for (const [k, v] of m) if (k < d && (!best || k > best[0])) best = [k, v]; return best ? best[1] : NaN; };
@@ -98,11 +105,11 @@ async function cpiDates() {
     if (!r.ok) return { err: `HTTP ${r.status}` };
     const all = [...new Set((await r.text()).match(/\d{4}-\d{2}-\d{2}/g) ?? [])].sort();
     const byMonth = new Map(); for (const d of all) { const m = d.slice(0, 7); if (!byMonth.has(m) || d > byMonth.get(m)) byMonth.set(m, d); }
-    return { all: all.length, dates: [...byMonth.values()].sort() };
+    return { all: all.length, lastRaw: all.slice(-4), dates: [...byMonth.values()].sort() };
   } catch (e) { return { err: String(e?.message ?? e).slice(0, 80) }; }
 }
 const cpi = await cpiDates();
-const cpiOut = { source: 'ALFRED release/downloaddates?rid=10', ok: !!cpi.dates, err: cpi.err ?? null, rawDates: cpi.all ?? 0 };
+const cpiOut = { source: 'ALFRED release/downloaddates?rid=10', ok: !!cpi.dates, err: cpi.err ?? null, rawDates: cpi.all ?? 0, lastRaw: cpi.lastRaw ?? [] };
 if (cpi.dates) {
   const cyc = (k, d) => { const ffNow = before(DFF, d), ffAgo = before(DFF, dates[k - 126]); return !(Number.isFinite(ffNow) && Number.isFinite(ffAgo)) ? '不明' : ffNow - ffAgo >= 0.25 ? '利上げ局面' : ffNow - ffAgo <= -0.25 ? '利下げ局面' : '据え置き局面'; };
   const cm = []; for (const d of cpi.dates) { const k = di.get(d); if (k == null || k < 130 || k + 2 >= D) continue; cm.push({ d, k, cycle: cyc(k, d) }); }
