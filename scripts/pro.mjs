@@ -999,7 +999,7 @@ try {
     for (const t of A.slice().sort((a, b) => a.d - b.d)) {
       while (j < doneBy.length && doneBy[j].x <= t.d) done.push(doneBy[j++].r);
       const last = (n) => (done.length >= n ? done.slice(-n).reduce((s, x) => s + x, 0) / n : NaN);
-      recentOf.set(gk + '|' + t.i + '|' + t.e, { r10: last(10), r20: last(20) });
+      recentOf.set(gk + '|' + t.i + '|' + t.e, { r10: last(10), r20: last(20), r50: last(50) });
     }
   }
   // 買う条件（true＝買う）。今のルールは all
@@ -1160,6 +1160,11 @@ try {
       run20t8: { name: '5日目にプラスなら持ち続け、最高値（引け）から-8%で売る（最長20日）', run: 0, trail: 0.08, max: 20 },
       run20p5: { name: '5日目に+5%以上なら持ち続け、最高値から-5%で売る（最長20日）', run: 0.05, trail: 0.05, max: 20 },
       stop7run20: { name: '-7%で損切り＋5日目にプラスなら最高値から-5%で売る（最長20日）', stop: 0.07, run: 0, trail: 0.05, max: 20 },
+      // 2026-12-20 週次研究：損切りを「この形が最近効いていない時だけ」使う（直近の成績は買う前に分かる＝シグナル日の引けまでに売り終わった取引）
+      stop7_r20neg: { name: '直近20件の平均がマイナスの時だけ-7%で損切り（それ以外は5日目）', stop: 0.07, when: (rc) => rc.r20 < 0 },
+      stop7_r50neg: { name: '直近50件の平均がマイナスの時だけ-7%で損切り（それ以外は5日目）', stop: 0.07, when: (rc) => rc.r50 < 0 },
+      stop5_r20neg: { name: '直近20件の平均がマイナスの時だけ-5%で損切り（それ以外は5日目）', stop: 0.05, when: (rc) => rc.r20 < 0 },
+      stop7_r20pos: { name: '（比べる用）直近20件の平均がプラスの時だけ-7%で損切り', stop: 0.07, when: (rc) => rc.r20 >= 0 },
     };
     const exitOf = (t, ex) => {
       const { i, e } = t; const entry = at(O, i, e) * (1 + SLIP); const sell = (px) => (px * (1 - SLIP)) / entry - 1;
@@ -1190,7 +1195,7 @@ try {
         const A = A0.filter((t) => F[fk].f(t.cx, recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {}));
         const G = ((exits[gk] ??= {})[fk] = {});
         for (const [xk, ex] of Object.entries(EX)) {
-          const R = A.map((t) => ({ t, x: exitOf(t, ex) })).filter((r) => r.x);
+          const R = A.map((t) => ({ t, x: exitOf(t, ex.when && !ex.when(recentOf.get(gk + '|' + t.i + '|' + t.e) ?? {}) ? EX.h5 : ex) })).filter((r) => r.x);
           const row = { name: ex.name };
           for (const h of ['train', 'test']) {
             const S = R.filter((r) => r.t.half === h);
