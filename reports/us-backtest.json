@@ -12,7 +12,7 @@
     "trades": 306,
     "ok": true,
     "score": 27.5,
-    "chosenAt": "2026-12-20T04:38:18.442Z",
+    "chosenAt": "2026-12-20T04:49:37.424Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "candidates": [
@@ -419,7 +419,7 @@
     "nightPct": 60.1
   },
   "earlyExit": {
-    "vixDays": 9341,
+    "vixDays": 0,
     "hold": 20,
     "react": 0.1,
     "stock": {
@@ -577,30 +577,30 @@
         "name": "VIXが25以上になった（買った時は25未満）",
         "train": {
           "n": 185,
-          "avgPct": 3.69,
-          "diffPct": -0.31,
-          "hitPct": 21.62
+          "avgPct": 4,
+          "diffPct": 0,
+          "hitPct": 0
         },
         "test": {
           "n": 194,
-          "avgPct": 2.77,
-          "diffPct": -0.87,
-          "hitPct": 27.32
+          "avgPct": 3.64,
+          "diffPct": 0,
+          "hitPct": 0
         }
       },
       "vixJump": {
         "name": "VIXが1日で+20%以上",
         "train": {
           "n": 185,
-          "avgPct": 3.44,
-          "diffPct": -0.56,
-          "hitPct": 17.84
+          "avgPct": 4,
+          "diffPct": 0,
+          "hitPct": 0
         },
         "test": {
           "n": 194,
-          "avgPct": 3.55,
-          "diffPct": -0.1,
-          "hitPct": 33.51
+          "avgPct": 3.64,
+          "diffPct": 0,
+          "hitPct": 0
         }
       },
       "rel10": {
@@ -656,18 +656,18 @@
       },
       "none|vix25": {
         "train": {
-          "returnPct": 110.7,
-          "maxDDPct": 20.3,
+          "returnPct": 134.8,
+          "maxDDPct": 20.6,
           "trades": 162
         },
         "test": {
-          "returnPct": 59,
-          "maxDDPct": 22.7,
+          "returnPct": 78.4,
+          "maxDDPct": 26.9,
           "trades": 144
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -707,18 +707,18 @@
       },
       "none|vixTrend": {
         "train": {
-          "returnPct": 96.4,
-          "maxDDPct": 18.3,
+          "returnPct": 97.3,
+          "maxDDPct": 18.5,
           "trades": 162
         },
         "test": {
-          "returnPct": 59.3,
+          "returnPct": 64.7,
           "maxDDPct": 21,
           "trades": 144
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -758,18 +758,18 @@
       },
       "stop8|vix25": {
         "train": {
-          "returnPct": 102.8,
-          "maxDDPct": 24.1,
+          "returnPct": 130.7,
+          "maxDDPct": 22.9,
           "trades": 168
         },
         "test": {
-          "returnPct": 38.1,
-          "maxDDPct": 23,
+          "returnPct": 58.1,
+          "maxDDPct": 27.4,
           "trades": 158
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -809,18 +809,18 @@
       },
       "stop8|vixTrend": {
         "train": {
-          "returnPct": 90.3,
-          "maxDDPct": 21,
+          "returnPct": 91.9,
+          "maxDDPct": 20.7,
           "trades": 168
         },
         "test": {
-          "returnPct": 38.1,
+          "returnPct": 43.4,
           "maxDDPct": 21.3,
           "trades": 158
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -860,18 +860,18 @@
       },
       "stop12|vix25": {
         "train": {
-          "returnPct": 96.7,
-          "maxDDPct": 25.5,
+          "returnPct": 125.7,
+          "maxDDPct": 23.8,
           "trades": 164
         },
         "test": {
-          "returnPct": 45.7,
-          "maxDDPct": 23.8,
+          "returnPct": 65.7,
+          "maxDDPct": 28.2,
           "trades": 151
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -911,18 +911,18 @@
       },
       "stop12|vixTrend": {
         "train": {
-          "returnPct": 84.4,
-          "maxDDPct": 22.4,
+          "returnPct": 86,
+          "maxDDPct": 22.2,
           "trades": 164
         },
         "test": {
-          "returnPct": 45.6,
+          "returnPct": 50.7,
           "maxDDPct": 22.2,
           "trades": 151
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -962,18 +962,18 @@
       },
       "stop15|vix25": {
         "train": {
-          "returnPct": 95.2,
-          "maxDDPct": 25.7,
+          "returnPct": 122.2,
+          "maxDDPct": 24.5,
           "trades": 162
         },
         "test": {
-          "returnPct": 52.8,
-          "maxDDPct": 21.7,
+          "returnPct": 72.4,
+          "maxDDPct": 26,
           "trades": 147
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1013,18 +1013,18 @@
       },
       "stop15|vixTrend": {
         "train": {
-          "returnPct": 82.2,
-          "maxDDPct": 23,
+          "returnPct": 83.7,
+          "maxDDPct": 22.8,
           "trades": 162
         },
         "test": {
-          "returnPct": 53.2,
+          "returnPct": 58.5,
           "maxDDPct": 19.8,
           "trades": 147
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1064,18 +1064,18 @@
       },
       "trail10|vix25": {
         "train": {
-          "returnPct": 91.5,
-          "maxDDPct": 26.7,
+          "returnPct": 119.3,
+          "maxDDPct": 25.2,
           "trades": 167
         },
         "test": {
-          "returnPct": 42,
-          "maxDDPct": 20.4,
+          "returnPct": 64.5,
+          "maxDDPct": 24.7,
           "trades": 154
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1115,18 +1115,18 @@
       },
       "trail10|vixTrend": {
         "train": {
-          "returnPct": 79.4,
-          "maxDDPct": 23.5,
+          "returnPct": 81.2,
+          "maxDDPct": 23.1,
           "trades": 167
         },
         "test": {
-          "returnPct": 41.8,
+          "returnPct": 47,
           "maxDDPct": 18.7,
           "trades": 154
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1166,18 +1166,18 @@
       },
       "trail15|vix25": {
         "train": {
-          "returnPct": 96.7,
-          "maxDDPct": 25.6,
+          "returnPct": 124.6,
+          "maxDDPct": 23.9,
           "trades": 163
         },
         "test": {
-          "returnPct": 49.1,
-          "maxDDPct": 19.2,
+          "returnPct": 68.7,
+          "maxDDPct": 23.7,
           "trades": 147
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1217,18 +1217,18 @@
       },
       "trail15|vixTrend": {
         "train": {
-          "returnPct": 84,
-          "maxDDPct": 22.5,
+          "returnPct": 85.5,
+          "maxDDPct": 22.3,
           "trades": 163
         },
         "test": {
-          "returnPct": 49.3,
+          "returnPct": 54.4,
           "maxDDPct": 17.3,
           "trades": 147
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1268,18 +1268,18 @@
       },
       "spyDay2|vix25": {
         "train": {
-          "returnPct": 81.3,
-          "maxDDPct": 26,
+          "returnPct": 107.1,
+          "maxDDPct": 25.6,
           "trades": 168
         },
         "test": {
-          "returnPct": 50.3,
-          "maxDDPct": 24.2,
+          "returnPct": 74.6,
+          "maxDDPct": 29.8,
           "trades": 147
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1319,18 +1319,18 @@
       },
       "spyDay2|vixTrend": {
         "train": {
-          "returnPct": 67.9,
-          "maxDDPct": 20.9,
+          "returnPct": 70.4,
+          "maxDDPct": 20.1,
           "trades": 168
         },
         "test": {
-          "returnPct": 51.2,
+          "returnPct": 59.2,
           "maxDDPct": 22.1,
           "trades": 147
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1370,18 +1370,18 @@
       },
       "spyDay3|vix25": {
         "train": {
-          "returnPct": 95.5,
-          "maxDDPct": 24.5,
+          "returnPct": 119.2,
+          "maxDDPct": 24.3,
           "trades": 163
         },
         "test": {
-          "returnPct": 55.3,
-          "maxDDPct": 21.9,
+          "returnPct": 82.1,
+          "maxDDPct": 26.4,
           "trades": 144
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1421,18 +1421,18 @@
       },
       "spyDay3|vixTrend": {
         "train": {
-          "returnPct": 84.3,
-          "maxDDPct": 19.3,
+          "returnPct": 85.2,
+          "maxDDPct": 19.5,
           "trades": 163
         },
         "test": {
-          "returnPct": 55.1,
+          "returnPct": 62.3,
           "maxDDPct": 20.2,
           "trades": 144
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1472,18 +1472,18 @@
       },
       "spyCum5|vix25": {
         "train": {
-          "returnPct": 91.2,
-          "maxDDPct": 25.9,
+          "returnPct": 118.1,
+          "maxDDPct": 24.9,
           "trades": 163
         },
         "test": {
-          "returnPct": 46.7,
-          "maxDDPct": 23.1,
+          "returnPct": 72.6,
+          "maxDDPct": 27.5,
           "trades": 145
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1523,18 +1523,18 @@
       },
       "spyCum5|vixTrend": {
         "train": {
-          "returnPct": 78,
-          "maxDDPct": 21.9,
+          "returnPct": 78.8,
+          "maxDDPct": 22.1,
           "trades": 163
         },
         "test": {
-          "returnPct": 45.9,
+          "returnPct": 51.1,
           "maxDDPct": 21.7,
           "trades": 145
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1574,18 +1574,18 @@
       },
       "spy200|vix25": {
         "train": {
-          "returnPct": 111.1,
-          "maxDDPct": 18.3,
+          "returnPct": 139.1,
+          "maxDDPct": 18.6,
           "trades": 163
         },
         "test": {
-          "returnPct": 49.5,
-          "maxDDPct": 23.9,
+          "returnPct": 74.3,
+          "maxDDPct": 28,
           "trades": 144
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1625,31 +1625,31 @@
       },
       "spy200|vixTrend": {
         "train": {
-          "returnPct": 97.4,
-          "maxDDPct": 16.1,
+          "returnPct": 99,
+          "maxDDPct": 16.2,
           "trades": 163
         },
         "test": {
-          "returnPct": 48.4,
+          "returnPct": 53.4,
           "maxDDPct": 22.7,
           "trades": 144
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
       "vix25|spy": {
         "train": {
-          "returnPct": 115.1,
-          "maxDDPct": 24.5,
-          "trades": 166
+          "returnPct": 134.8,
+          "maxDDPct": 20.6,
+          "trades": 162
         },
         "test": {
-          "returnPct": 70.4,
-          "maxDDPct": 28.2,
-          "trades": 147
+          "returnPct": 78.4,
+          "maxDDPct": 26.9,
+          "trades": 144
         },
         "recent": {
           "returnPct": -3.3,
@@ -1659,14 +1659,14 @@
       },
       "vix25|trend": {
         "train": {
-          "returnPct": 82.1,
-          "maxDDPct": 19.4,
-          "trades": 166
+          "returnPct": 97.3,
+          "maxDDPct": 18.5,
+          "trades": 162
         },
         "test": {
-          "returnPct": 51.6,
-          "maxDDPct": 22.8,
-          "trades": 147
+          "returnPct": 64.7,
+          "maxDDPct": 21,
+          "trades": 144
         },
         "recent": {
           "returnPct": -5.7,
@@ -1676,31 +1676,31 @@
       },
       "vix25|vix25": {
         "train": {
-          "returnPct": 91.7,
-          "maxDDPct": 23.1,
-          "trades": 166
+          "returnPct": 134.8,
+          "maxDDPct": 20.6,
+          "trades": 162
         },
         "test": {
-          "returnPct": 44.9,
-          "maxDDPct": 23.9,
-          "trades": 147
+          "returnPct": 78.4,
+          "maxDDPct": 26.9,
+          "trades": 144
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
       "vix25|ret20": {
         "train": {
-          "returnPct": 98.2,
-          "maxDDPct": 27,
-          "trades": 166
+          "returnPct": 120.6,
+          "maxDDPct": 22.7,
+          "trades": 162
         },
         "test": {
-          "returnPct": 45.4,
-          "maxDDPct": 28.7,
-          "trades": 147
+          "returnPct": 63.1,
+          "maxDDPct": 25.3,
+          "trades": 144
         },
         "recent": {
           "returnPct": -2.6,
@@ -1710,14 +1710,14 @@
       },
       "vix25|dd10": {
         "train": {
-          "returnPct": 91.9,
-          "maxDDPct": 23,
-          "trades": 166
+          "returnPct": 110.3,
+          "maxDDPct": 19.7,
+          "trades": 162
         },
         "test": {
-          "returnPct": 49.4,
-          "maxDDPct": 25.5,
-          "trades": 147
+          "returnPct": 65.4,
+          "maxDDPct": 23.8,
+          "trades": 144
         },
         "recent": {
           "returnPct": -10.4,
@@ -1727,31 +1727,31 @@
       },
       "vix25|vixTrend": {
         "train": {
-          "returnPct": 78.5,
-          "maxDDPct": 20.2,
-          "trades": 166
+          "returnPct": 97.3,
+          "maxDDPct": 18.5,
+          "trades": 162
         },
         "test": {
-          "returnPct": 44,
-          "maxDDPct": 22.7,
-          "trades": 147
+          "returnPct": 64.7,
+          "maxDDPct": 21,
+          "trades": 144
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
       "vixJump|spy": {
         "train": {
-          "returnPct": 113.4,
-          "maxDDPct": 26,
-          "trades": 163
+          "returnPct": 134.8,
+          "maxDDPct": 20.6,
+          "trades": 162
         },
         "test": {
-          "returnPct": 70.5,
-          "maxDDPct": 28.5,
-          "trades": 150
+          "returnPct": 78.4,
+          "maxDDPct": 26.9,
+          "trades": 144
         },
         "recent": {
           "returnPct": -3.3,
@@ -1761,14 +1761,14 @@
       },
       "vixJump|trend": {
         "train": {
-          "returnPct": 76.1,
-          "maxDDPct": 21.8,
-          "trades": 163
+          "returnPct": 97.3,
+          "maxDDPct": 18.5,
+          "trades": 162
         },
         "test": {
-          "returnPct": 52.2,
-          "maxDDPct": 22.7,
-          "trades": 150
+          "returnPct": 64.7,
+          "maxDDPct": 21,
+          "trades": 144
         },
         "recent": {
           "returnPct": -5.7,
@@ -1778,31 +1778,31 @@
       },
       "vixJump|vix25": {
         "train": {
-          "returnPct": 88.4,
-          "maxDDPct": 26.4,
-          "trades": 163
+          "returnPct": 134.8,
+          "maxDDPct": 20.6,
+          "trades": 162
         },
         "test": {
-          "returnPct": 44.6,
-          "maxDDPct": 24.1,
-          "trades": 150
+          "returnPct": 78.4,
+          "maxDDPct": 26.9,
+          "trades": 144
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
       "vixJump|ret20": {
         "train": {
-          "returnPct": 100.3,
-          "maxDDPct": 27.2,
-          "trades": 163
+          "returnPct": 120.6,
+          "maxDDPct": 22.7,
+          "trades": 162
         },
         "test": {
-          "returnPct": 45.9,
-          "maxDDPct": 28.5,
-          "trades": 150
+          "returnPct": 63.1,
+          "maxDDPct": 25.3,
+          "trades": 144
         },
         "recent": {
           "returnPct": -2.6,
@@ -1812,14 +1812,14 @@
       },
       "vixJump|dd10": {
         "train": {
-          "returnPct": 89.4,
-          "maxDDPct": 24.3,
-          "trades": 163
+          "returnPct": 110.3,
+          "maxDDPct": 19.7,
+          "trades": 162
         },
         "test": {
-          "returnPct": 50.6,
-          "maxDDPct": 25.3,
-          "trades": 150
+          "returnPct": 65.4,
+          "maxDDPct": 23.8,
+          "trades": 144
         },
         "recent": {
           "returnPct": -10.4,
@@ -1829,18 +1829,18 @@
       },
       "vixJump|vixTrend": {
         "train": {
-          "returnPct": 73.3,
-          "maxDDPct": 22.6,
-          "trades": 163
+          "returnPct": 97.3,
+          "maxDDPct": 18.5,
+          "trades": 162
         },
         "test": {
-          "returnPct": 44.2,
-          "maxDDPct": 22.7,
-          "trades": 150
+          "returnPct": 64.7,
+          "maxDDPct": 21,
+          "trades": 144
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       },
@@ -1880,18 +1880,18 @@
       },
       "rel10|vix25": {
         "train": {
-          "returnPct": 98.3,
-          "maxDDPct": 25,
+          "returnPct": 126.2,
+          "maxDDPct": 23.7,
           "trades": 164
         },
         "test": {
-          "returnPct": 57.4,
-          "maxDDPct": 20.9,
+          "returnPct": 76.4,
+          "maxDDPct": 25.3,
           "trades": 153
         },
         "recent": {
-          "returnPct": -5.9,
-          "maxDDPct": 10.2,
+          "returnPct": -3.3,
+          "maxDDPct": 8.7,
           "trades": 0
         }
       },
@@ -1931,18 +1931,18 @@
       },
       "rel10|vixTrend": {
         "train": {
-          "returnPct": 86.1,
-          "maxDDPct": 21.9,
+          "returnPct": 88.1,
+          "maxDDPct": 21.6,
           "trades": 164
         },
         "test": {
-          "returnPct": 57.8,
+          "returnPct": 63,
           "maxDDPct": 19,
           "trades": 153
         },
         "recent": {
-          "returnPct": -5.4,
-          "maxDDPct": 5.4,
+          "returnPct": -5.7,
+          "maxDDPct": 5.7,
           "trades": 0
         }
       }
@@ -1982,174 +1982,174 @@
       {
         "date": "2026-11-10",
         "spyPct": -0.37,
-        "vix": 19.46,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-11",
         "spyPct": 1.32,
-        "vix": 17.49,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-12",
         "spyPct": -0.35,
-        "vix": 18.7,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-13",
         "spyPct": -0.36,
-        "vix": 19.3,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-16",
         "spyPct": -1.91,
-        "vix": 22.91,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-17",
         "spyPct": -1.01,
-        "vix": 25.46,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-18",
         "spyPct": -0.31,
-        "vix": 24.56,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-11-19",
         "spyPct": -1.96,
-        "vix": 28.44,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-11-20",
         "spyPct": -3.64,
-        "vix": 35.89,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-11-23",
         "spyPct": 4.71,
-        "vix": 26.62,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-11-24",
         "spyPct": -0.49,
-        "vix": 26.36,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-11-25",
         "spyPct": -0.29,
-        "vix": 28.29,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-11-27",
         "spyPct": 1.62,
-        "vix": 23.76,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-11-30",
         "spyPct": 0.63,
-        "vix": 21.85,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-12-01",
         "spyPct": 0.84,
-        "vix": 19.08,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-12-02",
         "spyPct": -0.03,
-        "vix": 18.21,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-12-03",
         "spyPct": 0.04,
-        "vix": 18.46,
+        "vix": null,
         "below200": false
       },
       {
         "date": "2026-12-04",
         "spyPct": -1.5,
-        "vix": 21.67,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-07",
         "spyPct": -0.95,
-        "vix": 23.26,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-08",
         "spyPct": 0.45,
-        "vix": 21.83,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-09",
         "spyPct": 0.05,
-        "vix": 20.73,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-10",
         "spyPct": -2.93,
-        "vix": 26.23,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-11",
         "spyPct": 0.25,
-        "vix": 23.25,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-14",
         "spyPct": -1.11,
-        "vix": 24.61,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-15",
         "spyPct": -1.27,
-        "vix": 25.4,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-16",
         "spyPct": 1.1,
-        "vix": 23.77,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-17",
         "spyPct": 3.3,
-        "vix": 20.38,
+        "vix": null,
         "below200": true
       },
       {
         "date": "2026-12-18",
         "spyPct": 1.47,
-        "vix": 20.38,
+        "vix": null,
         "below200": true
       }
     ]
   },
-  "generatedAt": "2026-12-20T04:38:18.897Z",
+  "generatedAt": "2026-12-20T04:49:37.703Z",
   "universe": 497,
   "days": 1498,
   "periods": {
