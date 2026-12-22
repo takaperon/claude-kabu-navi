@@ -1,37 +1,37 @@
 {
-  "startedAt": "2026-12-19T01:31:12.571Z",
+  "startedAt": "2026-12-22T03:27:11.980Z",
   "pairs": {
     "usdjpy": {
       "source": "fred-close-only",
-      "rows": 14022,
+      "rows": 14027,
       "from": "1971-01-04",
-      "to": "2026-12-11"
+      "to": "2026-12-18"
     },
     "eurjpy": {
       "source": "fred-close-only",
-      "rows": 7007,
+      "rows": 7012,
       "from": "1999-01-04",
-      "to": "2026-12-11"
+      "to": "2026-12-18"
     },
     "gbpjpy": {
       "source": "fred-close-only",
-      "rows": 14022,
+      "rows": 14027,
       "from": "1971-01-04",
-      "to": "2026-12-11"
+      "to": "2026-12-18"
     },
     "audjpy": {
-      "source": "none",
-      "rows": 0,
-      "from": null,
-      "to": null
+      "source": "fred-close-only",
+      "rows": 14020,
+      "from": "1971-01-04",
+      "to": "2026-12-18"
     }
   },
   "rates": {
     "usd": {
       "series": "DFF",
-      "rows": 26468,
+      "rows": 26469,
       "from": "1954-07-01",
-      "to": "2026-12-17"
+      "to": "2026-12-18"
     },
     "jpy": {
       "series": "IRSTCI01JPM156N",
@@ -41,16 +41,22 @@
     },
     "eur": {
       "series": "ECBDFR",
-      "rows": 10214,
+      "rows": 10217,
       "from": "1999-01-01",
-      "to": "2026-12-18"
+      "to": "2026-12-21"
     },
     "gbp": {
-      "series": null
+      "series": "IUDSOIA",
+      "rows": 7572,
+      "from": "1997-01-02",
+      "to": "2026-12-17"
     },
     "aud": {
-      "series": null
+      "series": "IRSTCI01AUM156N",
+      "rows": 436,
+      "from": "1990-08-01",
+      "to": "2026-11-01"
     }
   },
-  "finishedAt": "2026-12-19T01:31:28.582Z"
+  "finishedAt": "2026-12-22T03:27:21.842Z"
 }
