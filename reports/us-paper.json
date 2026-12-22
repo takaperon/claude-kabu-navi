@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T04:22:49.802Z",
+  "updatedAt": "2026-12-22T22:49:39.669Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-22T04:22:45.529Z",
+    "chosenAt": "2026-12-22T22:49:35.401Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-21",
+  "lastDate": "2026-12-22",
   "capital": 1000000,
-  "equityYen": 971972,
-  "returnPct": -2.8,
-  "spyReturnPct": -2.7,
-  "idleInSpyPct": 90.1,
-  "idlePct": 90.1,
+  "equityYen": 970786,
+  "returnPct": -2.9,
+  "spyReturnPct": -3.1,
+  "idleInSpyPct": 89.8,
+  "idlePct": 89.8,
   "taxYen": 0,
   "trades": 0,
   "winRatePct": null,
@@ -27,11 +27,11 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 15,
-      "daysLeft": 5,
-      "unrealPct": -0.1,
+      "daysHeld": 16,
+      "daysLeft": 4,
+      "unrealPct": 2.1,
       "costYen": 96547,
-      "valueYen": 96478
+      "valueYen": 98619
     }
   ],
   "nextBuys": [],
@@ -101,12 +101,6 @@
       "name": "Nordson Corporation",
       "date": "2026-12-16",
       "rePct": 2
-    },
-    {
-      "t": "ORCL",
-      "name": "Oracle Corporation",
-      "date": "2026-12-15",
-      "rePct": 9.9
     }
   ],
   "recentClosed": [],
@@ -214,16 +208,20 @@
     {
       "date": "2026-12-21",
       "value": 971972
+    },
+    {
+      "date": "2026-12-22",
+      "value": 970786
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-22T04:22:46.745Z",
+    "chosenAt": "2026-12-22T22:49:36.484Z",
     "startDate": "2026-11-13",
     "capital": 1000000,
-    "equityYen": 1006912,
-    "returnPct": 0.7,
+    "equityYen": 1004323,
+    "returnPct": 0.4,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -368,6 +366,10 @@
       {
         "date": "2026-12-21",
         "value": 1006912
+      },
+      {
+        "date": "2026-12-22",
+        "value": 1004323
       }
     ]
   }
