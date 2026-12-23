@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-23T03:23:44.008Z",
+  "updatedAt": "2026-12-23T22:49:41.311Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-23T03:23:39.443Z",
+    "chosenAt": "2026-12-23T22:49:36.523Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-22",
+  "lastDate": "2026-12-23",
   "capital": 1000000,
-  "equityYen": 970786,
-  "returnPct": -2.9,
-  "spyReturnPct": -3.1,
+  "equityYen": 978401,
+  "returnPct": -2.2,
+  "spyReturnPct": -2.3,
   "idleInSpyPct": 89.8,
   "idlePct": 89.8,
   "taxYen": 0,
@@ -27,15 +27,27 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 16,
-      "daysLeft": 4,
-      "unrealPct": 2.1,
+      "daysHeld": 17,
+      "daysLeft": 3,
+      "unrealPct": 2.9,
       "costYen": 96547,
-      "valueYen": 98619
+      "valueYen": 99364
     }
   ],
   "nextBuys": [],
   "recentReactions": [
+    {
+      "t": "PAYX",
+      "name": "Paychex",
+      "date": "2026-12-23",
+      "rePct": 1.2
+    },
+    {
+      "t": "AFL",
+      "name": "Aflac",
+      "date": "2026-12-23",
+      "rePct": 0.2
+    },
     {
       "t": "CCL",
       "name": "Carnival Corporation",
@@ -95,12 +107,6 @@
       "name": "Lennar",
       "date": "2026-12-17",
       "rePct": -5.5
-    },
-    {
-      "t": "NDSN",
-      "name": "Nordson Corporation",
-      "date": "2026-12-16",
-      "rePct": 2
     }
   ],
   "recentClosed": [],
@@ -212,16 +218,20 @@
     {
       "date": "2026-12-22",
       "value": 970786
+    },
+    {
+      "date": "2026-12-23",
+      "value": 978401
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-23T03:23:40.687Z",
+    "chosenAt": "2026-12-23T22:49:37.556Z",
     "startDate": "2026-11-13",
     "capital": 1000000,
-    "equityYen": 1004323,
-    "returnPct": 0.4,
+    "equityYen": 1009668,
+    "returnPct": 1,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -370,6 +380,10 @@
       {
         "date": "2026-12-22",
         "value": 1004323
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1009668
       }
     ]
   }
