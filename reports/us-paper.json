@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T04:39:33.211Z",
+  "updatedAt": "2026-12-25T22:49:30.529Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-25T04:39:29.420Z",
+    "chosenAt": "2026-12-25T22:49:26.621Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-24",
+  "lastDate": "2026-12-25",
   "capital": 1000000,
   "equityYen": 988186,
   "returnPct": -1.2,
@@ -27,8 +27,8 @@
       "name": "HP Inc.",
       "reason": "決算の翌日に+11.5%（2026-11-25）",
       "entryDate": "2026-11-27",
-      "daysHeld": 18,
-      "daysLeft": 2,
+      "daysHeld": 19,
+      "daysLeft": 1,
       "unrealPct": 5.9,
       "costYen": 96547,
       "valueYen": 102219
@@ -59,42 +59,6 @@
       "name": "Darden Restaurants",
       "date": "2026-12-21",
       "rePct": -1.5
-    },
-    {
-      "t": "ACN",
-      "name": "Accenture",
-      "date": "2026-12-18",
-      "rePct": 3.8
-    },
-    {
-      "t": "FDS",
-      "name": "FactSet",
-      "date": "2026-12-18",
-      "rePct": 2.8
-    },
-    {
-      "t": "CTAS",
-      "name": "Cintas",
-      "date": "2026-12-18",
-      "rePct": -0.4
-    },
-    {
-      "t": "GIS",
-      "name": "General Mills",
-      "date": "2026-12-18",
-      "rePct": -2.8
-    },
-    {
-      "t": "MU",
-      "name": "Micron Technology",
-      "date": "2026-12-18",
-      "rePct": -6.2
-    },
-    {
-      "t": "NKE",
-      "name": "Nike, Inc.",
-      "date": "2026-12-18",
-      "rePct": -6.6
     }
   ],
   "recentClosed": [],
@@ -214,12 +178,16 @@
     {
       "date": "2026-12-24",
       "value": 988186
+    },
+    {
+      "date": "2026-12-25",
+      "value": 988186
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-25T04:39:30.640Z",
+    "chosenAt": "2026-12-25T22:49:27.577Z",
     "startDate": "2026-11-13",
     "capital": 1000000,
     "equityYen": 1015059,
@@ -379,6 +347,10 @@
       },
       {
         "date": "2026-12-24",
+        "value": 1015059
+      },
+      {
+        "date": "2026-12-25",
         "value": 1015059
       }
     ]
