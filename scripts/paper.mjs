@@ -69,7 +69,13 @@ const STRATS = {
   swing_div_dip: { name: '試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）', kinds: ['div_up'], hold: 5, dip: -0.01, trial: true },
   swing_div_dip_run: { name: '試験中：増配スイング・市場全体が直前5日で-1%以下の時だけ買う・5日目にプラスなら伸ばす（最高値から-8%で売る・最長20日）', kinds: ['div_up'], hold: 5, dip: -0.01, run: { trail: 0.08, max: 20 }, trial: true },
   swing_earn_dip: { name: '試験中：上方修正＋上向きスイング・市場全体が直前5日で-1%以下の時だけ買う（5日保有）', kinds: ['earn_up'], hold: 5, trend: true, dip: -0.01, trial: true },
+  // 2026-12-27 オーナーOK（週次研究 12/20 の提案）：reports/swingrules-jp.json の exits.earn.all.stop5_r20neg。上方修正＋上向きのスイングで、
+  // このやり方の直近20件の平均がマイナスの時だけ「引けで-5%以下なら次の朝の寄りで売る」。それ以外は今のルール（5日目の引け）。
+  // 100万円・10銘柄の試算 前半+72.8%／後半+50.7%（今のルール +67.8/+41.8%）、最大の減り 16.2/11.2%（18.0/15.5%）。直近の成績は pro.mjs が data/paper/recent-swing.json に書く（前日の引けまで）
+  swing_earn_stopc: { name: '試験中：上方修正＋上向きスイング・最近の成績がマイナスの時だけ-5%で損切り（5日保有）', kinds: ['earn_up'], hold: 5, trend: true, stopIf: { group: 'earn', stop: 0.05 }, trial: true },
 };
+const recentF = path.join(DATA, 'paper', 'recent-swing.json');
+const RECENT = fs.existsSync(recentF) ? JSON.parse(fs.readFileSync(recentF, 'utf8')) : null;
 const choiceF = path.join(DATA, 'paper', 'pro-choice.json');
 const PRO = fs.existsSync(choiceF) ? JSON.parse(fs.readFileSync(choiceF, 'utf8')) : null;
 const PRO_LABEL = { size: '引き上げ幅が大きい', withOther: '上方修正も同時', withDown: '同時に下方修正', nextYear: '本決算での来期予想', yield: '配当利回りが高い', react0: '発表日に上げた', run5: '直前5日', run20: '直前20日', ma25: '25日線との差', vol20: '値動きの荒さ', atr: '値幅', liq: '売買代金', crowd: '材料の多い日', mkt1: '前日の市場', mkt5: '市場の5日の動き', mktTrend: '市場が25日平均より' };
@@ -229,7 +235,7 @@ for (const T of newDates) {
         if (size < eq * 0.05) break;
       }
       st.cash -= size;
-      st.positions.push({ code: pd.code, kind: pd.kind, reason: pd.reason, entryDate: T, entryPx: p.o * (1 + SLIP), size, held: 0, shares: pd.shares });
+      st.positions.push({ code: pd.code, kind: pd.kind, reason: pd.reason, entryDate: T, entryPx: p.o * (1 + SLIP), size, held: 0, shares: pd.shares, ...(pd.stop ? { stop: pd.stop } : {}) });
     }
     st.pending = [];
     // 保有日数に達したら終値で売却
@@ -240,6 +246,19 @@ for (const T of newDates) {
       pos.held++;
       pos.lastPx = p.c;
       const rNow = (p.c * (1 - SLIP)) / pos.entryPx - 1;
+      // 2026-12-27〜 条件つきの損切り（cfg.stopIf）：買った時に「直近の成績がマイナス」なら pos.stop がつく。引けで買値から -stop 以下なら次の朝の寄りで売る（検証と同じ）
+      if (pos.stop && (pos.sellOpen || (pos.held < cfg.hold && p.c / pos.entryPx - 1 <= -pos.stop))) {
+        if (!pos.sellOpen) { pos.sellOpen = true; continue; }
+        const r = ((p.o > 0 ? p.o : p.c) * (1 - SLIP)) / pos.entryPx - 1;
+        st.cash += pos.size * (1 + r);
+        st.closed.push({ code: pos.code, name: nameOf(pos.code), reason: pos.reason + '／損切り', entryDate: pos.entryDate, exitDate: T, retPct: pct(r), profitYen: Math.round(pos.size * r) });
+        st.positions.splice(j, 1);
+        st.tax ??= {};
+        const y = yearOf(T), due = taxDueAt(st, T);
+        st.cash -= due - (st.tax[y] ?? 0);
+        st.tax[y] = due;
+        continue;
+      }
       // 2026-12-18〜 勝ちを伸ばす形（cfg.run）：5日目の引けでプラスなら売らずに持ち、引けが最高値（引け）から trail 下がったら次の朝の寄りで売る（最長 max 日）
       if (cfg.run) {
         let px0 = null;
@@ -413,7 +432,13 @@ for (const e of events) {
       if (e.kind === 'div_up') { const why = [f.rProfit ? '利益が伴う' : null, f.rStreak ? '去年も増配' : null, f.rNotBadPolicy === 0 ? '減益なのに増配' : null, f.rSectorOk === 0 ? '業種が弱い' : null].filter(Boolean); if (why.length) reason += `／理由：${why.join('・')}`; }
       score = sc * 10 + e.score;
     }
-    st.pending.push({ code: e.c, kind: e.kind, score, reason, signalDate: dates[k], late });
+    let stop = null;
+    if (cfg.stopIf) { // 直近20件の平均（前日の引けまでに売り終わった分）。分からない時は損切りなし＝今のルール
+      const r20 = RECENT?.groups?.[cfg.stopIf.group]?.r20;
+      if (Number.isFinite(r20) && r20 < 0) { stop = cfg.stopIf.stop; reason += `／直近20件の平均${pct(r20)}%→-${pct(stop)}%で損切り`; }
+      else reason += Number.isFinite(r20) ? `／直近20件の平均+${pct(r20)}%→損切りなし` : '／直近の成績が不明→損切りなし';
+    }
+    st.pending.push({ code: e.c, kind: e.kind, score, reason, signalDate: dates[k], late, ...(stop ? { stop } : {}) });
     found.push(sk);
   }
 }

@@ -1002,6 +1002,16 @@ try {
       recentOf.set(gk + '|' + t.i + '|' + t.e, { r10: last(10), r20: last(20), r50: last(50) });
     }
   }
+  // 2026-12-27〜 仮想売買の試験中 swing_earn_stopc 用：最新の日までに売り終わった取引の直近20件の平均（paper.mjs が次の回に読む）
+  {
+    const groups = {};
+    for (const [gk, g] of Object.entries(GROUPS)) {
+      const rs = P.filter(g.f).map((t) => ({ x: t.e + HOLD - 1, r: t.out.h5.ret })).filter((t) => t.x <= D - 1 && Number.isFinite(t.r)).sort((a, b) => a.x - b.x).map((t) => t.r);
+      groups[gk] = { n: rs.length, r20: rs.length >= 20 ? rs.slice(-20).reduce((s, x) => s + x, 0) / 20 : null };
+    }
+    fs.mkdirSync(path.join(DATA, 'paper'), { recursive: true });
+    fs.writeFileSync(path.join(DATA, 'paper', 'recent-swing.json'), JSON.stringify({ asOf: dates[D - 1], groups }));
+  }
   // 買う条件（true＝買う）。今のルールは all
   const F = {
     all: { name: '今のルール（全部買う）', f: () => true },
