@@ -97,22 +97,25 @@ for (const e of ev) {
 }
 const fin = (X) => Object.fromEntries(Object.entries(X).map(([k, w]) => [k, Object.fromEntries(Object.entries(w).map(([kk, v]) => [kk, { train: summ(v.train), test: summ(v.test) }]))]));
 // C) CPI（消費者物価）の発表日（2026-12-13〜）。出どころ：ALFRED の CPI リリース（rid=10）の公表日の一覧。
-//    一覧には季節調整の見直しの日も入るので、月ごとに一番遅い日を発表日とみなす。発表は米東部8:30（寄りの前）なので、反応は前日の引け→当日の引けに入る。
+//    一覧には季節調整の見直しの日も入るので、月ごとに取引日である一番遅い日を発表日とみなす。発表は米東部8:30（寄りの前）なので、反応は前日の引け→当日の引けに入る。
 //    結果（予想より高い・低い）はその日まで分からないので比べ方には使わない。買う前に分かる「利上げ局面か」だけで分ける。
 async function cpiDates() {
   try {
     const r = await fetch('https://alfred.stlouisfed.org/release/downloaddates?rid=10&ff=txt', { headers: { 'User-Agent': 'kabunavi-research' } });
     if (!r.ok) return { err: `HTTP ${r.status}` };
     const all = [...new Set((await r.text()).match(/\d{4}-\d{2}-\d{2}/g) ?? [])].sort();
-    const byMonth = new Map(); for (const d of all) { const m = d.slice(0, 7); if (!byMonth.has(m) || d > byMonth.get(m)) byMonth.set(m, d); }
-    return { all: all.length, lastRaw: all.slice(-4), dates: [...byMonth.values()].sort() };
+    return { all: all.length, lastRaw: all.slice(-4), raw: all };
   } catch (e) { return { err: String(e?.message ?? e).slice(0, 80) }; }
 }
 const cpi = await cpiDates();
-const cpiOut = { source: 'ALFRED release/downloaddates?rid=10', ok: !!cpi.dates, err: cpi.err ?? null, rawDates: cpi.all ?? 0, lastRaw: cpi.lastRaw ?? [] };
-if (cpi.dates) {
+const cpiOut = { source: 'ALFRED release/downloaddates?rid=10', ok: !!cpi.raw, err: cpi.err ?? null, rawDates: cpi.all ?? 0, lastRaw: cpi.lastRaw ?? [] };
+if (cpi.raw) {
   const cyc = (k, d) => { const ffNow = before(DFF, d), ffAgo = before(DFF, dates[k - 126]); return !(Number.isFinite(ffNow) && Number.isFinite(ffAgo)) ? '不明' : ffNow - ffAgo >= 0.25 ? '利上げ局面' : ffNow - ffAgo <= -0.25 ? '利下げ局面' : '据え置き局面'; };
-  const cm = []; for (const d of cpi.dates) { const k = di.get(d); if (k == null || k < 130 || k + 2 >= D) continue; cm.push({ d, k, cycle: cyc(k, d) }); }
+  // 月ごとに「取引日である一番遅い日」を発表日とする（2026-12-27：ALFRED の一覧に土曜の 2026-12-26 が入り、12/10 が消えていたため）
+  const pickM = new Map(); for (const d of cpi.raw) { if (!di.has(d)) continue; const m = d.slice(0, 7); if (!pickM.has(m) || d > pickM.get(m)) pickM.set(m, d); }
+  cpi.dates = [...pickM.values()].sort();
+  const cm = [];
+  for (const d of cpi.dates) { const k = di.get(d); if (k == null || k < 130 || k + 2 >= D) continue; cm.push({ d, k, cycle: cyc(k, d) }); }
   const CA = {}; const isC = new Set(cm.map((m) => m.k)); const isF = new Set(meet.map((m) => m.k));
   for (const m of cm) {
     const h = m.k < split ? 'train' : 'test';
