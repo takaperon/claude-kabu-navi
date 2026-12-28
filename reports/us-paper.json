@@ -1,39 +1,27 @@
 {
-  "updatedAt": "2026-12-28T02:09:30.728Z",
+  "updatedAt": "2026-12-28T22:49:28.845Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-28T02:09:26.588Z",
+    "chosenAt": "2026-12-28T22:49:24.873Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-25",
+  "lastDate": "2026-12-28",
   "capital": 1000000,
-  "equityYen": 988186,
-  "returnPct": -1.2,
-  "spyReturnPct": -1.6,
-  "idleInSpyPct": 89.7,
-  "idlePct": 89.7,
-  "taxYen": 0,
-  "trades": 0,
-  "winRatePct": null,
-  "avgRetPct": null,
-  "holdings": [
-    {
-      "t": "HPQ",
-      "name": "HP Inc.",
-      "reason": "決算の翌日に+11.5%（2026-11-25）",
-      "entryDate": "2026-11-27",
-      "daysHeld": 19,
-      "daysLeft": 1,
-      "unrealPct": 5.9,
-      "costYen": 96547,
-      "valueYen": 102219
-    }
-  ],
+  "equityYen": 984465,
+  "returnPct": -1.6,
+  "spyReturnPct": -1.8,
+  "idleInSpyPct": 100,
+  "idlePct": 100,
+  "taxYen": 1001,
+  "trades": 1,
+  "winRatePct": 100,
+  "avgRetPct": 5.1,
+  "holdings": [],
   "nextBuys": [],
   "recentReactions": [
     {
@@ -47,21 +35,19 @@
       "name": "Aflac",
       "date": "2026-12-23",
       "rePct": 0.2
-    },
-    {
-      "t": "CCL",
-      "name": "Carnival Corporation",
-      "date": "2026-12-21",
-      "rePct": -0.5
-    },
-    {
-      "t": "DRI",
-      "name": "Darden Restaurants",
-      "date": "2026-12-21",
-      "rePct": -1.5
     }
   ],
-  "recentClosed": [],
+  "recentClosed": [
+    {
+      "t": "HPQ",
+      "name": "HP Inc.",
+      "reason": "決算の翌日に+11.5%（2026-11-25）",
+      "entryDate": "2026-11-27",
+      "exitDate": "2026-12-28",
+      "retPct": 5.1,
+      "profitYen": 4927
+    }
+  ],
   "equityHistory": [
     {
       "date": "2026-11-13",
@@ -182,16 +168,20 @@
     {
       "date": "2026-12-25",
       "value": 988186
+    },
+    {
+      "date": "2026-12-28",
+      "value": 984465
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-28T02:09:27.779Z",
+    "chosenAt": "2026-12-28T22:49:25.943Z",
     "startDate": "2026-11-13",
     "capital": 1000000,
-    "equityYen": 1015059,
-    "returnPct": 1.5,
+    "equityYen": 1013523,
+    "returnPct": 1.4,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -352,6 +342,10 @@
       {
         "date": "2026-12-25",
         "value": 1015059
+      },
+      {
+        "date": "2026-12-28",
+        "value": 1013523
       }
     ]
   }
