@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T04:50:17.041Z",
+ "generatedAt": "2026-12-28T20:46:39.978Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -7,10 +7,10 @@
   ],
   "test": [
    "2024-12-03",
-   "2026-12-25"
+   "2026-12-28"
   ]
  },
- "vixDays": 9345,
+ "vixDays": 9346,
  "note": "今のルールの負けを、買う時点で分かる条件で分けた。区切りは前半の5分位。危ない場面＝前半・後半とも、負けの割合が全体+5ポイント以上・大負け（デイトレ-3%以下、5日-7%以下）の割合が全体の1.3倍以上・平均が全体より低い（デイトレ0.2%、5日0.4%）。shape：寄り→高値・安値・引けの平均、mktDuringPct＝持っている間の市場全体、vsMktPct＝市場全体との差、mktDownShare＝持っている間に市場全体が-2%以下だった割合、day1Pct＝買った日の寄り→引け、day2toEndPct＝買った日の引け→売る日の引け。滑り0.1%込みの損益。",
  "names": {
   "rProfit": "利益が伴う増配（1）",
@@ -60,12 +60,12 @@
      "sumPct": 751.47
     },
     "test": {
-     "n": 2391,
-     "lossPct": 48.14,
-     "bigLossPct": 16.19,
+     "n": 2392,
+     "lossPct": 48.12,
+     "bigLossPct": 16.18,
      "avgPct": 0.24,
      "medPct": 0.18,
-     "sumPct": 583.61
+     "sumPct": 585.48
     }
    },
    "losers": {
@@ -96,12 +96,12 @@
      "mktDownShare": 2.35
     },
     "test": {
-     "openToHighPct": 4.53,
+     "openToHighPct": 4.52,
      "openToLowPct": -1.34,
      "openToClosePct": 3.13,
      "mktDuringPct": 0.16,
      "vsMktPct": 2.98,
-     "mktDownShare": 3.47
+     "mktDownShare": 3.46
     }
    },
    "danger": [],
@@ -115,12 +115,12 @@
      "sumPct": 751.47
     },
     "test": {
-     "n": 2391,
-     "lossPct": 48.14,
-     "bigLossPct": 16.19,
+     "n": 2392,
+     "lossPct": 48.12,
+     "bigLossPct": 16.18,
      "avgPct": 0.24,
      "medPct": 0.18,
-     "sumPct": 583.61
+     "sumPct": 585.48
     },
     "skippedTrain": {
      "n": 0
@@ -140,12 +140,12 @@
       "sumPct": 751.47
      },
      "test": {
-      "n": 2391,
-      "lossPct": 48.14,
-      "bigLossPct": 16.19,
+      "n": 2392,
+      "lossPct": 48.12,
+      "bigLossPct": 16.18,
       "avgPct": 0.24,
       "medPct": 0.18,
-      "sumPct": 583.61
+      "sumPct": 585.48
      }
     },
     "1": {
@@ -300,12 +300,12 @@
        "sumPct": 198.6
       },
       "test": {
-       "n": 496,
-       "lossPct": 43.15,
-       "bigLossPct": 10.89,
+       "n": 497,
+       "lossPct": 43.06,
+       "bigLossPct": 10.87,
        "avgPct": 0.6,
        "medPct": 0.45,
-       "sumPct": 297.16
+       "sumPct": 299.03
       },
       "shapeTrain": {
        "openToHighPct": 2.56,
@@ -321,7 +321,7 @@
        "openToClosePct": 0.8,
        "mktDuringPct": 0.02,
        "vsMktPct": 0.78,
-       "mktDownShare": 4.64
+       "mktDownShare": 4.63
       }
      },
      {
@@ -524,12 +524,12 @@
        "sumPct": 153.06
       },
       "test": {
-       "n": 372,
-       "lossPct": 50.54,
-       "bigLossPct": 16.67,
+       "n": 373,
+       "lossPct": 50.4,
+       "bigLossPct": 16.62,
        "avgPct": 0.16,
        "medPct": -0.05,
-       "sumPct": 58.29
+       "sumPct": 60.16
       },
       "shapeTrain": {
        "openToHighPct": 3.21,
@@ -540,12 +540,12 @@
        "mktDownShare": 4.14
       },
       "shapeTest": {
-       "openToHighPct": 3.23,
+       "openToHighPct": 3.22,
        "openToLowPct": -2.72,
        "openToClosePct": 0.36,
        "mktDuringPct": 0.04,
        "vsMktPct": 0.32,
-       "mktDownShare": 4.3
+       "mktDownShare": 4.29
       }
      }
     ],
@@ -711,12 +711,12 @@
        "sumPct": 277.73
       },
       "test": {
-       "n": 630,
-       "lossPct": 46.67,
-       "bigLossPct": 14.44,
+       "n": 631,
+       "lossPct": 46.59,
+       "bigLossPct": 14.42,
        "avgPct": 0.4,
        "medPct": 0.29,
-       "sumPct": 253.19
+       "sumPct": 255.06
       },
       "shapeTrain": {
        "openToHighPct": 3.11,
@@ -729,9 +729,9 @@
       "shapeTest": {
        "openToHighPct": 3.24,
        "openToLowPct": -2.53,
-       "openToClosePct": 0.6,
+       "openToClosePct": 0.61,
        "mktDuringPct": 0.11,
-       "vsMktPct": 0.49,
+       "vsMktPct": 0.5,
        "mktDownShare": 4.44
       }
      }
@@ -898,12 +898,12 @@
        "sumPct": 288.26
       },
       "test": {
-       "n": 748,
-       "lossPct": 50.94,
-       "bigLossPct": 18.58,
+       "n": 749,
+       "lossPct": 50.87,
+       "bigLossPct": 18.56,
        "avgPct": 0.11,
-       "medPct": -0.07,
-       "sumPct": 83.61
+       "medPct": -0.06,
+       "sumPct": 85.48
       },
       "shapeTrain": {
        "openToHighPct": 3.15,
@@ -1048,12 +1048,12 @@
        "sumPct": 343.56
       },
       "test": {
-       "n": 396,
-       "lossPct": 42.68,
-       "bigLossPct": 14.14,
-       "avgPct": 0.48,
-       "medPct": 0.43,
-       "sumPct": 191.91
+       "n": 397,
+       "lossPct": 42.57,
+       "bigLossPct": 14.11,
+       "avgPct": 0.49,
+       "medPct": 0.46,
+       "sumPct": 193.78
       },
       "shapeTrain": {
        "openToHighPct": 3.01,
@@ -1067,9 +1067,9 @@
        "openToHighPct": 2.92,
        "openToLowPct": -2.25,
        "openToClosePct": 0.69,
-       "mktDuringPct": 0.07,
+       "mktDuringPct": 0.08,
        "vsMktPct": 0.61,
-       "mktDownShare": 4.29
+       "mktDownShare": 4.28
       }
      },
      {
@@ -1272,12 +1272,12 @@
        "sumPct": 243.86
       },
       "test": {
-       "n": 709,
-       "lossPct": 51.48,
-       "bigLossPct": 17.63,
-       "avgPct": 0.07,
+       "n": 710,
+       "lossPct": 51.41,
+       "bigLossPct": 17.61,
+       "avgPct": 0.08,
        "medPct": -0.09,
-       "sumPct": 51.98
+       "sumPct": 53.85
       },
       "shapeTrain": {
        "openToHighPct": 3.22,
@@ -1290,10 +1290,10 @@
       "shapeTest": {
        "openToHighPct": 3.15,
        "openToLowPct": -2.79,
-       "openToClosePct": 0.27,
+       "openToClosePct": 0.28,
        "mktDuringPct": 0.05,
        "vsMktPct": 0.22,
-       "mktDownShare": 4.8
+       "mktDownShare": 4.79
       }
      }
     ],
@@ -1385,12 +1385,12 @@
        "sumPct": 98.49
       },
       "test": {
-       "n": 357,
-       "lossPct": 45.1,
-       "bigLossPct": 12.61,
+       "n": 358,
+       "lossPct": 44.97,
+       "bigLossPct": 12.57,
        "avgPct": 0.55,
        "medPct": 0.36,
-       "sumPct": 195.29
+       "sumPct": 197.16
       },
       "shapeTrain": {
        "openToHighPct": 2.83,
@@ -1402,11 +1402,11 @@
       },
       "shapeTest": {
        "openToHighPct": 2.83,
-       "openToLowPct": -2.2,
+       "openToLowPct": -2.19,
        "openToClosePct": 0.75,
        "mktDuringPct": -0.04,
        "vsMktPct": 0.79,
-       "mktDownShare": 6.44
+       "mktDownShare": 6.42
       }
      },
      {
@@ -1572,12 +1572,12 @@
        "sumPct": 33.8
       },
       "test": {
-       "n": 394,
-       "lossPct": 47.46,
-       "bigLossPct": 14.21,
+       "n": 395,
+       "lossPct": 47.34,
+       "bigLossPct": 14.18,
        "avgPct": 0.36,
        "medPct": 0.22,
-       "sumPct": 142.11
+       "sumPct": 143.98
       },
       "shapeTrain": {
        "openToHighPct": 2.58,
@@ -1590,10 +1590,10 @@
       "shapeTest": {
        "openToHighPct": 2.73,
        "openToLowPct": -2.25,
-       "openToClosePct": 0.56,
+       "openToClosePct": 0.57,
        "mktDuringPct": 0,
        "vsMktPct": 0.57,
-       "mktDownShare": 4.06
+       "mktDownShare": 4.05
       }
      },
      {
@@ -1722,12 +1722,12 @@
        "sumPct": 293.42
       },
       "test": {
-       "n": 463,
-       "lossPct": 49.68,
-       "bigLossPct": 13.82,
+       "n": 464,
+       "lossPct": 49.57,
+       "bigLossPct": 13.79,
        "avgPct": 0.28,
        "medPct": 0.03,
-       "sumPct": 128.81
+       "sumPct": 130.68
       },
       "shapeTrain": {
        "openToHighPct": 3.09,
@@ -1738,12 +1738,12 @@
        "mktDownShare": 3.59
       },
       "shapeTest": {
-       "openToHighPct": 2.91,
-       "openToLowPct": -2.48,
+       "openToHighPct": 2.9,
+       "openToLowPct": -2.47,
        "openToClosePct": 0.48,
        "mktDuringPct": -0.01,
        "vsMktPct": 0.49,
-       "mktDownShare": 3.67
+       "mktDownShare": 3.66
       }
      },
      {
@@ -1872,12 +1872,12 @@
        "sumPct": 51.68
       },
       "test": {
-       "n": 377,
-       "lossPct": 48.54,
-       "bigLossPct": 14.85,
+       "n": 378,
+       "lossPct": 48.41,
+       "bigLossPct": 14.81,
        "avgPct": 0.11,
        "medPct": 0.23,
-       "sumPct": 41.29
+       "sumPct": 43.16
       },
       "shapeTrain": {
        "openToHighPct": 2.83,
@@ -1888,12 +1888,12 @@
        "mktDownShare": 4.66
       },
       "shapeTest": {
-       "openToHighPct": 2.69,
-       "openToLowPct": -2.47,
+       "openToHighPct": 2.68,
+       "openToLowPct": -2.46,
        "openToClosePct": 0.31,
        "mktDuringPct": -0.02,
-       "vsMktPct": 0.33,
-       "mktDownShare": 9.02
+       "vsMktPct": 0.34,
+       "mktDownShare": 8.99
       }
      },
      {
@@ -2096,12 +2096,12 @@
        "sumPct": 140.22
       },
       "test": {
-       "n": 621,
-       "lossPct": 48.31,
-       "bigLossPct": 16.91,
+       "n": 622,
+       "lossPct": 48.23,
+       "bigLossPct": 16.88,
        "avgPct": 0.17,
-       "medPct": 0.18,
-       "sumPct": 106.16
+       "medPct": 0.19,
+       "sumPct": 108.03
       },
       "shapeTrain": {
        "openToHighPct": 2.77,
@@ -2394,12 +2394,12 @@
        "sumPct": 88.51
       },
       "test": {
-       "n": 1090,
-       "lossPct": 49.82,
-       "bigLossPct": 17.52,
-       "avgPct": 0.11,
-       "medPct": 0.02,
-       "sumPct": 125.26
+       "n": 1091,
+       "lossPct": 49.77,
+       "bigLossPct": 17.51,
+       "avgPct": 0.12,
+       "medPct": 0.03,
+       "sumPct": 127.13
       },
       "shapeTrain": {
        "openToHighPct": 2.83,
@@ -2581,12 +2581,12 @@
        "sumPct": 74.36
       },
       "test": {
-       "n": 882,
-       "lossPct": 49.55,
-       "bigLossPct": 15.19,
+       "n": 883,
+       "lossPct": 49.49,
+       "bigLossPct": 15.18,
        "avgPct": 0.11,
        "medPct": 0.04,
-       "sumPct": 95.19
+       "sumPct": 97.06
       },
       "shapeTrain": {
        "openToHighPct": 2.72,
@@ -2602,7 +2602,7 @@
        "openToClosePct": 0.31,
        "mktDuringPct": 0.15,
        "vsMktPct": 0.16,
-       "mktDownShare": 5.67
+       "mktDownShare": 5.66
       }
      }
     ],
@@ -2639,7 +2639,7 @@
        "openToHighPct": 2.92,
        "openToLowPct": -2.74,
        "openToClosePct": 0.4,
-       "mktDuringPct": -0.97,
+       "mktDuringPct": -0.98,
        "vsMktPct": 1.38,
        "mktDownShare": 22.28
       }
@@ -2731,12 +2731,12 @@
        "sumPct": -12.58
       },
       "test": {
-       "n": 695,
-       "lossPct": 47.05,
-       "bigLossPct": 16.26,
+       "n": 696,
+       "lossPct": 46.98,
+       "bigLossPct": 16.24,
        "avgPct": 0.39,
        "medPct": 0.24,
-       "sumPct": 269.2
+       "sumPct": 271.07
       },
       "shapeTrain": {
        "openToHighPct": 2.66,
@@ -2748,11 +2748,11 @@
       },
       "shapeTest": {
        "openToHighPct": 3.16,
-       "openToLowPct": -2.49,
+       "openToLowPct": -2.48,
        "openToClosePct": 0.59,
        "mktDuringPct": 0.27,
-       "vsMktPct": 0.31,
-       "mktDownShare": 0.58
+       "vsMktPct": 0.32,
+       "mktDownShare": 0.57
       }
      },
      {
@@ -2844,12 +2844,12 @@
        "sumPct": 168.93
       },
       "test": {
-       "n": 524,
-       "lossPct": 47.71,
-       "bigLossPct": 11.45,
+       "n": 525,
+       "lossPct": 47.62,
+       "bigLossPct": 11.43,
        "avgPct": 0.21,
-       "medPct": 0.23,
-       "sumPct": 108.19
+       "medPct": 0.24,
+       "sumPct": 110.06
       },
       "shapeTrain": {
        "openToHighPct": 2.41,
@@ -3068,12 +3068,12 @@
        "sumPct": 110.35
       },
       "test": {
-       "n": 479,
-       "lossPct": 51.15,
-       "bigLossPct": 18.58,
+       "n": 480,
+       "lossPct": 51.04,
+       "bigLossPct": 18.54,
        "avgPct": 0.02,
-       "medPct": -0.08,
-       "sumPct": 7.49
+       "medPct": -0.07,
+       "sumPct": 9.36
       },
       "shapeTrain": {
        "openToHighPct": 2.87,
@@ -3084,8 +3084,8 @@
        "mktDownShare": 0.2
       },
       "shapeTest": {
-       "openToHighPct": 3.05,
-       "openToLowPct": -2.72,
+       "openToHighPct": 3.04,
+       "openToLowPct": -2.71,
        "openToClosePct": 0.22,
        "mktDuringPct": -0.11,
        "vsMktPct": 0.33,
@@ -3181,12 +3181,12 @@
        "sumPct": 247.65
       },
       "test": {
-       "n": 352,
-       "lossPct": 45.74,
-       "bigLossPct": 14.2,
-       "avgPct": 0.46,
+       "n": 353,
+       "lossPct": 45.61,
+       "bigLossPct": 14.16,
+       "avgPct": 0.47,
        "medPct": 0.24,
-       "sumPct": 162.76
+       "sumPct": 164.63
       },
       "shapeTrain": {
        "openToHighPct": 3.06,
@@ -3198,11 +3198,11 @@
       },
       "shapeTest": {
        "openToHighPct": 3.1,
-       "openToLowPct": -2.58,
-       "openToClosePct": 0.66,
+       "openToLowPct": -2.57,
+       "openToClosePct": 0.67,
        "mktDuringPct": -0.06,
        "vsMktPct": 0.73,
-       "mktDownShare": 5.68
+       "mktDownShare": 5.67
       }
      },
      {
@@ -3368,12 +3368,12 @@
        "sumPct": 93.83
       },
       "test": {
-       "n": 311,
-       "lossPct": 42.77,
-       "bigLossPct": 17.04,
-       "avgPct": 0.58,
+       "n": 312,
+       "lossPct": 42.63,
+       "bigLossPct": 16.99,
+       "avgPct": 0.59,
        "medPct": 0.58,
-       "sumPct": 181.08
+       "sumPct": 182.96
       },
       "shapeTrain": {
        "openToHighPct": 2.85,
@@ -3386,10 +3386,10 @@
       "shapeTest": {
        "openToHighPct": 3.51,
        "openToLowPct": -2.49,
-       "openToClosePct": 0.78,
+       "openToClosePct": 0.79,
        "mktDuringPct": 0.12,
-       "vsMktPct": 0.66,
-       "mktDownShare": 1.29
+       "vsMktPct": 0.67,
+       "mktDownShare": 1.28
       }
      },
      {
@@ -3555,12 +3555,12 @@
        "sumPct": 70.32
       },
       "test": {
-       "n": 485,
-       "lossPct": 49.07,
-       "bigLossPct": 14.85,
+       "n": 486,
+       "lossPct": 48.97,
+       "bigLossPct": 14.81,
        "avgPct": 0.2,
        "medPct": 0.1,
-       "sumPct": 95.39
+       "sumPct": 97.26
       },
       "shapeTrain": {
        "openToHighPct": 2.49,
@@ -3742,12 +3742,12 @@
        "sumPct": 51.27
       },
       "test": {
-       "n": 328,
-       "lossPct": 48.78,
-       "bigLossPct": 13.41,
-       "avgPct": 0.37,
+       "n": 321,
+       "lossPct": 48.6,
+       "bigLossPct": 13.08,
+       "avgPct": 0.39,
        "medPct": 0.23,
-       "sumPct": 122.49
+       "sumPct": 124.45
       },
       "shapeTrain": {
        "openToHighPct": 2.68,
@@ -3758,12 +3758,12 @@
        "mktDownShare": 1.59
       },
       "shapeTest": {
-       "openToHighPct": 2.97,
-       "openToLowPct": -2.42,
-       "openToClosePct": 0.57,
-       "mktDuringPct": 0.21,
-       "vsMktPct": 0.37,
-       "mktDownShare": 1.83
+       "openToHighPct": 2.96,
+       "openToLowPct": -2.4,
+       "openToClosePct": 0.59,
+       "mktDuringPct": 0.2,
+       "vsMktPct": 0.39,
+       "mktDownShare": 1.87
       }
      },
      {
@@ -3779,12 +3779,12 @@
        "sumPct": 152.8
       },
       "test": {
-       "n": 286,
-       "lossPct": 48.25,
-       "bigLossPct": 13.64,
-       "avgPct": 0.41,
-       "medPct": 0.21,
-       "sumPct": 116.89
+       "n": 293,
+       "lossPct": 48.46,
+       "bigLossPct": 13.99,
+       "avgPct": 0.39,
+       "medPct": 0.2,
+       "sumPct": 114.93
       },
       "shapeTrain": {
        "openToHighPct": 2.94,
@@ -3795,12 +3795,12 @@
        "mktDownShare": 2.4
       },
       "shapeTest": {
-       "openToHighPct": 2.9,
-       "openToLowPct": -2.4,
-       "openToClosePct": 0.61,
-       "mktDuringPct": -0.14,
-       "vsMktPct": 0.75,
-       "mktDownShare": 5.59
+       "openToHighPct": 2.91,
+       "openToLowPct": -2.43,
+       "openToClosePct": 0.59,
+       "mktDuringPct": -0.12,
+       "vsMktPct": 0.71,
+       "mktDownShare": 5.46
       }
      },
      {
@@ -3816,12 +3816,12 @@
        "sumPct": 161.56
       },
       "test": {
-       "n": 367,
-       "lossPct": 42.23,
-       "bigLossPct": 12.81,
+       "n": 368,
+       "lossPct": 42.12,
+       "bigLossPct": 12.77,
        "avgPct": 0.66,
-       "medPct": 0.5,
-       "sumPct": 242.75
+       "medPct": 0.52,
+       "sumPct": 244.62
       },
       "shapeTrain": {
        "openToHighPct": 2.96,
@@ -3832,12 +3832,12 @@
        "mktDownShare": 3.76
       },
       "shapeTest": {
-       "openToHighPct": 3.27,
-       "openToLowPct": -2.4,
-       "openToClosePct": 0.86,
+       "openToHighPct": 3.26,
+       "openToLowPct": -2.39,
+       "openToClosePct": 0.87,
        "mktDuringPct": 0.07,
        "vsMktPct": 0.79,
-       "mktDownShare": 3.81
+       "mktDownShare": 3.8
       }
      },
      {
@@ -3929,12 +3929,12 @@
        "sumPct": 421.21
       },
       "test": {
-       "n": 902,
-       "lossPct": 45.12,
-       "bigLossPct": 12.86,
+       "n": 903,
+       "lossPct": 45.07,
+       "bigLossPct": 12.85,
        "avgPct": 0.32,
-       "medPct": 0.27,
-       "sumPct": 288.66
+       "medPct": 0.28,
+       "sumPct": 290.53
       },
       "shapeTrain": {
        "openToHighPct": 2.74,
@@ -3946,11 +3946,11 @@
       },
       "shapeTest": {
        "openToHighPct": 2.77,
-       "openToLowPct": -2.19,
+       "openToLowPct": -2.18,
        "openToClosePct": 0.52,
        "mktDuringPct": 0.1,
        "vsMktPct": 0.42,
-       "mktDownShare": 3.33
+       "mktDownShare": 3.32
       }
      }
     ],
@@ -3968,12 +3968,12 @@
        "sumPct": 160.39
       },
       "test": {
-       "n": 690,
-       "lossPct": 46.23,
-       "bigLossPct": 16.23,
-       "avgPct": 0.26,
-       "medPct": 0.26,
-       "sumPct": 181.84
+       "n": 691,
+       "lossPct": 46.16,
+       "bigLossPct": 16.21,
+       "avgPct": 0.27,
+       "medPct": 0.29,
+       "sumPct": 183.71
       },
       "shapeTrain": {
        "openToHighPct": 2.87,
@@ -3986,7 +3986,7 @@
       "shapeTest": {
        "openToHighPct": 3.04,
        "openToLowPct": -2.46,
-       "openToClosePct": 0.46,
+       "openToClosePct": 0.47,
        "mktDuringPct": 0.08,
        "vsMktPct": 0.39,
        "mktDownShare": 1.74
@@ -4527,12 +4527,12 @@
        "sumPct": 522.96
       },
       "test": {
-       "n": 1911,
-       "lossPct": 47.41,
-       "bigLossPct": 15.7,
-       "avgPct": 0.25,
+       "n": 1912,
+       "lossPct": 47.38,
+       "bigLossPct": 15.69,
+       "avgPct": 0.26,
        "medPct": 0.24,
-       "sumPct": 486.28
+       "sumPct": 488.15
       },
       "shapeTrain": {
        "openToHighPct": 2.81,
@@ -4603,12 +4603,12 @@
        "sumPct": 754.03
       },
       "test": {
-       "n": 2367,
-       "lossPct": 48.04,
-       "bigLossPct": 16.31,
+       "n": 2368,
+       "lossPct": 48.02,
+       "bigLossPct": 16.3,
        "avgPct": 0.24,
-       "medPct": 0.18,
-       "sumPct": 573.73
+       "medPct": 0.19,
+       "sumPct": 575.6
       },
       "shapeTrain": {
        "openToHighPct": 2.89,
@@ -4624,7 +4624,7 @@
        "openToClosePct": 0.44,
        "mktDuringPct": 0.06,
        "vsMktPct": 0.38,
-       "mktDownShare": 4.06
+       "mktDownShare": 4.05
       }
      }
     ],
@@ -4642,12 +4642,12 @@
        "sumPct": 377.51
       },
       "test": {
-       "n": 1216,
-       "lossPct": 45.89,
-       "bigLossPct": 13.32,
-       "avgPct": 0.45,
+       "n": 1217,
+       "lossPct": 45.85,
+       "bigLossPct": 13.31,
+       "avgPct": 0.46,
        "medPct": 0.33,
-       "sumPct": 552.92
+       "sumPct": 554.79
       },
       "shapeTrain": {
        "openToHighPct": 2.83,
@@ -4662,7 +4662,7 @@
        "openToLowPct": -2.42,
        "openToClosePct": 0.66,
        "mktDuringPct": 0.07,
-       "vsMktPct": 0.58,
+       "vsMktPct": 0.59,
        "mktDownShare": 4.52
       }
      },
@@ -4718,12 +4718,12 @@
        "sumPct": 282.49
       },
       "test": {
-       "n": 927,
-       "lossPct": 46.49,
-       "bigLossPct": 11.54,
-       "avgPct": 0.2,
+       "n": 928,
+       "lossPct": 46.44,
+       "bigLossPct": 11.53,
+       "avgPct": 0.21,
        "medPct": 0.24,
-       "sumPct": 189.77
+       "sumPct": 191.64
       },
       "shapeTrain": {
        "openToHighPct": 2.59,
@@ -4739,7 +4739,7 @@
        "openToClosePct": 0.41,
        "mktDuringPct": 0.05,
        "vsMktPct": 0.36,
-       "mktDownShare": 3.78
+       "mktDownShare": 3.77
       }
      },
      {
@@ -4831,12 +4831,12 @@
        "sumPct": 238.64
       },
       "test": {
-       "n": 1656,
-       "lossPct": 47.1,
-       "bigLossPct": 15.34,
+       "n": 1657,
+       "lossPct": 47.07,
+       "bigLossPct": 15.33,
        "avgPct": 0.33,
        "medPct": 0.24,
-       "sumPct": 540.82
+       "sumPct": 542.7
       },
       "shapeTrain": {
        "openToHighPct": 2.89,
@@ -4848,11 +4848,11 @@
       },
       "shapeTest": {
        "openToHighPct": 2.94,
-       "openToLowPct": -2.41,
+       "openToLowPct": -2.4,
        "openToClosePct": 0.53,
        "mktDuringPct": 0.06,
        "vsMktPct": 0.47,
-       "mktDownShare": 3.99
+       "mktDownShare": 3.98
       }
      }
     ],
@@ -4907,12 +4907,12 @@
        "sumPct": 684.47
       },
       "test": {
-       "n": 2015,
-       "lossPct": 47.1,
-       "bigLossPct": 16.08,
+       "n": 2016,
+       "lossPct": 47.07,
+       "bigLossPct": 16.07,
        "avgPct": 0.32,
        "medPct": 0.27,
-       "sumPct": 652.36
+       "sumPct": 654.23
       },
       "shapeTrain": {
        "openToHighPct": 2.93,
@@ -4925,7 +4925,7 @@
       "shapeTest": {
        "openToHighPct": 3.07,
        "openToLowPct": -2.53,
-       "openToClosePct": 0.52,
+       "openToClosePct": 0.53,
        "mktDuringPct": 0.08,
        "vsMktPct": 0.44,
        "mktDownShare": 4.07
@@ -4983,12 +4983,12 @@
        "sumPct": 733.68
       },
       "test": {
-       "n": 2275,
-       "lossPct": 47.65,
-       "bigLossPct": 16.09,
+       "n": 2276,
+       "lossPct": 47.63,
+       "bigLossPct": 16.08,
        "avgPct": 0.27,
        "medPct": 0.23,
-       "sumPct": 615.92
+       "sumPct": 617.79
       },
       "shapeTrain": {
        "openToHighPct": 2.88,
@@ -5059,12 +5059,12 @@
        "sumPct": 759.52
       },
       "test": {
-       "n": 1986,
-       "lossPct": 47.13,
-       "bigLossPct": 15.41,
+       "n": 1987,
+       "lossPct": 47.11,
+       "bigLossPct": 15.4,
        "avgPct": 0.32,
        "medPct": 0.24,
-       "sumPct": 632.97
+       "sumPct": 634.84
       },
       "shapeTrain": {
        "openToHighPct": 2.87,
@@ -5075,12 +5075,12 @@
        "mktDownShare": 3.07
       },
       "shapeTest": {
-       "openToHighPct": 3.02,
-       "openToLowPct": -2.52,
+       "openToHighPct": 3.01,
+       "openToLowPct": -2.51,
        "openToClosePct": 0.52,
        "mktDuringPct": 0.08,
        "vsMktPct": 0.44,
-       "mktDownShare": 3.83
+       "mktDownShare": 3.82
       }
      }
     ]
@@ -5102,12 +5102,12 @@
       "sumPct": 751.47
      },
      "test": {
-      "n": 2391,
-      "lossPct": 48.14,
-      "bigLossPct": 16.19,
+      "n": 2392,
+      "lossPct": 48.12,
+      "bigLossPct": 16.18,
       "avgPct": 0.24,
       "medPct": 0.18,
-      "sumPct": 583.61
+      "sumPct": 585.48
      }
     },
     "rows": [
@@ -5123,12 +5123,12 @@
         "sumPct": 737.87
        },
        "test": {
-        "n": 2028,
-        "lossPct": 46.4,
-        "bigLossPct": 13.86,
+        "n": 2029,
+        "lossPct": 46.38,
+        "bigLossPct": 13.85,
         "avgPct": 0.39,
-        "medPct": 0.29,
-        "sumPct": 782.52
+        "medPct": 0.3,
+        "sumPct": 784.39
        }
       },
       "skipped": {
@@ -5250,20 +5250,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 1164,
-         "lossPct": 47.25,
-         "bigLossPct": 15.81,
+         "n": 1165,
+         "lossPct": 47.21,
+         "bigLossPct": 15.79,
          "avgPct": 0.3,
-         "medPct": 0.26,
-         "sumPct": 348.85
+         "medPct": 0.28,
+         "sumPct": 350.72
         }
        }
       }
@@ -5280,12 +5280,12 @@
         "sumPct": 546.01
        },
        "test": {
-        "n": 1679,
-        "lossPct": 45.5,
-        "bigLossPct": 12.81,
+        "n": 1680,
+        "lossPct": 45.48,
+        "bigLossPct": 12.8,
         "avgPct": 0.37,
         "medPct": 0.32,
-        "sumPct": 615.85
+        "sumPct": 617.72
        }
       },
       "skipped": {
@@ -5402,20 +5402,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 858,
-         "lossPct": 45.22,
-         "bigLossPct": 13.99,
+         "n": 859,
+         "lossPct": 45.17,
+         "bigLossPct": 13.97,
          "avgPct": 0.38,
          "medPct": 0.36,
-         "sumPct": 323.47
+         "sumPct": 325.34
         }
        }
       }
@@ -5432,12 +5432,12 @@
         "sumPct": 685.77
        },
        "test": {
-        "n": 1893,
-        "lossPct": 47.07,
-        "bigLossPct": 14.74,
+        "n": 1894,
+        "lossPct": 47.04,
+        "bigLossPct": 14.73,
         "avgPct": 0.3,
         "medPct": 0.27,
-        "sumPct": 570.94
+        "sumPct": 572.81
        }
       },
       "skipped": {
@@ -5559,20 +5559,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 1059,
-         "lossPct": 48.16,
-         "bigLossPct": 16.62,
+         "n": 1060,
+         "lossPct": 48.11,
+         "bigLossPct": 16.6,
          "avgPct": 0.2,
-         "medPct": 0.2,
-         "sumPct": 208.63
+         "medPct": 0.21,
+         "sumPct": 210.51
         }
        }
       }
@@ -5589,12 +5589,12 @@
         "sumPct": 595.23
        },
        "test": {
-        "n": 1869,
-        "lossPct": 47.03,
-        "bigLossPct": 15.25,
+        "n": 1870,
+        "lossPct": 47.01,
+        "bigLossPct": 15.24,
         "avgPct": 0.26,
         "medPct": 0.24,
-        "sumPct": 492.06
+        "sumPct": 493.93
        }
       },
       "skipped": {
@@ -5716,20 +5716,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 1058,
-         "lossPct": 47.26,
-         "bigLossPct": 17.11,
+         "n": 1059,
+         "lossPct": 47.21,
+         "bigLossPct": 17.09,
          "avgPct": 0.21,
-         "medPct": 0.25,
-         "sumPct": 219.42
+         "medPct": 0.26,
+         "sumPct": 221.29
         }
        }
       }
@@ -5746,12 +5746,12 @@
         "sumPct": 665.32
        },
        "test": {
-        "n": 1640,
-        "lossPct": 45.67,
-        "bigLossPct": 12.99,
+        "n": 1641,
+        "lossPct": 45.64,
+        "bigLossPct": 12.98,
         "avgPct": 0.41,
         "medPct": 0.34,
-        "sumPct": 677.28
+        "sumPct": 679.16
        }
       },
       "skipped": {
@@ -5873,20 +5873,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 917,
-         "lossPct": 46.67,
-         "bigLossPct": 14.5,
+         "n": 918,
+         "lossPct": 46.62,
+         "bigLossPct": 14.49,
          "avgPct": 0.35,
          "medPct": 0.31,
-         "sumPct": 316.84
+         "sumPct": 318.71
         }
        }
       }
@@ -5903,12 +5903,12 @@
         "sumPct": 493.18
        },
        "test": {
-        "n": 1213,
-        "lossPct": 44.02,
-        "bigLossPct": 11.46,
+        "n": 1214,
+        "lossPct": 43.99,
+        "bigLossPct": 11.45,
         "avgPct": 0.46,
         "medPct": 0.39,
-        "sumPct": 560.21
+        "sumPct": 562.08
        }
       },
       "skipped": {
@@ -6030,20 +6030,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 673,
-         "lossPct": 44.43,
-         "bigLossPct": 12.93,
-         "avgPct": 0.43,
-         "medPct": 0.39,
-         "sumPct": 291.91
+         "n": 674,
+         "lossPct": 44.36,
+         "bigLossPct": 12.91,
+         "avgPct": 0.44,
+         "medPct": 0.4,
+         "sumPct": 293.78
         }
        }
       }
@@ -6060,12 +6060,12 @@
         "sumPct": 438.57
        },
        "test": {
-        "n": 948,
-        "lossPct": 42.3,
-        "bigLossPct": 9.7,
+        "n": 949,
+        "lossPct": 42.26,
+        "bigLossPct": 9.69,
         "avgPct": 0.54,
         "medPct": 0.47,
-        "sumPct": 512.96
+        "sumPct": 514.83
        }
       },
       "skipped": {
@@ -6182,20 +6182,20 @@
        },
        "2026": {
         "base": {
-         "n": 1361,
-         "lossPct": 49.01,
-         "bigLossPct": 18.15,
+         "n": 1362,
+         "lossPct": 48.97,
+         "bigLossPct": 18.14,
          "avgPct": 0.14,
-         "medPct": 0.12,
-         "sumPct": 193.68
+         "medPct": 0.13,
+         "sumPct": 195.56
         },
         "kept": {
-         "n": 480,
-         "lossPct": 41.46,
-         "bigLossPct": 10.21,
+         "n": 481,
+         "lossPct": 41.37,
+         "bigLossPct": 10.19,
          "avgPct": 0.6,
          "medPct": 0.56,
-         "sumPct": 288.29
+         "sumPct": 290.16
         }
        }
       }
@@ -7172,7 +7172,7 @@
        "openToHighPct": 3.06,
        "openToLowPct": -2.25,
        "openToClosePct": 0.75,
-       "mktDuringPct": 0.08,
+       "mktDuringPct": 0.07,
        "vsMktPct": 1.01,
        "mktDownShare": 14.01,
        "day1Pct": 0.75,
@@ -8540,7 +8540,7 @@
        "openToLowPct": -2.6,
        "openToClosePct": 0.36,
        "mktDuringPct": -0.15,
-       "vsMktPct": 0.5,
+       "vsMktPct": 0.51,
        "mktDownShare": 10.16,
        "day1Pct": 0.36,
        "day2toEndPct": -0.04
@@ -8705,7 +8705,7 @@
        "openToHighPct": 3.29,
        "openToLowPct": -2.29,
        "openToClosePct": 0.92,
-       "mktDuringPct": 1.41,
+       "mktDuringPct": 1.4,
        "vsMktPct": 1.49,
        "mktDownShare": 4.09,
        "day1Pct": 0.92,
@@ -8787,7 +8787,7 @@
        "openToHighPct": 2.84,
        "openToLowPct": -2.94,
        "openToClosePct": 0.11,
-       "mktDuringPct": -0.36,
+       "mktDuringPct": -0.37,
        "vsMktPct": -0.23,
        "mktDownShare": 14.29,
        "day1Pct": 0.11,
@@ -9368,7 +9368,7 @@
        "openToLowPct": -2.08,
        "openToClosePct": 0.4,
        "mktDuringPct": 0.1,
-       "vsMktPct": 0.04,
+       "vsMktPct": 0.05,
        "mktDownShare": 13.38,
        "day1Pct": 0.4,
        "day2toEndPct": -0.25
@@ -9533,7 +9533,7 @@
        "openToHighPct": 2.96,
        "openToLowPct": -2.55,
        "openToClosePct": 0.47,
-       "mktDuringPct": -0.34,
+       "mktDuringPct": -0.35,
        "vsMktPct": 1.29,
        "mktDownShare": 21.05,
        "day1Pct": 0.47,
@@ -10340,12 +10340,12 @@
        "sumPct": 466.39
       },
       "test": {
-       "n": 328,
-       "lossPct": 49.7,
-       "bigLossPct": 11.59,
-       "avgPct": 0.24,
-       "medPct": 0.05,
-       "sumPct": 79.21
+       "n": 321,
+       "lossPct": 48.6,
+       "bigLossPct": 11.21,
+       "avgPct": 0.38,
+       "medPct": 0.13,
+       "sumPct": 121.09
       },
       "shapeTrain": {
        "openToHighPct": 2.68,
@@ -10358,14 +10358,14 @@
        "day2toEndPct": 0.83
       },
       "shapeTest": {
-       "openToHighPct": 2.97,
-       "openToLowPct": -2.42,
-       "openToClosePct": 0.57,
+       "openToHighPct": 2.96,
+       "openToLowPct": -2.4,
+       "openToClosePct": 0.59,
        "mktDuringPct": 0.55,
-       "vsMktPct": -0.11,
-       "mktDownShare": 6.4,
-       "day1Pct": 0.57,
-       "day2toEndPct": -0.13
+       "vsMktPct": 0.03,
+       "mktDownShare": 6.54,
+       "day1Pct": 0.59,
+       "day2toEndPct": -0.01
       }
      },
      {
@@ -10381,12 +10381,12 @@
        "sumPct": 544.67
       },
       "test": {
-       "n": 285,
-       "lossPct": 43.86,
-       "bigLossPct": 8.77,
-       "avgPct": 0.97,
-       "medPct": 0.78,
-       "sumPct": 275.09
+       "n": 292,
+       "lossPct": 45.21,
+       "bigLossPct": 9.25,
+       "avgPct": 0.8,
+       "medPct": 0.53,
+       "sumPct": 233.2
       },
       "shapeTrain": {
        "openToHighPct": 2.94,
@@ -10399,14 +10399,14 @@
        "day2toEndPct": 0.78
       },
       "shapeTest": {
-       "openToHighPct": 2.9,
-       "openToLowPct": -2.4,
-       "openToClosePct": 0.6,
-       "mktDuringPct": -0.11,
-       "vsMktPct": 1.28,
-       "mktDownShare": 12.63,
-       "day1Pct": 0.6,
-       "day2toEndPct": 0.54
+       "openToHighPct": 2.91,
+       "openToLowPct": -2.44,
+       "openToClosePct": 0.59,
+       "mktDuringPct": -0.09,
+       "vsMktPct": 1.09,
+       "mktDownShare": 12.33,
+       "day1Pct": 0.59,
+       "day2toEndPct": 0.39
       }
      },
      {
@@ -10444,7 +10444,7 @@
        "openToLowPct": -2.4,
        "openToClosePct": 0.86,
        "mktDuringPct": 0.18,
-       "vsMktPct": 0.24,
+       "vsMktPct": 0.25,
        "mktDownShare": 19.35,
        "day1Pct": 0.86,
        "day2toEndPct": -0.42
@@ -10735,7 +10735,7 @@
        "openToLowPct": -2.4,
        "openToClosePct": 0.36,
        "mktDuringPct": 0.47,
-       "vsMktPct": 0.48,
+       "vsMktPct": 0.49,
        "mktDownShare": 6.85,
        "day1Pct": 0.36,
        "day2toEndPct": 0.59
@@ -11064,8 +11064,8 @@
        "openToHighPct": 3.73,
        "openToLowPct": -2.84,
        "openToClosePct": 0.61,
-       "mktDuringPct": 0.71,
-       "vsMktPct": 0.44,
+       "mktDuringPct": 0.7,
+       "vsMktPct": 0.45,
        "mktDownShare": 4.76,
        "day1Pct": 0.61,
        "day2toEndPct": 0.5
@@ -11231,7 +11231,7 @@
        "openToLowPct": -2.43,
        "openToClosePct": 0.45,
        "mktDuringPct": 0.19,
-       "vsMktPct": 0.18,
+       "vsMktPct": 0.19,
        "mktDownShare": 12.51,
        "day1Pct": 0.45,
        "day2toEndPct": -0.08
@@ -11609,7 +11609,7 @@
        "openToHighPct": 2.5,
        "openToLowPct": -2.53,
        "openToClosePct": 0,
-       "mktDuringPct": 0.2,
+       "mktDuringPct": 0.19,
        "vsMktPct": -0.17,
        "mktDownShare": 12.8,
        "day1Pct": 0,
@@ -14027,7 +14027,7 @@
        "openToLowPct": -2.14,
        "openToClosePct": 1,
        "mktDuringPct": 0.03,
-       "vsMktPct": 1.57,
+       "vsMktPct": 1.58,
        "mktDownShare": 15.68,
        "day1Pct": 1,
        "day2toEndPct": 0.58
@@ -14688,7 +14688,7 @@
        "openToHighPct": 2.97,
        "openToLowPct": -2.35,
        "openToClosePct": 0.71,
-       "mktDuringPct": 0.37,
+       "mktDuringPct": 0.36,
        "vsMktPct": 0.7,
        "mktDownShare": 13.44,
        "day1Pct": 0.71,
@@ -15476,7 +15476,7 @@
        "openToLowPct": -2.92,
        "openToClosePct": 0.1,
        "mktDuringPct": -0.25,
-       "vsMktPct": -0.18,
+       "vsMktPct": -0.17,
        "mktDownShare": 12.99,
        "day1Pct": 0.1,
        "day2toEndPct": -0.58
@@ -15848,7 +15848,7 @@
        "openToHighPct": 3.14,
        "openToLowPct": -2.47,
        "openToClosePct": 0.61,
-       "mktDuringPct": -0.45,
+       "mktDuringPct": -0.46,
        "vsMktPct": 0.29,
        "mktDownShare": 30.55,
        "day1Pct": 0.61,
@@ -16221,7 +16221,7 @@
        "openToHighPct": 2.78,
        "openToLowPct": -2.79,
        "openToClosePct": 0.23,
-       "mktDuringPct": -0.66,
+       "mktDuringPct": -0.67,
        "vsMktPct": 0.89,
        "mktDownShare": 27.51,
        "day1Pct": 0.23,
@@ -16303,7 +16303,7 @@
        "openToHighPct": 2.73,
        "openToLowPct": -2.75,
        "openToClosePct": 0.02,
-       "mktDuringPct": -0.82,
+       "mktDuringPct": -0.83,
        "vsMktPct": -0.13,
        "mktDownShare": 30.09,
        "day1Pct": 0.02,
@@ -16552,7 +16552,7 @@
        "openToLowPct": -2.55,
        "openToClosePct": 0.35,
        "mktDuringPct": 0.21,
-       "vsMktPct": -0.2,
+       "vsMktPct": -0.19,
        "mktDownShare": 16.1,
        "day1Pct": 0.35,
        "day2toEndPct": -0.35
@@ -16924,7 +16924,7 @@
        "openToHighPct": 3.09,
        "openToLowPct": -2.75,
        "openToClosePct": 0.33,
-       "mktDuringPct": 0.3,
+       "mktDuringPct": 0.29,
        "vsMktPct": 0.21,
        "mktDownShare": 12.73,
        "day1Pct": 0.33,
@@ -17028,12 +17028,12 @@
        "sumPct": 449.1
       },
       "test": {
-       "n": 209,
-       "lossPct": 52.63,
-       "bigLossPct": 11.48,
-       "avgPct": 0.06,
-       "medPct": -0.4,
-       "sumPct": 12.82
+       "n": 203,
+       "lossPct": 51.23,
+       "bigLossPct": 11.33,
+       "avgPct": 0.18,
+       "medPct": -0.06,
+       "sumPct": 36.59
       },
       "shapeTrain": {
        "openToHighPct": 2.73,
@@ -17046,14 +17046,14 @@
        "day2toEndPct": 1.14
       },
       "shapeTest": {
-       "openToHighPct": 2.89,
-       "openToLowPct": -2.43,
-       "openToClosePct": 0.63,
-       "mktDuringPct": 0.49,
-       "vsMktPct": -0.23,
-       "mktDownShare": 8.13,
-       "day1Pct": 0.63,
-       "day2toEndPct": -0.35
+       "openToHighPct": 2.86,
+       "openToLowPct": -2.42,
+       "openToClosePct": 0.6,
+       "mktDuringPct": 0.46,
+       "vsMktPct": -0.08,
+       "mktDownShare": 8.37,
+       "day1Pct": 0.6,
+       "day2toEndPct": -0.21
       }
      },
      {
@@ -17069,12 +17069,12 @@
        "sumPct": 386.23
       },
       "test": {
-       "n": 185,
-       "lossPct": 42.7,
-       "bigLossPct": 7.57,
-       "avgPct": 1.69,
-       "medPct": 0.96,
-       "sumPct": 312.86
+       "n": 191,
+       "lossPct": 44.5,
+       "bigLossPct": 7.85,
+       "avgPct": 1.51,
+       "medPct": 0.75,
+       "sumPct": 289.09
       },
       "shapeTrain": {
        "openToHighPct": 2.84,
@@ -17087,14 +17087,14 @@
        "day2toEndPct": 0.93
       },
       "shapeTest": {
-       "openToHighPct": 2.89,
-       "openToLowPct": -2.24,
-       "openToClosePct": 0.71,
-       "mktDuringPct": 0.03,
-       "vsMktPct": 1.87,
-       "mktDownShare": 11.89,
-       "day1Pct": 0.71,
-       "day2toEndPct": 1.15
+       "openToHighPct": 2.93,
+       "openToLowPct": -2.25,
+       "openToClosePct": 0.74,
+       "mktDuringPct": 0.07,
+       "vsMktPct": 1.64,
+       "mktDownShare": 11.52,
+       "day1Pct": 0.74,
+       "day2toEndPct": 0.94
       }
      },
      {
@@ -17215,7 +17215,7 @@
        "openToHighPct": 2.98,
        "openToLowPct": -2.67,
        "openToClosePct": 0.47,
-       "mktDuringPct": 0.12,
+       "mktDuringPct": 0.11,
        "vsMktPct": 0.54,
        "mktDownShare": 16.15,
        "day1Pct": 0.47,
@@ -17711,7 +17711,7 @@
        "openToHighPct": 3.53,
        "openToLowPct": -2.15,
        "openToClosePct": 1.01,
-       "mktDuringPct": 0.97,
+       "mktDuringPct": 0.96,
        "vsMktPct": 2.29,
        "mktDownShare": 6.82,
        "day1Pct": 1.01,
@@ -17961,7 +17961,7 @@
        "openToHighPct": 2.92,
        "openToLowPct": -2.51,
        "openToClosePct": 0.49,
-       "mktDuringPct": 0.23,
+       "mktDuringPct": 0.22,
        "vsMktPct": 0.28,
        "mktDownShare": 14.95,
        "day1Pct": 0.49,
@@ -18005,7 +18005,7 @@
        "openToLowPct": -2.4,
        "openToClosePct": 0.58,
        "mktDuringPct": 0.23,
-       "vsMktPct": 0.3,
+       "vsMktPct": 0.31,
        "mktDownShare": 19.95,
        "day1Pct": 0.58,
        "day2toEndPct": -0.03
@@ -18466,7 +18466,7 @@
        "openToLowPct": -2.45,
        "openToClosePct": 0.63,
        "mktDuringPct": 0.26,
-       "vsMktPct": 0.52,
+       "vsMktPct": 0.53,
        "mktDownShare": 13.34,
        "day1Pct": 0.63,
        "day2toEndPct": 0.16
@@ -20134,7 +20134,7 @@
        "openToHighPct": 3.65,
        "openToLowPct": -2.88,
        "openToClosePct": 0.3,
-       "mktDuringPct": 0.69,
+       "mktDuringPct": 0.68,
        "vsMktPct": 1.55,
        "mktDownShare": 12.36,
        "day1Pct": 0.3,
@@ -20673,7 +20673,7 @@
        "openToHighPct": 3.23,
        "openToLowPct": -1.83,
        "openToClosePct": 0.99,
-       "mktDuringPct": 0.12,
+       "mktDuringPct": 0.11,
        "vsMktPct": 1.28,
        "mktDownShare": 20.49,
        "day1Pct": 0.99,
@@ -21006,7 +21006,7 @@
        "openToLowPct": -1.38,
        "openToClosePct": 1,
        "mktDuringPct": 0.47,
-       "vsMktPct": 0.86,
+       "vsMktPct": 0.87,
        "mktDownShare": 12.12,
        "day1Pct": 1,
        "day2toEndPct": 0.34
@@ -21461,7 +21461,7 @@
        "openToLowPct": -2.64,
        "openToClosePct": 0.59,
        "mktDuringPct": 0.85,
-       "vsMktPct": 0.38,
+       "vsMktPct": 0.39,
        "mktDownShare": 14.66,
        "day1Pct": 0.59,
        "day2toEndPct": 0.62
@@ -22618,7 +22618,7 @@
        "openToHighPct": 2.58,
        "openToLowPct": -3.25,
        "openToClosePct": -0.4,
-       "mktDuringPct": 0.64,
+       "mktDuringPct": 0.63,
        "vsMktPct": 3.09,
        "mktDownShare": 10.67,
        "day1Pct": -0.4,
@@ -22910,7 +22910,7 @@
        "openToLowPct": -2.64,
        "openToClosePct": -0.15,
        "mktDuringPct": 0.3,
-       "vsMktPct": 0.77,
+       "vsMktPct": 0.78,
        "mktDownShare": 17.69,
        "day1Pct": -0.15,
        "day2toEndPct": 1.19
@@ -23945,7 +23945,7 @@
        "openToLowPct": -2.41,
        "openToClosePct": 1.16,
        "mktDuringPct": -0.85,
-       "vsMktPct": 0.67,
+       "vsMktPct": 0.68,
        "mktDownShare": 22.73,
        "day1Pct": 1.16,
        "day2toEndPct": -1.24
