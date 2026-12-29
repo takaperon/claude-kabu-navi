@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-26T02:34:23.165Z",
+  "generatedAt": "2026-12-29T04:21:05.579Z",
   "rules": {
     "spread": {
       "usdjpy": 0.008,
@@ -17,7 +17,7 @@
   },
   "pairs": {
     "usdjpy": {
-      "rows": 6760,
+      "rows": 6764,
       "closeOnly": true,
       "swapCoverage": 100,
       "train": [
@@ -26,11 +26,11 @@
       ],
       "test": [
         "2018-01-02",
-        "2026-12-18"
+        "2026-12-24"
       ]
     },
     "eurjpy": {
-      "rows": 6760,
+      "rows": 6764,
       "closeOnly": true,
       "swapCoverage": 100,
       "train": [
@@ -39,11 +39,11 @@
       ],
       "test": [
         "2018-01-02",
-        "2026-12-18"
+        "2026-12-24"
       ]
     },
     "gbpjpy": {
-      "rows": 6760,
+      "rows": 6764,
       "closeOnly": true,
       "swapCoverage": 100,
       "train": [
@@ -52,11 +52,11 @@
       ],
       "test": [
         "2018-01-02",
-        "2026-12-18"
+        "2026-12-24"
       ]
     },
     "audjpy": {
-      "rows": 6760,
+      "rows": 6764,
       "closeOnly": true,
       "swapCoverage": 100,
       "train": [
@@ -65,7 +65,7 @@
       ],
       "test": [
         "2018-01-02",
-        "2026-12-18"
+        "2026-12-24"
       ]
     }
   },
@@ -145,7 +145,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 4.4,
+            "avgCagrPct": 4.5,
             "avgMaxDDPct": 19.4,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -153,8 +153,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1675064,
-                "totalPct": 67.5,
+                "finalYen": 1677062,
+                "totalPct": 67.7,
                 "cagrPct": 5.9,
                 "maxDDPct": 13.6,
                 "minEquityPct": 93.7,
@@ -162,14 +162,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 233970,
+                "swapYen": 234541,
                 "costYen": 71,
                 "winRate": 100,
-                "avgTradePct": 44.11
+                "avgTradePct": 44.26
               },
               "eurjpy": {
-                "finalYen": 1337158,
-                "totalPct": 33.7,
+                "finalYen": 1340758,
+                "totalPct": 34.1,
                 "cagrPct": 3.3,
                 "maxDDPct": 18.4,
                 "minEquityPct": 82.9,
@@ -177,40 +177,40 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 58376,
+                "swapYen": 58556,
                 "costYen": 89,
                 "winRate": 100,
-                "avgTradePct": 27.88
+                "avgTradePct": 28.22
               },
               "gbpjpy": {
-                "finalYen": 1539920,
-                "totalPct": 54,
-                "cagrPct": 4.9,
+                "finalYen": 1543249,
+                "totalPct": 54.3,
+                "cagrPct": 5,
                 "maxDDPct": 18.2,
                 "minEquityPct": 83.7,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 184671,
+                "swapYen": 185174,
                 "costYen": 164,
                 "winRate": 100,
-                "avgTradePct": 35.53
+                "avgTradePct": 35.82
               },
               "audjpy": {
-                "finalYen": 1358366,
-                "totalPct": 35.8,
-                "cagrPct": 3.5,
+                "finalYen": 1369376,
+                "totalPct": 36.9,
+                "cagrPct": 3.6,
                 "maxDDPct": 27.5,
                 "minEquityPct": 73.6,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 165854,
+                "swapYen": 166465,
                 "costYen": 171,
                 "winRate": 100,
-                "avgTradePct": 19.26
+                "avgTradePct": 20.3
               }
             }
           }
@@ -295,8 +295,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 2350129,
-                "totalPct": 135,
+                "finalYen": 2354125,
+                "totalPct": 135.4,
                 "cagrPct": 10,
                 "maxDDPct": 21.4,
                 "minEquityPct": 87.3,
@@ -304,29 +304,29 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 467939,
+                "swapYen": 469083,
                 "costYen": 143,
                 "winRate": 100,
-                "avgTradePct": 44.11
+                "avgTradePct": 44.26
               },
               "eurjpy": {
-                "finalYen": 1674316,
-                "totalPct": 67.4,
-                "cagrPct": 5.9,
+                "finalYen": 1681517,
+                "totalPct": 68.2,
+                "cagrPct": 6,
                 "maxDDPct": 36.2,
                 "minEquityPct": 65.8,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 116753,
+                "swapYen": 117112,
                 "costYen": 178,
                 "winRate": 100,
-                "avgTradePct": 27.88
+                "avgTradePct": 28.22
               },
               "gbpjpy": {
-                "finalYen": 2079840,
-                "totalPct": 108,
+                "finalYen": 2086499,
+                "totalPct": 108.6,
                 "cagrPct": 8.5,
                 "maxDDPct": 35.6,
                 "minEquityPct": 67.3,
@@ -334,25 +334,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 369343,
+                "swapYen": 370348,
                 "costYen": 328,
                 "winRate": 100,
-                "avgTradePct": 35.53
+                "avgTradePct": 35.82
               },
               "audjpy": {
-                "finalYen": 1716732,
-                "totalPct": 71.7,
-                "cagrPct": 6.2,
+                "finalYen": 1738751,
+                "totalPct": 73.9,
+                "cagrPct": 6.4,
                 "maxDDPct": 54.2,
                 "minEquityPct": 47.1,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 331708,
+                "swapYen": 332929,
                 "costYen": 342,
                 "winRate": 100,
-                "avgTradePct": 19.26
+                "avgTradePct": 20.3
               }
             }
           }
@@ -437,8 +437,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 4375322,
-                "totalPct": 337.5,
+                "finalYen": 4385311,
+                "totalPct": 338.5,
                 "cagrPct": 17.9,
                 "maxDDPct": 36.7,
                 "minEquityPct": 68.3,
@@ -446,14 +446,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 1169849,
+                "swapYen": 1172707,
                 "costYen": 357,
                 "winRate": 100,
-                "avgTradePct": 44.11
+                "avgTradePct": 44.26
               },
               "eurjpy": {
-                "finalYen": 2685789,
-                "totalPct": 168.6,
+                "finalYen": 2703792,
+                "totalPct": 170.4,
                 "cagrPct": 11.7,
                 "maxDDPct": 86.6,
                 "minEquityPct": 14.5,
@@ -461,40 +461,40 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 291881,
+                "swapYen": 292781,
                 "costYen": 444,
                 "winRate": 100,
-                "avgTradePct": 27.88
+                "avgTradePct": 28.22
               },
               "gbpjpy": {
-                "finalYen": 3699600,
-                "totalPct": 270,
-                "cagrPct": 15.7,
+                "finalYen": 3716247,
+                "totalPct": 271.6,
+                "cagrPct": 15.8,
                 "maxDDPct": 83.6,
                 "minEquityPct": 18.3,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 923357,
+                "swapYen": 925869,
                 "costYen": 820,
                 "winRate": 100,
-                "avgTradePct": 35.53
+                "avgTradePct": 35.82
               },
               "audjpy": {
-                "finalYen": 286483,
-                "totalPct": -71.4,
-                "cagrPct": -13,
+                "finalYen": 290864,
+                "totalPct": -70.9,
+                "cagrPct": -12.9,
                 "maxDDPct": 96.4,
                 "minEquityPct": 3.9,
                 "trades": 2,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 142216,
+                "swapYen": 142459,
                 "costYen": 923,
                 "winRate": 50,
-                "avgTradePct": 16.52
+                "avgTradePct": 17.19
               }
             }
           }
@@ -571,7 +571,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -13.3,
+            "avgCagrPct": -13.2,
             "avgMaxDDPct": 90.7,
             "pairsRuined": 0,
             "pairsWipedOut": 3,
@@ -579,8 +579,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 7750644,
-                "totalPct": 675.1,
+                "finalYen": 7770623,
+                "totalPct": 677.1,
                 "cagrPct": 25.7,
                 "maxDDPct": 66.5,
                 "minEquityPct": 36.5,
@@ -588,29 +588,29 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 2339697,
+                "swapYen": 2345413,
                 "costYen": 713,
                 "winRate": 100,
-                "avgTradePct": 44.11
+                "avgTradePct": 44.26
               },
               "eurjpy": {
-                "finalYen": 121494,
-                "totalPct": -87.9,
-                "cagrPct": -21,
+                "finalYen": 122235,
+                "totalPct": -87.8,
+                "cagrPct": -20.9,
                 "maxDDPct": 98.5,
                 "minEquityPct": 1.8,
                 "trades": 3,
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -75819,
+                "swapYen": -75782,
                 "costYen": 998,
                 "winRate": 33.3,
-                "avgTradePct": 11.69
+                "avgTradePct": 11.83
               },
               "gbpjpy": {
-                "finalYen": 298180,
-                "totalPct": -70.2,
+                "finalYen": 299456,
+                "totalPct": -70.1,
                 "cagrPct": -12.6,
                 "maxDDPct": 97.7,
                 "minEquityPct": 2.9,
@@ -618,25 +618,25 @@
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 83817,
+                "swapYen": 84009,
                 "costYen": 2025,
                 "winRate": 33.3,
-                "avgTradePct": 14.65
+                "avgTradePct": 14.76
               },
               "audjpy": {
-                "finalYen": 4426,
+                "finalYen": 4498,
                 "totalPct": -99.6,
-                "cagrPct": -45.4,
+                "cagrPct": -45.2,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 4,
                 "losscuts": 3,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 79618,
+                "swapYen": 79622,
                 "costYen": 2070,
                 "winRate": 25,
-                "avgTradePct": 8.57
+                "avgTradePct": 8.93
               }
             }
           }
@@ -713,7 +713,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -30.8,
+            "avgCagrPct": -30.7,
             "avgMaxDDPct": 97.7,
             "pairsRuined": 0,
             "pairsWipedOut": 3,
@@ -721,8 +721,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 3229817,
-                "totalPct": 223,
+                "finalYen": 3238242,
+                "totalPct": 223.8,
                 "cagrPct": 14,
                 "maxDDPct": 90.6,
                 "minEquityPct": 11.6,
@@ -730,55 +730,55 @@
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 1000177,
+                "swapYen": 1002587,
                 "costYen": 2703,
                 "winRate": 33.3,
-                "avgTradePct": 15.84
+                "avgTradePct": 15.89
               },
               "eurjpy": {
-                "finalYen": 5430,
+                "finalYen": 5466,
                 "totalPct": -99.5,
-                "cagrPct": -44.1,
+                "cagrPct": -44,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 9,
                 "losscuts": 8,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -43870,
+                "swapYen": -43869,
                 "costYen": 3613,
                 "winRate": 11.1,
-                "avgTradePct": 3.7
+                "avgTradePct": 3.75
               },
               "gbpjpy": {
-                "finalYen": 23204,
+                "finalYen": 23311,
                 "totalPct": -97.7,
-                "cagrPct": -34.3,
+                "cagrPct": -34.2,
                 "maxDDPct": 100,
                 "minEquityPct": 0.1,
                 "trades": 7,
                 "losscuts": 6,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 8007,
+                "swapYen": 8023,
                 "costYen": 6956,
                 "winRate": 14.3,
-                "avgTradePct": 6.28
+                "avgTradePct": 6.33
               },
               "audjpy": {
-                "finalYen": 357,
+                "finalYen": 363,
                 "totalPct": -100,
-                "cagrPct": -58.8,
+                "cagrPct": -58.6,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 9,
                 "losscuts": 8,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 71430,
+                "swapYen": 71431,
                 "costYen": 7870,
                 "winRate": 11.1,
-                "avgTradePct": 4.32
+                "avgTradePct": 4.48
               }
             }
           }
@@ -868,8 +868,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 830746,
-                "totalPct": -16.9,
+                "finalYen": 831896,
+                "totalPct": -16.8,
                 "cagrPct": -2,
                 "maxDDPct": 27,
                 "minEquityPct": 76.4,
@@ -877,14 +877,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 6435,
+                "swapYen": 6764,
                 "costYen": 4489,
                 "winRate": 22.8,
                 "avgTradePct": -0.2
               },
               "eurjpy": {
-                "finalYen": 1028208,
-                "totalPct": 2.8,
+                "finalYen": 1025382,
+                "totalPct": 2.5,
                 "cagrPct": 0.3,
                 "maxDDPct": 18.4,
                 "minEquityPct": 84.9,
@@ -892,14 +892,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 8828,
+                "swapYen": 8538,
                 "costYen": 6581,
                 "winRate": 26.3,
                 "avgTradePct": 0.06
               },
               "gbpjpy": {
-                "finalYen": 733688,
-                "totalPct": -26.6,
+                "finalYen": 731845,
+                "totalPct": -26.8,
                 "cagrPct": -3.4,
                 "maxDDPct": 37.8,
                 "minEquityPct": 63.6,
@@ -907,25 +907,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 30863,
+                "swapYen": 30486,
                 "costYen": 11201,
                 "winRate": 26.1,
                 "avgTradePct": -0.37
               },
               "audjpy": {
-                "finalYen": 1182084,
-                "totalPct": 18.2,
-                "cagrPct": 1.9,
+                "finalYen": 1172005,
+                "totalPct": 17.2,
+                "cagrPct": 1.8,
                 "maxDDPct": 24.5,
                 "minEquityPct": 85.7,
                 "trades": 78,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -15655,
+                "swapYen": -16381,
                 "costYen": 13180,
                 "winRate": 37.2,
-                "avgTradePct": 0.28
+                "avgTradePct": 0.27
               }
             }
           }
@@ -1002,7 +1002,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -2.2,
+            "avgCagrPct": -2.3,
             "avgMaxDDPct": 46.3,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -1010,8 +1010,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 646655,
-                "totalPct": -35.3,
+                "finalYen": 648422,
+                "totalPct": -35.2,
                 "cagrPct": -4.7,
                 "maxDDPct": 46.8,
                 "minEquityPct": 58.1,
@@ -1019,55 +1019,55 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 899,
+                "swapYen": 1404,
                 "costYen": 7841,
                 "winRate": 22.8,
                 "avgTradePct": -0.2
               },
               "eurjpy": {
-                "finalYen": 999137,
-                "totalPct": -0.1,
-                "cagrPct": 0,
+                "finalYen": 993836,
+                "totalPct": -0.6,
+                "cagrPct": -0.1,
                 "maxDDPct": 33.8,
                 "minEquityPct": 70.9,
                 "trades": 80,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 6758,
+                "swapYen": 6215,
                 "costYen": 12233,
                 "winRate": 26.3,
                 "avgTradePct": 0.06
               },
               "gbpjpy": {
-                "finalYen": 505366,
-                "totalPct": -49.5,
-                "cagrPct": -7.3,
+                "finalYen": 502872,
+                "totalPct": -49.7,
+                "cagrPct": -7.4,
                 "maxDDPct": 62,
                 "minEquityPct": 39.7,
                 "trades": 88,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 28375,
+                "swapYen": 27866,
                 "costYen": 18039,
                 "winRate": 26.1,
                 "avgTradePct": -0.37
               },
               "audjpy": {
-                "finalYen": 1314789,
-                "totalPct": 31.5,
-                "cagrPct": 3.1,
+                "finalYen": 1293267,
+                "totalPct": 29.3,
+                "cagrPct": 2.9,
                 "maxDDPct": 42.6,
                 "minEquityPct": 72.4,
                 "trades": 78,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -41196,
+                "swapYen": -42746,
                 "costYen": 25627,
                 "winRate": 37.2,
-                "avgTradePct": 0.28
+                "avgTradePct": 0.27
               }
             }
           }
@@ -1144,7 +1144,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -9.1,
+            "avgCagrPct": -9.2,
             "avgMaxDDPct": 79.3,
             "pairsRuined": 0,
             "pairsWipedOut": 1,
@@ -1152,64 +1152,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 231418,
-                "totalPct": -76.9,
-                "cagrPct": -15.1,
+                "finalYen": 232939,
+                "totalPct": -76.7,
+                "cagrPct": -15,
                 "maxDDPct": 83.7,
                 "minEquityPct": 20,
                 "trades": 79,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -48150,
+                "swapYen": -47715,
                 "costYen": 12673,
                 "winRate": 22.8,
                 "avgTradePct": -0.2
               },
               "eurjpy": {
-                "finalYen": 708720,
-                "totalPct": -29.1,
-                "cagrPct": -3.8,
+                "finalYen": 700213,
+                "totalPct": -30,
+                "cagrPct": -3.9,
                 "maxDDPct": 65.9,
                 "minEquityPct": 37.7,
                 "trades": 80,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -31304,
+                "swapYen": -32175,
                 "costYen": 22946,
                 "winRate": 26.3,
                 "avgTradePct": 0.06
               },
               "gbpjpy": {
-                "finalYen": 121181,
-                "totalPct": -87.9,
-                "cagrPct": -21,
+                "finalYen": 119764,
+                "totalPct": -88,
+                "cagrPct": -21.1,
                 "maxDDPct": 93.3,
                 "minEquityPct": 7.5,
                 "trades": 88,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -19988,
+                "swapYen": -20277,
                 "costYen": 25417,
                 "winRate": 26.1,
                 "avgTradePct": -0.37
               },
               "audjpy": {
-                "finalYen": 1365416,
-                "totalPct": 36.5,
-                "cagrPct": 3.5,
+                "finalYen": 1315552,
+                "totalPct": 31.6,
+                "cagrPct": 3.1,
                 "maxDDPct": 74.4,
                 "minEquityPct": 40.1,
                 "trades": 78,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -154790,
+                "swapYen": -158382,
                 "costYen": 54971,
                 "winRate": 37.2,
-                "avgTradePct": 0.28
+                "avgTradePct": 0.27
               }
             }
           }
@@ -1286,7 +1286,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -24.9,
+            "avgCagrPct": -25.1,
             "avgMaxDDPct": 96,
             "pairsRuined": 0,
             "pairsWipedOut": 3,
@@ -1294,64 +1294,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 21315,
-                "totalPct": -97.9,
-                "cagrPct": -34.9,
+                "finalYen": 21579,
+                "totalPct": -97.8,
+                "cagrPct": -34.8,
                 "maxDDPct": 98.8,
                 "minEquityPct": 1.7,
                 "trades": 79,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -106080,
+                "swapYen": -106004,
                 "costYen": 13999,
                 "winRate": 22.8,
                 "avgTradePct": -0.2
               },
               "eurjpy": {
-                "finalYen": 213578,
-                "totalPct": -78.6,
-                "cagrPct": -15.8,
+                "finalYen": 209152,
+                "totalPct": -79.1,
+                "cagrPct": -16,
                 "maxDDPct": 91.8,
                 "minEquityPct": 9.4,
                 "trades": 80,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -82741,
+                "swapYen": -83195,
                 "costYen": 25156,
                 "winRate": 26.3,
                 "avgTradePct": 0.06
               },
               "gbpjpy": {
-                "finalYen": 4413,
+                "finalYen": 4318,
                 "totalPct": -99.6,
-                "cagrPct": -45.4,
+                "cagrPct": -45.5,
                 "maxDDPct": 99.8,
                 "minEquityPct": 0.2,
                 "trades": 88,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -44640,
+                "swapYen": -44660,
                 "costYen": 25789,
                 "winRate": 26.1,
                 "avgTradePct": -0.37
               },
               "audjpy": {
-                "finalYen": 721850,
-                "totalPct": -27.8,
-                "cagrPct": -3.6,
+                "finalYen": 677143,
+                "totalPct": -32.3,
+                "cagrPct": -4.3,
                 "maxDDPct": 93.7,
                 "minEquityPct": 11.3,
                 "trades": 78,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -325618,
+                "swapYen": -328839,
                 "costYen": 75714,
                 "winRate": 37.2,
-                "avgTradePct": 0.28
+                "avgTradePct": 0.27
               }
             }
           }
@@ -1428,7 +1428,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -72.8,
+            "avgCagrPct": -72.9,
             "avgMaxDDPct": 100,
             "pairsRuined": 0,
             "pairsWipedOut": 4,
@@ -1438,7 +1438,7 @@
               "usdjpy": {
                 "finalYen": 0,
                 "totalPct": -100,
-                "cagrPct": -83.8,
+                "cagrPct": -83.7,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 80,
@@ -1451,9 +1451,9 @@
                 "avgTradePct": -0.23
               },
               "eurjpy": {
-                "finalYen": 161,
+                "finalYen": 155,
                 "totalPct": -100,
-                "cagrPct": -62.3,
+                "cagrPct": -62.4,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 81,
@@ -1481,19 +1481,19 @@
                 "avgTradePct": -0.35
               },
               "audjpy": {
-                "finalYen": 605,
+                "finalYen": 541,
                 "totalPct": -99.9,
-                "cagrPct": -56.3,
+                "cagrPct": -56.8,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 80,
                 "losscuts": 6,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -359083,
+                "swapYen": -359088,
                 "costYen": 70724,
                 "winRate": 36.3,
-                "avgTradePct": 0.26
+                "avgTradePct": 0.25
               }
             }
           }
@@ -1583,8 +1583,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1226753,
-                "totalPct": 22.7,
+                "finalYen": 1228452,
+                "totalPct": 22.8,
                 "cagrPct": 2.3,
                 "maxDDPct": 14.4,
                 "minEquityPct": 87.4,
@@ -1592,10 +1592,10 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 129933,
+                "swapYen": 130419,
                 "costYen": 2643,
                 "winRate": 25,
-                "avgTradePct": 0.3
+                "avgTradePct": 0.31
               },
               "eurjpy": {
                 "finalYen": 1194193,
@@ -1725,8 +1725,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1422758,
-                "totalPct": 42.3,
+                "finalYen": 1426646,
+                "totalPct": 42.7,
                 "cagrPct": 4,
                 "maxDDPct": 26.8,
                 "minEquityPct": 76.2,
@@ -1734,10 +1734,10 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 271887,
+                "swapYen": 272999,
                 "costYen": 5399,
                 "winRate": 25,
-                "avgTradePct": 0.3
+                "avgTradePct": 0.31
               },
               "eurjpy": {
                 "finalYen": 1359840,
@@ -1867,8 +1867,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1785333,
-                "totalPct": 78.5,
+                "finalYen": 1797074,
+                "totalPct": 79.7,
                 "cagrPct": 6.7,
                 "maxDDPct": 54.4,
                 "minEquityPct": 49.8,
@@ -1876,10 +1876,10 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 678122,
+                "swapYen": 681482,
                 "costYen": 13384,
                 "winRate": 25,
-                "avgTradePct": 0.3
+                "avgTradePct": 0.31
               },
               "eurjpy": {
                 "finalYen": 1632679,
@@ -2009,19 +2009,19 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1677327,
-                "totalPct": 67.7,
-                "cagrPct": 5.9,
+                "finalYen": 1698089,
+                "totalPct": 69.8,
+                "cagrPct": 6.1,
                 "maxDDPct": 79.8,
                 "minEquityPct": 23.5,
                 "trades": 40,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 1022458,
+                "swapYen": 1028398,
                 "costYen": 22096,
                 "winRate": 25,
-                "avgTradePct": 0.3
+                "avgTradePct": 0.31
               },
               "eurjpy": {
                 "finalYen": 1388134,
@@ -2056,7 +2056,7 @@
               "audjpy": {
                 "finalYen": 3252200,
                 "totalPct": 225.2,
-                "cagrPct": 14.1,
+                "cagrPct": 14,
                 "maxDDPct": 72.9,
                 "minEquityPct": 31.2,
                 "trades": 39,
@@ -2143,7 +2143,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -23,
+            "avgCagrPct": -22.9,
             "avgMaxDDPct": 99.2,
             "pairsRuined": 0,
             "pairsWipedOut": 4,
@@ -2151,16 +2151,16 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 170553,
-                "totalPct": -82.9,
-                "cagrPct": -17.9,
+                "finalYen": 175039,
+                "totalPct": -82.5,
+                "cagrPct": -17.6,
                 "maxDDPct": 98.7,
                 "minEquityPct": 1.6,
                 "trades": 40,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 434871,
+                "swapYen": 436155,
                 "costYen": 18572,
                 "winRate": 25,
                 "avgTradePct": 0.29
@@ -2183,7 +2183,7 @@
               "gbpjpy": {
                 "finalYen": 6325,
                 "totalPct": -99.4,
-                "cagrPct": -43.2,
+                "cagrPct": -43.1,
                 "maxDDPct": 100,
                 "minEquityPct": 0.1,
                 "trades": 45,
@@ -2290,7 +2290,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 1,
+            "avgCagrPct": 0.9,
             "avgMaxDDPct": 23.3,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -2298,23 +2298,23 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 853717,
-                "totalPct": -14.6,
+                "finalYen": 854967,
+                "totalPct": -14.5,
                 "cagrPct": -1.7,
                 "maxDDPct": 31.4,
                 "minEquityPct": 80.6,
-                "trades": 14,
+                "trades": 15,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 7010,
-                "costYen": 810,
-                "winRate": 28.6,
-                "avgTradePct": -0.93
+                "swapYen": 7348,
+                "costYen": 852,
+                "winRate": 33.3,
+                "avgTradePct": -0.86
               },
               "eurjpy": {
-                "finalYen": 1207495,
-                "totalPct": 20.7,
+                "finalYen": 1204120,
+                "totalPct": 20.4,
                 "cagrPct": 2.1,
                 "maxDDPct": 17.7,
                 "minEquityPct": 89.9,
@@ -2322,40 +2322,40 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 21604,
+                "swapYen": 21259,
                 "costYen": 1087,
                 "winRate": 41.7,
-                "avgTradePct": 1.64
+                "avgTradePct": 1.62
               },
               "gbpjpy": {
-                "finalYen": 1108540,
-                "totalPct": 10.9,
-                "cagrPct": 1.2,
+                "finalYen": 1105674,
+                "totalPct": 10.6,
+                "cagrPct": 1.1,
                 "maxDDPct": 24.8,
                 "minEquityPct": 76.9,
                 "trades": 14,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 45688,
+                "swapYen": 45103,
                 "costYen": 2057,
                 "winRate": 35.7,
-                "avgTradePct": 0.68
+                "avgTradePct": 0.67
               },
               "audjpy": {
-                "finalYen": 1215054,
-                "totalPct": 21.5,
-                "cagrPct": 2.2,
+                "finalYen": 1204737,
+                "totalPct": 20.5,
+                "cagrPct": 2.1,
                 "maxDDPct": 19.2,
                 "minEquityPct": 84.7,
                 "trades": 14,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -16845,
+                "swapYen": -17589,
                 "costYen": 2434,
                 "winRate": 50,
-                "avgTradePct": 1.78
+                "avgTradePct": 1.72
               }
             }
           }
@@ -2432,7 +2432,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 1.1,
+            "avgCagrPct": 1,
             "avgMaxDDPct": 41.2,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -2440,38 +2440,38 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 672870,
-                "totalPct": -32.7,
+                "finalYen": 674844,
+                "totalPct": -32.5,
                 "cagrPct": -4.3,
                 "maxDDPct": 52.4,
                 "minEquityPct": 60.3,
-                "trades": 14,
+                "trades": 15,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -370,
-                "costYen": 1436,
-                "winRate": 28.6,
-                "avgTradePct": -0.93
+                "swapYen": 164,
+                "costYen": 1503,
+                "winRate": 33.3,
+                "avgTradePct": -0.86
               },
               "eurjpy": {
-                "finalYen": 1368344,
-                "totalPct": 36.8,
-                "cagrPct": 3.6,
+                "finalYen": 1360911,
+                "totalPct": 36.1,
+                "cagrPct": 3.5,
                 "maxDDPct": 32.6,
                 "minEquityPct": 79.4,
                 "trades": 12,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 29334,
+                "swapYen": 28573,
                 "costYen": 2193,
                 "winRate": 41.7,
-                "avgTradePct": 1.64
+                "avgTradePct": 1.62
               },
               "gbpjpy": {
-                "finalYen": 1134639,
-                "totalPct": 13.5,
+                "finalYen": 1128790,
+                "totalPct": 12.9,
                 "cagrPct": 1.4,
                 "maxDDPct": 44.4,
                 "minEquityPct": 58.2,
@@ -2479,25 +2479,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 69975,
+                "swapYen": 68781,
                 "costYen": 3813,
                 "winRate": 35.7,
-                "avgTradePct": 0.68
+                "avgTradePct": 0.67
               },
               "audjpy": {
-                "finalYen": 1374603,
-                "totalPct": 37.5,
-                "cagrPct": 3.6,
+                "finalYen": 1352270,
+                "totalPct": 35.2,
+                "cagrPct": 3.4,
                 "maxDDPct": 35.4,
                 "minEquityPct": 70,
                 "trades": 14,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -40354,
+                "swapYen": -41962,
                 "costYen": 4681,
                 "winRate": 50,
-                "avgTradePct": 1.78
+                "avgTradePct": 1.72
               }
             }
           }
@@ -2574,7 +2574,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -2.8,
+            "avgCagrPct": -2.9,
             "avgMaxDDPct": 76.3,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -2582,64 +2582,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 189052,
-                "totalPct": -81.1,
-                "cagrPct": -17,
+                "finalYen": 190445,
+                "totalPct": -81,
+                "cagrPct": -16.9,
                 "maxDDPct": 87.8,
                 "minEquityPct": 14.8,
-                "trades": 14,
+                "trades": 15,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -85594,
-                "costYen": 2285,
-                "winRate": 28.6,
-                "avgTradePct": -0.93
+                "swapYen": -85219,
+                "costYen": 2332,
+                "winRate": 33.3,
+                "avgTradePct": -0.86
               },
               "eurjpy": {
-                "finalYen": 1480532,
-                "totalPct": 48.1,
-                "cagrPct": 4.5,
+                "finalYen": 1461984,
+                "totalPct": 46.2,
+                "cagrPct": 4.3,
                 "maxDDPct": 64.9,
                 "minEquityPct": 49.2,
                 "trades": 12,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -13477,
+                "swapYen": -15377,
                 "costYen": 5169,
                 "winRate": 41.7,
-                "avgTradePct": 1.64
+                "avgTradePct": 1.62
               },
               "gbpjpy": {
-                "finalYen": 842993,
-                "totalPct": -15.7,
-                "cagrPct": -1.9,
+                "finalYen": 832235,
+                "totalPct": -16.8,
+                "cagrPct": -2,
                 "maxDDPct": 81.7,
                 "minEquityPct": 20.4,
                 "trades": 14,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 40097,
+                "swapYen": 37900,
                 "costYen": 6719,
                 "winRate": 35.7,
-                "avgTradePct": 0.68
+                "avgTradePct": 0.67
               },
               "audjpy": {
-                "finalYen": 1328372,
-                "totalPct": 32.8,
-                "cagrPct": 3.2,
+                "finalYen": 1280615,
+                "totalPct": 28.1,
+                "cagrPct": 2.8,
                 "maxDDPct": 70.7,
                 "minEquityPct": 32.6,
                 "trades": 14,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -144354,
+                "swapYen": -147795,
                 "costYen": 9036,
                 "winRate": 50,
-                "avgTradePct": 1.78
+                "avgTradePct": 1.72
               }
             }
           }
@@ -2716,7 +2716,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -28.2,
+            "avgCagrPct": -28.3,
             "avgMaxDDPct": 97.6,
             "pairsRuined": 0,
             "pairsWipedOut": 3,
@@ -2724,64 +2724,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 7894,
+                "finalYen": 8012,
                 "totalPct": -99.2,
-                "cagrPct": -41.8,
+                "cagrPct": -41.6,
                 "maxDDPct": 99.5,
                 "minEquityPct": 0.5,
-                "trades": 16,
+                "trades": 17,
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -134002,
-                "costYen": 2491,
-                "winRate": 25,
-                "avgTradePct": -0.81
+                "swapYen": -133970,
+                "costYen": 2495,
+                "winRate": 29.4,
+                "avgTradePct": -0.76
               },
               "eurjpy": {
-                "finalYen": 695018,
-                "totalPct": -30.5,
-                "cagrPct": -4,
+                "finalYen": 679598,
+                "totalPct": -32,
+                "cagrPct": -4.2,
                 "maxDDPct": 91.4,
                 "minEquityPct": 14.3,
                 "trades": 12,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -139069,
+                "swapYen": -140648,
                 "costYen": 7659,
                 "winRate": 41.7,
-                "avgTradePct": 1.64
+                "avgTradePct": 1.62
               },
               "gbpjpy": {
-                "finalYen": 32998,
-                "totalPct": -96.7,
-                "cagrPct": -31.7,
+                "finalYen": 32169,
+                "totalPct": -96.8,
+                "cagrPct": -31.8,
                 "maxDDPct": 99.5,
                 "minEquityPct": 0.6,
                 "trades": 15,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -74062,
+                "swapYen": -74231,
                 "costYen": 4792,
                 "winRate": 40,
-                "avgTradePct": 0.7
+                "avgTradePct": 0.68
               },
               "audjpy": {
-                "finalYen": 20276,
-                "totalPct": -98,
-                "cagrPct": -35.3,
+                "finalYen": 19052,
+                "totalPct": -98.1,
+                "cagrPct": -35.7,
                 "maxDDPct": 99.8,
                 "minEquityPct": 0.2,
                 "trades": 17,
                 "losscuts": 3,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -140985,
+                "swapYen": -141073,
                 "costYen": 5134,
                 "winRate": 52.9,
-                "avgTradePct": 1.37
+                "avgTradePct": 1.32
               }
             }
           }
@@ -2858,7 +2858,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -65.8,
+            "avgCagrPct": -65.9,
             "avgMaxDDPct": 100,
             "pairsRuined": 0,
             "pairsWipedOut": 4,
@@ -2866,39 +2866,39 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1,
+                "finalYen": 2,
                 "totalPct": -100,
-                "cagrPct": -77.7,
+                "cagrPct": -77.5,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
-                "trades": 34,
+                "trades": 35,
                 "losscuts": 20,
                 "ruined": false,
                 "debtYen": 0,
                 "swapYen": -39759,
                 "costYen": 3644,
-                "winRate": 29.4,
-                "avgTradePct": -0.21
+                "winRate": 31.4,
+                "avgTradePct": -0.2
               },
               "eurjpy": {
-                "finalYen": 4057,
+                "finalYen": 3889,
                 "totalPct": -99.6,
-                "cagrPct": -45.9,
+                "cagrPct": -46.1,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 24,
                 "losscuts": 12,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -90332,
+                "swapYen": -90349,
                 "costYen": 8231,
                 "winRate": 37.5,
-                "avgTradePct": 0.79
+                "avgTradePct": 0.78
               },
               "gbpjpy": {
                 "finalYen": 3,
                 "totalPct": -100,
-                "cagrPct": -75.7,
+                "cagrPct": -75.8,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 32,
@@ -2908,22 +2908,22 @@
                 "swapYen": -27163,
                 "costYen": 8465,
                 "winRate": 28.1,
-                "avgTradePct": 0.33
+                "avgTradePct": 0.32
               },
               "audjpy": {
-                "finalYen": 111,
+                "finalYen": 100,
                 "totalPct": -100,
-                "cagrPct": -63.8,
+                "cagrPct": -64.2,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 33,
                 "losscuts": 19,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -80134,
+                "swapYen": -80135,
                 "costYen": 12387,
                 "winRate": 33.3,
-                "avgTradePct": 0.76
+                "avgTradePct": 0.73
               }
             }
           }
@@ -3005,7 +3005,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -0.5,
+            "avgCagrPct": -0.6,
             "avgMaxDDPct": 19.7,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -3013,8 +3013,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1111700,
-                "totalPct": 11.2,
+                "finalYen": 1113240,
+                "totalPct": 11.3,
                 "cagrPct": 1.2,
                 "maxDDPct": 14.3,
                 "minEquityPct": 90,
@@ -3022,14 +3022,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 21633,
+                "swapYen": 22073,
                 "costYen": 2758,
                 "winRate": 42.9,
                 "avgTradePct": 0.24
               },
               "eurjpy": {
-                "finalYen": 868003,
-                "totalPct": -13.2,
+                "finalYen": 865614,
+                "totalPct": -13.4,
                 "cagrPct": -1.6,
                 "maxDDPct": 22.8,
                 "minEquityPct": 78.5,
@@ -3037,40 +3037,40 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -2152,
+                "swapYen": -2397,
                 "costYen": 3239,
                 "winRate": 32.6,
                 "avgTradePct": -0.3
               },
               "gbpjpy": {
-                "finalYen": 802277,
-                "totalPct": -19.8,
-                "cagrPct": -2.4,
+                "finalYen": 800209,
+                "totalPct": -20,
+                "cagrPct": -2.5,
                 "maxDDPct": 26.4,
                 "minEquityPct": 77.6,
                 "trades": 44,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 19526,
+                "swapYen": 19103,
                 "costYen": 6047,
                 "winRate": 31.8,
                 "avgTradePct": -0.5
               },
               "audjpy": {
-                "finalYen": 1062004,
-                "totalPct": 6.2,
-                "cagrPct": 0.7,
+                "finalYen": 1052780,
+                "totalPct": 5.3,
+                "cagrPct": 0.6,
                 "maxDDPct": 15.2,
                 "minEquityPct": 85.3,
                 "trades": 40,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -2591,
+                "swapYen": -3255,
                 "costYen": 6658,
                 "winRate": 40,
-                "avgTradePct": 0.24
+                "avgTradePct": 0.22
               }
             }
           }
@@ -3155,23 +3155,23 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1208173,
-                "totalPct": 20.8,
-                "cagrPct": 2.1,
+                "finalYen": 1211501,
+                "totalPct": 21.2,
+                "cagrPct": 2.2,
                 "maxDDPct": 26.7,
                 "minEquityPct": 80.7,
                 "trades": 42,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 51893,
+                "swapYen": 52845,
                 "costYen": 5831,
                 "winRate": 42.9,
                 "avgTradePct": 0.24
               },
               "eurjpy": {
-                "finalYen": 735879,
-                "totalPct": -26.4,
+                "finalYen": 731966,
+                "totalPct": -26.8,
                 "cagrPct": -3.4,
                 "maxDDPct": 40.8,
                 "minEquityPct": 61.1,
@@ -3179,14 +3179,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -6866,
+                "swapYen": -7267,
                 "costYen": 5733,
                 "winRate": 32.6,
                 "avgTradePct": -0.3
               },
               "gbpjpy": {
-                "finalYen": 614502,
-                "totalPct": -38.5,
+                "finalYen": 611356,
+                "totalPct": -38.9,
                 "cagrPct": -5.3,
                 "maxDDPct": 47.6,
                 "minEquityPct": 57.5,
@@ -3194,25 +3194,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 25333,
+                "swapYen": 24691,
                 "costYen": 10827,
                 "winRate": 31.8,
                 "avgTradePct": -0.5
               },
               "audjpy": {
-                "finalYen": 1066035,
-                "totalPct": 6.6,
-                "cagrPct": 0.7,
+                "finalYen": 1048150,
+                "totalPct": 4.8,
+                "cagrPct": 0.5,
                 "maxDDPct": 28.2,
                 "minEquityPct": 72.5,
                 "trades": 40,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -5460,
+                "swapYen": -6748,
                 "costYen": 12895,
                 "winRate": 40,
-                "avgTradePct": 0.24
+                "avgTradePct": 0.22
               }
             }
           }
@@ -3289,7 +3289,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -6.2,
+            "avgCagrPct": -6.3,
             "avgMaxDDPct": 67.9,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -3297,8 +3297,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1366875,
-                "totalPct": 36.7,
+                "finalYen": 1376137,
+                "totalPct": 37.6,
                 "cagrPct": 3.6,
                 "maxDDPct": 54.7,
                 "minEquityPct": 56.8,
@@ -3306,55 +3306,55 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 187790,
+                "swapYen": 190440,
                 "costYen": 16837,
                 "winRate": 42.9,
                 "avgTradePct": 0.24
               },
               "eurjpy": {
-                "finalYen": 392083,
-                "totalPct": -60.8,
-                "cagrPct": -9.9,
+                "finalYen": 387349,
+                "totalPct": -61.3,
+                "cagrPct": -10,
                 "maxDDPct": 74.6,
                 "minEquityPct": 27.4,
                 "trades": 43,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -26324,
+                "swapYen": -26808,
                 "costYen": 9842,
                 "winRate": 32.6,
                 "avgTradePct": -0.3
               },
               "gbpjpy": {
-                "finalYen": 210994,
-                "totalPct": -78.9,
-                "cagrPct": -15.9,
+                "finalYen": 208350,
+                "totalPct": -79.2,
+                "cagrPct": -16,
                 "maxDDPct": 84.6,
                 "minEquityPct": 17.8,
                 "trades": 44,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -5133,
+                "swapYen": -5673,
                 "costYen": 18878,
                 "winRate": 31.8,
                 "avgTradePct": -0.5
               },
               "audjpy": {
-                "finalYen": 797211,
-                "totalPct": -20.3,
-                "cagrPct": -2.5,
+                "finalYen": 766894,
+                "totalPct": -23.3,
+                "cagrPct": -2.9,
                 "maxDDPct": 57.6,
                 "minEquityPct": 43.3,
                 "trades": 40,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -20222,
+                "swapYen": -22406,
                 "costYen": 26414,
                 "winRate": 40,
-                "avgTradePct": 0.24
+                "avgTradePct": 0.22
               }
             }
           }
@@ -3431,7 +3431,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -19.5,
+            "avgCagrPct": -19.7,
             "avgMaxDDPct": 91,
             "pairsRuined": 0,
             "pairsWipedOut": 2,
@@ -3439,64 +3439,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1133759,
-                "totalPct": 13.4,
-                "cagrPct": 1.4,
+                "finalYen": 1148725,
+                "totalPct": 14.9,
+                "cagrPct": 1.6,
                 "maxDDPct": 80.9,
                 "minEquityPct": 28.7,
                 "trades": 42,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 471870,
+                "swapYen": 476151,
                 "costYen": 37561,
                 "winRate": 42.9,
                 "avgTradePct": 0.24
               },
               "eurjpy": {
-                "finalYen": 88372,
-                "totalPct": -91.2,
-                "cagrPct": -23.7,
+                "finalYen": 86522,
+                "totalPct": -91.3,
+                "cagrPct": -23.9,
                 "maxDDPct": 96.1,
                 "minEquityPct": 4.5,
                 "trades": 43,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -49592,
+                "swapYen": -49782,
                 "costYen": 10857,
                 "winRate": 32.6,
                 "avgTradePct": -0.3
               },
               "gbpjpy": {
-                "finalYen": 12595,
-                "totalPct": -98.7,
-                "cagrPct": -38.6,
+                "finalYen": 12290,
+                "totalPct": -98.8,
+                "cagrPct": -38.7,
                 "maxDDPct": 99.3,
                 "minEquityPct": 0.9,
                 "trades": 44,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -61517,
+                "swapYen": -61579,
                 "costYen": 21612,
                 "winRate": 31.8,
                 "avgTradePct": -0.5
               },
               "audjpy": {
-                "finalYen": 184113,
-                "totalPct": -81.6,
-                "cagrPct": -17.2,
+                "finalYen": 171994,
+                "totalPct": -82.8,
+                "cagrPct": -17.8,
                 "maxDDPct": 87.5,
                 "minEquityPct": 13.1,
                 "trades": 40,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -55858,
+                "swapYen": -56731,
                 "costYen": 27718,
                 "winRate": 40,
-                "avgTradePct": 0.24
+                "avgTradePct": 0.22
               }
             }
           }
@@ -3573,7 +3573,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -63,
+            "avgCagrPct": -63.1,
             "avgMaxDDPct": 99.8,
             "pairsRuined": 0,
             "pairsWipedOut": 4,
@@ -3581,19 +3581,19 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 66035,
-                "totalPct": -93.4,
-                "cagrPct": -26.2,
+                "finalYen": 68056,
+                "totalPct": -93.2,
+                "cagrPct": -25.9,
                 "maxDDPct": 99.2,
                 "minEquityPct": 3.1,
                 "trades": 44,
                 "losscuts": 3,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 659906,
+                "swapYen": 660485,
                 "costYen": 64456,
                 "winRate": 40.9,
-                "avgTradePct": 0.23
+                "avgTradePct": 0.24
               },
               "eurjpy": {
                 "finalYen": 4,
@@ -3613,7 +3613,7 @@
               "gbpjpy": {
                 "finalYen": 0,
                 "totalPct": -100,
-                "cagrPct": -85.9,
+                "cagrPct": -86,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 56,
@@ -3626,9 +3626,9 @@
                 "avgTradePct": -0.36
               },
               "audjpy": {
-                "finalYen": 74,
+                "finalYen": 65,
                 "totalPct": -100,
-                "cagrPct": -65.4,
+                "cagrPct": -65.8,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 53,
@@ -3638,7 +3638,7 @@
                 "swapYen": -6429,
                 "costYen": 9803,
                 "winRate": 35.8,
-                "avgTradePct": 0.22
+                "avgTradePct": 0.2
               }
             }
           }
@@ -3728,8 +3728,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1084215,
-                "totalPct": 8.4,
+                "finalYen": 1085716,
+                "totalPct": 8.6,
                 "cagrPct": 0.9,
                 "maxDDPct": 20.3,
                 "minEquityPct": 82.2,
@@ -3737,14 +3737,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 15517,
+                "swapYen": 15946,
                 "costYen": 6163,
                 "winRate": 40,
                 "avgTradePct": 0.1
               },
               "eurjpy": {
-                "finalYen": 1068678,
-                "totalPct": 6.9,
+                "finalYen": 1065888,
+                "totalPct": 6.6,
                 "cagrPct": 0.7,
                 "maxDDPct": 24.6,
                 "minEquityPct": 79.2,
@@ -3752,14 +3752,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -3000,
+                "swapYen": -3285,
                 "costYen": 11489,
                 "winRate": 41.1,
                 "avgTradePct": 0.07
               },
               "gbpjpy": {
-                "finalYen": 693269,
-                "totalPct": -30.7,
+                "finalYen": 691450,
+                "totalPct": -30.9,
                 "cagrPct": -4,
                 "maxDDPct": 37.7,
                 "minEquityPct": 63.7,
@@ -3767,25 +3767,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 15741,
+                "swapYen": 15369,
                 "costYen": 19405,
                 "winRate": 35.4,
                 "avgTradePct": -0.22
               },
               "audjpy": {
-                "finalYen": 872979,
-                "totalPct": -12.7,
-                "cagrPct": -1.5,
+                "finalYen": 865635,
+                "totalPct": -13.4,
+                "cagrPct": -1.6,
                 "maxDDPct": 35.7,
                 "minEquityPct": 65.9,
                 "trades": 153,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -24463,
+                "swapYen": -24992,
                 "costYen": 20864,
                 "winRate": 36.6,
-                "avgTradePct": -0.03
+                "avgTradePct": -0.04
               }
             }
           }
@@ -3870,8 +3870,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1109129,
-                "totalPct": 10.9,
+                "finalYen": 1112161,
+                "totalPct": 11.2,
                 "cagrPct": 1.2,
                 "maxDDPct": 36.5,
                 "minEquityPct": 67.3,
@@ -3879,14 +3879,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 27314,
+                "swapYen": 28181,
                 "costYen": 11779,
                 "winRate": 40,
                 "avgTradePct": 0.1
               },
               "eurjpy": {
-                "finalYen": 1077170,
-                "totalPct": 7.7,
+                "finalYen": 1071860,
+                "totalPct": 7.2,
                 "cagrPct": 0.8,
                 "maxDDPct": 44,
                 "minEquityPct": 61.4,
@@ -3894,14 +3894,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -10273,
+                "swapYen": -10817,
                 "costYen": 21062,
                 "winRate": 41.1,
                 "avgTradePct": 0.07
               },
               "gbpjpy": {
-                "finalYen": 452198,
-                "totalPct": -54.8,
+                "finalYen": 449824,
+                "totalPct": -55,
                 "cagrPct": -8.5,
                 "maxDDPct": 62.2,
                 "minEquityPct": 39.6,
@@ -3909,25 +3909,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 12008,
+                "swapYen": 11523,
                 "costYen": 30962,
                 "winRate": 35.4,
                 "avgTradePct": -0.22
               },
               "audjpy": {
-                "finalYen": 701672,
-                "totalPct": -29.8,
-                "cagrPct": -3.9,
+                "finalYen": 690430,
+                "totalPct": -31,
+                "cagrPct": -4,
                 "maxDDPct": 60.4,
                 "minEquityPct": 41.4,
                 "trades": 153,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -46417,
+                "swapYen": -47227,
                 "costYen": 33563,
                 "winRate": 36.6,
-                "avgTradePct": -0.03
+                "avgTradePct": -0.04
               }
             }
           }
@@ -4004,7 +4004,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -10.4,
+            "avgCagrPct": -10.5,
             "avgMaxDDPct": 83.4,
             "pairsRuined": 0,
             "pairsWipedOut": 2,
@@ -4012,38 +4012,38 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 892242,
-                "totalPct": -10.8,
-                "cagrPct": -1.3,
+                "finalYen": 898110,
+                "totalPct": -10.2,
+                "cagrPct": -1.2,
                 "maxDDPct": 68.3,
                 "minEquityPct": 35.8,
                 "trades": 100,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 25390,
+                "swapYen": 27069,
                 "costYen": 23355,
                 "winRate": 40,
                 "avgTradePct": 0.1
               },
               "eurjpy": {
-                "finalYen": 821520,
-                "totalPct": -17.8,
-                "cagrPct": -2.2,
+                "finalYen": 812853,
+                "totalPct": -18.7,
+                "cagrPct": -2.3,
                 "maxDDPct": 79.1,
                 "minEquityPct": 25.2,
                 "trades": 146,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -47500,
+                "swapYen": -48388,
                 "costYen": 37786,
                 "winRate": 41.1,
                 "avgTradePct": 0.07
               },
               "gbpjpy": {
-                "finalYen": 89130,
-                "totalPct": -91.1,
+                "finalYen": 87957,
+                "totalPct": -91.2,
                 "cagrPct": -23.7,
                 "maxDDPct": 93.7,
                 "minEquityPct": 7,
@@ -4051,25 +4051,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -29807,
+                "swapYen": -30046,
                 "costYen": 40382,
                 "winRate": 35.4,
                 "avgTradePct": -0.22
               },
               "audjpy": {
-                "finalYen": 243338,
-                "totalPct": -75.7,
-                "cagrPct": -14.6,
+                "finalYen": 234810,
+                "totalPct": -76.5,
+                "cagrPct": -14.9,
                 "maxDDPct": 92.7,
                 "minEquityPct": 7.9,
                 "trades": 153,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -79381,
+                "swapYen": -79995,
                 "costYen": 44548,
                 "winRate": 36.6,
-                "avgTradePct": -0.03
+                "avgTradePct": -0.04
               }
             }
           }
@@ -4146,7 +4146,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -29.4,
+            "avgCagrPct": -29.5,
             "avgMaxDDPct": 96.9,
             "pairsRuined": 0,
             "pairsWipedOut": 3,
@@ -4154,64 +4154,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 271462,
-                "totalPct": -72.9,
-                "cagrPct": -13.5,
+                "finalYen": 274822,
+                "totalPct": -72.5,
+                "cagrPct": -13.4,
                 "maxDDPct": 90.6,
                 "minEquityPct": 11.3,
                 "trades": 100,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -57396,
+                "swapYen": -56435,
                 "costYen": 24404,
                 "winRate": 40,
                 "avgTradePct": 0.1
               },
               "eurjpy": {
-                "finalYen": 225883,
-                "totalPct": -77.4,
-                "cagrPct": -15.3,
+                "finalYen": 222039,
+                "totalPct": -77.8,
+                "cagrPct": -15.4,
                 "maxDDPct": 97.2,
                 "minEquityPct": 3.6,
                 "trades": 146,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -101314,
+                "swapYen": -101707,
                 "costYen": 40371,
                 "winRate": 41.1,
                 "avgTradePct": 0.07
               },
               "gbpjpy": {
-                "finalYen": 1829,
+                "finalYen": 1780,
                 "totalPct": -99.8,
-                "cagrPct": -50.5,
+                "cagrPct": -50.6,
                 "maxDDPct": 99.9,
                 "minEquityPct": 0.1,
                 "trades": 158,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -55162,
+                "swapYen": -55172,
                 "costYen": 35820,
                 "winRate": 35.4,
                 "avgTradePct": -0.22
               },
               "audjpy": {
-                "finalYen": 13331,
+                "finalYen": 12557,
                 "totalPct": -98.7,
-                "cagrPct": -38.2,
+                "cagrPct": -38.6,
                 "maxDDPct": 99.8,
                 "minEquityPct": 0.2,
                 "trades": 153,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -75682,
+                "swapYen": -75738,
                 "costYen": 44462,
                 "winRate": 36.6,
-                "avgTradePct": -0.03
+                "avgTradePct": -0.04
               }
             }
           }
@@ -4296,16 +4296,16 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 149,
+                "finalYen": 153,
                 "totalPct": -100,
-                "cagrPct": -62.6,
+                "cagrPct": -62.4,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 108,
                 "losscuts": 11,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -77621,
+                "swapYen": -77620,
                 "costYen": 17354,
                 "winRate": 38.9,
                 "avgTradePct": 0.09
@@ -4353,7 +4353,7 @@
                 "swapYen": -58703,
                 "costYen": 50520,
                 "winRate": 38.4,
-                "avgTradePct": -0.01
+                "avgTradePct": -0.02
               }
             }
           }
@@ -4435,7 +4435,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 1,
+            "avgCagrPct": 1.1,
             "avgMaxDDPct": 22,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -4443,8 +4443,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1160711,
-                "totalPct": 16.1,
+                "finalYen": 1162291,
+                "totalPct": 16.2,
                 "cagrPct": 1.7,
                 "maxDDPct": 23.6,
                 "minEquityPct": 81.1,
@@ -4452,14 +4452,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 82252,
+                "swapYen": 82704,
                 "costYen": 5851,
                 "winRate": 43.3,
-                "avgTradePct": 0.13
+                "avgTradePct": 0.14
               },
               "eurjpy": {
-                "finalYen": 1136640,
-                "totalPct": 13.7,
+                "finalYen": 1133383,
+                "totalPct": 13.3,
                 "cagrPct": 1.4,
                 "maxDDPct": 18,
                 "minEquityPct": 89.9,
@@ -4467,14 +4467,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 37154,
+                "swapYen": 36821,
                 "costYen": 3116,
                 "winRate": 38.9,
-                "avgTradePct": 0.36
+                "avgTradePct": 0.35
               },
               "gbpjpy": {
-                "finalYen": 1214021,
-                "totalPct": 21.4,
+                "finalYen": 1210876,
+                "totalPct": 21.1,
                 "cagrPct": 2.2,
                 "maxDDPct": 19.9,
                 "minEquityPct": 89.7,
@@ -4482,25 +4482,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 113640,
+                "swapYen": 112997,
                 "costYen": 9982,
                 "winRate": 40.3,
                 "avgTradePct": 0.21
               },
               "audjpy": {
-                "finalYen": 908251,
-                "totalPct": -9.2,
-                "cagrPct": -1.1,
+                "finalYen": 916373,
+                "totalPct": -8.4,
+                "cagrPct": -1,
                 "maxDDPct": 26.6,
                 "minEquityPct": 84.8,
                 "trades": 67,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 21368,
+                "swapYen": 21818,
                 "costYen": 10649,
                 "winRate": 35.8,
-                "avgTradePct": -0.15
+                "avgTradePct": -0.13
               }
             }
           }
@@ -4585,8 +4585,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1243683,
-                "totalPct": 24.4,
+                "finalYen": 1246880,
+                "totalPct": 24.7,
                 "cagrPct": 2.5,
                 "maxDDPct": 41.9,
                 "minEquityPct": 65.2,
@@ -4594,55 +4594,55 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 156271,
+                "swapYen": 157186,
                 "costYen": 11374,
                 "winRate": 43.3,
-                "avgTradePct": 0.13
+                "avgTradePct": 0.14
               },
               "eurjpy": {
-                "finalYen": 1210850,
-                "totalPct": 21.1,
-                "cagrPct": 2.2,
+                "finalYen": 1204034,
+                "totalPct": 20.4,
+                "cagrPct": 2.1,
                 "maxDDPct": 30.9,
                 "minEquityPct": 80.4,
                 "trades": 36,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 68738,
+                "swapYen": 68040,
                 "costYen": 6555,
                 "winRate": 38.9,
-                "avgTradePct": 0.36
+                "avgTradePct": 0.35
               },
               "gbpjpy": {
-                "finalYen": 1379994,
-                "totalPct": 38,
-                "cagrPct": 3.7,
+                "finalYen": 1372879,
+                "totalPct": 37.3,
+                "cagrPct": 3.6,
                 "maxDDPct": 34.6,
                 "minEquityPct": 79.7,
                 "trades": 62,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 232490,
+                "swapYen": 231037,
                 "costYen": 19647,
                 "winRate": 40.3,
                 "avgTradePct": 0.21
               },
               "audjpy": {
-                "finalYen": 797315,
-                "totalPct": -20.3,
-                "cagrPct": -2.5,
+                "finalYen": 810732,
+                "totalPct": -18.9,
+                "cagrPct": -2.3,
                 "maxDDPct": 45.8,
                 "minEquityPct": 69.8,
                 "trades": 67,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 33109,
+                "swapYen": 33853,
                 "costYen": 19918,
                 "winRate": 35.8,
-                "avgTradePct": -0.15
+                "avgTradePct": -0.13
               }
             }
           }
@@ -4727,8 +4727,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1119845,
-                "totalPct": 12,
+                "finalYen": 1126014,
+                "totalPct": 12.6,
                 "cagrPct": 1.3,
                 "maxDDPct": 75.2,
                 "minEquityPct": 32.4,
@@ -4736,55 +4736,55 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 264935,
+                "swapYen": 266700,
                 "costYen": 23911,
                 "winRate": 43.3,
-                "avgTradePct": 0.13
+                "avgTradePct": 0.14
               },
               "eurjpy": {
-                "finalYen": 1092930,
-                "totalPct": 9.3,
-                "cagrPct": 1,
+                "finalYen": 1078333,
+                "totalPct": 7.8,
+                "cagrPct": 0.8,
                 "maxDDPct": 61.2,
                 "minEquityPct": 56.2,
                 "trades": 36,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 120139,
+                "swapYen": 118644,
                 "costYen": 16689,
                 "winRate": 38.9,
-                "avgTradePct": 0.36
+                "avgTradePct": 0.35
               },
               "gbpjpy": {
-                "finalYen": 1508061,
-                "totalPct": 50.8,
-                "cagrPct": 4.7,
+                "finalYen": 1488925,
+                "totalPct": 48.9,
+                "cagrPct": 4.5,
                 "maxDDPct": 63.6,
                 "minEquityPct": 52.9,
                 "trades": 62,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 535193,
+                "swapYen": 531286,
                 "costYen": 43990,
                 "winRate": 40.3,
                 "avgTradePct": 0.21
               },
               "audjpy": {
-                "finalYen": 445218,
-                "totalPct": -55.5,
-                "cagrPct": -8.6,
+                "finalYen": 461126,
+                "totalPct": -53.9,
+                "cagrPct": -8.3,
                 "maxDDPct": 78.3,
                 "minEquityPct": 32.8,
                 "trades": 67,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 14070,
+                "swapYen": 14952,
                 "costYen": 37724,
                 "winRate": 35.8,
-                "avgTradePct": -0.15
+                "avgTradePct": -0.13
               }
             }
           }
@@ -4861,7 +4861,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -11.8,
+            "avgCagrPct": -11.7,
             "avgMaxDDPct": 92.8,
             "pairsRuined": 0,
             "pairsWipedOut": 2,
@@ -4869,64 +4869,64 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 472551,
-                "totalPct": -52.7,
-                "cagrPct": -8,
+                "finalYen": 476756,
+                "totalPct": -52.3,
+                "cagrPct": -7.9,
                 "maxDDPct": 94.8,
                 "minEquityPct": 8.4,
                 "trades": 90,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 109205,
+                "swapYen": 110408,
                 "costYen": 29642,
                 "winRate": 43.3,
-                "avgTradePct": 0.13
+                "avgTradePct": 0.14
               },
               "eurjpy": {
-                "finalYen": 279816,
-                "totalPct": -72,
-                "cagrPct": -13.3,
+                "finalYen": 272926,
+                "totalPct": -72.7,
+                "cagrPct": -13.5,
                 "maxDDPct": 92.7,
                 "minEquityPct": 17.7,
                 "trades": 36,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 74707,
+                "swapYen": 74002,
                 "costYen": 23831,
                 "winRate": 38.9,
-                "avgTradePct": 0.35
+                "avgTradePct": 0.34
               },
               "gbpjpy": {
-                "finalYen": 824721,
-                "totalPct": -17.5,
-                "cagrPct": -2.1,
+                "finalYen": 804316,
+                "totalPct": -19.6,
+                "cagrPct": -2.4,
                 "maxDDPct": 87.4,
                 "minEquityPct": 21.9,
                 "trades": 62,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 633793,
+                "swapYen": 629627,
                 "costYen": 59532,
                 "winRate": 40.3,
                 "avgTradePct": 0.21
               },
               "audjpy": {
-                "finalYen": 88186,
-                "totalPct": -91.2,
-                "cagrPct": -23.7,
+                "finalYen": 93224,
+                "totalPct": -90.7,
+                "cagrPct": -23.2,
                 "maxDDPct": 96.2,
                 "minEquityPct": 5.1,
                 "trades": 67,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -87582,
+                "swapYen": -87303,
                 "costYen": 41093,
                 "winRate": 35.8,
-                "avgTradePct": -0.15
+                "avgTradePct": -0.13
               }
             }
           }
@@ -5011,54 +5011,54 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 174,
+                "finalYen": 177,
                 "totalPct": -100,
-                "cagrPct": -61.9,
+                "cagrPct": -61.8,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 94,
                 "losscuts": 6,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -308281,
+                "swapYen": -308280,
                 "costYen": 22005,
                 "winRate": 41.5,
                 "avgTradePct": 0.13
               },
               "eurjpy": {
-                "finalYen": 2628,
-                "totalPct": -99.7,
-                "cagrPct": -48.5,
+                "finalYen": 2497,
+                "totalPct": -99.8,
+                "cagrPct": -48.7,
                 "maxDDPct": 99.9,
                 "minEquityPct": 0.1,
                 "trades": 45,
                 "losscuts": 10,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -21335,
+                "swapYen": -21349,
                 "costYen": 7439,
                 "winRate": 33.3,
                 "avgTradePct": 0.25
               },
               "gbpjpy": {
-                "finalYen": 3067,
+                "finalYen": 2890,
                 "totalPct": -99.7,
-                "cagrPct": -47.6,
+                "cagrPct": -47.9,
                 "maxDDPct": 100,
                 "minEquityPct": 0.1,
                 "trades": 69,
                 "losscuts": 8,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 9605,
+                "swapYen": 9569,
                 "costYen": 19084,
                 "winRate": 39.1,
                 "avgTradePct": 0.17
               },
               "audjpy": {
-                "finalYen": 10,
+                "finalYen": 11,
                 "totalPct": -100,
-                "cagrPct": -72.4,
+                "cagrPct": -72.1,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
                 "trades": 76,
@@ -5068,7 +5068,7 @@
                 "swapYen": -66983,
                 "costYen": 31302,
                 "winRate": 36.8,
-                "avgTradePct": -0.13
+                "avgTradePct": -0.11
               }
             }
           }
@@ -5150,7 +5150,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 2.8,
+            "avgCagrPct": 2.9,
             "avgMaxDDPct": 13.9,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -5158,8 +5158,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1355669,
-                "totalPct": 35.6,
+                "finalYen": 1357310,
+                "totalPct": 35.7,
                 "cagrPct": 3.5,
                 "maxDDPct": 13.8,
                 "minEquityPct": 93.7,
@@ -5167,14 +5167,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 204014,
+                "swapYen": 204484,
                 "costYen": 130,
                 "winRate": 50,
-                "avgTradePct": 7.69
+                "avgTradePct": 7.75
               },
               "eurjpy": {
-                "finalYen": 1287150,
-                "totalPct": 28.7,
+                "finalYen": 1290516,
+                "totalPct": 29.1,
                 "cagrPct": 2.9,
                 "maxDDPct": 10,
                 "minEquityPct": 95.7,
@@ -5182,40 +5182,40 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 91776,
+                "swapYen": 91944,
                 "costYen": 83,
                 "winRate": 100,
-                "avgTradePct": 19.54
+                "avgTradePct": 19.86
               },
               "gbpjpy": {
-                "finalYen": 1426796,
-                "totalPct": 42.7,
-                "cagrPct": 4,
+                "finalYen": 1429875,
+                "totalPct": 43,
+                "cagrPct": 4.1,
                 "maxDDPct": 10.5,
                 "minEquityPct": 94,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 173175,
+                "swapYen": 173640,
                 "costYen": 152,
                 "winRate": 100,
-                "avgTradePct": 25.37
+                "avgTradePct": 25.63
               },
               "audjpy": {
-                "finalYen": 1072755,
-                "totalPct": 7.3,
-                "cagrPct": 0.8,
+                "finalYen": 1081516,
+                "totalPct": 8.2,
+                "cagrPct": 0.9,
                 "maxDDPct": 21.2,
                 "minEquityPct": 79.9,
                 "trades": 2,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 139353,
+                "swapYen": 139839,
                 "costYen": 307,
                 "winRate": 50,
-                "avgTradePct": -2.17
+                "avgTradePct": -1.67
               }
             }
           }
@@ -5292,7 +5292,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 4.7,
+            "avgCagrPct": 4.8,
             "avgMaxDDPct": 24.7,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -5300,8 +5300,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1703770,
-                "totalPct": 70.4,
+                "finalYen": 1707019,
+                "totalPct": 70.7,
                 "cagrPct": 6.1,
                 "maxDDPct": 25.1,
                 "minEquityPct": 87.3,
@@ -5309,14 +5309,14 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 404478,
+                "swapYen": 405408,
                 "costYen": 259,
                 "winRate": 50,
-                "avgTradePct": 7.69
+                "avgTradePct": 7.75
               },
               "eurjpy": {
-                "finalYen": 1574300,
-                "totalPct": 57.4,
+                "finalYen": 1581031,
+                "totalPct": 58.1,
                 "cagrPct": 5.2,
                 "maxDDPct": 16.5,
                 "minEquityPct": 91.4,
@@ -5324,40 +5324,40 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 183551,
+                "swapYen": 183888,
                 "costYen": 166,
                 "winRate": 100,
-                "avgTradePct": 19.54
+                "avgTradePct": 19.86
               },
               "gbpjpy": {
-                "finalYen": 1853591,
-                "totalPct": 85.4,
-                "cagrPct": 7.1,
+                "finalYen": 1859751,
+                "totalPct": 86,
+                "cagrPct": 7.2,
                 "maxDDPct": 16.8,
                 "minEquityPct": 88.1,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 346350,
+                "swapYen": 347279,
                 "costYen": 303,
                 "winRate": 100,
-                "avgTradePct": 25.37
+                "avgTradePct": 25.63
               },
               "audjpy": {
-                "finalYen": 1049998,
-                "totalPct": 5,
-                "cagrPct": 0.5,
+                "finalYen": 1064022,
+                "totalPct": 6.4,
+                "cagrPct": 0.7,
                 "maxDDPct": 40.5,
                 "minEquityPct": 61.2,
                 "trades": 2,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 229283,
+                "swapYen": 230060,
                 "costYen": 559,
                 "winRate": 50,
-                "avgTradePct": -2.17
+                "avgTradePct": -1.67
               }
             }
           }
@@ -5434,7 +5434,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 6.6,
+            "avgCagrPct": 6.7,
             "avgMaxDDPct": 50.2,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -5442,38 +5442,38 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 2702665,
-                "totalPct": 170.3,
-                "cagrPct": 11.7,
+                "finalYen": 2710533,
+                "totalPct": 171.1,
+                "cagrPct": 11.8,
                 "maxDDPct": 49,
                 "minEquityPct": 68.3,
                 "trades": 2,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 984567,
+                "swapYen": 986818,
                 "costYen": 637,
                 "winRate": 50,
-                "avgTradePct": 7.69
+                "avgTradePct": 7.75
               },
               "eurjpy": {
-                "finalYen": 2435750,
-                "totalPct": 143.6,
-                "cagrPct": 10.4,
+                "finalYen": 2452578,
+                "totalPct": 145.3,
+                "cagrPct": 10.5,
                 "maxDDPct": 27.2,
                 "minEquityPct": 78.6,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 458878,
+                "swapYen": 459719,
                 "costYen": 415,
                 "winRate": 100,
-                "avgTradePct": 19.54
+                "avgTradePct": 19.86
               },
               "gbpjpy": {
-                "finalYen": 3133978,
-                "totalPct": 213.4,
+                "finalYen": 3149377,
+                "totalPct": 214.9,
                 "cagrPct": 13.6,
                 "maxDDPct": 35.9,
                 "minEquityPct": 70.2,
@@ -5481,25 +5481,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 865874,
+                "swapYen": 868198,
                 "costYen": 758,
                 "winRate": 100,
-                "avgTradePct": 25.37
+                "avgTradePct": 25.63
               },
               "audjpy": {
-                "finalYen": 408657,
-                "totalPct": -59.1,
-                "cagrPct": -9.5,
+                "finalYen": 417478,
+                "totalPct": -58.3,
+                "cagrPct": -9.3,
                 "maxDDPct": 88.5,
                 "minEquityPct": 12.4,
                 "trades": 2,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 202531,
+                "swapYen": 203020,
                 "costYen": 991,
                 "winRate": 50,
-                "avgTradePct": -2.17
+                "avgTradePct": -1.67
               }
             }
           }
@@ -5584,8 +5584,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 4216133,
-                "totalPct": 321.6,
+                "finalYen": 4231020,
+                "totalPct": 323.1,
                 "cagrPct": 17.4,
                 "maxDDPct": 71.8,
                 "minEquityPct": 36.5,
@@ -5593,29 +5593,29 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 1880376,
+                "swapYen": 1884635,
                 "costYen": 1245,
                 "winRate": 50,
-                "avgTradePct": 7.69
+                "avgTradePct": 7.75
               },
               "eurjpy": {
-                "finalYen": 3871500,
-                "totalPct": 287.2,
-                "cagrPct": 16.3,
+                "finalYen": 3905157,
+                "totalPct": 290.5,
+                "cagrPct": 16.4,
                 "maxDDPct": 50.6,
                 "minEquityPct": 57.2,
                 "trades": 1,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 917756,
+                "swapYen": 919438,
                 "costYen": 830,
                 "winRate": 100,
-                "avgTradePct": 19.54
+                "avgTradePct": 19.86
               },
               "gbpjpy": {
-                "finalYen": 5267957,
-                "totalPct": 426.8,
+                "finalYen": 5298755,
+                "totalPct": 429.9,
                 "cagrPct": 20.4,
                 "maxDDPct": 64.8,
                 "minEquityPct": 40.4,
@@ -5623,25 +5623,25 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 1731748,
+                "swapYen": 1736396,
                 "costYen": 1516,
                 "winRate": 100,
-                "avgTradePct": 25.37
+                "avgTradePct": 25.63
               },
               "audjpy": {
-                "finalYen": 59434,
-                "totalPct": -94.1,
-                "cagrPct": -27,
+                "finalYen": 61048,
+                "totalPct": -93.9,
+                "cagrPct": -26.8,
                 "maxDDPct": 99.2,
                 "minEquityPct": 0.9,
                 "trades": 4,
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 101274,
+                "swapYen": 101364,
                 "costYen": 2094,
                 "winRate": 25,
-                "avgTradePct": -1.29
+                "avgTradePct": -1.04
               }
             }
           }
@@ -5718,7 +5718,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -24.9,
+            "avgCagrPct": -24.8,
             "avgMaxDDPct": 96.4,
             "pairsRuined": 1,
             "pairsWipedOut": 4,
@@ -5726,49 +5726,49 @@
             "maxDebtYen": 44,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1540942,
-                "totalPct": 54.1,
-                "cagrPct": 4.9,
+                "finalYen": 1546910,
+                "totalPct": 54.7,
+                "cagrPct": 5,
                 "maxDDPct": 94.4,
                 "minEquityPct": 6.9,
                 "trades": 5,
                 "losscuts": 3,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 780209,
+                "swapYen": 781917,
                 "costYen": 3419,
                 "winRate": 40,
-                "avgTradePct": 3.21
+                "avgTradePct": 3.24
               },
               "eurjpy": {
-                "finalYen": 1209742,
-                "totalPct": 21,
-                "cagrPct": 2.1,
+                "finalYen": 1221230,
+                "totalPct": 22.1,
+                "cagrPct": 2.3,
                 "maxDDPct": 94,
                 "minEquityPct": 8.4,
                 "trades": 2,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 342871,
+                "swapYen": 343445,
                 "costYen": 2358,
                 "winRate": 50,
-                "avgTradePct": 9.81
+                "avgTradePct": 9.97
               },
               "gbpjpy": {
-                "finalYen": 542831,
-                "totalPct": -45.7,
-                "cagrPct": -6.6,
+                "finalYen": 546021,
+                "totalPct": -45.4,
+                "cagrPct": -6.5,
                 "maxDDPct": 97.1,
                 "minEquityPct": 3.9,
                 "trades": 3,
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 221267,
+                "swapYen": 221749,
                 "costYen": 5605,
                 "winRate": 33.3,
-                "avgTradePct": 9.18
+                "avgTradePct": 9.28
               },
               "audjpy": {
                 "finalYen": -44,
@@ -5873,8 +5873,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1027499,
-                "totalPct": 2.7,
+                "finalYen": 1028922,
+                "totalPct": 2.9,
                 "cagrPct": 0.3,
                 "maxDDPct": 13.3,
                 "minEquityPct": 89.7,
@@ -5882,7 +5882,7 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 114200,
+                "swapYen": 114607,
                 "costYen": 2173,
                 "winRate": 25,
                 "avgTradePct": -0.24
@@ -6015,8 +6015,8 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1042733,
-                "totalPct": 4.3,
+                "finalYen": 1045583,
+                "totalPct": 4.6,
                 "cagrPct": 0.5,
                 "maxDDPct": 24,
                 "minEquityPct": 80.4,
@@ -6024,7 +6024,7 @@
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 214826,
+                "swapYen": 215641,
                 "costYen": 4208,
                 "winRate": 25,
                 "avgTradePct": -0.24
@@ -6149,7 +6149,7 @@
             }
           },
           "test": {
-            "avgCagrPct": 5.2,
+            "avgCagrPct": 5.3,
             "avgMaxDDPct": 39.7,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -6157,16 +6157,16 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 1021273,
-                "totalPct": 2.1,
-                "cagrPct": 0.2,
+                "finalYen": 1027989,
+                "totalPct": 2.8,
+                "cagrPct": 0.3,
                 "maxDDPct": 47.6,
                 "minEquityPct": 57.3,
                 "trades": 36,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 439516,
+                "swapYen": 441437,
                 "costYen": 9410,
                 "winRate": 25,
                 "avgTradePct": -0.24
@@ -6299,16 +6299,16 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 825536,
-                "totalPct": -17.4,
-                "cagrPct": -2.1,
+                "finalYen": 835755,
+                "totalPct": -16.4,
+                "cagrPct": -2,
                 "maxDDPct": 72.6,
                 "minEquityPct": 31.7,
                 "trades": 36,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 599662,
+                "swapYen": 602586,
                 "costYen": 15014,
                 "winRate": 25,
                 "avgTradePct": -0.24
@@ -6316,7 +6316,7 @@
               "eurjpy": {
                 "finalYen": 1826353,
                 "totalPct": 82.6,
-                "cagrPct": 7,
+                "cagrPct": 6.9,
                 "maxDDPct": 61,
                 "minEquityPct": 45.1,
                 "trades": 19,
@@ -6433,7 +6433,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -11.8,
+            "avgCagrPct": -11.7,
             "avgMaxDDPct": 94.5,
             "pairsRuined": 0,
             "pairsWipedOut": 3,
@@ -6441,19 +6441,19 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 84043,
-                "totalPct": -91.6,
-                "cagrPct": -24.2,
+                "finalYen": 86253,
+                "totalPct": -91.4,
+                "cagrPct": -23.9,
                 "maxDDPct": 97.7,
                 "minEquityPct": 2.8,
                 "trades": 37,
                 "losscuts": 2,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 320272,
+                "swapYen": 320904,
                 "costYen": 16455,
                 "winRate": 27,
-                "avgTradePct": -0.26
+                "avgTradePct": -0.25
               },
               "eurjpy": {
                 "finalYen": 228618,
@@ -6488,7 +6488,7 @@
               "audjpy": {
                 "finalYen": 2619989,
                 "totalPct": 162,
-                "cagrPct": 11.4,
+                "cagrPct": 11.3,
                 "maxDDPct": 84,
                 "minEquityPct": 21.6,
                 "trades": 25,
@@ -6588,33 +6588,33 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 956521,
-                "totalPct": -4.3,
+                "finalYen": 957796,
+                "totalPct": -4.2,
                 "cagrPct": -0.5,
                 "maxDDPct": 18.2,
                 "minEquityPct": 87.3,
-                "trades": 242,
+                "trades": 243,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -11442,
-                "costYen": 14710,
-                "winRate": 59.5,
+                "swapYen": -11125,
+                "costYen": 14757,
+                "winRate": 59.7,
                 "avgTradePct": 0
               },
               "eurjpy": {
-                "finalYen": 961087,
-                "totalPct": -3.9,
-                "cagrPct": -0.4,
+                "finalYen": 957902,
+                "totalPct": -4.2,
+                "cagrPct": -0.5,
                 "maxDDPct": 16.2,
                 "minEquityPct": 85.3,
-                "trades": 236,
+                "trades": 237,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 1561,
-                "costYen": 18714,
-                "winRate": 56.8,
+                "swapYen": 1508,
+                "costYen": 18781,
+                "winRate": 56.5,
                 "avgTradePct": -0.01
               },
               "gbpjpy": {
@@ -6633,18 +6633,18 @@
                 "avgTradePct": -0.09
               },
               "audjpy": {
-                "finalYen": 1219818,
-                "totalPct": 22,
+                "finalYen": 1210383,
+                "totalPct": 21,
                 "cagrPct": 2.2,
                 "maxDDPct": 13.5,
                 "minEquityPct": 90.2,
-                "trades": 244,
+                "trades": 245,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -9063,
-                "costYen": 44131,
-                "winRate": 57.8,
+                "swapYen": -9887,
+                "costYen": 44305,
+                "winRate": 57.6,
                 "avgTradePct": 0.1
               }
             }
@@ -6730,33 +6730,33 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 886555,
-                "totalPct": -11.3,
+                "finalYen": 888918,
+                "totalPct": -11.1,
                 "cagrPct": -1.3,
                 "maxDDPct": 34,
                 "minEquityPct": 75.7,
-                "trades": 242,
+                "trades": 243,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -18671,
-                "costYen": 27948,
-                "winRate": 59.5,
+                "swapYen": -18085,
+                "costYen": 28035,
+                "winRate": 59.7,
                 "avgTradePct": 0
               },
               "eurjpy": {
-                "finalYen": 896945,
-                "totalPct": -10.3,
-                "cagrPct": -1.2,
+                "finalYen": 891001,
+                "totalPct": -10.9,
+                "cagrPct": -1.3,
                 "maxDDPct": 30.9,
                 "minEquityPct": 71.7,
-                "trades": 236,
+                "trades": 237,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 2495,
-                "costYen": 34639,
-                "winRate": 56.8,
+                "swapYen": 2396,
+                "costYen": 34763,
+                "winRate": 56.5,
                 "avgTradePct": -0.01
               },
               "gbpjpy": {
@@ -6775,18 +6775,18 @@
                 "avgTradePct": -0.09
               },
               "audjpy": {
-                "finalYen": 1431003,
-                "totalPct": 43.1,
-                "cagrPct": 4.1,
+                "finalYen": 1408867,
+                "totalPct": 40.9,
+                "cagrPct": 3.9,
                 "maxDDPct": 26.2,
                 "minEquityPct": 80.4,
-                "trades": 244,
+                "trades": 245,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -11683,
-                "costYen": 92703,
-                "winRate": 57.8,
+                "swapYen": -13617,
+                "costYen": 93112,
+                "winRate": 57.6,
                 "avgTradePct": 0.1
               }
             }
@@ -6864,7 +6864,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -5.7,
+            "avgCagrPct": -5.8,
             "avgMaxDDPct": 71.8,
             "pairsRuined": 0,
             "pairsWipedOut": 0,
@@ -6872,33 +6872,33 @@
             "maxDebtYen": 0,
             "byPair": {
               "usdjpy": {
-                "finalYen": 571740,
-                "totalPct": -42.8,
-                "cagrPct": -6.1,
+                "finalYen": 575550,
+                "totalPct": -42.4,
+                "cagrPct": -6,
                 "maxDDPct": 68.5,
                 "minEquityPct": 39.5,
-                "trades": 242,
+                "trades": 243,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -15285,
-                "costYen": 56776,
-                "winRate": 59.5,
+                "swapYen": -14341,
+                "costYen": 56918,
+                "winRate": 59.7,
                 "avgTradePct": 0
               },
               "eurjpy": {
-                "finalYen": 600601,
-                "totalPct": -39.9,
-                "cagrPct": -5.5,
+                "finalYen": 590651,
+                "totalPct": -40.9,
+                "cagrPct": -5.7,
                 "maxDDPct": 67.9,
                 "minEquityPct": 35.1,
-                "trades": 236,
+                "trades": 237,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -359,
-                "costYen": 64717,
-                "winRate": 56.8,
+                "swapYen": -526,
+                "costYen": 64925,
+                "winRate": 56.5,
                 "avgTradePct": -0.01
               },
               "gbpjpy": {
@@ -6917,18 +6917,18 @@
                 "avgTradePct": -0.09
               },
               "audjpy": {
-                "finalYen": 1768466,
-                "totalPct": 76.8,
-                "cagrPct": 6.6,
+                "finalYen": 1700077,
+                "totalPct": 70,
+                "cagrPct": 6.1,
                 "maxDDPct": 63.2,
                 "minEquityPct": 53.3,
-                "trades": 244,
+                "trades": 245,
                 "losscuts": 0,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 28766,
-                "costYen": 248083,
-                "winRate": 57.8,
+                "swapYen": 22791,
+                "costYen": 249348,
+                "winRate": 57.6,
                 "avgTradePct": 0.1
               }
             }
@@ -7006,7 +7006,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -38.6,
+            "avgCagrPct": -38.8,
             "avgMaxDDPct": 96.6,
             "pairsRuined": 1,
             "pairsWipedOut": 3,
@@ -7014,33 +7014,33 @@
             "maxDebtYen": 768,
             "byPair": {
               "usdjpy": {
-                "finalYen": 50713,
+                "finalYen": 51389,
                 "totalPct": -94.9,
-                "cagrPct": -28.3,
+                "cagrPct": -28.2,
                 "maxDDPct": 97.9,
                 "minEquityPct": 2.5,
-                "trades": 243,
+                "trades": 244,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 45176,
-                "costYen": 67718,
-                "winRate": 59.7,
+                "swapYen": 45343,
+                "costYen": 67743,
+                "winRate": 59.8,
                 "avgTradePct": -0.01
               },
               "eurjpy": {
-                "finalYen": 75326,
-                "totalPct": -92.5,
-                "cagrPct": -25.1,
+                "finalYen": 72830,
+                "totalPct": -92.7,
+                "cagrPct": -25.3,
                 "maxDDPct": 97.7,
                 "minEquityPct": 2.8,
-                "trades": 237,
+                "trades": 238,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": -21740,
-                "costYen": 67854,
-                "winRate": 57,
+                "swapYen": -21782,
+                "costYen": 67906,
+                "winRate": 56.7,
                 "avgTradePct": -0.01
               },
               "gbpjpy": {
@@ -7059,18 +7059,18 @@
                 "avgTradePct": -0.11
               },
               "audjpy": {
-                "finalYen": 931108,
-                "totalPct": -6.9,
-                "cagrPct": -0.8,
+                "finalYen": 859094,
+                "totalPct": -14.1,
+                "cagrPct": -1.7,
                 "maxDDPct": 90.6,
                 "minEquityPct": 20.6,
-                "trades": 245,
+                "trades": 246,
                 "losscuts": 1,
                 "ruined": false,
                 "debtYen": 0,
-                "swapYen": 171989,
-                "costYen": 382084,
-                "winRate": 58,
+                "swapYen": 165698,
+                "costYen": 383415,
+                "winRate": 57.7,
                 "avgTradePct": 0.11
               }
             }
@@ -7148,7 +7148,7 @@
             }
           },
           "test": {
-            "avgCagrPct": -94.9,
+            "avgCagrPct": -95,
             "avgMaxDDPct": 100,
             "pairsRuined": 3,
             "pairsWipedOut": 4,
@@ -7173,16 +7173,16 @@
               "eurjpy": {
                 "finalYen": 1,
                 "totalPct": -100,
-                "cagrPct": -79.8,
+                "cagrPct": -79.9,
                 "maxDDPct": 100,
                 "minEquityPct": 0,
-                "trades": 252,
+                "trades": 253,
                 "losscuts": 16,
                 "ruined": false,
                 "debtYen": 0,
                 "swapYen": -30194,
                 "costYen": 33623,
-                "winRate": 57.1,
+                "winRate": 56.9,
                 "avgTradePct": -0.02
               },
               "gbpjpy": {
@@ -7226,72 +7226,72 @@
     "byLev": {
       "1": {
         "train": {
-          "avgCagrPct": -0.9,
-          "p10": -2.5,
-          "p90": 0.7,
+          "avgCagrPct": -0.8,
+          "p10": -2.3,
+          "p90": 0.8,
           "runsWithRuin": 0
         },
         "test": {
-          "avgCagrPct": -0.6,
-          "p10": -2.2,
-          "p90": 1,
+          "avgCagrPct": -0.4,
+          "p10": -1.9,
+          "p90": 1.1,
           "runsWithRuin": 0
         }
       },
       "2": {
         "train": {
-          "avgCagrPct": -3.2,
-          "p10": -6.6,
-          "p90": -0.4,
+          "avgCagrPct": -2.9,
+          "p10": -5.9,
+          "p90": -0.2,
           "runsWithRuin": 0
         },
         "test": {
-          "avgCagrPct": -1.8,
-          "p10": -4.7,
-          "p90": 1,
+          "avgCagrPct": -1.6,
+          "p10": -4.5,
+          "p90": 1.5,
           "runsWithRuin": 0
         }
       },
       "5": {
         "train": {
-          "avgCagrPct": -29.8,
-          "p10": -53.3,
-          "p90": -9.9,
-          "runsWithRuin": 131
+          "avgCagrPct": -31,
+          "p10": -54.4,
+          "p90": -10.4,
+          "runsWithRuin": 134
         },
         "test": {
-          "avgCagrPct": -8,
-          "p10": -14.7,
-          "p90": -0.9,
+          "avgCagrPct": -8.9,
+          "p10": -15.2,
+          "p90": -2.2,
           "runsWithRuin": 0
         }
       },
       "10": {
         "train": {
-          "avgCagrPct": -61.6,
-          "p10": -76.1,
-          "p90": -45.1,
-          "runsWithRuin": 171
+          "avgCagrPct": -61.9,
+          "p10": -75.8,
+          "p90": -46.7,
+          "runsWithRuin": 174
         },
         "test": {
-          "avgCagrPct": -30.4,
-          "p10": -44.1,
-          "p90": -14.4,
-          "runsWithRuin": 22
+          "avgCagrPct": -32.1,
+          "p10": -45,
+          "p90": -17.5,
+          "runsWithRuin": 19
         }
       },
       "25": {
         "train": {
-          "avgCagrPct": -99.1,
+          "avgCagrPct": -98.9,
           "p10": -100,
-          "p90": -96.6,
+          "p90": -96.5,
           "runsWithRuin": 200
         },
         "test": {
-          "avgCagrPct": -88.4,
-          "p10": -95.1,
-          "p90": -79.3,
-          "runsWithRuin": 194
+          "avgCagrPct": -88.1,
+          "p10": -95,
+          "p90": -80.2,
+          "runsWithRuin": 193
         }
       }
     }
