@@ -12,7 +12,7 @@
     "trades": 309,
     "ok": true,
     "score": 27.3,
-    "chosenAt": "2026-12-28T22:49:24.873Z",
+    "chosenAt": "2026-12-29T05:16:12.794Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "candidates": [
@@ -33,40 +33,40 @@
       "react": 0.05,
       "hold": 40,
       "idle": "spy",
-      "trainPct": 120.1,
-      "testPct": 81.4,
-      "trainCagr": 25.6,
-      "testCagr": 28.3,
+      "trainPct": 119.3,
+      "testPct": 83.1,
+      "trainCagr": 25.5,
+      "testCagr": 28.8,
       "maxDD": 29,
       "trades": 278,
       "ok": true,
-      "score": 25.6
+      "score": 25.5
     },
     {
       "react": 0.07,
       "hold": 40,
       "idle": "spy",
-      "trainPct": 109.3,
+      "trainPct": 109.9,
       "testPct": 97.3,
-      "trainCagr": 23.8,
+      "trainCagr": 23.9,
       "testCagr": 32.9,
       "maxDD": 28.7,
       "trades": 257,
       "ok": true,
-      "score": 23.8
+      "score": 23.9
     },
     {
       "react": 0.05,
       "hold": 20,
       "idle": "spy",
-      "trainPct": 141.2,
-      "testPct": 66.1,
-      "trainCagr": 29,
-      "testCagr": 23.7,
-      "maxDD": 27.3,
+      "trainPct": 138.2,
+      "testPct": 66.6,
+      "trainCagr": 28.5,
+      "testCagr": 23.8,
+      "maxDD": 27.4,
       "trades": 468,
       "ok": true,
-      "score": 23.7
+      "score": 23.8
     },
     {
       "react": 0.1,
@@ -84,28 +84,28 @@
     {
       "react": 0.05,
       "hold": 40,
-      "idle": "trend",
-      "trainPct": 99,
-      "testPct": 78.7,
-      "trainCagr": 22,
-      "testCagr": 27.5,
+      "idle": "cash",
+      "trainPct": 108.1,
+      "testPct": 60.5,
+      "trainCagr": 23.6,
+      "testCagr": 21.9,
       "maxDD": 24.2,
       "trades": 278,
       "ok": true,
-      "score": 22
+      "score": 21.9
     },
     {
       "react": 0.05,
       "hold": 20,
       "idle": "trend",
-      "trainPct": 117.4,
-      "testPct": 59.9,
-      "trainCagr": 25.2,
-      "testCagr": 21.7,
+      "trainPct": 113.4,
+      "testPct": 60.4,
+      "trainCagr": 24.5,
+      "testCagr": 21.9,
       "maxDD": 25.1,
       "trades": 468,
       "ok": true,
-      "score": 21.7
+      "score": 21.9
     },
     {
       "react": 0.1,
@@ -123,15 +123,15 @@
     {
       "react": 0.05,
       "hold": 40,
-      "idle": "cash",
-      "trainPct": 110.9,
-      "testPct": 58.9,
-      "trainCagr": 24.1,
-      "testCagr": 21.4,
+      "idle": "trend",
+      "trainPct": 96.7,
+      "testPct": 80.4,
+      "trainCagr": 21.6,
+      "testCagr": 28,
       "maxDD": 24.2,
       "trades": 278,
       "ok": true,
-      "score": 21.4
+      "score": 21.6
     },
     {
       "react": 0.1,
@@ -150,9 +150,9 @@
       "react": 0.07,
       "hold": 20,
       "idle": "spy",
-      "trainPct": 162.6,
+      "trainPct": 158.1,
       "testPct": 57.3,
-      "trainCagr": 32.2,
+      "trainCagr": 31.5,
       "testCagr": 20.9,
       "maxDD": 23.8,
       "trades": 404,
@@ -163,12 +163,12 @@
       "react": 0.07,
       "hold": 10,
       "idle": "spy",
-      "trainPct": 110.2,
+      "trainPct": 110.1,
       "testPct": 56.7,
       "trainCagr": 23.9,
       "testCagr": 20.7,
       "maxDD": 23.9,
-      "trades": 543,
+      "trades": 542,
       "ok": true,
       "score": 20.7
     },
@@ -189,27 +189,27 @@
       "react": 0.07,
       "hold": 40,
       "idle": "cash",
-      "trainPct": 81.3,
+      "trainPct": 80,
       "testPct": 70.4,
-      "trainCagr": 18.8,
+      "trainCagr": 18.5,
       "testCagr": 25,
       "maxDD": 22.7,
       "trades": 257,
       "ok": true,
-      "score": 18.8
+      "score": 18.5
     },
     {
       "react": 0.07,
       "hold": 40,
       "idle": "trend",
-      "trainPct": 77.6,
+      "trainPct": 76.5,
       "testPct": 86.9,
-      "trainCagr": 18.1,
+      "trainCagr": 17.8,
       "testCagr": 29.9,
       "maxDD": 25.4,
       "trades": 257,
       "ok": true,
-      "score": 18.1
+      "score": 17.8
     }
   ],
   "shortTerm": {
@@ -266,76 +266,76 @@
     "react5_overnight": {
       "name": "決算で+5%上がった日の引けで買い、翌朝の寄りで売る",
       "train": {
-        "n": 629,
-        "winRate": 0.4324,
-        "avgRet": -0.0015,
-        "profitFactor": 0.73
+        "n": 626,
+        "winRate": 0.4345,
+        "avgRet": -0.0014,
+        "profitFactor": 0.74
       },
       "test": {
-        "n": 503,
-        "winRate": 0.4235,
+        "n": 502,
+        "winRate": 0.4223,
         "avgRet": -0.0016,
         "profitFactor": 0.73
       },
       "portfolioTrain": {
-        "returnPct": -9.3,
-        "maxDDPct": 9.3,
-        "trades": 617
+        "returnPct": -9,
+        "maxDDPct": 9,
+        "trades": 614
       },
       "portfolioTest": {
-        "returnPct": -7.2,
-        "maxDDPct": 8.6,
-        "trades": 500
+        "returnPct": -7.3,
+        "maxDDPct": 8.7,
+        "trades": 499
       }
     },
     "earn_gapdown5_dt": {
       "name": "決算の当日に-5%以上安く始まった銘柄をデイトレ（戻り狙い）",
       "train": {
-        "n": 339,
-        "winRate": 0.4484,
-        "avgRet": -0.0033,
+        "n": 338,
+        "winRate": 0.4467,
+        "avgRet": -0.0034,
         "profitFactor": 0.81
       },
       "test": {
-        "n": 376,
-        "winRate": 0.4734,
-        "avgRet": -0.0007,
+        "n": 374,
+        "winRate": 0.4733,
+        "avgRet": -0.0008,
         "profitFactor": 0.96
       },
       "portfolioTrain": {
         "returnPct": -11.1,
-        "maxDDPct": 13.6,
-        "trades": 339
+        "maxDDPct": 13.7,
+        "trades": 338
       },
       "portfolioTest": {
-        "returnPct": -3.2,
-        "maxDDPct": 12.9,
-        "trades": 376
+        "returnPct": -3.3,
+        "maxDDPct": 12.5,
+        "trades": 374
       }
     },
     "earn_gapup5_dt": {
       "name": "決算の当日に+5%以上高く始まった銘柄をデイトレ（勢い狙い）",
       "train": {
-        "n": 419,
-        "winRate": 0.4415,
+        "n": 416,
+        "winRate": 0.4423,
         "avgRet": -0.0037,
         "profitFactor": 0.8
       },
       "test": {
-        "n": 346,
-        "winRate": 0.4913,
+        "n": 345,
+        "winRate": 0.4928,
         "avgRet": 0.0038,
-        "profitFactor": 1.22
+        "profitFactor": 1.23
       },
       "portfolioTrain": {
-        "returnPct": -14.8,
-        "maxDDPct": 15.4,
-        "trades": 418
+        "returnPct": -14.7,
+        "maxDDPct": 15.3,
+        "trades": 415
       },
       "portfolioTest": {
-        "returnPct": 13.3,
+        "returnPct": 13.5,
         "maxDDPct": 5.9,
-        "trades": 346
+        "trades": 345
       }
     },
     "earn_gapdown10_dt": {
@@ -347,10 +347,10 @@
         "profitFactor": 1.11
       },
       "test": {
-        "n": 112,
-        "winRate": 0.5,
-        "avgRet": 0.0032,
-        "profitFactor": 1.14
+        "n": 111,
+        "winRate": 0.4955,
+        "avgRet": 0.0027,
+        "profitFactor": 1.12
       },
       "portfolioTrain": {
         "returnPct": 1.8,
@@ -358,59 +358,59 @@
         "trades": 97
       },
       "portfolioTest": {
-        "returnPct": 3.5,
+        "returnPct": 2.9,
         "maxDDPct": 4.5,
-        "trades": 112
+        "trades": 111
       }
     },
     "all_dt": {
       "name": "比較：無作為に10銘柄をデイトレ",
       "train": {
-        "n": 8587,
-        "winRate": 0.4454,
-        "avgRet": -0.0021,
-        "profitFactor": 0.71
+        "n": 8598,
+        "winRate": 0.4532,
+        "avgRet": -0.0018,
+        "profitFactor": 0.75
       },
       "test": {
-        "n": 5980,
-        "winRate": 0.441,
-        "avgRet": -0.0015,
-        "profitFactor": 0.79
+        "n": 5988,
+        "winRate": 0.4499,
+        "avgRet": -0.0019,
+        "profitFactor": 0.74
       },
       "portfolioTrain": {
-        "returnPct": -84.5,
-        "maxDDPct": 84.9,
-        "trades": 8587
+        "returnPct": -79.1,
+        "maxDDPct": 79.7,
+        "trades": 8598
       },
       "portfolioTest": {
-        "returnPct": -61.2,
-        "maxDDPct": 63.4,
-        "trades": 5980
+        "returnPct": -69.6,
+        "maxDDPct": 70.9,
+        "trades": 5988
       }
     },
     "all_overnight": {
       "name": "比較：無作為に10銘柄を夜だけ持つ",
       "train": {
-        "n": 8584,
-        "winRate": 0.3984,
+        "n": 8597,
+        "winRate": 0.3991,
         "avgRet": -0.0016,
         "profitFactor": 0.62
       },
       "test": {
-        "n": 5971,
-        "winRate": 0.4095,
-        "avgRet": -0.0012,
-        "profitFactor": 0.74
+        "n": 5978,
+        "winRate": 0.4062,
+        "avgRet": -0.0013,
+        "profitFactor": 0.72
       },
       "portfolioTrain": {
-        "returnPct": -76.2,
-        "maxDDPct": 76.9,
-        "trades": 8584
+        "returnPct": -75.2,
+        "maxDDPct": 75.8,
+        "trades": 8597
       },
       "portfolioTest": {
-        "returnPct": -52.4,
-        "maxDDPct": 55.7,
-        "trades": 5971
+        "returnPct": -54.5,
+        "maxDDPct": 56.8,
+        "trades": 5978
       }
     }
   },
@@ -2185,8 +2185,8 @@
       }
     ]
   },
-  "generatedAt": "2026-12-28T22:49:25.079Z",
-  "universe": 495,
+  "generatedAt": "2026-12-29T05:16:12.994Z",
+  "universe": 494,
   "days": 1504,
   "periods": {
     "train": [
@@ -2199,26 +2199,26 @@
     ]
   },
   "events": {
-    "react5": 1132,
+    "react5": 1128,
     "react10": 380,
     "react5_eps": 358,
-    "reactneg5": 1041,
-    "eps_up": 3078,
+    "reactneg5": 1037,
+    "eps_up": 3070,
     "eps_up_rev": 1178,
-    "eps_down": 1946,
-    "earn_all": 11474,
-    "div_up": 1329,
-    "av_all": 11239,
-    "sup5": 5798,
-    "sup10": 3655,
+    "eps_down": 1938,
+    "earn_all": 11445,
+    "div_up": 1324,
+    "av_all": 11216,
+    "sup5": 5780,
+    "sup10": 3647,
     "sup5_rev": 1463,
     "miss5": 1139
   },
   "secCoverage": {
-    "withEarnings": 494,
-    "withEps": 489
+    "withEarnings": 493,
+    "withEps": 488
   },
-  "avCoverage": 492,
+  "avCoverage": 491,
   "spy": {
     "trainPct": 38.8,
     "testPct": 45.6
@@ -2226,12 +2226,12 @@
   "randomBase": {
     "name": "無作為に10銘柄を10日ごとに入れ替え×100回",
     "train": {
-      "avg": 23.1,
-      "p90": 53.9
+      "avg": 20.3,
+      "p90": 44
     },
     "test": {
-      "avg": 33.1,
-      "p90": 67.1
+      "avg": 34.7,
+      "p90": 63
     }
   },
   "results": {
@@ -2241,312 +2241,312 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 6625,
+            "n": 6607,
             "winRate": 0.4648,
-            "avgRet": -0.0013,
+            "avgRet": -0.0012,
             "profitFactor": 0.89
           },
           "test": {
-            "n": 4783,
-            "winRate": 0.4581,
+            "n": 4772,
+            "winRate": 0.4585,
             "avgRet": -0.0019,
             "profitFactor": 0.85
           },
           "portfolioTrain": {
-            "returnPct": -38.2,
-            "maxDDPct": 38.2,
-            "trades": 3495,
+            "returnPct": -32.1,
+            "maxDDPct": 32.2,
+            "trades": 3484,
             "yearly": {
-              "2021": -17.7,
-              "2022": -0.2,
-              "2023": -7.8,
-              "2024": -18.4
+              "2021": -13.6,
+              "2022": -4.3,
+              "2023": -3.1,
+              "2024": -15.3
             }
           },
           "portfolioTest": {
-            "returnPct": -19.3,
-            "maxDDPct": 35.2,
-            "trades": 2464,
+            "returnPct": -21.6,
+            "maxDDPct": 38.3,
+            "trades": 2457,
             "yearly": {
-              "2024": -6.8,
-              "2025": -23.3,
-              "2026": 13
+              "2024": -10.3,
+              "2025": -24.6,
+              "2026": 15.9
             }
           },
           "idleSpyTrain": {
-            "returnPct": -14.3,
-            "maxDDPct": 34.6,
-            "trades": 3495,
+            "returnPct": -5.7,
+            "maxDDPct": 36.5,
+            "trades": 3484,
             "yearly": {
-              "2021": 1,
-              "2022": -18.4,
-              "2023": 16.3,
-              "2024": -10.6
+              "2021": 6,
+              "2022": -21.7,
+              "2023": 22.3,
+              "2024": -7.2
             }
           },
           "idleSpyTest": {
-            "returnPct": 17.5,
-            "maxDDPct": 25.7,
-            "trades": 2464,
+            "returnPct": 14.2,
+            "maxDDPct": 30.6,
+            "trades": 2457,
             "yearly": {
-              "2024": 5.3,
-              "2025": -9.8,
-              "2026": 23.7
+              "2024": 1.4,
+              "2025": -11.3,
+              "2026": 26.9
             }
           },
           "idleTrendTrain": {
-            "returnPct": -29.2,
-            "maxDDPct": 34.2,
-            "trades": 3495,
+            "returnPct": -22.1,
+            "maxDDPct": 33.1,
+            "trades": 3484,
             "yearly": {
-              "2021": -12.3,
-              "2022": -15.1,
-              "2023": 6.4,
-              "2024": -10.6
+              "2021": -7.9,
+              "2022": -18.5,
+              "2023": 11.9,
+              "2024": -7.2
             }
           },
           "idleTrendTest": {
-            "returnPct": 3.3,
-            "maxDDPct": 23.7,
-            "trades": 2464,
+            "returnPct": 0.4,
+            "maxDDPct": 28.2,
+            "trades": 2457,
             "yearly": {
-              "2024": 5.3,
-              "2025": -14.3,
-              "2026": 14.6
+              "2024": 1.4,
+              "2025": -15.7,
+              "2026": 17.6
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 6625,
-            "winRate": 0.5233,
+            "n": 6607,
+            "winRate": 0.5234,
             "avgRet": 0.0027,
-            "profitFactor": 1.16
+            "profitFactor": 1.17
           },
           "test": {
-            "n": 4780,
-            "winRate": 0.5226,
+            "n": 4769,
+            "winRate": 0.523,
             "avgRet": 0.0037,
             "profitFactor": 1.2
           },
           "portfolioTrain": {
-            "returnPct": 18.7,
-            "maxDDPct": 19,
-            "trades": 1401,
+            "returnPct": 16.5,
+            "maxDDPct": 19.3,
+            "trades": 1400,
             "yearly": {
-              "2021": 15.5,
-              "2022": -9.4,
-              "2023": 11.8,
-              "2024": 1.5
+              "2021": 11.5,
+              "2022": -8.5,
+              "2023": 20.3,
+              "2024": -5
             }
           },
           "portfolioTest": {
-            "returnPct": 13.6,
-            "maxDDPct": 26.3,
-            "trades": 990,
+            "returnPct": 16.9,
+            "maxDDPct": 26.4,
+            "trades": 989,
             "yearly": {
-              "2024": -8.5,
-              "2025": -3,
-              "2026": 28
+              "2024": -2.6,
+              "2025": -1.1,
+              "2026": 21.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": 23,
-            "maxDDPct": 31.3,
-            "trades": 1401,
+            "returnPct": 22.6,
+            "maxDDPct": 28.9,
+            "trades": 1400,
             "yearly": {
-              "2021": 23.4,
-              "2022": -20.9,
-              "2023": 22,
-              "2024": 3.3
+              "2021": 19,
+              "2022": -19.4,
+              "2023": 32.1,
+              "2024": -3.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 22.4,
-            "maxDDPct": 30.3,
-            "trades": 990,
+            "returnPct": 27,
+            "maxDDPct": 31.4,
+            "trades": 989,
             "yearly": {
-              "2024": -2.4,
-              "2025": -3.5,
-              "2026": 30
+              "2024": 3.9,
+              "2025": -0.9,
+              "2026": 23.3
             }
           },
           "idleTrendTrain": {
-            "returnPct": 17.6,
-            "maxDDPct": 23.6,
-            "trades": 1401,
+            "returnPct": 16.7,
+            "maxDDPct": 21.2,
+            "trades": 1400,
             "yearly": {
-              "2021": 14.9,
-              "2022": -15.5,
-              "2023": 17.1,
-              "2024": 3.3
+              "2021": 10.9,
+              "2022": -14.2,
+              "2023": 26.8,
+              "2024": -3.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 21.7,
-            "maxDDPct": 24.5,
-            "trades": 990,
+            "returnPct": 26.4,
+            "maxDDPct": 25.6,
+            "trades": 989,
             "yearly": {
-              "2024": -2.4,
-              "2025": -1.9,
-              "2026": 27.1
+              "2024": 3.9,
+              "2025": 0.8,
+              "2026": 20.7
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 6625,
-            "winRate": 0.5292,
+            "n": 6607,
+            "winRate": 0.5293,
             "avgRet": 0.0061,
             "profitFactor": 1.3
           },
           "test": {
-            "n": 4768,
-            "winRate": 0.5329,
+            "n": 4758,
+            "winRate": 0.5334,
             "avgRet": 0.0074,
-            "profitFactor": 1.32
+            "profitFactor": 1.33
           },
           "portfolioTrain": {
-            "returnPct": 24.7,
-            "maxDDPct": 18.6,
+            "returnPct": 10.6,
+            "maxDDPct": 23.8,
             "trades": 807,
             "yearly": {
-              "2021": 18.2,
-              "2022": -1.4,
-              "2023": 20.1,
-              "2024": -10.9
+              "2021": 12.5,
+              "2022": -6.4,
+              "2023": 20.9,
+              "2024": -13.1
             }
           },
           "portfolioTest": {
-            "returnPct": 47.4,
-            "maxDDPct": 18.6,
+            "returnPct": 47.8,
+            "maxDDPct": 23.7,
             "trades": 561,
             "yearly": {
-              "2024": 6.9,
-              "2025": 12.4,
-              "2026": 22.7
+              "2024": 15.1,
+              "2025": 0,
+              "2026": 28.4
             }
           },
           "idleSpyTrain": {
-            "returnPct": 27.3,
-            "maxDDPct": 23,
+            "returnPct": 12.5,
+            "maxDDPct": 27.8,
             "trades": 807,
             "yearly": {
-              "2021": 18,
-              "2022": -6,
-              "2023": 24.8,
-              "2024": -8
+              "2021": 12.4,
+              "2022": -11.1,
+              "2023": 25.5,
+              "2024": -10.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 51.6,
-            "maxDDPct": 22.9,
+            "returnPct": 50.9,
+            "maxDDPct": 27.5,
             "trades": 561,
             "yearly": {
-              "2024": 6.8,
-              "2025": 10.8,
-              "2026": 28.2
+              "2024": 15.1,
+              "2025": -1.3,
+              "2026": 33
             }
           },
           "idleTrendTrain": {
-            "returnPct": 25.7,
-            "maxDDPct": 21,
+            "returnPct": 11.2,
+            "maxDDPct": 26.5,
             "trades": 807,
             "yearly": {
-              "2021": 17.9,
-              "2022": -5.3,
-              "2023": 22.5,
-              "2024": -8
+              "2021": 12.3,
+              "2022": -10.4,
+              "2023": 23.2,
+              "2024": -10.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 50.1,
-            "maxDDPct": 21.4,
+            "returnPct": 49.7,
+            "maxDDPct": 26.2,
             "trades": 561,
             "yearly": {
-              "2024": 6.8,
-              "2025": 12.1,
-              "2026": 25.4
+              "2024": 15.1,
+              "2025": -0.2,
+              "2026": 30.5
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 6625,
-            "winRate": 0.5463,
+            "n": 6607,
+            "winRate": 0.5459,
             "avgRet": 0.0127,
             "profitFactor": 1.51
           },
           "test": {
-            "n": 4746,
-            "winRate": 0.5455,
-            "avgRet": 0.0123,
+            "n": 4735,
+            "winRate": 0.5461,
+            "avgRet": 0.0124,
             "profitFactor": 1.44
           },
           "portfolioTrain": {
-            "returnPct": 39.3,
-            "maxDDPct": 25.7,
+            "returnPct": 36.2,
+            "maxDDPct": 23.5,
             "trades": 424,
             "yearly": {
-              "2021": 26,
-              "2022": -14,
-              "2023": 20.1,
-              "2024": 7
+              "2021": 31.7,
+              "2022": -14.6,
+              "2023": 23.9,
+              "2024": -2.2
             }
           },
           "portfolioTest": {
-            "returnPct": 64,
-            "maxDDPct": 16.9,
+            "returnPct": 45.7,
+            "maxDDPct": 17,
             "trades": 286,
             "yearly": {
-              "2024": 20.7,
-              "2025": 14.1,
-              "2026": 19.1
+              "2024": 26.8,
+              "2025": 2.6,
+              "2026": 12
             }
           },
           "idleSpyTrain": {
-            "returnPct": 37.5,
-            "maxDDPct": 28.3,
+            "returnPct": 34.5,
+            "maxDDPct": 25.5,
             "trades": 424,
             "yearly": {
-              "2021": 25,
-              "2022": -17.3,
-              "2023": 23.2,
-              "2024": 7.9
+              "2021": 30.6,
+              "2022": -17.7,
+              "2023": 27,
+              "2024": -1.4
             }
           },
           "idleSpyTest": {
-            "returnPct": 74,
+            "returnPct": 54.5,
             "maxDDPct": 18.9,
             "trades": 286,
             "yearly": {
-              "2024": 20.4,
-              "2025": 17.3,
-              "2026": 23.2
+              "2024": 26.4,
+              "2025": 5.5,
+              "2026": 15.9
             }
           },
           "idleTrendTrain": {
-            "returnPct": 38.7,
-            "maxDDPct": 27.4,
+            "returnPct": 35.8,
+            "maxDDPct": 24.6,
             "trades": 424,
             "yearly": {
-              "2021": 25.4,
-              "2022": -16,
-              "2023": 21.9,
-              "2024": 7.9
+              "2021": 31.1,
+              "2022": -16.4,
+              "2023": 25.6,
+              "2024": -1.4
             }
           },
           "idleTrendTest": {
-            "returnPct": 67.7,
+            "returnPct": 48.6,
             "maxDDPct": 17.7,
             "trades": 286,
             "yearly": {
-              "2024": 20.4,
-              "2025": 15,
-              "2026": 21.2
+              "2024": 26.4,
+              "2025": 3.4,
+              "2026": 13.7
             }
           }
         }
@@ -2558,77 +2558,77 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 628,
-            "winRate": 0.5048,
+            "n": 625,
+            "winRate": 0.504,
             "avgRet": 0.0009,
             "profitFactor": 1.1
           },
           "test": {
-            "n": 500,
-            "winRate": 0.468,
+            "n": 499,
+            "winRate": 0.4689,
             "avgRet": -0.0013,
-            "profitFactor": 0.89
+            "profitFactor": 0.9
           },
           "portfolioTrain": {
             "returnPct": 6.2,
-            "maxDDPct": 8.6,
-            "trades": 616,
+            "maxDDPct": 8.4,
+            "trades": 613,
             "yearly": {
               "2021": 3.7,
-              "2022": 1,
+              "2022": 1.1,
               "2023": 1.7,
-              "2024": -0.2
+              "2024": -0.4
             }
           },
           "portfolioTest": {
-            "returnPct": -6.2,
+            "returnPct": -6,
             "maxDDPct": 9,
-            "trades": 497,
+            "trades": 496,
             "yearly": {
               "2024": -2.4,
-              "2025": -3.5,
+              "2025": -3.3,
               "2026": -0.4
             }
           },
           "idleSpyTrain": {
             "returnPct": 47.4,
-            "maxDDPct": 29.6,
-            "trades": 616,
+            "maxDDPct": 29.4,
+            "trades": 613,
             "yearly": {
               "2021": 27.2,
-              "2022": -17.4,
+              "2022": -17.3,
               "2023": 28.3,
-              "2024": 9.3
+              "2024": 9.1
             }
           },
           "idleSpyTest": {
-            "returnPct": 36.6,
+            "returnPct": 36.9,
             "maxDDPct": 20.3,
-            "trades": 497,
+            "trades": 496,
             "yearly": {
               "2024": 10.3,
-              "2025": 13.6,
+              "2025": 13.9,
               "2026": 9
             }
           },
           "idleTrendTrain": {
             "returnPct": 21.8,
-            "maxDDPct": 19.4,
-            "trades": 616,
+            "maxDDPct": 19.3,
+            "trades": 613,
             "yearly": {
               "2021": 10.5,
-              "2022": -14.1,
+              "2022": -13.9,
               "2023": 17.3,
-              "2024": 9.3
+              "2024": 9.1
             }
           },
           "idleTrendTest": {
-            "returnPct": 20.1,
+            "returnPct": 20.4,
             "maxDDPct": 12.3,
-            "trades": 497,
+            "trades": 496,
             "yearly": {
               "2024": 10.3,
-              "2025": 7.9,
+              "2025": 8.1,
               "2026": 1
             }
           }
@@ -2636,155 +2636,155 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 628,
-            "winRate": 0.5191,
-            "avgRet": 0.0057,
-            "profitFactor": 1.33
+            "n": 625,
+            "winRate": 0.5184,
+            "avgRet": 0.0056,
+            "profitFactor": 1.32
           },
           "test": {
             "n": 498,
-            "winRate": 0.512,
-            "avgRet": 0.0027,
-            "profitFactor": 1.13
+            "winRate": 0.5141,
+            "avgRet": 0.0029,
+            "profitFactor": 1.14
           },
           "portfolioTrain": {
             "returnPct": 32,
-            "maxDDPct": 14.2,
-            "trades": 518,
+            "maxDDPct": 14.1,
+            "trades": 516,
             "yearly": {
               "2021": 11.8,
-              "2022": -1.2,
+              "2022": -1.6,
               "2023": 3,
-              "2024": 16
+              "2024": 16.5
             }
           },
           "portfolioTest": {
-            "returnPct": 15.8,
+            "returnPct": 16.6,
             "maxDDPct": 13.1,
             "trades": 393,
             "yearly": {
               "2024": 6.7,
-              "2025": 3.7,
-              "2026": 4.6
+              "2025": 4,
+              "2026": 5.1
             }
           },
           "idleSpyTrain": {
-            "returnPct": 61.9,
-            "maxDDPct": 32,
-            "trades": 518,
+            "returnPct": 61.8,
+            "maxDDPct": 32.1,
+            "trades": 516,
             "yearly": {
               "2021": 34.2,
-              "2022": -23.7,
+              "2022": -23.8,
               "2023": 28.2,
-              "2024": 23.4
+              "2024": 23.5
             }
           },
           "idleSpyTest": {
-            "returnPct": 51.1,
+            "returnPct": 51.9,
             "maxDDPct": 25.5,
             "trades": 393,
             "yearly": {
               "2024": 15.5,
-              "2025": 16.8,
-              "2026": 12.1
+              "2025": 17.4,
+              "2026": 12
             }
           },
           "idleTrendTrain": {
-            "returnPct": 48.6,
-            "maxDDPct": 20.6,
-            "trades": 518,
+            "returnPct": 48.1,
+            "maxDDPct": 20.5,
+            "trades": 516,
             "yearly": {
               "2021": 17.3,
-              "2022": -14.4,
+              "2022": -14.7,
               "2023": 19.9,
-              "2024": 23.4
+              "2024": 23.5
             }
           },
           "idleTrendTest": {
-            "returnPct": 38.4,
+            "returnPct": 39.8,
             "maxDDPct": 17.3,
             "trades": 393,
             "yearly": {
               "2024": 15.5,
-              "2025": 15.4,
-              "2026": 3.9
+              "2025": 16,
+              "2026": 4.4
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 628,
-            "winRate": 0.5414,
+            "n": 625,
+            "winRate": 0.5408,
             "avgRet": 0.0126,
-            "profitFactor": 1.59
+            "profitFactor": 1.58
           },
           "test": {
-            "n": 497,
-            "winRate": 0.503,
-            "avgRet": 0.0059,
-            "profitFactor": 1.21
+            "n": 496,
+            "winRate": 0.504,
+            "avgRet": 0.006,
+            "profitFactor": 1.22
           },
           "portfolioTrain": {
-            "returnPct": 73.2,
-            "maxDDPct": 16.5,
-            "trades": 379,
+            "returnPct": 69.7,
+            "maxDDPct": 16.4,
+            "trades": 378,
             "yearly": {
               "2021": 8.3,
-              "2022": 3.5,
+              "2022": 1.5,
               "2023": 26,
               "2024": 22.5
             }
           },
           "portfolioTest": {
-            "returnPct": 7.3,
+            "returnPct": 6.7,
             "maxDDPct": 15.3,
-            "trades": 296,
+            "trades": 295,
             "yearly": {
               "2024": 9.5,
-              "2025": -0.7,
+              "2025": -1.2,
               "2026": -1.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": 111.3,
-            "maxDDPct": 26,
-            "trades": 379,
+            "returnPct": 110.4,
+            "maxDDPct": 26.6,
+            "trades": 378,
             "yearly": {
               "2021": 27.6,
-              "2022": -9.4,
+              "2022": -10.1,
               "2023": 45.1,
-              "2024": 26
+              "2024": 26.4
             }
           },
           "idleSpyTest": {
-            "returnPct": 45.5,
+            "returnPct": 44.7,
             "maxDDPct": 22.1,
-            "trades": 296,
+            "trades": 295,
             "yearly": {
               "2024": 16.6,
-              "2025": 16.5,
+              "2025": 15.9,
               "2026": 7.1
             }
           },
           "idleTrendTrain": {
-            "returnPct": 82.3,
+            "returnPct": 79.1,
             "maxDDPct": 22.9,
-            "trades": 379,
+            "trades": 378,
             "yearly": {
               "2021": 13.2,
-              "2022": -7.4,
+              "2022": -9.3,
               "2023": 38.1,
-              "2024": 26
+              "2024": 26.4
             }
           },
           "idleTrendTest": {
-            "returnPct": 35.3,
+            "returnPct": 34.6,
             "maxDDPct": 16,
-            "trades": 296,
+            "trades": 295,
             "yearly": {
               "2024": 16.6,
-              "2025": 16.3,
+              "2025": 15.7,
               "2026": -0.2
             }
           }
@@ -2792,78 +2792,78 @@
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 628,
-            "winRate": 0.5876,
-            "avgRet": 0.0262,
-            "profitFactor": 2.07
+            "n": 625,
+            "winRate": 0.5856,
+            "avgRet": 0.0261,
+            "profitFactor": 2.06
           },
           "test": {
-            "n": 494,
-            "winRate": 0.5121,
+            "n": 493,
+            "winRate": 0.5112,
             "avgRet": 0.018,
             "profitFactor": 1.53
           },
           "portfolioTrain": {
-            "returnPct": 112.5,
+            "returnPct": 108.2,
             "maxDDPct": 19.3,
             "trades": 275,
             "yearly": {
               "2021": 15.6,
-              "2022": 2.5,
+              "2022": 1.7,
               "2023": 36.6,
-              "2024": 31.2
+              "2024": 29.6
             }
           },
           "portfolioTest": {
-            "returnPct": 25.3,
+            "returnPct": 25.7,
             "maxDDPct": 14.6,
             "trades": 193,
             "yearly": {
               "2024": 9.5,
-              "2025": 9,
+              "2025": 9.4,
               "2026": 4.9
             }
           },
           "idleSpyTrain": {
-            "returnPct": 141.2,
-            "maxDDPct": 27.3,
+            "returnPct": 138.2,
+            "maxDDPct": 27.4,
             "trades": 275,
             "yearly": {
               "2021": 31.7,
-              "2022": -8.1,
+              "2022": -8.2,
               "2023": 51.2,
-              "2024": 31.9
+              "2024": 30.4
             }
           },
           "idleSpyTest": {
-            "returnPct": 66.1,
+            "returnPct": 66.6,
             "maxDDPct": 22.7,
             "trades": 193,
             "yearly": {
               "2024": 18.2,
-              "2025": 19.4,
+              "2025": 19.7,
               "2026": 17.7
             }
           },
           "idleTrendTrain": {
-            "returnPct": 117.4,
+            "returnPct": 113.4,
             "maxDDPct": 25.1,
             "trades": 275,
             "yearly": {
               "2021": 20.7,
-              "2022": -6.7,
+              "2022": -7.4,
               "2023": 46.4,
-              "2024": 31.9
+              "2024": 30.4
             }
           },
           "idleTrendTest": {
-            "returnPct": 59.9,
+            "returnPct": 60.4,
             "maxDDPct": 15.6,
             "trades": 193,
             "yearly": {
               "2024": 18.2,
-              "2025": 22.3,
-              "2026": 10.6
+              "2025": 22.6,
+              "2026": 10.7
             }
           }
         }
@@ -3276,10 +3276,10 @@
             "profitFactor": 1.43
           },
           "test": {
-            "n": 177,
-            "winRate": 0.5763,
-            "avgRet": 0.0099,
-            "profitFactor": 1.58
+            "n": 178,
+            "winRate": 0.5787,
+            "avgRet": 0.0101,
+            "profitFactor": 1.6
           },
           "portfolioTrain": {
             "returnPct": 12.1,
@@ -3293,13 +3293,13 @@
             }
           },
           "portfolioTest": {
-            "returnPct": 19.1,
+            "returnPct": 19.7,
             "maxDDPct": 6.8,
-            "trades": 171,
+            "trades": 172,
             "yearly": {
               "2024": 1.3,
               "2025": 6.1,
-              "2026": 10.9
+              "2026": 11.4
             }
           },
           "idleSpyTrain": {
@@ -3314,9 +3314,9 @@
             }
           },
           "idleSpyTest": {
-            "returnPct": 60.4,
+            "returnPct": 60.3,
             "maxDDPct": 19.1,
-            "trades": 171,
+            "trades": 172,
             "yearly": {
               "2024": 14.4,
               "2025": 23.7,
@@ -3335,13 +3335,13 @@
             }
           },
           "idleTrendTest": {
-            "returnPct": 43.4,
+            "returnPct": 44.1,
             "maxDDPct": 10.1,
-            "trades": 171,
+            "trades": 172,
             "yearly": {
               "2024": 14.4,
               "2025": 18.7,
-              "2026": 5.7
+              "2026": 6.2
             }
           }
         },
@@ -3509,77 +3509,77 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 516,
-            "winRate": 0.5116,
+            "n": 513,
+            "winRate": 0.5107,
             "avgRet": 0.001,
             "profitFactor": 1.11
           },
           "test": {
-            "n": 424,
-            "winRate": 0.4693,
-            "avgRet": -0.0003,
-            "profitFactor": 0.97
+            "n": 423,
+            "winRate": 0.4704,
+            "avgRet": -0.0002,
+            "profitFactor": 0.98
           },
           "portfolioTrain": {
             "returnPct": 4.3,
-            "maxDDPct": 5.7,
-            "trades": 513,
+            "maxDDPct": 5.5,
+            "trades": 510,
             "yearly": {
               "2021": 4.1,
-              "2022": -0.9,
+              "2022": -0.8,
               "2023": 2.3,
-              "2024": -1.1
+              "2024": -1.3
             }
           },
           "portfolioTest": {
-            "returnPct": -1.2,
+            "returnPct": -1,
             "maxDDPct": 6.2,
-            "trades": 423,
+            "trades": 422,
             "yearly": {
               "2024": -1.4,
-              "2025": -0.2,
+              "2025": 0,
               "2026": 0.4
             }
           },
           "idleSpyTrain": {
             "returnPct": 44.7,
-            "maxDDPct": 27.3,
-            "trades": 513,
+            "maxDDPct": 27.2,
+            "trades": 510,
             "yearly": {
               "2021": 27.7,
-              "2022": -18.9,
+              "2022": -18.8,
               "2023": 29,
-              "2024": 8.3
+              "2024": 8.1
             }
           },
           "idleSpyTest": {
-            "returnPct": 43.8,
+            "returnPct": 44.1,
             "maxDDPct": 18.2,
-            "trades": 423,
+            "trades": 422,
             "yearly": {
               "2024": 11.4,
-              "2025": 17.5,
+              "2025": 17.7,
               "2026": 9.9
             }
           },
           "idleTrendTrain": {
             "returnPct": 19.6,
-            "maxDDPct": 19.8,
-            "trades": 513,
+            "maxDDPct": 19.7,
+            "trades": 510,
             "yearly": {
               "2021": 11,
-              "2022": -15.7,
+              "2022": -15.5,
               "2023": 18,
-              "2024": 8.3
+              "2024": 8.1
             }
           },
           "idleTrendTest": {
-            "returnPct": 26.5,
+            "returnPct": 26.7,
             "maxDDPct": 11.3,
-            "trades": 423,
+            "trades": 422,
             "yearly": {
               "2024": 11.4,
-              "2025": 11.5,
+              "2025": 11.8,
               "2026": 1.8
             }
           }
@@ -3587,77 +3587,77 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 516,
-            "winRate": 0.5174,
-            "avgRet": 0.0045,
+            "n": 513,
+            "winRate": 0.5166,
+            "avgRet": 0.0044,
             "profitFactor": 1.27
           },
           "test": {
-            "n": 423,
-            "winRate": 0.5177,
-            "avgRet": 0.0033,
+            "n": 422,
+            "winRate": 0.519,
+            "avgRet": 0.0034,
             "profitFactor": 1.17
           },
           "portfolioTrain": {
-            "returnPct": 23.2,
-            "maxDDPct": 13.6,
-            "trades": 459,
+            "returnPct": 22.7,
+            "maxDDPct": 14,
+            "trades": 456,
             "yearly": {
               "2021": 12.6,
-              "2022": -3.4,
+              "2022": -3.8,
               "2023": -1.9,
-              "2024": 15.4
+              "2024": 15.5
             }
           },
           "portfolioTest": {
-            "returnPct": 15.9,
+            "returnPct": 16.2,
             "maxDDPct": 11,
-            "trades": 357,
+            "trades": 356,
             "yearly": {
               "2024": 6.3,
-              "2025": 3.9,
+              "2025": 4.2,
               "2026": 4.9
             }
           },
           "idleSpyTrain": {
-            "returnPct": 65.9,
-            "maxDDPct": 28.8,
-            "trades": 459,
+            "returnPct": 65.2,
+            "maxDDPct": 28.9,
+            "trades": 456,
             "yearly": {
               "2021": 35.7,
-              "2022": -21.3,
+              "2022": -21.4,
               "2023": 25.9,
-              "2024": 23.3
+              "2024": 23
             }
           },
           "idleSpyTest": {
-            "returnPct": 53.8,
+            "returnPct": 54.7,
             "maxDDPct": 23.5,
-            "trades": 357,
+            "trades": 356,
             "yearly": {
               "2024": 15.4,
-              "2025": 19.1,
+              "2025": 19.8,
               "2026": 11.9
             }
           },
           "idleTrendTrain": {
-            "returnPct": 42.9,
-            "maxDDPct": 22.1,
-            "trades": 459,
+            "returnPct": 42,
+            "maxDDPct": 22.4,
+            "trades": 456,
             "yearly": {
               "2021": 18.8,
-              "2022": -15.8,
+              "2022": -16.2,
               "2023": 15.9,
-              "2024": 23.3
+              "2024": 23
             }
           },
           "idleTrendTest": {
-            "returnPct": 38.3,
+            "returnPct": 39.1,
             "maxDDPct": 16.7,
-            "trades": 357,
+            "trades": 356,
             "yearly": {
               "2024": 15.4,
-              "2025": 16.2,
+              "2025": 16.9,
               "2026": 3.1
             }
           }
@@ -3665,77 +3665,77 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 516,
-            "winRate": 0.5446,
+            "n": 513,
+            "winRate": 0.5439,
             "avgRet": 0.0134,
-            "profitFactor": 1.71
+            "profitFactor": 1.7
           },
           "test": {
-            "n": 422,
-            "winRate": 0.4976,
-            "avgRet": 0.0053,
-            "profitFactor": 1.19
+            "n": 421,
+            "winRate": 0.4988,
+            "avgRet": 0.0054,
+            "profitFactor": 1.2
           },
           "portfolioTrain": {
-            "returnPct": 52.5,
+            "returnPct": 49.4,
             "maxDDPct": 14.4,
-            "trades": 346,
+            "trades": 345,
             "yearly": {
               "2021": 11.1,
-              "2022": -3.4,
+              "2022": -5.2,
               "2023": 15.4,
-              "2024": 23.1
+              "2024": 22.9
             }
           },
           "portfolioTest": {
-            "returnPct": 5.3,
+            "returnPct": 4.7,
             "maxDDPct": 14.7,
-            "trades": 275,
+            "trades": 274,
             "yearly": {
               "2024": 8.8,
-              "2025": -0.4,
+              "2025": -0.9,
               "2026": -2.9
             }
           },
           "idleSpyTrain": {
-            "returnPct": 92.9,
-            "maxDDPct": 25.1,
-            "trades": 346,
+            "returnPct": 91.4,
+            "maxDDPct": 25.9,
+            "trades": 345,
             "yearly": {
               "2021": 31.1,
-              "2022": -15,
+              "2022": -15.9,
               "2023": 36.2,
-              "2024": 27.2
+              "2024": 27.5
             }
           },
           "idleSpyTest": {
-            "returnPct": 43.7,
+            "returnPct": 42.9,
             "maxDDPct": 22.2,
-            "trades": 275,
+            "trades": 274,
             "yearly": {
               "2024": 16,
-              "2025": 17.5,
+              "2025": 16.8,
               "2026": 5.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": 63.3,
+            "returnPct": 60.5,
             "maxDDPct": 21.5,
-            "trades": 346,
+            "trades": 345,
             "yearly": {
               "2021": 16.6,
-              "2022": -13.7,
+              "2022": -15.4,
               "2023": 27.6,
-              "2024": 27.2
+              "2024": 27.5
             }
           },
           "idleTrendTest": {
-            "returnPct": 30.2,
+            "returnPct": 29.4,
             "maxDDPct": 16.8,
-            "trades": 275,
+            "trades": 274,
             "yearly": {
               "2024": 16,
-              "2025": 15.3,
+              "2025": 14.6,
               "2026": -2.7
             }
           }
@@ -3743,77 +3743,77 @@
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 516,
-            "winRate": 0.5795,
-            "avgRet": 0.0238,
-            "profitFactor": 2.02
+            "n": 513,
+            "winRate": 0.577,
+            "avgRet": 0.0236,
+            "profitFactor": 2
           },
           "test": {
-            "n": 419,
-            "winRate": 0.5084,
+            "n": 418,
+            "winRate": 0.5072,
             "avgRet": 0.0173,
             "profitFactor": 1.53
           },
           "portfolioTrain": {
-            "returnPct": 106.4,
+            "returnPct": 106.6,
             "maxDDPct": 13.6,
             "trades": 256,
             "yearly": {
               "2021": 17.3,
-              "2022": 6.3,
+              "2022": 5.5,
               "2023": 28.9,
-              "2024": 28.4
+              "2024": 29.5
             }
           },
           "portfolioTest": {
-            "returnPct": 26.8,
+            "returnPct": 27.5,
             "maxDDPct": 17.9,
             "trades": 183,
             "yearly": {
               "2024": 9.3,
-              "2025": 11,
+              "2025": 11.7,
               "2026": 4.5
             }
           },
           "idleSpyTrain": {
-            "returnPct": 139.1,
-            "maxDDPct": 22.6,
+            "returnPct": 141.3,
+            "maxDDPct": 22.7,
             "trades": 256,
             "yearly": {
               "2021": 35.7,
-              "2022": -7.8,
+              "2022": -7.9,
               "2023": 47.8,
-              "2024": 29.2
+              "2024": 30.6
             }
           },
           "idleSpyTest": {
-            "returnPct": 69,
+            "returnPct": 69.8,
             "maxDDPct": 20.1,
             "trades": 183,
             "yearly": {
               "2024": 18.4,
-              "2025": 22.5,
+              "2025": 23.1,
               "2026": 16.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": 116.1,
+            "returnPct": 116.7,
             "maxDDPct": 19.3,
             "trades": 256,
             "yearly": {
               "2021": 23.2,
-              "2022": -3.2,
+              "2022": -4,
               "2023": 40.2,
-              "2024": 29.2
+              "2024": 30.6
             }
           },
           "idleTrendTest": {
-            "returnPct": 59.5,
+            "returnPct": 60.3,
             "maxDDPct": 17.8,
             "trades": 183,
             "yearly": {
               "2024": 18.4,
-              "2025": 23.7,
+              "2025": 24.2,
               "2026": 9
             }
           }
@@ -3826,77 +3826,77 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 526,
-            "winRate": 0.4734,
-            "avgRet": -0.0007,
-            "profitFactor": 0.93
+            "n": 524,
+            "winRate": 0.4714,
+            "avgRet": -0.0008,
+            "profitFactor": 0.92
           },
           "test": {
-            "n": 511,
-            "winRate": 0.4658,
+            "n": 509,
+            "winRate": 0.4656,
             "avgRet": -0.002,
             "profitFactor": 0.83
           },
           "portfolioTrain": {
-            "returnPct": -4.3,
-            "maxDDPct": 10,
-            "trades": 524,
+            "returnPct": -4.5,
+            "maxDDPct": 10.1,
+            "trades": 522,
             "yearly": {
               "2021": 1,
-              "2022": 3.1,
-              "2023": -3.5,
+              "2022": 3,
+              "2023": -3.6,
               "2024": -4.8
             }
           },
           "portfolioTest": {
             "returnPct": -9.2,
-            "maxDDPct": 12,
-            "trades": 507,
+            "maxDDPct": 11.9,
+            "trades": 505,
             "yearly": {
               "2024": 0.5,
-              "2025": -9.2,
+              "2025": -9.1,
               "2026": -0.6
             }
           },
           "idleSpyTrain": {
-            "returnPct": 32.7,
+            "returnPct": 32.5,
             "maxDDPct": 25.5,
-            "trades": 524,
+            "trades": 522,
             "yearly": {
               "2021": 23.9,
               "2022": -15.7,
-              "2023": 21.8,
+              "2023": 21.6,
               "2024": 4.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 32.2,
-            "maxDDPct": 25.1,
-            "trades": 507,
+            "returnPct": 32.3,
+            "maxDDPct": 25,
+            "trades": 505,
             "yearly": {
               "2024": 13.5,
-              "2025": 6.9,
-              "2026": 8.9
+              "2025": 7,
+              "2026": 8.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 9.7,
-            "maxDDPct": 17.8,
-            "trades": 524,
+            "returnPct": 9.5,
+            "maxDDPct": 17.9,
+            "trades": 522,
             "yearly": {
               "2021": 7.6,
               "2022": -12.3,
-              "2023": 11.4,
+              "2023": 11.2,
               "2024": 4.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 16.2,
-            "maxDDPct": 16.7,
-            "trades": 507,
+            "returnPct": 16.3,
+            "maxDDPct": 16.6,
+            "trades": 505,
             "yearly": {
               "2024": 13.5,
-              "2025": 1.5,
+              "2025": 1.6,
               "2026": 0.8
             }
           }
@@ -3904,234 +3904,234 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 526,
-            "winRate": 0.5342,
-            "avgRet": 0.0057,
-            "profitFactor": 1.33
+            "n": 524,
+            "winRate": 0.5324,
+            "avgRet": 0.0056,
+            "profitFactor": 1.32
           },
           "test": {
-            "n": 508,
+            "n": 506,
             "winRate": 0.5217,
-            "avgRet": 0.0011,
-            "profitFactor": 1.05
+            "avgRet": 0.001,
+            "profitFactor": 1.04
           },
           "portfolioTrain": {
-            "returnPct": 24.7,
+            "returnPct": 23.7,
             "maxDDPct": 10.6,
-            "trades": 473,
+            "trades": 471,
             "yearly": {
               "2021": 1.2,
-              "2022": 14.6,
-              "2023": 5.2,
+              "2022": 14.3,
+              "2023": 4.6,
               "2024": 2.2
             }
           },
           "portfolioTest": {
-            "returnPct": 5.9,
-            "maxDDPct": 23.6,
-            "trades": 402,
+            "returnPct": 5.7,
+            "maxDDPct": 23,
+            "trades": 400,
             "yearly": {
               "2024": 2.8,
-              "2025": -14.9,
-              "2026": 21.1
+              "2025": -14.2,
+              "2026": 19.7
             }
           },
           "idleSpyTrain": {
-            "returnPct": 54.2,
+            "returnPct": 53.4,
             "maxDDPct": 19.3,
-            "trades": 473,
+            "trades": 471,
             "yearly": {
               "2021": 23.6,
-              "2022": -6.5,
-              "2023": 25.1,
+              "2022": -6.6,
+              "2023": 24.6,
               "2024": 6.6
             }
           },
           "idleSpyTest": {
-            "returnPct": 38.6,
-            "maxDDPct": 30.5,
-            "trades": 402,
+            "returnPct": 38,
+            "maxDDPct": 29.9,
+            "trades": 400,
             "yearly": {
               "2024": 12.4,
-              "2025": -4.6,
-              "2026": 29.3
+              "2025": -3.9,
+              "2026": 27.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 29.8,
+            "returnPct": 28.9,
             "maxDDPct": 16.8,
-            "trades": 473,
+            "trades": 471,
             "yearly": {
               "2021": 5.8,
-              "2022": -0.7,
-              "2023": 15.8,
+              "2022": -0.9,
+              "2023": 15.3,
               "2024": 6.6
             }
           },
           "idleTrendTest": {
-            "returnPct": 29.1,
-            "maxDDPct": 24.2,
-            "trades": 402,
+            "returnPct": 28.5,
+            "maxDDPct": 23.6,
+            "trades": 400,
             "yearly": {
               "2024": 12.4,
-              "2025": -4.1,
-              "2026": 19.8
+              "2025": -3.4,
+              "2026": 18.4
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 526,
-            "winRate": 0.5361,
+            "n": 524,
+            "winRate": 0.5363,
             "avgRet": 0.0086,
             "profitFactor": 1.37
           },
           "test": {
-            "n": 508,
-            "winRate": 0.5295,
-            "avgRet": 0.006,
+            "n": 506,
+            "winRate": 0.5296,
+            "avgRet": 0.0061,
             "profitFactor": 1.21
           },
           "portfolioTrain": {
-            "returnPct": 30.3,
+            "returnPct": 27.5,
             "maxDDPct": 11.1,
             "trades": 366,
             "yearly": {
               "2021": 0.7,
-              "2022": 10.1,
-              "2023": 13.9,
+              "2022": 7.6,
+              "2023": 14,
               "2024": 3.2
             }
           },
           "portfolioTest": {
-            "returnPct": 9,
-            "maxDDPct": 24.9,
+            "returnPct": 11.4,
+            "maxDDPct": 23.8,
             "trades": 293,
             "yearly": {
               "2024": 8.8,
-              "2025": -13,
-              "2026": 15.1
+              "2025": -11.7,
+              "2026": 16
             }
           },
           "idleSpyTrain": {
-            "returnPct": 54.3,
+            "returnPct": 51.5,
             "maxDDPct": 18.9,
             "trades": 366,
             "yearly": {
               "2021": 19.2,
-              "2022": -7.3,
-              "2023": 32.7,
+              "2022": -9.1,
+              "2023": 32.9,
               "2024": 5.2
             }
           },
           "idleSpyTest": {
-            "returnPct": 44.9,
-            "maxDDPct": 31.8,
+            "returnPct": 47.7,
+            "maxDDPct": 31,
             "trades": 293,
             "yearly": {
               "2024": 14.7,
-              "2025": -2.8,
-              "2026": 29.9
+              "2025": -1.6,
+              "2026": 30.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 33.7,
+            "returnPct": 30.8,
             "maxDDPct": 17.4,
             "trades": 366,
             "yearly": {
               "2021": 5.2,
-              "2022": -2.8,
-              "2023": 24.3,
+              "2022": -5,
+              "2023": 24.4,
               "2024": 5.2
             }
           },
           "idleTrendTest": {
-            "returnPct": 33.6,
-            "maxDDPct": 27.1,
+            "returnPct": 36.1,
+            "maxDDPct": 26.2,
             "trades": 293,
             "yearly": {
               "2024": 14.7,
-              "2025": -2.4,
-              "2026": 19.3
+              "2025": -1.2,
+              "2026": 20.1
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 526,
-            "winRate": 0.5418,
-            "avgRet": 0.0189,
-            "profitFactor": 1.65
+            "n": 524,
+            "winRate": 0.5401,
+            "avgRet": 0.0188,
+            "profitFactor": 1.64
           },
           "test": {
-            "n": 506,
-            "winRate": 0.5553,
+            "n": 504,
+            "winRate": 0.5556,
             "avgRet": 0.0143,
             "profitFactor": 1.4
           },
           "portfolioTrain": {
-            "returnPct": 57,
+            "returnPct": 55.4,
             "maxDDPct": 14.4,
             "trades": 257,
             "yearly": {
               "2021": 9.3,
               "2022": 6.2,
-              "2023": 30.2,
+              "2023": 28.8,
               "2024": 3.9
             }
           },
           "portfolioTest": {
-            "returnPct": 50.8,
-            "maxDDPct": 19,
+            "returnPct": 49.1,
+            "maxDDPct": 19.5,
             "trades": 197,
             "yearly": {
               "2024": 7.7,
-              "2025": 18,
-              "2026": 18.7
+              "2025": 17.3,
+              "2026": 18.1
             }
           },
           "idleSpyTrain": {
-            "returnPct": 90.6,
+            "returnPct": 89.4,
             "maxDDPct": 18,
             "trades": 257,
             "yearly": {
               "2021": 24,
               "2022": -3.2,
-              "2023": 49.3,
+              "2023": 48.4,
               "2024": 6.4
             }
           },
           "idleSpyTest": {
-            "returnPct": 83.8,
-            "maxDDPct": 25.8,
+            "returnPct": 82.4,
+            "maxDDPct": 26,
             "trades": 197,
             "yearly": {
               "2024": 14.3,
-              "2025": 23.9,
-              "2026": 29.8
+              "2025": 23.7,
+              "2026": 29
             }
           },
           "idleTrendTrain": {
-            "returnPct": 63,
+            "returnPct": 62,
             "maxDDPct": 15,
             "trades": 257,
             "yearly": {
               "2021": 12.9,
               "2022": -5.1,
-              "2023": 42.9,
+              "2023": 42.1,
               "2024": 6.4
             }
           },
           "idleTrendTest": {
-            "returnPct": 82.1,
-            "maxDDPct": 18.5,
+            "returnPct": 78.8,
+            "maxDDPct": 19.5,
             "trades": 197,
             "yearly": {
               "2024": 14.3,
-              "2025": 30.4,
-              "2026": 22.1
+              "2025": 28.9,
+              "2026": 21.3
             }
           }
         }
@@ -4143,177 +4143,177 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 1767,
-            "winRate": 0.4505,
+            "n": 1761,
+            "winRate": 0.4503,
             "avgRet": -0.0023,
             "profitFactor": 0.8
           },
           "test": {
-            "n": 1292,
-            "winRate": 0.4512,
-            "avgRet": -0.0019,
-            "profitFactor": 0.86
+            "n": 1290,
+            "winRate": 0.4504,
+            "avgRet": -0.002,
+            "profitFactor": 0.85
           },
           "portfolioTrain": {
-            "returnPct": -31.9,
-            "maxDDPct": 31.9,
-            "trades": 1476,
+            "returnPct": -32.1,
+            "maxDDPct": 32.1,
+            "trades": 1471,
             "yearly": {
-              "2021": -8,
-              "2022": -1.4,
+              "2021": -8.1,
+              "2022": -1.5,
               "2023": -13.6,
               "2024": -13.2
             }
           },
           "portfolioTest": {
-            "returnPct": -11.5,
+            "returnPct": -12.6,
             "maxDDPct": 23.1,
-            "trades": 1094,
+            "trades": 1092,
             "yearly": {
               "2024": -4.5,
               "2025": -14.7,
-              "2026": 8.7
+              "2026": 7.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": -5.5,
+            "returnPct": -5.7,
             "maxDDPct": 29.6,
-            "trades": 1476,
+            "trades": 1471,
             "yearly": {
-              "2021": 12.9,
+              "2021": 12.7,
               "2022": -19.4,
               "2023": 9.1,
               "2024": -4.9
             }
           },
           "idleSpyTest": {
-            "returnPct": 28.9,
+            "returnPct": 27.3,
             "maxDDPct": 23.4,
-            "trades": 1094,
+            "trades": 1092,
             "yearly": {
               "2024": 7.9,
               "2025": 0.4,
-              "2026": 19.1
+              "2026": 17.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": -21.9,
-            "maxDDPct": 29.1,
-            "trades": 1476,
+            "returnPct": -22.1,
+            "maxDDPct": 29.3,
+            "trades": 1471,
             "yearly": {
-              "2021": -1.9,
+              "2021": -2.1,
               "2022": -16.1,
               "2023": -0.2,
               "2024": -4.9
             }
           },
           "idleTrendTest": {
-            "returnPct": 13.4,
+            "returnPct": 11.9,
             "maxDDPct": 18.2,
-            "trades": 1094,
+            "trades": 1092,
             "yearly": {
               "2024": 7.9,
               "2025": -4.7,
-              "2026": 10.3
+              "2026": 8.8
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 1767,
-            "winRate": 0.5444,
+            "n": 1761,
+            "winRate": 0.544,
             "avgRet": 0.0039,
             "profitFactor": 1.26
           },
           "test": {
-            "n": 1292,
-            "winRate": 0.5201,
-            "avgRet": 0.0047,
-            "profitFactor": 1.25
+            "n": 1290,
+            "winRate": 0.5194,
+            "avgRet": 0.0045,
+            "profitFactor": 1.24
           },
           "portfolioTrain": {
-            "returnPct": 12.8,
-            "maxDDPct": 16.6,
-            "trades": 780,
+            "returnPct": 13,
+            "maxDDPct": 16,
+            "trades": 779,
             "yearly": {
-              "2021": 18.4,
-              "2022": -6.5,
+              "2021": 17.8,
+              "2022": -5.9,
               "2023": -2.7,
               "2024": 4.8
             }
           },
           "portfolioTest": {
-            "returnPct": 39.9,
+            "returnPct": 35.7,
             "maxDDPct": 15.2,
             "trades": 551,
             "yearly": {
               "2024": -1.5,
               "2025": 12.2,
-              "2026": 26.6
+              "2026": 22.8
             }
           },
           "idleSpyTrain": {
-            "returnPct": 29.7,
-            "maxDDPct": 30.2,
-            "trades": 780,
+            "returnPct": 29.5,
+            "maxDDPct": 30.1,
+            "trades": 779,
             "yearly": {
-              "2021": 35.5,
-              "2022": -23.5,
+              "2021": 34.9,
+              "2022": -23.3,
               "2023": 11.7,
               "2024": 12.1
             }
           },
           "idleSpyTest": {
-            "returnPct": 51.9,
+            "returnPct": 46.7,
             "maxDDPct": 25,
             "trades": 551,
             "yearly": {
               "2024": 5.5,
               "2025": 13.2,
-              "2026": 27.1
+              "2026": 22.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 19.3,
-            "maxDDPct": 23.9,
-            "trades": 780,
+            "returnPct": 19,
+            "maxDDPct": 23.7,
+            "trades": 779,
             "yearly": {
-              "2021": 22,
-              "2022": -16.7,
+              "2021": 21.4,
+              "2022": -16.5,
               "2023": 4.8,
               "2024": 12.1
             }
           },
           "idleTrendTest": {
-            "returnPct": 53.9,
+            "returnPct": 48.7,
             "maxDDPct": 19.1,
             "trades": 551,
             "yearly": {
               "2024": 5.5,
               "2025": 18.4,
-              "2026": 23.1
+              "2026": 18.9
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 1767,
-            "winRate": 0.5563,
+            "n": 1761,
+            "winRate": 0.5559,
             "avgRet": 0.0096,
             "profitFactor": 1.52
           },
           "test": {
-            "n": 1290,
-            "winRate": 0.5519,
-            "avgRet": 0.0109,
+            "n": 1289,
+            "winRate": 0.5516,
+            "avgRet": 0.0108,
             "profitFactor": 1.48
           },
           "portfolioTrain": {
-            "returnPct": 51.1,
+            "returnPct": 51,
             "maxDDPct": 14.9,
-            "trades": 543,
+            "trades": 542,
             "yearly": {
               "2021": 20.9,
               "2022": 9.3,
@@ -4322,79 +4322,79 @@
             }
           },
           "portfolioTest": {
-            "returnPct": 45.9,
+            "returnPct": 43.8,
             "maxDDPct": 19.7,
-            "trades": 368,
+            "trades": 369,
             "yearly": {
               "2024": 5.9,
               "2025": 14.6,
-              "2026": 20.3
+              "2026": 18.6
             }
           },
           "idleSpyTrain": {
-            "returnPct": 64.7,
+            "returnPct": 63.4,
             "maxDDPct": 19.1,
-            "trades": 543,
+            "trades": 542,
             "yearly": {
               "2021": 34.2,
-              "2022": -8.3,
+              "2022": -9,
               "2023": 13.7,
               "2024": 17.8
             }
           },
           "idleSpyTest": {
-            "returnPct": 54.8,
+            "returnPct": 51.1,
             "maxDDPct": 22.6,
-            "trades": 368,
+            "trades": 369,
             "yearly": {
               "2024": 8.5,
               "2025": 11.4,
-              "2026": 28
+              "2026": 25
             }
           },
           "idleTrendTrain": {
-            "returnPct": 61.6,
-            "maxDDPct": 18.4,
-            "trades": 543,
+            "returnPct": 60.6,
+            "maxDDPct": 18.9,
+            "trades": 542,
             "yearly": {
               "2021": 25.1,
-              "2022": 1.9,
+              "2022": 1.3,
               "2023": 7.6,
               "2024": 17.8
             }
           },
           "idleTrendTest": {
-            "returnPct": 56.1,
+            "returnPct": 53.6,
             "maxDDPct": 21.1,
-            "trades": 368,
+            "trades": 369,
             "yearly": {
               "2024": 8.5,
               "2025": 17.8,
-              "2026": 22.1
+              "2026": 20.1
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 1767,
-            "winRate": 0.5784,
+            "n": 1761,
+            "winRate": 0.5786,
             "avgRet": 0.0186,
             "profitFactor": 1.86
           },
           "test": {
-            "n": 1287,
-            "winRate": 0.5501,
-            "avgRet": 0.0157,
-            "profitFactor": 1.56
+            "n": 1285,
+            "winRate": 0.5494,
+            "avgRet": 0.0156,
+            "profitFactor": 1.55
           },
           "portfolioTrain": {
-            "returnPct": 71.2,
-            "maxDDPct": 26,
+            "returnPct": 70.9,
+            "maxDDPct": 25.6,
             "trades": 353,
             "yearly": {
-              "2021": 38.7,
-              "2022": -19.9,
+              "2021": 37.8,
+              "2022": -19.5,
               "2023": 15,
               "2024": 33.9
             }
@@ -4410,12 +4410,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 84.4,
-            "maxDDPct": 27.7,
+            "returnPct": 84.2,
+            "maxDDPct": 27.3,
             "trades": 353,
             "yearly": {
-              "2021": 40.5,
-              "2022": -20.6,
+              "2021": 39.6,
+              "2022": -20.2,
               "2023": 21.6,
               "2024": 35.8
             }
@@ -4431,12 +4431,12 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": 76,
-            "maxDDPct": 27.3,
+            "returnPct": 75.8,
+            "maxDDPct": 26.9,
             "trades": 353,
             "yearly": {
-              "2021": 39.1,
-              "2022": -21.9,
+              "2021": 38.3,
+              "2022": -21.5,
               "2023": 19.2,
               "2024": 35.8
             }
@@ -4460,250 +4460,250 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 1051,
-            "winRate": 0.452,
+            "n": 1049,
+            "winRate": 0.4509,
             "avgRet": -0.0023,
-            "profitFactor": 0.79
+            "profitFactor": 0.78
           },
           "test": {
-            "n": 769,
-            "winRate": 0.4616,
-            "avgRet": -0.0018,
-            "profitFactor": 0.86
+            "n": 767,
+            "winRate": 0.4602,
+            "avgRet": -0.002,
+            "profitFactor": 0.85
           },
           "portfolioTrain": {
-            "returnPct": -20.9,
+            "returnPct": -21.1,
             "maxDDPct": 23.5,
-            "trades": 969,
+            "trades": 967,
             "yearly": {
-              "2021": -2.5,
+              "2021": -2.8,
               "2022": 4.6,
               "2023": -14.1,
               "2024": -9.6
             }
           },
           "portfolioTest": {
-            "returnPct": -11,
-            "maxDDPct": 14.7,
-            "trades": 728,
+            "returnPct": -12.2,
+            "maxDDPct": 15.2,
+            "trades": 726,
             "yearly": {
               "2024": -4.1,
               "2025": -6.5,
-              "2026": -0.7
+              "2026": -2
             }
           },
           "idleSpyTrain": {
-            "returnPct": 9.8,
+            "returnPct": 9.4,
             "maxDDPct": 25.7,
-            "trades": 969,
+            "trades": 967,
             "yearly": {
-              "2021": 19.6,
+              "2021": 19.2,
               "2022": -14.4,
               "2023": 8.3,
               "2024": -1
             }
           },
           "idleSpyTest": {
-            "returnPct": 29.5,
+            "returnPct": 27.9,
             "maxDDPct": 21.9,
-            "trades": 728,
+            "trades": 726,
             "yearly": {
               "2024": 8.3,
               "2025": 10,
-              "2026": 8.7
+              "2026": 7.3
             }
           },
           "idleTrendTrain": {
-            "returnPct": -9.2,
+            "returnPct": -9.6,
             "maxDDPct": 21.2,
-            "trades": 969,
+            "trades": 967,
             "yearly": {
-              "2021": 3.9,
+              "2021": 3.6,
               "2022": -10.9,
               "2023": -0.9,
               "2024": -1
             }
           },
           "idleTrendTest": {
-            "returnPct": 13.9,
+            "returnPct": 12.4,
             "maxDDPct": 15.6,
-            "trades": 728,
+            "trades": 726,
             "yearly": {
               "2024": 8.3,
               "2025": 4.5,
-              "2026": 0.7
+              "2026": -0.6
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 1051,
-            "winRate": 0.5461,
+            "n": 1049,
+            "winRate": 0.5453,
             "avgRet": 0.0029,
-            "profitFactor": 1.2
+            "profitFactor": 1.19
           },
           "test": {
-            "n": 769,
-            "winRate": 0.5176,
-            "avgRet": 0.0038,
-            "profitFactor": 1.2
+            "n": 767,
+            "winRate": 0.5163,
+            "avgRet": 0.0035,
+            "profitFactor": 1.18
           },
           "portfolioTrain": {
-            "returnPct": 14.7,
+            "returnPct": 13.8,
             "maxDDPct": 13.6,
             "trades": 559,
             "yearly": {
-              "2021": 14,
+              "2021": 13.1,
               "2022": 0.4,
               "2023": -5.4,
               "2024": 6
             }
           },
           "portfolioTest": {
-            "returnPct": 26.9,
+            "returnPct": 26.2,
             "maxDDPct": 10.4,
             "trades": 434,
             "yearly": {
               "2024": -0.9,
               "2025": 11.6,
-              "2026": 14.7
+              "2026": 14.1
             }
           },
           "idleSpyTrain": {
-            "returnPct": 45.8,
+            "returnPct": 44.7,
             "maxDDPct": 26.9,
             "trades": 559,
             "yearly": {
-              "2021": 34.3,
+              "2021": 33.3,
               "2022": -15.9,
               "2023": 11.2,
               "2024": 16
             }
           },
           "idleSpyTest": {
-            "returnPct": 46,
+            "returnPct": 43.9,
             "maxDDPct": 21.8,
             "trades": 434,
             "yearly": {
               "2024": 7.8,
               "2025": 15.6,
-              "2026": 17.2
+              "2026": 15.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": 26.4,
+            "returnPct": 25.4,
             "maxDDPct": 21.6,
             "trades": 559,
             "yearly": {
-              "2021": 19.3,
+              "2021": 18.3,
               "2022": -11.9,
               "2023": 3.7,
               "2024": 16
             }
           },
           "idleTrendTest": {
-            "returnPct": 36.7,
+            "returnPct": 34.7,
             "maxDDPct": 12.7,
             "trades": 434,
             "yearly": {
               "2024": 7.8,
               "2025": 15.8,
-              "2026": 9.5
+              "2026": 7.9
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 1051,
-            "winRate": 0.5328,
-            "avgRet": 0.0066,
+            "n": 1049,
+            "winRate": 0.5319,
+            "avgRet": 0.0065,
             "profitFactor": 1.35
           },
           "test": {
-            "n": 769,
-            "winRate": 0.5423,
-            "avgRet": 0.0111,
-            "profitFactor": 1.51
+            "n": 767,
+            "winRate": 0.5411,
+            "avgRet": 0.0108,
+            "profitFactor": 1.5
           },
           "portfolioTrain": {
-            "returnPct": 26.8,
+            "returnPct": 26.2,
             "maxDDPct": 15.5,
             "trades": 407,
             "yearly": {
-              "2021": 16.6,
+              "2021": 16,
               "2022": -3.1,
               "2023": -2.9,
               "2024": 15.5
             }
           },
           "portfolioTest": {
-            "returnPct": 33.1,
-            "maxDDPct": 11.9,
-            "trades": 303,
+            "returnPct": 32.2,
+            "maxDDPct": 13.1,
+            "trades": 304,
             "yearly": {
               "2024": 2.3,
               "2025": 14.6,
-              "2026": 13.5
+              "2026": 12.8
             }
           },
           "idleSpyTrain": {
-            "returnPct": 52.5,
+            "returnPct": 51.7,
             "maxDDPct": 26.5,
             "trades": 407,
             "yearly": {
-              "2021": 33.8,
+              "2021": 33.1,
               "2022": -15.9,
               "2023": 10.3,
               "2024": 22.8
             }
           },
           "idleSpyTest": {
-            "returnPct": 65.6,
+            "returnPct": 63.6,
             "maxDDPct": 20.4,
-            "trades": 303,
+            "trades": 304,
             "yearly": {
               "2024": 9.7,
               "2025": 21.9,
-              "2026": 23.9
+              "2026": 22.4
             }
           },
           "idleTrendTrain": {
-            "returnPct": 38.9,
+            "returnPct": 38.1,
             "maxDDPct": 21.2,
             "trades": 407,
             "yearly": {
-              "2021": 22.1,
+              "2021": 21.5,
               "2022": -10.7,
               "2023": 3.7,
               "2024": 22.8
             }
           },
           "idleTrendTest": {
-            "returnPct": 55.1,
-            "maxDDPct": 11.6,
-            "trades": 303,
+            "returnPct": 53.5,
+            "maxDDPct": 12.2,
+            "trades": 304,
             "yearly": {
               "2024": 9.7,
               "2025": 22.6,
-              "2026": 15.3
+              "2026": 14.1
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 1051,
-            "winRate": 0.5595,
-            "avgRet": 0.0126,
-            "profitFactor": 1.57
+            "n": 1049,
+            "winRate": 0.5586,
+            "avgRet": 0.0125,
+            "profitFactor": 1.56
           },
           "test": {
-            "n": 767,
-            "winRate": 0.5476,
-            "avgRet": 0.0171,
-            "profitFactor": 1.64
+            "n": 765,
+            "winRate": 0.5464,
+            "avgRet": 0.0168,
+            "profitFactor": 1.63
           },
           "portfolioTrain": {
             "returnPct": 55.4,
@@ -5411,8 +5411,8 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 1037,
-            "winRate": 0.4465,
+            "n": 1033,
+            "winRate": 0.4463,
             "avgRet": -0.0025,
             "profitFactor": 0.78
           },
@@ -5423,12 +5423,12 @@
             "profitFactor": 0.84
           },
           "portfolioTrain": {
-            "returnPct": -23.7,
-            "maxDDPct": 24.3,
-            "trades": 962,
+            "returnPct": -24,
+            "maxDDPct": 24.4,
+            "trades": 959,
             "yearly": {
-              "2021": -5.7,
-              "2022": -0.5,
+              "2021": -6,
+              "2022": -0.4,
               "2023": -10.2,
               "2024": -9.5
             }
@@ -5444,12 +5444,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 5.8,
+            "returnPct": 5.5,
             "maxDDPct": 26.3,
-            "trades": 962,
+            "trades": 959,
             "yearly": {
-              "2021": 15.7,
-              "2022": -18.6,
+              "2021": 15.3,
+              "2022": -18.5,
               "2023": 13.3,
               "2024": -0.8
             }
@@ -5465,11 +5465,11 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": -12.5,
+            "returnPct": -12.8,
             "maxDDPct": 23.2,
-            "trades": 962,
+            "trades": 959,
             "yearly": {
-              "2021": 0.5,
+              "2021": 0.2,
               "2022": -15.3,
               "2023": 3.6,
               "2024": -0.8
@@ -5489,10 +5489,10 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 1037,
-            "winRate": 0.5516,
-            "avgRet": 0.0044,
-            "profitFactor": 1.3
+            "n": 1033,
+            "winRate": 0.5508,
+            "avgRet": 0.0043,
+            "profitFactor": 1.29
           },
           "test": {
             "n": 744,
@@ -5501,12 +5501,12 @@
             "profitFactor": 1.33
           },
           "portfolioTrain": {
-            "returnPct": 17.6,
+            "returnPct": 18.4,
             "maxDDPct": 17.4,
-            "trades": 571,
+            "trades": 570,
             "yearly": {
               "2021": 15.7,
-              "2022": -0.5,
+              "2022": 0.2,
               "2023": -0.6,
               "2024": 2.7
             }
@@ -5522,12 +5522,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 42.1,
-            "maxDDPct": 29.7,
-            "trades": 571,
+            "returnPct": 42.5,
+            "maxDDPct": 29.6,
+            "trades": 570,
             "yearly": {
               "2021": 34.9,
-              "2022": -20.2,
+              "2022": -20,
               "2023": 16.6,
               "2024": 13.2
             }
@@ -5543,12 +5543,12 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": 28,
-            "maxDDPct": 24.8,
-            "trades": 571,
+            "returnPct": 28.3,
+            "maxDDPct": 24.6,
+            "trades": 570,
             "yearly": {
               "2021": 20.1,
-              "2022": -13.6,
+              "2022": -13.4,
               "2023": 8.9,
               "2024": 13.2
             }
@@ -5567,86 +5567,86 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 1037,
-            "winRate": 0.5689,
+            "n": 1033,
+            "winRate": 0.5682,
             "avgRet": 0.0104,
             "profitFactor": 1.6
           },
           "test": {
-            "n": 743,
-            "winRate": 0.5397,
-            "avgRet": 0.0094,
-            "profitFactor": 1.43
+            "n": 744,
+            "winRate": 0.5403,
+            "avgRet": 0.0096,
+            "profitFactor": 1.44
           },
           "portfolioTrain": {
-            "returnPct": 43.8,
-            "maxDDPct": 14.6,
-            "trades": 423,
+            "returnPct": 43.2,
+            "maxDDPct": 14.9,
+            "trades": 422,
             "yearly": {
               "2021": 13.8,
-              "2022": 12.6,
+              "2022": 12.1,
               "2023": 0.1,
               "2024": 12.2
             }
           },
           "portfolioTest": {
-            "returnPct": 23.2,
+            "returnPct": 24.9,
             "maxDDPct": 11.2,
-            "trades": 281,
+            "trades": 282,
             "yearly": {
               "2024": 4.4,
               "2025": 8.4,
-              "2026": 8.9
+              "2026": 10.4
             }
           },
           "idleSpyTrain": {
-            "returnPct": 58.3,
-            "maxDDPct": 20.8,
-            "trades": 423,
+            "returnPct": 56.9,
+            "maxDDPct": 21.5,
+            "trades": 422,
             "yearly": {
               "2021": 26.9,
-              "2022": -7.6,
+              "2022": -8.4,
               "2023": 14.3,
               "2024": 18.1
             }
           },
           "idleSpyTest": {
-            "returnPct": 41.3,
+            "returnPct": 42.2,
             "maxDDPct": 19.1,
-            "trades": 281,
+            "trades": 282,
             "yearly": {
               "2024": 8.7,
               "2025": 12.2,
-              "2026": 15.9
+              "2026": 16.6
             }
           },
           "idleTrendTrain": {
-            "returnPct": 53,
-            "maxDDPct": 20.4,
-            "trades": 423,
+            "returnPct": 51.5,
+            "maxDDPct": 21.2,
+            "trades": 422,
             "yearly": {
               "2021": 17.2,
-              "2022": 2.7,
+              "2022": 1.7,
               "2023": 7.6,
               "2024": 18.1
             }
           },
           "idleTrendTest": {
-            "returnPct": 37.4,
+            "returnPct": 39.2,
             "maxDDPct": 13.1,
-            "trades": 281,
+            "trades": 282,
             "yearly": {
               "2024": 8.7,
               "2025": 15.7,
-              "2026": 9.3
+              "2026": 10.8
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 1037,
-            "winRate": 0.5873,
+            "n": 1033,
+            "winRate": 0.5876,
             "avgRet": 0.0204,
             "profitFactor": 1.98
           },
@@ -5657,12 +5657,12 @@
             "profitFactor": 1.63
           },
           "portfolioTrain": {
-            "returnPct": 49.2,
-            "maxDDPct": 22,
+            "returnPct": 52.4,
+            "maxDDPct": 19.7,
             "trades": 287,
             "yearly": {
-              "2021": 29.1,
-              "2022": -12.4,
+              "2021": 28.2,
+              "2022": -9.8,
               "2023": 0.9,
               "2024": 30.6
             }
@@ -5678,12 +5678,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 69.1,
-            "maxDDPct": 26.2,
+            "returnPct": 71,
+            "maxDDPct": 24.9,
             "trades": 287,
             "yearly": {
-              "2021": 38.5,
-              "2022": -18,
+              "2021": 37.6,
+              "2022": -16.5,
               "2023": 9.3,
               "2024": 36.2
             }
@@ -5699,12 +5699,12 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": 50.6,
-            "maxDDPct": 27.1,
+            "returnPct": 52.5,
+            "maxDDPct": 25.7,
             "trades": 287,
             "yearly": {
-              "2021": 30.9,
-              "2022": -18.8,
+              "2021": 30,
+              "2022": -17.3,
               "2023": 4.1,
               "2024": 36.2
             }
@@ -5728,77 +5728,77 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 1204,
-            "winRate": 0.4543,
+            "n": 1199,
+            "winRate": 0.4537,
             "avgRet": -0.001,
-            "profitFactor": 0.92
+            "profitFactor": 0.91
           },
           "test": {
-            "n": 729,
-            "winRate": 0.4513,
+            "n": 726,
+            "winRate": 0.4518,
             "avgRet": -0.0027,
             "profitFactor": 0.79
           },
           "portfolioTrain": {
-            "returnPct": -13.9,
-            "maxDDPct": 15.1,
-            "trades": 1133,
+            "returnPct": -14,
+            "maxDDPct": 15.3,
+            "trades": 1128,
             "yearly": {
               "2021": -6.6,
               "2022": 1.9,
-              "2023": -4.5,
-              "2024": -5.3
+              "2023": -4.9,
+              "2024": -5.1
             }
           },
           "portfolioTest": {
-            "returnPct": -18.6,
-            "maxDDPct": 22,
-            "trades": 714,
+            "returnPct": -18.5,
+            "maxDDPct": 21.9,
+            "trades": 711,
             "yearly": {
-              "2024": -6.2,
+              "2024": -6.1,
               "2025": -7.8,
               "2026": -5.9
             }
           },
           "idleSpyTrain": {
-            "returnPct": 19.5,
+            "returnPct": 19.3,
             "maxDDPct": 27.8,
-            "trades": 1133,
+            "trades": 1128,
             "yearly": {
               "2021": 14.6,
               "2022": -16.6,
-              "2023": 20.5,
-              "2024": 3.7
+              "2023": 20,
+              "2024": 4
             }
           },
           "idleSpyTest": {
-            "returnPct": 18.5,
-            "maxDDPct": 21.5,
-            "trades": 714,
+            "returnPct": 18.7,
+            "maxDDPct": 21.3,
+            "trades": 711,
             "yearly": {
-              "2024": 6,
+              "2024": 6.1,
               "2025": 8.5,
               "2026": 3
             }
           },
           "idleTrendTrain": {
-            "returnPct": -1.2,
-            "maxDDPct": 19.9,
-            "trades": 1133,
+            "returnPct": -1.4,
+            "maxDDPct": 20.2,
+            "trades": 1128,
             "yearly": {
               "2021": -0.4,
               "2022": -13.3,
-              "2023": 10.2,
-              "2024": 3.7
+              "2023": 9.8,
+              "2024": 4
             }
           },
           "idleTrendTest": {
-            "returnPct": 4.2,
-            "maxDDPct": 12.5,
-            "trades": 714,
+            "returnPct": 4.3,
+            "maxDDPct": 12.3,
+            "trades": 711,
             "yearly": {
-              "2024": 6,
-              "2025": 3,
+              "2024": 6.1,
+              "2025": 3.1,
               "2026": -4.6
             }
           }
@@ -5806,77 +5806,77 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 1204,
-            "winRate": 0.5008,
-            "avgRet": 0.0016,
+            "n": 1199,
+            "winRate": 0.5013,
+            "avgRet": 0.0017,
             "profitFactor": 1.09
           },
           "test": {
-            "n": 728,
-            "winRate": 0.533,
+            "n": 725,
+            "winRate": 0.5324,
             "avgRet": 0.0039,
             "profitFactor": 1.21
           },
           "portfolioTrain": {
-            "returnPct": 7.9,
+            "returnPct": 8.8,
             "maxDDPct": 17.3,
-            "trades": 632,
+            "trades": 631,
             "yearly": {
               "2021": 1.8,
               "2022": 7.1,
               "2023": -2.2,
-              "2024": 1.1
+              "2024": 2
             }
           },
           "portfolioTest": {
-            "returnPct": 7.4,
+            "returnPct": 8.9,
             "maxDDPct": 14.5,
-            "trades": 435,
+            "trades": 434,
             "yearly": {
-              "2024": -5.5,
-              "2025": 11.3,
+              "2024": -4.1,
+              "2025": 11.2,
               "2026": 2.1
             }
           },
           "idleSpyTrain": {
-            "returnPct": 39.7,
+            "returnPct": 41,
             "maxDDPct": 23.9,
-            "trades": 632,
+            "trades": 631,
             "yearly": {
               "2021": 23.2,
               "2022": -10.5,
               "2023": 16.9,
-              "2024": 8.3
+              "2024": 9.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 16.5,
-            "maxDDPct": 22.4,
-            "trades": 435,
+            "returnPct": 18.7,
+            "maxDDPct": 21.1,
+            "trades": 434,
             "yearly": {
-              "2024": 0.9,
-              "2025": 12,
+              "2024": 2.5,
+              "2025": 12.4,
               "2026": 3.1
             }
           },
           "idleTrendTrain": {
-            "returnPct": 19.2,
+            "returnPct": 20.2,
             "maxDDPct": 18.8,
-            "trades": 632,
+            "trades": 631,
             "yearly": {
               "2021": 7.4,
               "2022": -7.5,
               "2023": 10.7,
-              "2024": 8.3
+              "2024": 9.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 12.2,
+            "returnPct": 14.4,
             "maxDDPct": 16,
-            "trades": 435,
+            "trades": 434,
             "yearly": {
-              "2024": 0.9,
-              "2025": 15.8,
+              "2024": 2.5,
+              "2025": 16.1,
               "2026": -3.9
             }
           }
@@ -5884,77 +5884,77 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 1204,
-            "winRate": 0.5,
+            "n": 1199,
+            "winRate": 0.4996,
             "avgRet": 0.0035,
             "profitFactor": 1.16
           },
           "test": {
-            "n": 727,
-            "winRate": 0.5585,
+            "n": 724,
+            "winRate": 0.558,
             "avgRet": 0.0083,
             "profitFactor": 1.39
           },
           "portfolioTrain": {
-            "returnPct": 12.7,
+            "returnPct": 12.8,
             "maxDDPct": 18.9,
-            "trades": 441,
+            "trades": 440,
             "yearly": {
               "2021": 1.7,
               "2022": 5.3,
               "2023": 7.3,
-              "2024": -2
+              "2024": -1.8
             }
           },
           "portfolioTest": {
-            "returnPct": 19,
+            "returnPct": 19.9,
             "maxDDPct": 13.5,
-            "trades": 311,
+            "trades": 310,
             "yearly": {
-              "2024": 1.9,
-              "2025": 5.2,
+              "2024": 3.2,
+              "2025": 4.7,
               "2026": 11
             }
           },
           "idleSpyTrain": {
-            "returnPct": 29.9,
+            "returnPct": 30.2,
             "maxDDPct": 27.9,
-            "trades": 441,
+            "trades": 440,
             "yearly": {
               "2021": 18.8,
               "2022": -13.7,
               "2023": 24.6,
-              "2024": 1.7
+              "2024": 1.9
             }
           },
           "idleSpyTest": {
-            "returnPct": 27.2,
+            "returnPct": 28.8,
             "maxDDPct": 22.4,
-            "trades": 311,
+            "trades": 310,
             "yearly": {
-              "2024": 5.6,
-              "2025": 7,
+              "2024": 6.9,
+              "2025": 7.1,
               "2026": 12.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": 19.6,
+            "returnPct": 19.9,
             "maxDDPct": 23.6,
-            "trades": 441,
+            "trades": 440,
             "yearly": {
               "2021": 5.5,
               "2022": -5.9,
               "2023": 18.4,
-              "2024": 1.7
+              "2024": 1.9
             }
           },
           "idleTrendTest": {
-            "returnPct": 21.7,
+            "returnPct": 23.3,
             "maxDDPct": 17.9,
-            "trades": 311,
+            "trades": 310,
             "yearly": {
-              "2024": 5.6,
-              "2025": 9.4,
+              "2024": 6.9,
+              "2025": 9.5,
               "2026": 5.3
             }
           }
@@ -5962,77 +5962,77 @@
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 1204,
-            "winRate": 0.5208,
-            "avgRet": 0.0074,
+            "n": 1199,
+            "winRate": 0.5188,
+            "avgRet": 0.0073,
             "profitFactor": 1.26
           },
           "test": {
-            "n": 724,
-            "winRate": 0.5884,
-            "avgRet": 0.0209,
-            "profitFactor": 1.89
+            "n": 721,
+            "winRate": 0.5895,
+            "avgRet": 0.0212,
+            "profitFactor": 1.92
           },
           "portfolioTrain": {
-            "returnPct": -7.8,
+            "returnPct": -7.1,
             "maxDDPct": 22.4,
             "trades": 302,
             "yearly": {
               "2021": 1.7,
               "2022": -6.6,
               "2023": 2.9,
-              "2024": -5.6
+              "2024": -4.9
             }
           },
           "portfolioTest": {
-            "returnPct": 45.1,
-            "maxDDPct": 16,
-            "trades": 210,
+            "returnPct": 47.4,
+            "maxDDPct": 15.8,
+            "trades": 209,
             "yearly": {
               "2024": 7.4,
-              "2025": 15.2,
+              "2025": 17,
               "2026": 17.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": 6.8,
+            "returnPct": 7.5,
             "maxDDPct": 29.4,
             "trades": 302,
             "yearly": {
               "2021": 14.4,
               "2022": -16.6,
               "2023": 17.6,
-              "2024": -4.8
+              "2024": -4.2
             }
           },
           "idleSpyTest": {
-            "returnPct": 50.8,
-            "maxDDPct": 22.3,
-            "trades": 210,
+            "returnPct": 52.5,
+            "maxDDPct": 22.8,
+            "trades": 209,
             "yearly": {
               "2024": 11.9,
-              "2025": 14.6,
+              "2025": 15.9,
               "2026": 17.6
             }
           },
           "idleTrendTrain": {
-            "returnPct": -3.5,
+            "returnPct": -2.9,
             "maxDDPct": 26.6,
             "trades": 302,
             "yearly": {
               "2021": 4.5,
               "2022": -14.4,
               "2023": 13.3,
-              "2024": -4.8
+              "2024": -4.2
             }
           },
           "idleTrendTest": {
-            "returnPct": 46.9,
-            "maxDDPct": 19.3,
-            "trades": 210,
+            "returnPct": 48.8,
+            "maxDDPct": 19.6,
+            "trades": 209,
             "yearly": {
               "2024": 11.9,
-              "2025": 16.3,
+              "2025": 17.9,
               "2026": 12.8
             }
           }
@@ -6045,24 +6045,24 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 812,
-            "winRate": 0.4446,
+            "n": 809,
+            "winRate": 0.4438,
             "avgRet": -0.0019,
             "profitFactor": 0.73
           },
           "test": {
-            "n": 517,
-            "winRate": 0.4429,
+            "n": 515,
+            "winRate": 0.4427,
             "avgRet": -0.0013,
             "profitFactor": 0.81
           },
           "portfolioTrain": {
             "returnPct": -14.3,
             "maxDDPct": 14.3,
-            "trades": 811,
+            "trades": 808,
             "yearly": {
               "2021": -4.5,
-              "2022": -0.1,
+              "2022": 0,
               "2023": -5.5,
               "2024": -5
             }
@@ -6070,7 +6070,7 @@
           "portfolioTest": {
             "returnPct": -6.6,
             "maxDDPct": 8,
-            "trades": 515,
+            "trades": 513,
             "yearly": {
               "2024": -2.9,
               "2025": -5.1,
@@ -6080,18 +6080,18 @@
           "idleSpyTrain": {
             "returnPct": 18.9,
             "maxDDPct": 26.3,
-            "trades": 811,
+            "trades": 808,
             "yearly": {
               "2021": 17.2,
-              "2022": -18.3,
+              "2022": -18.2,
               "2023": 19.2,
-              "2024": 4.1
+              "2024": 4
             }
           },
           "idleSpyTest": {
             "returnPct": 36,
-            "maxDDPct": 19,
-            "trades": 515,
+            "maxDDPct": 19.1,
+            "trades": 513,
             "yearly": {
               "2024": 9.7,
               "2025": 11.7,
@@ -6101,21 +6101,21 @@
           "idleTrendTrain": {
             "returnPct": -1.7,
             "maxDDPct": 22.6,
-            "trades": 811,
+            "trades": 808,
             "yearly": {
               "2021": 1.8,
-              "2022": -15,
+              "2022": -14.9,
               "2023": 9,
-              "2024": 4.1
+              "2024": 4
             }
           },
           "idleTrendTest": {
             "returnPct": 19.6,
             "maxDDPct": 10.4,
-            "trades": 515,
+            "trades": 513,
             "yearly": {
               "2024": 9.7,
-              "2025": 6.1,
+              "2025": 6,
               "2026": 2.8
             }
           }
@@ -6123,234 +6123,234 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 812,
-            "winRate": 0.5197,
+            "n": 809,
+            "winRate": 0.5204,
             "avgRet": -0.0005,
             "profitFactor": 0.97
           },
           "test": {
-            "n": 514,
-            "winRate": 0.4981,
-            "avgRet": 0.0008,
-            "profitFactor": 1.06
+            "n": 512,
+            "winRate": 0.498,
+            "avgRet": 0.001,
+            "profitFactor": 1.07
           },
           "portfolioTrain": {
-            "returnPct": -13.2,
-            "maxDDPct": 18.5,
-            "trades": 741,
+            "returnPct": -12.9,
+            "maxDDPct": 18.1,
+            "trades": 738,
             "yearly": {
               "2021": 2,
-              "2022": -0.8,
-              "2023": -8,
-              "2024": -6.8
+              "2022": -0.9,
+              "2023": -7.8,
+              "2024": -6.6
             }
           },
           "portfolioTest": {
-            "returnPct": 3,
+            "returnPct": 3.8,
             "maxDDPct": 9.6,
-            "trades": 464,
+            "trades": 462,
             "yearly": {
               "2024": -3.3,
-              "2025": 5.8,
-              "2026": 0.7
+              "2025": 7.1,
+              "2026": 0.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": 4.3,
-            "maxDDPct": 25.1,
-            "trades": 741,
+            "returnPct": 4.4,
+            "maxDDPct": 25.2,
+            "trades": 738,
             "yearly": {
               "2021": 17.7,
-              "2022": -15,
-              "2023": 7.4,
-              "2024": -3
+              "2022": -15.1,
+              "2023": 7.6,
+              "2024": -2.9
             }
           },
           "idleSpyTest": {
-            "returnPct": 48.9,
-            "maxDDPct": 16.4,
-            "trades": 464,
+            "returnPct": 49.2,
+            "maxDDPct": 16.3,
+            "trades": 462,
             "yearly": {
               "2024": 6.5,
-              "2025": 21.5,
+              "2025": 21.8,
               "2026": 15
             }
           },
           "idleTrendTrain": {
-            "returnPct": -1.7,
+            "returnPct": -1.6,
             "maxDDPct": 15.3,
-            "trades": 741,
+            "trades": 738,
             "yearly": {
               "2021": 4.8,
-              "2022": -7,
-              "2023": 4,
-              "2024": -3
+              "2022": -7.1,
+              "2023": 4.2,
+              "2024": -2.9
             }
           },
           "idleTrendTest": {
-            "returnPct": 38,
+            "returnPct": 39,
             "maxDDPct": 10.8,
-            "trades": 464,
+            "trades": 462,
             "yearly": {
               "2024": 6.5,
-              "2025": 16.7,
-              "2026": 11
+              "2025": 18.1,
+              "2026": 10.6
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 812,
-            "winRate": 0.5283,
+            "n": 809,
+            "winRate": 0.529,
             "avgRet": 0.0015,
             "profitFactor": 1.08
           },
           "test": {
-            "n": 509,
-            "winRate": 0.5246,
-            "avgRet": 0.0044,
+            "n": 507,
+            "winRate": 0.5247,
+            "avgRet": 0.0045,
             "profitFactor": 1.21
           },
           "portfolioTrain": {
-            "returnPct": -6.6,
-            "maxDDPct": 17.4,
-            "trades": 580,
+            "returnPct": -6.5,
+            "maxDDPct": 17.5,
+            "trades": 578,
             "yearly": {
               "2021": 7.1,
-              "2022": -8.4,
-              "2023": 1,
-              "2024": -5.7
+              "2022": -8.6,
+              "2023": 1.1,
+              "2024": -5.5
             }
           },
           "portfolioTest": {
-            "returnPct": 24.5,
-            "maxDDPct": 14.1,
-            "trades": 389,
+            "returnPct": 24.9,
+            "maxDDPct": 12.8,
+            "trades": 387,
             "yearly": {
               "2024": -2.3,
-              "2025": 13.7,
-              "2026": 12.1
+              "2025": 14.7,
+              "2026": 11.4
             }
           },
           "idleSpyTrain": {
-            "returnPct": 4,
-            "maxDDPct": 27.3,
-            "trades": 580,
+            "returnPct": 3.4,
+            "maxDDPct": 27.8,
+            "trades": 578,
             "yearly": {
               "2021": 18.6,
-              "2022": -16.6,
-              "2023": 9.5,
-              "2024": -4
+              "2022": -17.2,
+              "2023": 9.6,
+              "2024": -3.9
             }
           },
           "idleSpyTest": {
-            "returnPct": 53.9,
-            "maxDDPct": 17.8,
-            "trades": 389,
+            "returnPct": 54.9,
+            "maxDDPct": 17.5,
+            "trades": 387,
             "yearly": {
               "2024": 3.6,
-              "2025": 22.5,
-              "2026": 21.3
+              "2025": 23.1,
+              "2026": 21.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": -1,
-            "maxDDPct": 19.2,
-            "trades": 580,
+            "returnPct": -1.1,
+            "maxDDPct": 19.4,
+            "trades": 578,
             "yearly": {
               "2021": 8.3,
-              "2022": -10.9,
-              "2023": 6.9,
-              "2024": -4
+              "2022": -11.2,
+              "2023": 7,
+              "2024": -3.9
             }
           },
           "idleTrendTest": {
-            "returnPct": 43.6,
-            "maxDDPct": 14.2,
-            "trades": 389,
+            "returnPct": 44.2,
+            "maxDDPct": 12.8,
+            "trades": 387,
             "yearly": {
               "2024": 3.6,
-              "2025": 19.8,
-              "2026": 15.8
+              "2025": 20.8,
+              "2026": 15.2
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 812,
-            "winRate": 0.5382,
-            "avgRet": 0.0068,
-            "profitFactor": 1.28
+            "n": 809,
+            "winRate": 0.5402,
+            "avgRet": 0.0071,
+            "profitFactor": 1.29
           },
           "test": {
-            "n": 500,
-            "winRate": 0.498,
-            "avgRet": 0.0045,
-            "profitFactor": 1.15
+            "n": 498,
+            "winRate": 0.5,
+            "avgRet": 0.0047,
+            "profitFactor": 1.16
           },
           "portfolioTrain": {
-            "returnPct": 33.4,
+            "returnPct": 32.2,
             "maxDDPct": 17.2,
             "trades": 381,
             "yearly": {
               "2021": 19,
               "2022": 5.8,
               "2023": 5.6,
-              "2024": 0.3
+              "2024": -0.6
             }
           },
           "portfolioTest": {
-            "returnPct": 39.7,
-            "maxDDPct": 16.9,
+            "returnPct": 43.1,
+            "maxDDPct": 16.3,
             "trades": 247,
             "yearly": {
               "2024": 0.7,
-              "2025": 19.1,
-              "2026": 16.5
+              "2025": 19.6,
+              "2026": 18.8
             }
           },
           "idleSpyTrain": {
-            "returnPct": 44.7,
+            "returnPct": 43.5,
             "maxDDPct": 23.2,
             "trades": 381,
             "yearly": {
               "2021": 27.6,
               "2022": -1.8,
               "2023": 16,
-              "2024": -0.4
+              "2024": -1.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 63.3,
-            "maxDDPct": 16.8,
+            "returnPct": 68.1,
+            "maxDDPct": 16.2,
             "trades": 247,
             "yearly": {
               "2024": 8,
-              "2025": 24.1,
-              "2026": 21.8
+              "2025": 24.5,
+              "2026": 24.9
             }
           },
           "idleTrendTrain": {
-            "returnPct": 41,
+            "returnPct": 39.8,
             "maxDDPct": 17.5,
             "trades": 381,
             "yearly": {
               "2021": 19.1,
               "2022": 4.5,
               "2023": 13.8,
-              "2024": -0.4
+              "2024": -1.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 52.7,
-            "maxDDPct": 16.8,
+            "returnPct": 56.6,
+            "maxDDPct": 16.2,
             "trades": 247,
             "yearly": {
               "2024": 8,
-              "2025": 19.6,
-              "2026": 18.2
+              "2025": 20.1,
+              "2026": 20.7
             }
           }
         }
@@ -6362,312 +6362,312 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 6737,
+            "n": 6723,
             "winRate": 0.487,
             "avgRet": -0.0009,
             "profitFactor": 0.93
           },
           "test": {
-            "n": 4483,
-            "winRate": 0.4865,
+            "n": 4474,
+            "winRate": 0.4868,
             "avgRet": -0.001,
             "profitFactor": 0.93
           },
           "portfolioTrain": {
-            "returnPct": -31.6,
-            "maxDDPct": 35.5,
+            "returnPct": -28.5,
+            "maxDDPct": 30.1,
             "trades": 3514,
             "yearly": {
-              "2021": -1.2,
-              "2022": -2.7,
-              "2023": -1.7,
-              "2024": -27.7
+              "2021": -4.6,
+              "2022": -14.5,
+              "2023": 5.5,
+              "2024": -16.9
             }
           },
           "portfolioTest": {
-            "returnPct": -21.9,
-            "maxDDPct": 41.2,
+            "returnPct": -12.2,
+            "maxDDPct": 31.7,
             "trades": 2264,
             "yearly": {
-              "2024": -8.1,
-              "2025": -31.6,
-              "2026": 24.4
+              "2024": -8.8,
+              "2025": -21.8,
+              "2026": 23.1
             }
           },
           "idleSpyTrain": {
-            "returnPct": -5.1,
-            "maxDDPct": 34.8,
+            "returnPct": -0.8,
+            "maxDDPct": 42.4,
             "trades": 3514,
             "yearly": {
-              "2021": 21.2,
-              "2022": -20.3,
-              "2023": 24.1,
-              "2024": -20.8
+              "2021": 17,
+              "2022": -30,
+              "2023": 33.2,
+              "2024": -9
             }
           },
           "idleSpyTest": {
-            "returnPct": 13.7,
-            "maxDDPct": 29.3,
+            "returnPct": 27.8,
+            "maxDDPct": 23.3,
             "trades": 2264,
             "yearly": {
-              "2024": 3.8,
-              "2025": -19.5,
-              "2026": 36.2
+              "2024": 3,
+              "2025": -8,
+              "2026": 34.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": -21.6,
-            "maxDDPct": 29.4,
+            "returnPct": -18,
+            "maxDDPct": 33.7,
             "trades": 3514,
             "yearly": {
-              "2021": 5.3,
-              "2022": -17.1,
-              "2023": 13.5,
-              "2024": -20.8
+              "2021": 1.6,
+              "2022": -27.2,
+              "2023": 21.8,
+              "2024": -9
             }
           },
           "idleTrendTest": {
-            "returnPct": 0,
-            "maxDDPct": 32.7,
+            "returnPct": 12.4,
+            "maxDDPct": 22.8,
             "trades": 2264,
             "yearly": {
-              "2024": 3.8,
-              "2025": -23.6,
-              "2026": 26.1
+              "2024": 3,
+              "2025": -12.6,
+              "2026": 24.8
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 6737,
-            "winRate": 0.5247,
+            "n": 6723,
+            "winRate": 0.5246,
             "avgRet": 0.0034,
             "profitFactor": 1.18
           },
           "test": {
-            "n": 4483,
-            "winRate": 0.5267,
+            "n": 4474,
+            "winRate": 0.527,
             "avgRet": 0.005,
-            "profitFactor": 1.24
+            "profitFactor": 1.25
           },
           "portfolioTrain": {
-            "returnPct": 62.8,
-            "maxDDPct": 18.3,
-            "trades": 1343,
-            "yearly": {
-              "2021": 14.7,
-              "2022": 10.2,
-              "2023": 20.6,
-              "2024": 6.8
-            }
-          },
-          "portfolioTest": {
-            "returnPct": 22.2,
-            "maxDDPct": 14.1,
-            "trades": 873,
-            "yearly": {
-              "2024": 2.5,
-              "2025": 1.1,
-              "2026": 17.8
-            }
-          },
-          "idleSpyTrain": {
-            "returnPct": 85.7,
-            "maxDDPct": 27.8,
-            "trades": 1343,
-            "yearly": {
-              "2021": 24.8,
-              "2022": -2.6,
-              "2023": 40.6,
-              "2024": 8.7
-            }
-          },
-          "idleSpyTest": {
-            "returnPct": 37,
-            "maxDDPct": 23.7,
-            "trades": 873,
-            "yearly": {
-              "2024": 7.9,
-              "2025": -1.5,
-              "2026": 29
-            }
-          },
-          "idleTrendTrain": {
-            "returnPct": 74.7,
-            "maxDDPct": 20.4,
+            "returnPct": 65.3,
+            "maxDDPct": 20.1,
             "trades": 1343,
             "yearly": {
               "2021": 15.2,
-              "2022": 4,
-              "2023": 34.3,
-              "2024": 8.7
+              "2022": -0.5,
+              "2023": 26.8,
+              "2024": 13.7
+            }
+          },
+          "portfolioTest": {
+            "returnPct": 36,
+            "maxDDPct": 13.8,
+            "trades": 873,
+            "yearly": {
+              "2024": 5,
+              "2025": 9.8,
+              "2026": 18.1
+            }
+          },
+          "idleSpyTrain": {
+            "returnPct": 88.6,
+            "maxDDPct": 31.9,
+            "trades": 1343,
+            "yearly": {
+              "2021": 25.6,
+              "2022": -12.1,
+              "2023": 47.8,
+              "2024": 15.6
+            }
+          },
+          "idleSpyTest": {
+            "returnPct": 52.3,
+            "maxDDPct": 17.7,
+            "trades": 873,
+            "yearly": {
+              "2024": 10.5,
+              "2025": 6.7,
+              "2026": 29.2
+            }
+          },
+          "idleTrendTrain": {
+            "returnPct": 77.9,
+            "maxDDPct": 24.7,
+            "trades": 1343,
+            "yearly": {
+              "2021": 15.8,
+              "2022": -5.9,
+              "2023": 41.2,
+              "2024": 15.6
             }
           },
           "idleTrendTest": {
-            "returnPct": 34.7,
-            "maxDDPct": 15.5,
+            "returnPct": 49.8,
+            "maxDDPct": 13.7,
             "trades": 873,
             "yearly": {
-              "2024": 7.9,
-              "2025": 3.3,
-              "2026": 20.9
+              "2024": 10.5,
+              "2025": 12,
+              "2026": 21.1
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 6737,
-            "winRate": 0.5452,
+            "n": 6723,
+            "winRate": 0.5451,
             "avgRet": 0.0072,
             "profitFactor": 1.33
           },
           "test": {
-            "n": 4483,
-            "winRate": 0.5434,
-            "avgRet": 0.0088,
+            "n": 4474,
+            "winRate": 0.5438,
+            "avgRet": 0.0089,
             "profitFactor": 1.37
           },
           "portfolioTrain": {
-            "returnPct": 49.3,
-            "maxDDPct": 25.3,
+            "returnPct": 65,
+            "maxDDPct": 27.2,
             "trades": 760,
             "yearly": {
-              "2021": 21.7,
-              "2022": 1.2,
-              "2023": 0.8,
-              "2024": 20.3
+              "2021": 22.1,
+              "2022": -3,
+              "2023": 8.8,
+              "2024": 28
             }
           },
           "portfolioTest": {
-            "returnPct": 20.6,
-            "maxDDPct": 18.9,
+            "returnPct": 39.2,
+            "maxDDPct": 10.7,
             "trades": 505,
             "yearly": {
-              "2024": 15.9,
-              "2025": -2.4,
-              "2026": 6.6
+              "2024": 13.4,
+              "2025": 16.6,
+              "2026": 5.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": 60.7,
-            "maxDDPct": 29,
+            "returnPct": 77.5,
+            "maxDDPct": 30.8,
             "trades": 760,
             "yearly": {
-              "2021": 21.3,
-              "2022": -4.5,
-              "2023": 13.4,
-              "2024": 22.3
+              "2021": 21.7,
+              "2022": -8.5,
+              "2023": 22.5,
+              "2024": 30.2
             }
           },
           "idleSpyTest": {
-            "returnPct": 36.6,
-            "maxDDPct": 23.9,
+            "returnPct": 57.7,
+            "maxDDPct": 15.6,
             "trades": 505,
             "yearly": {
-              "2024": 16.6,
-              "2025": 1.7,
-              "2026": 15.2
+              "2024": 14.1,
+              "2025": 21.4,
+              "2026": 13.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 54.5,
-            "maxDDPct": 29.3,
+            "returnPct": 70.8,
+            "maxDDPct": 31,
             "trades": 760,
             "yearly": {
-              "2021": 20.5,
-              "2022": -3.7,
-              "2023": 8.9,
-              "2024": 22.3
+              "2021": 20.9,
+              "2022": -7.7,
+              "2023": 17.5,
+              "2024": 30.2
             }
           },
           "idleTrendTest": {
-            "returnPct": 28.9,
-            "maxDDPct": 19,
+            "returnPct": 48.9,
+            "maxDDPct": 10.2,
             "trades": 505,
             "yearly": {
-              "2024": 16.6,
-              "2025": 1.3,
-              "2026": 9.1
+              "2024": 14.1,
+              "2025": 20.9,
+              "2026": 7.9
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 6737,
-            "winRate": 0.559,
+            "n": 6723,
+            "winRate": 0.5588,
             "avgRet": 0.0132,
             "profitFactor": 1.5
           },
           "test": {
-            "n": 4482,
-            "winRate": 0.55,
+            "n": 4473,
+            "winRate": 0.5504,
             "avgRet": 0.0147,
             "profitFactor": 1.51
           },
           "portfolioTrain": {
-            "returnPct": 40.9,
-            "maxDDPct": 25.7,
+            "returnPct": 46.5,
+            "maxDDPct": 30.5,
             "trades": 420,
             "yearly": {
-              "2021": 24.5,
-              "2022": -9.5,
-              "2023": 9.3,
-              "2024": 14.4
+              "2021": 26.8,
+              "2022": -12.5,
+              "2023": 12.7,
+              "2024": 17.2
             }
           },
           "portfolioTest": {
-            "returnPct": 29.5,
-            "maxDDPct": 27.6,
+            "returnPct": 57.3,
+            "maxDDPct": 18.9,
             "trades": 276,
             "yearly": {
-              "2024": 27.6,
-              "2025": -9.3,
-              "2026": 11.9
+              "2024": 23.2,
+              "2025": 12.6,
+              "2026": 13.3
             }
           },
           "idleSpyTrain": {
-            "returnPct": 41.8,
-            "maxDDPct": 27.5,
+            "returnPct": 48.1,
+            "maxDDPct": 32.1,
             "trades": 420,
             "yearly": {
-              "2021": 24.6,
-              "2022": -11.6,
-              "2023": 13.1,
-              "2024": 13.9
+              "2021": 27,
+              "2022": -14.5,
+              "2023": 16.8,
+              "2024": 16.8
             }
           },
           "idleSpyTest": {
-            "returnPct": 38.3,
-            "maxDDPct": 26.7,
+            "returnPct": 68,
+            "maxDDPct": 17.9,
             "trades": 276,
             "yearly": {
-              "2024": 28.4,
-              "2025": -5.6,
-              "2026": 14.1
+              "2024": 24,
+              "2025": 17.1,
+              "2026": 15.7
             }
           },
           "idleTrendTrain": {
-            "returnPct": 40.1,
-            "maxDDPct": 26.8,
+            "returnPct": 46.1,
+            "maxDDPct": 31.5,
             "trades": 420,
             "yearly": {
-              "2021": 24.1,
-              "2022": -10.4,
-              "2023": 10.5,
-              "2024": 13.9
+              "2021": 26.5,
+              "2022": -13.4,
+              "2023": 14.2,
+              "2024": 16.8
             }
           },
           "idleTrendTest": {
-            "returnPct": 30.5,
-            "maxDDPct": 27.5,
+            "returnPct": 58.7,
+            "maxDDPct": 18.7,
             "trades": 276,
             "yearly": {
-              "2024": 28.4,
-              "2025": -8.5,
-              "2026": 11.2
+              "2024": 24,
+              "2025": 13.6,
+              "2026": 12.7
             }
           }
         }
@@ -6679,155 +6679,155 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 3583,
-            "winRate": 0.4993,
+            "n": 3572,
+            "winRate": 0.4992,
             "avgRet": -0.0002,
             "profitFactor": 0.98
           },
           "test": {
-            "n": 2210,
-            "winRate": 0.4873,
+            "n": 2203,
+            "winRate": 0.4875,
             "avgRet": -0.0003,
             "profitFactor": 0.98
           },
           "portfolioTrain": {
             "returnPct": -21,
-            "maxDDPct": 25.4,
-            "trades": 2504,
+            "maxDDPct": 25.1,
+            "trades": 2502,
             "yearly": {
-              "2021": -9.3,
+              "2021": -9.6,
               "2022": -1.6,
-              "2023": 13.5,
-              "2024": -22
+              "2023": 13.6,
+              "2024": -21.8
             }
           },
           "portfolioTest": {
-            "returnPct": 19.2,
-            "maxDDPct": 21.2,
-            "trades": 1617,
+            "returnPct": 18.6,
+            "maxDDPct": 20.8,
+            "trades": 1613,
             "yearly": {
-              "2024": 5.8,
-              "2025": -9.8,
-              "2026": 25
+              "2024": 5.9,
+              "2025": -9.3,
+              "2026": 23.5
             }
           },
           "idleSpyTrain": {
-            "returnPct": 9.6,
-            "maxDDPct": 31.1,
-            "trades": 2504,
+            "returnPct": 9.7,
+            "maxDDPct": 31,
+            "trades": 2502,
             "yearly": {
-              "2021": 11.3,
-              "2022": -19.4,
-              "2023": 43.2,
-              "2024": -14.6
+              "2021": 10.9,
+              "2022": -19.5,
+              "2023": 43.3,
+              "2024": -14.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 73.5,
+            "returnPct": 72.7,
             "maxDDPct": 26.5,
-            "trades": 1617,
+            "trades": 1613,
             "yearly": {
-              "2024": 19.5,
-              "2025": 6.2,
-              "2026": 36.8
+              "2024": 19.6,
+              "2025": 6.8,
+              "2026": 35.3
             }
           },
           "idleTrendTrain": {
             "returnPct": -9.4,
-            "maxDDPct": 23.7,
-            "trades": 2504,
+            "maxDDPct": 23.9,
+            "trades": 2502,
             "yearly": {
-              "2021": -3.3,
+              "2021": -3.6,
               "2022": -16.2,
-              "2023": 31,
-              "2024": -14.6
+              "2023": 31.1,
+              "2024": -14.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 52.6,
-            "maxDDPct": 20.4,
-            "trades": 1617,
+            "returnPct": 51.9,
+            "maxDDPct": 19.7,
+            "trades": 1613,
             "yearly": {
-              "2024": 19.5,
-              "2025": 0.8,
-              "2026": 26.7
+              "2024": 19.6,
+              "2025": 1.4,
+              "2026": 25.3
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 3583,
-            "winRate": 0.5308,
+            "n": 3572,
+            "winRate": 0.5305,
             "avgRet": 0.0041,
             "profitFactor": 1.22
           },
           "test": {
-            "n": 2210,
-            "winRate": 0.5335,
-            "avgRet": 0.0063,
+            "n": 2203,
+            "winRate": 0.5338,
+            "avgRet": 0.0062,
             "profitFactor": 1.3
           },
           "portfolioTrain": {
-            "returnPct": 39.1,
+            "returnPct": 38.3,
             "maxDDPct": 14.8,
             "trades": 1095,
             "yearly": {
-              "2021": -2.2,
-              "2022": 8.7,
+              "2021": -2.8,
+              "2022": 8.8,
               "2023": 20.9,
               "2024": 8.2
             }
           },
           "portfolioTest": {
-            "returnPct": 88.6,
-            "maxDDPct": 19.7,
+            "returnPct": 90,
+            "maxDDPct": 19.4,
             "trades": 675,
             "yearly": {
-              "2024": -3.5,
-              "2025": 30.6,
+              "2024": -3.1,
+              "2025": 31.1,
               "2026": 49.6
             }
           },
           "idleSpyTrain": {
-            "returnPct": 65.4,
+            "returnPct": 64.5,
             "maxDDPct": 30.3,
             "trades": 1095,
             "yearly": {
-              "2021": 8.8,
+              "2021": 8.1,
               "2022": -6.7,
               "2023": 43.4,
               "2024": 13.7
             }
           },
           "idleSpyTest": {
-            "returnPct": 117.3,
+            "returnPct": 119.3,
             "maxDDPct": 27.1,
             "trades": 675,
             "yearly": {
-              "2024": 4.7,
-              "2025": 31.8,
+              "2024": 5.1,
+              "2025": 32.5,
               "2026": 57.4
             }
           },
           "idleTrendTrain": {
-            "returnPct": 57.2,
+            "returnPct": 56.3,
             "maxDDPct": 17,
             "trades": 1095,
             "yearly": {
-              "2021": -0.5,
+              "2021": -1.1,
               "2022": 3,
-              "2023": 34.9,
+              "2023": 35,
               "2024": 13.7
             }
           },
           "idleTrendTest": {
-            "returnPct": 110.1,
+            "returnPct": 112,
             "maxDDPct": 17.8,
             "trades": 675,
             "yearly": {
-              "2024": 4.7,
-              "2025": 36.3,
+              "2024": 5.1,
+              "2025": 37,
               "2026": 47.2
             }
           }
@@ -6835,24 +6835,24 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 3583,
-            "winRate": 0.5523,
+            "n": 3572,
+            "winRate": 0.5521,
             "avgRet": 0.0089,
             "profitFactor": 1.42
           },
           "test": {
-            "n": 2210,
-            "winRate": 0.5493,
+            "n": 2203,
+            "winRate": 0.5497,
             "avgRet": 0.0095,
             "profitFactor": 1.38
           },
           "portfolioTrain": {
-            "returnPct": 72.7,
+            "returnPct": 74.7,
             "maxDDPct": 18.6,
             "trades": 688,
             "yearly": {
               "2021": 14.8,
-              "2022": 10.1,
+              "2022": 11.4,
               "2023": 25.9,
               "2024": 8.5
             }
@@ -6868,12 +6868,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 91,
+            "returnPct": 93.3,
             "maxDDPct": 22.3,
             "trades": 688,
             "yearly": {
               "2021": 19.6,
-              "2022": -0.2,
+              "2022": 1,
               "2023": 41.7,
               "2024": 12.9
             }
@@ -6889,12 +6889,12 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": 82.1,
+            "returnPct": 84.2,
             "maxDDPct": 22.5,
             "trades": 688,
             "yearly": {
               "2021": 15,
-              "2022": 3.7,
+              "2022": 4.9,
               "2023": 35.2,
               "2024": 12.9
             }
@@ -6913,24 +6913,24 @@
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 3583,
-            "winRate": 0.5677,
-            "avgRet": 0.0157,
-            "profitFactor": 1.62
+            "n": 3572,
+            "winRate": 0.5672,
+            "avgRet": 0.0156,
+            "profitFactor": 1.61
           },
           "test": {
-            "n": 2209,
-            "winRate": 0.5627,
+            "n": 2202,
+            "winRate": 0.5631,
             "avgRet": 0.0171,
             "profitFactor": 1.58
           },
           "portfolioTrain": {
-            "returnPct": 61.8,
-            "maxDDPct": 24.8,
+            "returnPct": 62,
+            "maxDDPct": 24.7,
             "trades": 402,
             "yearly": {
               "2021": 32.8,
-              "2022": -12.3,
+              "2022": -12.2,
               "2023": 16.6,
               "2024": 19.1
             }
@@ -6946,12 +6946,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 63.3,
+            "returnPct": 63.4,
             "maxDDPct": 26.3,
             "trades": 402,
             "yearly": {
               "2021": 30.8,
-              "2022": -15.5,
+              "2022": -15.4,
               "2023": 22.1,
               "2024": 21
             }
@@ -6967,12 +6967,12 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": 62.7,
+            "returnPct": 62.9,
             "maxDDPct": 26.2,
             "trades": 402,
             "yearly": {
               "2021": 32.2,
-              "2022": -14.3,
+              "2022": -14.2,
               "2023": 18.7,
               "2024": 21
             }
@@ -6996,77 +6996,77 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 2326,
-            "winRate": 0.5047,
+            "n": 2319,
+            "winRate": 0.5045,
             "avgRet": 0.0004,
             "profitFactor": 1.03
           },
           "test": {
-            "n": 1324,
-            "winRate": 0.4917,
+            "n": 1323,
+            "winRate": 0.4921,
             "avgRet": 0.001,
-            "profitFactor": 1.06
+            "profitFactor": 1.07
           },
           "portfolioTrain": {
-            "returnPct": -9.1,
-            "maxDDPct": 22.2,
-            "trades": 1904,
+            "returnPct": -9.4,
+            "maxDDPct": 22.1,
+            "trades": 1900,
             "yearly": {
-              "2021": -6.9,
-              "2022": 6.8,
-              "2023": 10.7,
+              "2021": -7.2,
+              "2022": 6.6,
+              "2023": 10.8,
               "2024": -17.4
             }
           },
           "portfolioTest": {
-            "returnPct": 22.1,
-            "maxDDPct": 11.4,
-            "trades": 1147,
+            "returnPct": 22.5,
+            "maxDDPct": 11.1,
+            "trades": 1146,
             "yearly": {
               "2024": 10.3,
-              "2025": -2.7,
+              "2025": -2.3,
               "2026": 13.7
             }
           },
           "idleSpyTrain": {
-            "returnPct": 26.1,
-            "maxDDPct": 26.8,
-            "trades": 1904,
+            "returnPct": 25.6,
+            "maxDDPct": 26.9,
+            "trades": 1900,
             "yearly": {
-              "2021": 14.2,
-              "2022": -12.6,
-              "2023": 39.7,
-              "2024": -9.6
+              "2021": 13.9,
+              "2022": -12.8,
+              "2023": 39.8,
+              "2024": -9.5
             }
           },
           "idleSpyTest": {
-            "returnPct": 77.8,
+            "returnPct": 78.4,
             "maxDDPct": 22.2,
-            "trades": 1147,
+            "trades": 1146,
             "yearly": {
               "2024": 24.6,
-              "2025": 14.6,
+              "2025": 15,
               "2026": 24.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": 4.2,
-            "maxDDPct": 17.5,
-            "trades": 1904,
+            "returnPct": 3.9,
+            "maxDDPct": 17.4,
+            "trades": 1900,
             "yearly": {
-              "2021": -0.7,
-              "2022": -9.1,
+              "2021": -1.1,
+              "2022": -9.3,
               "2023": 27.8,
-              "2024": -9.6
+              "2024": -9.5
             }
           },
           "idleTrendTest": {
-            "returnPct": 56.3,
-            "maxDDPct": 14.6,
-            "trades": 1147,
+            "returnPct": 56.9,
+            "maxDDPct": 14.3,
+            "trades": 1146,
             "yearly": {
               "2024": 24.6,
-              "2025": 8.8,
+              "2025": 9.2,
               "2026": 15.3
             }
           }
@@ -7074,77 +7074,77 @@
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 2326,
-            "winRate": 0.5292,
+            "n": 2319,
+            "winRate": 0.5291,
             "avgRet": 0.0044,
             "profitFactor": 1.23
           },
           "test": {
-            "n": 1324,
-            "winRate": 0.5529,
+            "n": 1323,
+            "winRate": 0.5533,
             "avgRet": 0.0096,
             "profitFactor": 1.47
           },
           "portfolioTrain": {
-            "returnPct": 34.3,
+            "returnPct": 34.8,
             "maxDDPct": 12.7,
-            "trades": 921,
+            "trades": 920,
             "yearly": {
               "2021": -3.1,
-              "2022": 15.7,
-              "2023": 12.9,
+              "2022": 16.4,
+              "2023": 12.5,
               "2024": 6.2
             }
           },
           "portfolioTest": {
-            "returnPct": 80.5,
+            "returnPct": 85.4,
             "maxDDPct": 15.2,
             "trades": 537,
             "yearly": {
               "2024": 2.2,
-              "2025": 20.3,
+              "2025": 23.5,
               "2026": 46.9
             }
           },
           "idleSpyTrain": {
-            "returnPct": 64.3,
+            "returnPct": 64.1,
             "maxDDPct": 23,
-            "trades": 921,
+            "trades": 920,
             "yearly": {
               "2021": 9.1,
-              "2022": -3.7,
-              "2023": 38.2,
+              "2022": -3.1,
+              "2023": 37.1,
               "2024": 13.2
             }
           },
           "idleSpyTest": {
-            "returnPct": 111.9,
+            "returnPct": 117.9,
             "maxDDPct": 26.2,
             "trades": 537,
             "yearly": {
               "2024": 10.3,
-              "2025": 22.5,
+              "2025": 26,
               "2026": 56.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 51.4,
+            "returnPct": 51.2,
             "maxDDPct": 16.4,
-            "trades": 921,
+            "trades": 920,
             "yearly": {
               "2021": -0.9,
-              "2022": 3.6,
-              "2023": 30.3,
+              "2022": 4.3,
+              "2023": 29.3,
               "2024": 13.2
             }
           },
           "idleTrendTest": {
-            "returnPct": 106.2,
+            "returnPct": 111.6,
             "maxDDPct": 16.8,
             "trades": 537,
             "yearly": {
               "2024": 10.3,
-              "2025": 27.7,
+              "2025": 31,
               "2026": 46.4
             }
           }
@@ -7152,24 +7152,24 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 2326,
-            "winRate": 0.5503,
+            "n": 2319,
+            "winRate": 0.5502,
             "avgRet": 0.0092,
             "profitFactor": 1.42
           },
           "test": {
-            "n": 1324,
-            "winRate": 0.5725,
+            "n": 1323,
+            "winRate": 0.5729,
             "avgRet": 0.0127,
             "profitFactor": 1.49
           },
           "portfolioTrain": {
-            "returnPct": 47.7,
+            "returnPct": 48.3,
             "maxDDPct": 19.9,
             "trades": 592,
             "yearly": {
               "2021": 5.4,
-              "2022": 10.2,
+              "2022": 10.6,
               "2023": 12.4,
               "2024": 13.2
             }
@@ -7185,12 +7185,12 @@
             }
           },
           "idleSpyTrain": {
-            "returnPct": 63.6,
+            "returnPct": 64.3,
             "maxDDPct": 26.1,
             "trades": 592,
             "yearly": {
               "2021": 13.6,
-              "2022": -6.2,
+              "2022": -5.7,
               "2023": 30.6,
               "2024": 17.4
             }
@@ -7206,12 +7206,12 @@
             }
           },
           "idleTrendTrain": {
-            "returnPct": 58.2,
+            "returnPct": 58.9,
             "maxDDPct": 24.5,
             "trades": 592,
             "yearly": {
               "2021": 7.9,
-              "2022": 0.1,
+              "2022": 0.5,
               "2023": 24.7,
               "2024": 17.4
             }
@@ -7230,14 +7230,14 @@
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 2326,
-            "winRate": 0.5632,
-            "avgRet": 0.0157,
+            "n": 2319,
+            "winRate": 0.5627,
+            "avgRet": 0.0156,
             "profitFactor": 1.6
           },
           "test": {
-            "n": 1324,
-            "winRate": 0.5672,
+            "n": 1323,
+            "winRate": 0.5676,
             "avgRet": 0.0201,
             "profitFactor": 1.65
           },
@@ -7253,12 +7253,12 @@
             }
           },
           "portfolioTest": {
-            "returnPct": 49.6,
+            "returnPct": 51.7,
             "maxDDPct": 25.5,
             "trades": 225,
             "yearly": {
               "2024": 15.3,
-              "2025": 18.1,
+              "2025": 19.8,
               "2026": 9.9
             }
           },
@@ -7274,12 +7274,12 @@
             }
           },
           "idleSpyTest": {
-            "returnPct": 68.9,
+            "returnPct": 71.6,
             "maxDDPct": 28.8,
             "trades": 225,
             "yearly": {
               "2024": 19.6,
-              "2025": 23.3,
+              "2025": 25.3,
               "2026": 14.5
             }
           },
@@ -7295,12 +7295,12 @@
             }
           },
           "idleTrendTest": {
-            "returnPct": 61.3,
+            "returnPct": 63.7,
             "maxDDPct": 26,
             "trades": 225,
             "yearly": {
               "2024": 19.6,
-              "2025": 23.5,
+              "2025": 25.3,
               "2026": 9.2
             }
           }
@@ -7630,155 +7630,155 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 2301,
-            "winRate": 0.495,
-            "avgRet": -0.0006,
+            "n": 2294,
+            "winRate": 0.4948,
+            "avgRet": -0.0007,
             "profitFactor": 0.95
           },
           "test": {
-            "n": 1376,
-            "winRate": 0.4709,
+            "n": 1373,
+            "winRate": 0.472,
             "avgRet": -0.0015,
             "profitFactor": 0.91
           },
           "portfolioTrain": {
-            "returnPct": -12.7,
-            "maxDDPct": 19.7,
-            "trades": 1913,
+            "returnPct": -13,
+            "maxDDPct": 19.8,
+            "trades": 1910,
             "yearly": {
-              "2021": 2.5,
-              "2022": -6.5,
+              "2021": 2.3,
+              "2022": -6.6,
               "2023": 8.2,
               "2024": -15.8
             }
           },
           "portfolioTest": {
-            "returnPct": -6.6,
-            "maxDDPct": 22.8,
-            "trades": 1191,
+            "returnPct": -6,
+            "maxDDPct": 22.5,
+            "trades": 1188,
             "yearly": {
               "2024": 7.8,
-              "2025": -18,
-              "2026": 5.6
+              "2025": -17.6,
+              "2026": 5.8
             }
           },
           "idleSpyTrain": {
-            "returnPct": 21.1,
-            "maxDDPct": 32.9,
-            "trades": 1913,
+            "returnPct": 20.8,
+            "maxDDPct": 33,
+            "trades": 1910,
             "yearly": {
-              "2021": 25.7,
-              "2022": -23.5,
+              "2021": 25.5,
+              "2022": -23.6,
               "2023": 36.5,
               "2024": -7.8
             }
           },
           "idleSpyTest": {
-            "returnPct": 36,
+            "returnPct": 36.9,
             "maxDDPct": 23.3,
-            "trades": 1191,
+            "trades": 1188,
             "yearly": {
               "2024": 21.8,
-              "2025": -3.4,
-              "2026": 15.6
+              "2025": -3,
+              "2026": 15.8
             }
           },
           "idleTrendTrain": {
-            "returnPct": 0.1,
+            "returnPct": -0.2,
             "maxDDPct": 24.2,
-            "trades": 1913,
+            "trades": 1910,
             "yearly": {
-              "2021": 9.3,
-              "2022": -20.4,
+              "2021": 9,
+              "2022": -20.5,
               "2023": 24.9,
               "2024": -7.8
             }
           },
           "idleTrendTest": {
-            "returnPct": 19.6,
-            "maxDDPct": 22,
-            "trades": 1191,
+            "returnPct": 20.3,
+            "maxDDPct": 21.7,
+            "trades": 1188,
             "yearly": {
               "2024": 21.8,
-              "2025": -8.3,
-              "2026": 7.1
+              "2025": -7.9,
+              "2026": 7.2
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 2301,
-            "winRate": 0.5354,
-            "avgRet": 0.0038,
+            "n": 2294,
+            "winRate": 0.5344,
+            "avgRet": 0.0037,
             "profitFactor": 1.21
           },
           "test": {
-            "n": 1376,
-            "winRate": 0.5371,
-            "avgRet": 0.0056,
-            "profitFactor": 1.27
+            "n": 1373,
+            "winRate": 0.5382,
+            "avgRet": 0.0057,
+            "profitFactor": 1.28
           },
           "portfolioTrain": {
-            "returnPct": 39.6,
+            "returnPct": 38.2,
             "maxDDPct": 9,
             "trades": 931,
             "yearly": {
-              "2021": 9.1,
+              "2021": 8.4,
               "2022": 13.1,
               "2023": 8.8,
-              "2024": 4
+              "2024": 3.5
             }
           },
           "portfolioTest": {
-            "returnPct": 52.9,
+            "returnPct": 54.5,
             "maxDDPct": 11.5,
             "trades": 558,
             "yearly": {
               "2024": 7.7,
-              "2025": 12.1,
+              "2025": 13.4,
               "2026": 26.6
             }
           },
           "idleSpyTrain": {
-            "returnPct": 60.1,
+            "returnPct": 58.5,
             "maxDDPct": 25.8,
             "trades": 931,
             "yearly": {
-              "2021": 23.7,
+              "2021": 23,
               "2022": -10.2,
               "2023": 30.1,
-              "2024": 10.7
+              "2024": 10.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 80.1,
+            "returnPct": 82,
             "maxDDPct": 22,
             "trades": 558,
             "yearly": {
               "2024": 18,
-              "2025": 15.2,
+              "2025": 16.4,
               "2026": 32.6
             }
           },
           "idleTrendTrain": {
-            "returnPct": 55,
+            "returnPct": 53.4,
             "maxDDPct": 15.1,
             "trades": 931,
             "yearly": {
-              "2021": 12.5,
+              "2021": 11.8,
               "2022": 2.3,
               "2023": 21.5,
-              "2024": 10.7
+              "2024": 10.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 71.5,
+            "returnPct": 73.4,
             "maxDDPct": 13.7,
             "trades": 558,
             "yearly": {
               "2024": 18,
-              "2025": 18.4,
+              "2025": 19.7,
               "2026": 22.8
             }
           }
@@ -7786,16 +7786,16 @@
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 2301,
-            "winRate": 0.5624,
-            "avgRet": 0.0088,
+            "n": 2294,
+            "winRate": 0.5619,
+            "avgRet": 0.0087,
             "profitFactor": 1.42
           },
           "test": {
-            "n": 1376,
-            "winRate": 0.5509,
-            "avgRet": 0.0076,
-            "profitFactor": 1.3
+            "n": 1373,
+            "winRate": 0.5521,
+            "avgRet": 0.0078,
+            "profitFactor": 1.31
           },
           "portfolioTrain": {
             "returnPct": 67.8,
@@ -7864,15 +7864,15 @@
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 2301,
-            "winRate": 0.575,
-            "avgRet": 0.0159,
-            "profitFactor": 1.64
+            "n": 2294,
+            "winRate": 0.5741,
+            "avgRet": 0.0158,
+            "profitFactor": 1.63
           },
           "test": {
-            "n": 1375,
-            "winRate": 0.5702,
-            "avgRet": 0.0161,
+            "n": 1372,
+            "winRate": 0.5714,
+            "avgRet": 0.0163,
             "profitFactor": 1.54
           },
           "portfolioTrain": {
@@ -7947,312 +7947,312 @@
         "dt": {
           "name": "デイトレ（寄りで買って引けで売る）",
           "train": {
-            "n": 2116,
-            "winRate": 0.5123,
-            "avgRet": 0.0003,
+            "n": 2111,
+            "winRate": 0.5116,
+            "avgRet": 0.0002,
             "profitFactor": 1.02
           },
           "test": {
-            "n": 1336,
+            "n": 1332,
             "winRate": 0.497,
-            "avgRet": 0.0007,
+            "avgRet": 0.0006,
             "profitFactor": 1.04
           },
           "portfolioTrain": {
-            "returnPct": 10.3,
+            "returnPct": 10.1,
             "maxDDPct": 17.6,
-            "trades": 1736,
+            "trades": 1733,
             "yearly": {
-              "2021": 4.7,
-              "2022": 14.6,
+              "2021": 4.6,
+              "2022": 14.5,
               "2023": 3.5,
               "2024": -11.2
             }
           },
           "portfolioTest": {
-            "returnPct": 13.8,
-            "maxDDPct": 21.9,
-            "trades": 1150,
+            "returnPct": 12.6,
+            "maxDDPct": 21.8,
+            "trades": 1146,
             "yearly": {
-              "2024": 4.1,
-              "2025": -12.3,
-              "2026": 24.6
+              "2024": 4.2,
+              "2025": -12.2,
+              "2026": 23
             }
           },
           "idleSpyTrain": {
-            "returnPct": 53.1,
+            "returnPct": 52.8,
             "maxDDPct": 26.9,
-            "trades": 1736,
+            "trades": 1733,
             "yearly": {
-              "2021": 28.5,
-              "2022": -6.2,
+              "2021": 28.3,
+              "2022": -6.3,
               "2023": 30.6,
               "2024": -2.7
             }
           },
           "idleSpyTest": {
-            "returnPct": 65.7,
+            "returnPct": 64,
             "maxDDPct": 26.9,
-            "trades": 1150,
+            "trades": 1146,
             "yearly": {
-              "2024": 17.6,
-              "2025": 3.2,
-              "2026": 36.5
+              "2024": 17.7,
+              "2025": 3.4,
+              "2026": 34.7
             }
           },
           "idleTrendTrain": {
-            "returnPct": 26.6,
+            "returnPct": 26.3,
             "maxDDPct": 16.9,
-            "trades": 1736,
+            "trades": 1733,
             "yearly": {
-              "2021": 11.7,
-              "2022": -2.4,
-              "2023": 19.4,
+              "2021": 11.5,
+              "2022": -2.6,
+              "2023": 19.5,
               "2024": -2.7
             }
           },
           "idleTrendTest": {
-            "returnPct": 45.7,
+            "returnPct": 44.2,
             "maxDDPct": 23.4,
-            "trades": 1150,
+            "trades": 1146,
             "yearly": {
-              "2024": 17.6,
-              "2025": -2,
-              "2026": 26.4
+              "2024": 17.7,
+              "2025": -1.8,
+              "2026": 24.8
             }
           }
         },
         "hold5": {
           "name": "5日保有",
           "train": {
-            "n": 2116,
-            "winRate": 0.5449,
+            "n": 2111,
+            "winRate": 0.5443,
             "avgRet": 0.0043,
             "profitFactor": 1.24
           },
           "test": {
-            "n": 1336,
-            "winRate": 0.5344,
-            "avgRet": 0.0066,
+            "n": 1332,
+            "winRate": 0.5345,
+            "avgRet": 0.0065,
             "profitFactor": 1.32
           },
           "portfolioTrain": {
-            "returnPct": 32.4,
+            "returnPct": 32.2,
             "maxDDPct": 12.3,
             "trades": 850,
             "yearly": {
-              "2021": 10.4,
-              "2022": 4,
-              "2023": 3,
-              "2024": 11.9
+              "2021": 10.3,
+              "2022": 4.3,
+              "2023": 3.1,
+              "2024": 11.5
             }
           },
           "portfolioTest": {
-            "returnPct": 69.5,
+            "returnPct": 66.4,
             "maxDDPct": 11.7,
             "trades": 545,
             "yearly": {
-              "2024": 0.3,
+              "2024": 1.2,
               "2025": 18.7,
-              "2026": 42.4
+              "2026": 38.5
             }
           },
           "idleSpyTrain": {
-            "returnPct": 70,
+            "returnPct": 69.6,
             "maxDDPct": 21.6,
             "trades": 850,
             "yearly": {
-              "2021": 27.8,
-              "2022": -7.2,
-              "2023": 20.7,
-              "2024": 18.8
+              "2021": 27.7,
+              "2022": -7.1,
+              "2023": 20.8,
+              "2024": 18.3
             }
           },
           "idleSpyTest": {
-            "returnPct": 93.9,
+            "returnPct": 87.7,
             "maxDDPct": 25.6,
             "trades": 545,
             "yearly": {
-              "2024": 9.3,
+              "2024": 10.2,
               "2025": 19.5,
-              "2026": 48.5
+              "2026": 42.5
             }
           },
           "idleTrendTrain": {
-            "returnPct": 44.4,
+            "returnPct": 44.2,
             "maxDDPct": 17.5,
             "trades": 850,
             "yearly": {
-              "2021": 15,
-              "2022": -6.5,
-              "2023": 13.1,
-              "2024": 18.8
+              "2021": 14.9,
+              "2022": -6.3,
+              "2023": 13.2,
+              "2024": 18.3
             }
           },
           "idleTrendTest": {
-            "returnPct": 84.5,
+            "returnPct": 78.5,
             "maxDDPct": 16.9,
             "trades": 545,
             "yearly": {
-              "2024": 9.3,
+              "2024": 10.2,
               "2025": 22.5,
-              "2026": 37.7
+              "2026": 32.2
             }
           }
         },
         "hold10": {
           "name": "10日保有",
           "train": {
-            "n": 2116,
-            "winRate": 0.5482,
+            "n": 2111,
+            "winRate": 0.5476,
             "avgRet": 0.0073,
             "profitFactor": 1.35
           },
           "test": {
-            "n": 1336,
-            "winRate": 0.5434,
+            "n": 1332,
+            "winRate": 0.5435,
             "avgRet": 0.0103,
             "profitFactor": 1.42
           },
           "portfolioTrain": {
-            "returnPct": 46.1,
+            "returnPct": 45.8,
             "maxDDPct": 15.1,
             "trades": 552,
             "yearly": {
               "2021": 10.8,
-              "2022": 6.1,
+              "2022": 5.8,
               "2023": 10,
               "2024": 13
             }
           },
           "portfolioTest": {
-            "returnPct": 58.1,
+            "returnPct": 56.9,
             "maxDDPct": 14.5,
             "trades": 347,
             "yearly": {
               "2024": 5.9,
               "2025": 22.9,
-              "2026": 21.5
+              "2026": 20.6
             }
           },
           "idleSpyTrain": {
-            "returnPct": 58,
-            "maxDDPct": 21.6,
+            "returnPct": 57.7,
+            "maxDDPct": 21.8,
             "trades": 552,
             "yearly": {
               "2021": 22.5,
-              "2022": -7.5,
+              "2022": -7.7,
               "2023": 17.8,
               "2024": 18.4
             }
           },
           "idleSpyTest": {
-            "returnPct": 73.5,
+            "returnPct": 70.9,
             "maxDDPct": 26.6,
             "trades": 347,
             "yearly": {
               "2024": 10.1,
               "2025": 21.3,
-              "2026": 30
+              "2026": 28
             }
           },
           "idleTrendTrain": {
-            "returnPct": 49.3,
+            "returnPct": 49,
             "maxDDPct": 18.6,
             "trades": 552,
             "yearly": {
               "2021": 14.5,
-              "2022": -1.4,
+              "2022": -1.6,
               "2023": 11.7,
               "2024": 18.4
             }
           },
           "idleTrendTest": {
-            "returnPct": 67,
+            "returnPct": 64.5,
             "maxDDPct": 18,
             "trades": 347,
             "yearly": {
               "2024": 10.1,
               "2025": 25.6,
-              "2026": 20.7
+              "2026": 18.9
             }
           }
         },
         "hold20": {
           "name": "20日保有",
           "train": {
-            "n": 2116,
-            "winRate": 0.5501,
+            "n": 2111,
+            "winRate": 0.5495,
             "avgRet": 0.0088,
             "profitFactor": 1.33
           },
           "test": {
-            "n": 1335,
-            "winRate": 0.5551,
+            "n": 1331,
+            "winRate": 0.5552,
             "avgRet": 0.0192,
             "profitFactor": 1.67
           },
           "portfolioTrain": {
-            "returnPct": 27.9,
-            "maxDDPct": 25,
+            "returnPct": 26.6,
+            "maxDDPct": 25.7,
             "trades": 338,
             "yearly": {
               "2021": 25,
-              "2022": -13,
+              "2022": -13.8,
               "2023": 5.7,
               "2024": 11.2
             }
           },
           "portfolioTest": {
-            "returnPct": 63,
+            "returnPct": 62.3,
             "maxDDPct": 22.8,
             "trades": 213,
             "yearly": {
               "2024": 11.1,
               "2025": 24.1,
-              "2026": 18.2
+              "2026": 17.7
             }
           },
           "idleSpyTrain": {
-            "returnPct": 31,
-            "maxDDPct": 30.6,
+            "returnPct": 29.6,
+            "maxDDPct": 31.3,
             "trades": 338,
             "yearly": {
               "2021": 29.4,
-              "2022": -18.9,
+              "2022": -19.8,
               "2023": 9.4,
               "2024": 14.1
             }
           },
           "idleSpyTest": {
-            "returnPct": 84.2,
+            "returnPct": 83.2,
             "maxDDPct": 29.9,
             "trades": 213,
             "yearly": {
               "2024": 15.7,
               "2025": 26.5,
-              "2026": 25.7
+              "2026": 25.1
             }
           },
           "idleTrendTrain": {
-            "returnPct": 29.1,
-            "maxDDPct": 26.6,
+            "returnPct": 27.7,
+            "maxDDPct": 27.4,
             "trades": 338,
             "yearly": {
               "2021": 26.3,
-              "2022": -15.5,
+              "2022": -16.3,
               "2023": 6,
               "2024": 14.1
             }
           },
           "idleTrendTest": {
-            "returnPct": 77.8,
+            "returnPct": 76.9,
             "maxDDPct": 23.4,
             "trades": 213,
             "yearly": {
               "2024": 15.7,
               "2025": 30,
-              "2026": 18.2
+              "2026": 17.6
             }
           }
         }
