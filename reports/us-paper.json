@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T05:16:16.704Z",
+  "updatedAt": "2026-12-29T22:49:21.408Z",
   "name": "決算の翌日に+10%以上上がった株を次の朝に買い、20日持つ（空いているお金はS&P500）",
   "settings": {
     "react": 0.1,
     "hold": 20,
     "idle": "spy",
     "idleNow": "spy",
-    "chosenAt": "2026-12-29T05:16:12.794Z",
+    "chosenAt": "2026-12-29T22:49:16.775Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "startDate": "2026-11-13",
-  "lastDate": "2026-12-28",
+  "lastDate": "2026-12-29",
   "capital": 1000000,
-  "equityYen": 984465,
-  "returnPct": -1.6,
-  "spyReturnPct": -1.8,
+  "equityYen": 981386,
+  "returnPct": -1.9,
+  "spyReturnPct": -2.1,
   "idleInSpyPct": 100,
   "idlePct": 100,
   "taxYen": 1001,
@@ -172,16 +172,20 @@
     {
       "date": "2026-12-28",
       "value": 984465
+    },
+    {
+      "date": "2026-12-29",
+      "value": 981386
     }
   ],
   "pro": {
     "name": "試験中：プロの判断（決算の翌日に+5%以上＋効く特徴が3つ以上、40日持つ。空いているお金はS&P500）",
     "trial": true,
-    "chosenAt": "2026-12-29T05:16:13.685Z",
+    "chosenAt": "2026-12-29T22:49:18.018Z",
     "startDate": "2026-11-13",
     "capital": 1000000,
-    "equityYen": 1013523,
-    "returnPct": 1.4,
+    "equityYen": 1011372,
+    "returnPct": 1.1,
     "taxYen": 0,
     "trades": 0,
     "winRatePct": null,
@@ -346,6 +350,10 @@
       {
         "date": "2026-12-28",
         "value": 1013523
+      },
+      {
+        "date": "2026-12-29",
+        "value": 1011372
       }
     ]
   }
