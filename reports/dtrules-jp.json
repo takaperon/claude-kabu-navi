@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:56:51.431Z",
+ "generatedAt": "2026-12-30T17:38:40.147Z",
  "periods": {
   "train": [
    "2021-12-21",
@@ -7,7 +7,7 @@
   ],
   "test": [
    "2024-12-04",
-   "2026-12-29"
+   "2026-12-30"
   ]
  },
  "events": {
@@ -64,7 +64,7 @@
    "f": "前日の市場全体",
    "key": "mkt1",
    "side": "high",
-   "cut": 0.0085,
+   "cut": 0.0086,
    "atOpen": false
   },
   {
@@ -279,14 +279,14 @@
   "mkt1": {
    "lowCut": -0.007,
    "low": {
-    "n": 509,
+    "n": 507,
     "avg": 0.0072,
     "med": 0.0057,
-    "win": 0.554,
+    "win": 0.5562,
     "p10": -0.0441,
     "p90": 0.0559
    },
-   "highCut": 0.0085,
+   "highCut": 0.0086,
    "high": {
     "n": 502,
     "avg": -0.0007,
@@ -319,10 +319,10 @@
   "mktTrend": {
    "lowCut": -0.0178,
    "low": {
-    "n": 506,
+    "n": 505,
     "avg": 0.0045,
     "med": 0.002,
-    "win": 0.5158,
+    "win": 0.5168,
     "p10": -0.0411,
     "p90": 0.0529
    },
@@ -605,7 +605,7 @@
   },
   "mkt1_high": {
    "name": "前日の市場全体が高い時は見送る",
-   "cut": 0.0085,
+   "cut": 0.0086,
    "atOpen": false,
    "skipped": {
     "train": {
@@ -778,13 +778,13 @@
     "days": 3.7724
    },
    "test": {
-    "n": 2390,
-    "avg": 0.0053,
+    "n": 2391,
+    "avg": 0.0054,
     "med": 0.0125,
     "win": 0.7946,
     "p10": -0.0709,
     "p90": 0.0537,
-    "days": 3.918
+    "days": 3.9201
    }
   },
   "exA|hl0": {
@@ -1019,8 +1019,8 @@
     "p95": 856355
    },
    "last1y": {
-    "n": 1364,
-    "p25": 172172,
+    "n": 1363,
+    "p25": 171071,
     "p50": 275976,
     "p75": 419119,
     "p90": 678678,
@@ -1158,10 +1158,10 @@
      "returnPct": 15.2,
      "maxDDPct": 33.1,
      "trades": 157,
-     "noMoney": 129,
-     "usedPct": 66.4,
+     "noMoney": 128,
+     "usedPct": 66.8,
      "exTop10Pct": -43.5,
-     "skipPct": 45.1
+     "skipPct": 44.9
     }
    },
    "yield|300000|1": {
@@ -1187,10 +1187,10 @@
      "returnPct": 111.2,
      "maxDDPct": 15.3,
      "trades": 166,
-     "noMoney": 64,
-     "usedPct": 68.7,
+     "noMoney": 63,
+     "usedPct": 69.1,
      "exTop10Pct": 40.7,
-     "skipPct": 27.8
+     "skipPct": 27.5
     }
    },
    "size|300000|2": {
@@ -1216,8 +1216,8 @@
      "returnPct": -7.2,
      "maxDDPct": 15.4,
      "trades": 130,
-     "noMoney": 653,
-     "usedPct": 26.6,
+     "noMoney": 652,
+     "usedPct": 26.8,
      "exTop10Pct": -30,
      "skipPct": 83.4
     }
@@ -1245,8 +1245,8 @@
      "returnPct": 2.7,
      "maxDDPct": 11.2,
      "trades": 141,
-     "noMoney": 615,
-     "usedPct": 28.8,
+     "noMoney": 614,
+     "usedPct": 28.9,
      "exTop10Pct": -25.1,
      "skipPct": 81.3
     }
@@ -1274,8 +1274,8 @@
      "returnPct": -1.4,
      "maxDDPct": 7.5,
      "trades": 96,
-     "noMoney": 987,
-     "usedPct": 13.5,
+     "noMoney": 986,
+     "usedPct": 13.6,
      "exTop10Pct": -17.2,
      "skipPct": 91.1
     }
@@ -1303,8 +1303,8 @@
      "returnPct": 18.6,
      "maxDDPct": 3.4,
      "trades": 110,
-     "noMoney": 938,
-     "usedPct": 15.9,
+     "noMoney": 937,
+     "usedPct": 16,
      "exTop10Pct": -2.4,
      "skipPct": 89.5
     }
@@ -1329,13 +1329,13 @@
      "skipPct": 5.8
     },
     "last1y": {
-     "returnPct": -6.6,
+     "returnPct": -10.6,
      "maxDDPct": 36.8,
-     "trades": 175,
+     "trades": 174,
      "noMoney": 62,
      "usedPct": 74.3,
-     "exTop10Pct": -55.5,
-     "skipPct": 26.2
+     "exTop10Pct": -55.7,
+     "skipPct": 26.3
     }
    },
    "yield|500000|1": {
@@ -1358,12 +1358,12 @@
      "skipPct": 6.1
     },
     "last1y": {
-     "returnPct": 87,
-     "maxDDPct": 30.2,
-     "trades": 181,
+     "returnPct": 88.9,
+     "maxDDPct": 31.3,
+     "trades": 180,
      "noMoney": 26,
      "usedPct": 77.4,
-     "exTop10Pct": 24.9,
+     "exTop10Pct": 26.8,
      "skipPct": 12.6
     }
    },
@@ -1390,10 +1390,10 @@
      "returnPct": 36.2,
      "maxDDPct": 17.9,
      "trades": 237,
-     "noMoney": 240,
-     "usedPct": 49,
+     "noMoney": 239,
+     "usedPct": 49.2,
      "exTop10Pct": -6.1,
-     "skipPct": 50.3
+     "skipPct": 50.2
     }
    },
    "yield|500000|2": {
@@ -1419,10 +1419,10 @@
      "returnPct": 86,
      "maxDDPct": 12.5,
      "trades": 253,
-     "noMoney": 154,
-     "usedPct": 51.9,
+     "noMoney": 153,
+     "usedPct": 52.2,
      "exTop10Pct": 38.2,
-     "skipPct": 37.8
+     "skipPct": 37.7
     }
    },
    "size|500000|3": {
@@ -1448,8 +1448,8 @@
      "returnPct": -13.4,
      "maxDDPct": 17.5,
      "trades": 165,
-     "noMoney": 709,
-     "usedPct": 23.3,
+     "noMoney": 708,
+     "usedPct": 23.4,
      "exTop10Pct": -31,
      "skipPct": 81.1
     }
@@ -1477,10 +1477,10 @@
      "returnPct": -1,
      "maxDDPct": 10.3,
      "trades": 179,
-     "noMoney": 660,
-     "usedPct": 25.2,
+     "noMoney": 659,
+     "usedPct": 25.3,
      "exTop10Pct": -19.2,
-     "skipPct": 78.7
+     "skipPct": 78.6
     }
    },
    "size|700000|1": {
@@ -1503,13 +1503,13 @@
      "skipPct": 3.1
     },
     "last1y": {
-     "returnPct": 6.9,
-     "maxDDPct": 40.1,
-     "trades": 182,
-     "noMoney": 29,
+     "returnPct": 6.4,
+     "maxDDPct": 39.7,
+     "trades": 181,
+     "noMoney": 27,
      "usedPct": 79.3,
-     "exTop10Pct": -54.2,
-     "skipPct": 13.7
+     "exTop10Pct": -54.6,
+     "skipPct": 13
     }
    },
    "yield|700000|1": {
@@ -1532,12 +1532,12 @@
      "skipPct": 4.5
     },
     "last1y": {
-     "returnPct": 163.8,
-     "maxDDPct": 28.7,
-     "trades": 185,
+     "returnPct": 163.5,
+     "maxDDPct": 28.8,
+     "trades": 184,
      "noMoney": 11,
-     "usedPct": 85.7,
-     "exTop10Pct": 70.1,
+     "usedPct": 85.8,
+     "exTop10Pct": 69.9,
      "skipPct": 5.6
     }
    },
@@ -1561,13 +1561,13 @@
      "skipPct": 13.6
     },
     "last1y": {
-     "returnPct": 29.8,
+     "returnPct": 29.6,
      "maxDDPct": 22.4,
-     "trades": 264,
+     "trades": 263,
      "noMoney": 151,
-     "usedPct": 55.5,
-     "exTop10Pct": -9.2,
-     "skipPct": 36.4
+     "usedPct": 55.6,
+     "exTop10Pct": -9.3,
+     "skipPct": 36.5
     }
    },
    "yield|700000|2": {
@@ -1590,13 +1590,13 @@
      "skipPct": 20.8
     },
     "last1y": {
-     "returnPct": 69.4,
-     "maxDDPct": 15.3,
-     "trades": 273,
+     "returnPct": 70,
+     "maxDDPct": 14.7,
+     "trades": 272,
      "noMoney": 95,
      "usedPct": 57.5,
-     "exTop10Pct": 30,
-     "skipPct": 25.8
+     "exTop10Pct": 30.6,
+     "skipPct": 25.9
     }
    },
    "size|700000|3": {
@@ -1622,10 +1622,10 @@
      "returnPct": 36.5,
      "maxDDPct": 9,
      "trades": 284,
-     "noMoney": 351,
-     "usedPct": 39.4,
+     "noMoney": 350,
+     "usedPct": 39.6,
      "exTop10Pct": 6,
-     "skipPct": 55.3
+     "skipPct": 55.2
     }
    },
    "yield|700000|3": {
@@ -1651,10 +1651,10 @@
      "returnPct": 45.9,
      "maxDDPct": 6.7,
      "trades": 298,
-     "noMoney": 270,
-     "usedPct": 41.2,
+     "noMoney": 269,
+     "usedPct": 41.4,
      "exTop10Pct": 20.3,
-     "skipPct": 47.5
+     "skipPct": 47.4
     }
    },
    "size|1000000|1": {
@@ -1677,12 +1677,12 @@
      "skipPct": 0.9
     },
     "last1y": {
-     "returnPct": 14.5,
+     "returnPct": 14.3,
      "maxDDPct": 46,
-     "trades": 185,
+     "trades": 184,
      "noMoney": 12,
-     "usedPct": 84.2,
-     "exTop10Pct": -57.9,
+     "usedPct": 84.4,
+     "exTop10Pct": -58,
      "skipPct": 6.1
     }
    },
@@ -1706,12 +1706,12 @@
      "skipPct": 2.3
     },
     "last1y": {
-     "returnPct": 100.3,
+     "returnPct": 100.4,
      "maxDDPct": 31.4,
-     "trades": 186,
+     "trades": 185,
      "noMoney": 6,
      "usedPct": 86.5,
-     "exTop10Pct": 30,
+     "exTop10Pct": 30.1,
      "skipPct": 3.1
     }
    },
@@ -1735,12 +1735,12 @@
      "skipPct": 5.1
     },
     "last1y": {
-     "returnPct": 19.8,
+     "returnPct": 19.6,
      "maxDDPct": 25.9,
-     "trades": 284,
+     "trades": 283,
      "noMoney": 88,
-     "usedPct": 60,
-     "exTop10Pct": -20.9,
+     "usedPct": 60.1,
+     "exTop10Pct": -21,
      "skipPct": 23.7
     }
    },
@@ -1764,12 +1764,12 @@
      "skipPct": 6.2
     },
     "last1y": {
-     "returnPct": 85.8,
+     "returnPct": 85.6,
      "maxDDPct": 13.3,
-     "trades": 301,
+     "trades": 300,
      "noMoney": 35,
-     "usedPct": 66,
-     "exTop10Pct": 40.3,
+     "usedPct": 66.1,
+     "exTop10Pct": 40.1,
      "skipPct": 10.4
     }
    },
@@ -1796,10 +1796,10 @@
      "returnPct": 46.2,
      "maxDDPct": 12.5,
      "trades": 337,
-     "noMoney": 182,
-     "usedPct": 47,
+     "noMoney": 181,
+     "usedPct": 47.3,
      "exTop10Pct": 11.5,
-     "skipPct": 35.1
+     "skipPct": 34.9
     }
    },
    "yield|1000000|3": {
@@ -1825,10 +1825,10 @@
      "returnPct": 70.2,
      "maxDDPct": 9.3,
      "trades": 345,
-     "noMoney": 125,
-     "usedPct": 47.9,
+     "noMoney": 124,
+     "usedPct": 48.1,
      "exTop10Pct": 38.2,
-     "skipPct": 26.6
+     "skipPct": 26.4
     }
    },
    "size|1500000|1": {
@@ -1851,12 +1851,12 @@
      "skipPct": 0.3
     },
     "last1y": {
-     "returnPct": -5,
-     "maxDDPct": 51.3,
-     "trades": 186,
+     "returnPct": -5.2,
+     "maxDDPct": 51.4,
+     "trades": 185,
      "noMoney": 8,
-     "usedPct": 87.5,
-     "exTop10Pct": -74.7,
+     "usedPct": 87.7,
+     "exTop10Pct": -74.9,
      "skipPct": 4.1
     }
    },
@@ -1880,12 +1880,12 @@
      "skipPct": 0.6
     },
     "last1y": {
-     "returnPct": 130.2,
-     "maxDDPct": 30.4,
-     "trades": 187,
+     "returnPct": 130.1,
+     "maxDDPct": 30.5,
+     "trades": 186,
      "noMoney": 4,
      "usedPct": 91.5,
-     "exTop10Pct": 46,
+     "exTop10Pct": 45.9,
      "skipPct": 2.1
     }
    },
@@ -1909,12 +1909,12 @@
      "skipPct": 3
     },
     "last1y": {
-     "returnPct": 28.3,
-     "maxDDPct": 25.5,
-     "trades": 309,
+     "returnPct": 28.2,
+     "maxDDPct": 25.6,
+     "trades": 308,
      "noMoney": 31,
-     "usedPct": 68.5,
-     "exTop10Pct": -11.5,
+     "usedPct": 68.6,
+     "exTop10Pct": -11.6,
      "skipPct": 9.1
     }
    },
@@ -1938,12 +1938,12 @@
      "skipPct": 2.8
     },
     "last1y": {
-     "returnPct": 82.7,
+     "returnPct": 82.6,
      "maxDDPct": 16.2,
-     "trades": 309,
+     "trades": 308,
      "noMoney": 16,
-     "usedPct": 69.7,
-     "exTop10Pct": 37,
+     "usedPct": 69.9,
+     "exTop10Pct": 36.9,
      "skipPct": 4.9
     }
    },
@@ -1969,10 +1969,10 @@
     "last1y": {
      "returnPct": 65.5,
      "maxDDPct": 18.5,
-     "trades": 381,
+     "trades": 380,
      "noMoney": 83,
-     "usedPct": 55.3,
-     "exTop10Pct": 25.6,
+     "usedPct": 55.5,
+     "exTop10Pct": 25.5,
      "skipPct": 17.9
     }
    },
@@ -1996,12 +1996,12 @@
      "skipPct": 7
     },
     "last1y": {
-     "returnPct": 77.6,
+     "returnPct": 77.3,
      "maxDDPct": 9.9,
-     "trades": 382,
+     "trades": 381,
      "noMoney": 53,
-     "usedPct": 55.2,
-     "exTop10Pct": 44.3,
+     "usedPct": 55.3,
+     "exTop10Pct": 44,
      "skipPct": 12.2
     }
    },
@@ -2025,12 +2025,12 @@
      "skipPct": 0.3
     },
     "last1y": {
-     "returnPct": -0.1,
-     "maxDDPct": 50.8,
-     "trades": 188,
+     "returnPct": -0.7,
+     "maxDDPct": 51.1,
+     "trades": 187,
      "noMoney": 3,
-     "usedPct": 90.5,
-     "exTop10Pct": -70,
+     "usedPct": 90.6,
+     "exTop10Pct": -70.6,
      "skipPct": 1.6
     }
    },
@@ -2054,12 +2054,12 @@
      "skipPct": 0.3
     },
     "last1y": {
-     "returnPct": 109.6,
-     "maxDDPct": 31.1,
-     "trades": 188,
+     "returnPct": 109.3,
+     "maxDDPct": 31.2,
+     "trades": 187,
      "noMoney": 1,
-     "usedPct": 93.2,
-     "exTop10Pct": 30,
+     "usedPct": 93.4,
+     "exTop10Pct": 29.8,
      "skipPct": 0.5
     }
    },
@@ -2084,12 +2084,12 @@
     },
     "last1y": {
      "returnPct": 20.2,
-     "maxDDPct": 26.7,
-     "trades": 313,
+     "maxDDPct": 26.6,
+     "trades": 312,
      "noMoney": 18,
-     "usedPct": 71.1,
+     "usedPct": 71.2,
      "exTop10Pct": -18.3,
-     "skipPct": 5.4
+     "skipPct": 5.5
     }
    },
    "yield|2000000|2": {
@@ -2112,12 +2112,12 @@
      "skipPct": 1.5
     },
     "last1y": {
-     "returnPct": 77.1,
+     "returnPct": 76.8,
      "maxDDPct": 17,
-     "trades": 314,
+     "trades": 313,
      "noMoney": 9,
-     "usedPct": 73.6,
-     "exTop10Pct": 30.8,
+     "usedPct": 73.9,
+     "exTop10Pct": 30.5,
      "skipPct": 2.8
     }
    },
@@ -2142,10 +2142,10 @@
     },
     "last1y": {
      "returnPct": 62.5,
-     "maxDDPct": 20.9,
-     "trades": 393,
+     "maxDDPct": 21,
+     "trades": 392,
      "noMoney": 46,
-     "usedPct": 57.7,
+     "usedPct": 57.9,
      "exTop10Pct": 23.2,
      "skipPct": 10.5
     }
@@ -2170,13 +2170,13 @@
      "skipPct": 4.2
     },
     "last1y": {
-     "returnPct": 100.6,
+     "returnPct": 100.5,
      "maxDDPct": 9.4,
-     "trades": 396,
+     "trades": 395,
      "noMoney": 25,
-     "usedPct": 58.8,
-     "exTop10Pct": 60.3,
-     "skipPct": 5.9
+     "usedPct": 59,
+     "exTop10Pct": 60.2,
+     "skipPct": 6
     }
    },
    "size|3000000|1": {
@@ -2199,12 +2199,12 @@
      "skipPct": 0
     },
     "last1y": {
-     "returnPct": -17.8,
-     "maxDDPct": 53.7,
-     "trades": 189,
+     "returnPct": -17.9,
+     "maxDDPct": 53.8,
+     "trades": 188,
      "noMoney": 0,
-     "usedPct": 93.1,
-     "exTop10Pct": -80.4,
+     "usedPct": 93.2,
+     "exTop10Pct": -80.5,
      "skipPct": 0
     }
    },
@@ -2228,12 +2228,12 @@
      "skipPct": 0
     },
     "last1y": {
-     "returnPct": 119,
-     "maxDDPct": 31.4,
-     "trades": 189,
+     "returnPct": 120.9,
+     "maxDDPct": 30.7,
+     "trades": 188,
      "noMoney": 0,
-     "usedPct": 95.5,
-     "exTop10Pct": 35.7,
+     "usedPct": 95,
+     "exTop10Pct": 36.8,
      "skipPct": 0
     }
    },
@@ -2258,10 +2258,10 @@
     },
     "last1y": {
      "returnPct": 18.2,
-     "maxDDPct": 26.9,
-     "trades": 315,
+     "maxDDPct": 26.6,
+     "trades": 314,
      "noMoney": 10,
-     "usedPct": 74.6,
+     "usedPct": 74.8,
      "exTop10Pct": -21.4,
      "skipPct": 3.1
     }
@@ -2286,12 +2286,12 @@
      "skipPct": 0.2
     },
     "last1y": {
-     "returnPct": 80.2,
+     "returnPct": 80.1,
      "maxDDPct": 16.8,
-     "trades": 316,
+     "trades": 315,
      "noMoney": 3,
-     "usedPct": 76.6,
-     "exTop10Pct": 33.7,
+     "usedPct": 76.8,
+     "exTop10Pct": 33.6,
      "skipPct": 0.9
     }
    },
@@ -2315,12 +2315,12 @@
      "skipPct": 1.9
     },
     "last1y": {
-     "returnPct": 59.5,
-     "maxDDPct": 22.1,
-     "trades": 404,
+     "returnPct": 59.4,
+     "maxDDPct": 21.8,
+     "trades": 403,
      "noMoney": 24,
-     "usedPct": 62,
-     "exTop10Pct": 19.1,
+     "usedPct": 62.3,
+     "exTop10Pct": 19,
      "skipPct": 5.6
     }
    },
@@ -2344,12 +2344,12 @@
      "skipPct": 1.8
     },
     "last1y": {
-     "returnPct": 93.9,
-     "maxDDPct": 9.7,
-     "trades": 404,
+     "returnPct": 95.4,
+     "maxDDPct": 9.2,
+     "trades": 403,
      "noMoney": 12,
-     "usedPct": 62.3,
-     "exTop10Pct": 55.8,
+     "usedPct": 62.6,
+     "exTop10Pct": 57.3,
      "skipPct": 2.9
     }
    }
@@ -5820,7 +5820,7 @@
     "byYearPct": {
      "2024": 3.9,
      "2025": 48,
-     "2026": 58.1
+     "2026": 57.6
     }
    }
   },
@@ -5839,16 +5839,16 @@
     }
    },
    "test": {
-    "returnPct": 44.7,
+    "returnPct": 45.8,
     "maxDDPct": 17.4,
-    "trades": 178,
+    "trades": 179,
     "noMoney": 832,
-    "usedPct": 15,
-    "exTop10Pct": 6.6,
+    "usedPct": 15.1,
+    "exTop10Pct": 7.7,
     "byYearPct": {
      "2024": 1.2,
      "2025": 20.3,
-     "2026": 23.2
+     "2026": 24.3
     }
    }
   },
@@ -5876,7 +5876,7 @@
     "byYearPct": {
      "2024": -4,
      "2025": 20.1,
-     "2026": 67.3
+     "2026": 66.8
     }
    }
   },
@@ -5898,13 +5898,13 @@
     "returnPct": 11.6,
     "maxDDPct": 33.4,
     "trades": 179,
-    "noMoney": 1881,
+    "noMoney": 1882,
     "usedPct": 24.7,
     "exTop10Pct": -45,
     "byYearPct": {
      "2024": -4,
      "2025": -6.7,
-     "2026": 22.9
+     "2026": 22.4
     }
    }
   },
@@ -6827,8 +6827,8 @@
     "returnPct": -7.2,
     "maxDDPct": 15.4,
     "trades": 130,
-    "noMoney": 653,
-    "usedPct": 26.6,
+    "noMoney": 652,
+    "usedPct": 26.8,
     "exTop10Pct": -30
    }
   },
@@ -6853,8 +6853,8 @@
     "returnPct": -1.4,
     "maxDDPct": 7.5,
     "trades": 96,
-    "noMoney": 987,
-    "usedPct": 13.5,
+    "noMoney": 986,
+    "usedPct": 13.6,
     "exTop10Pct": -17.2
    }
   },
@@ -6876,12 +6876,12 @@
     "exTop10Pct": 41.6
    },
    "last1y": {
-    "returnPct": 19.8,
+    "returnPct": 19.6,
     "maxDDPct": 25.9,
-    "trades": 284,
+    "trades": 283,
     "noMoney": 88,
-    "usedPct": 60,
-    "exTop10Pct": -20.9
+    "usedPct": 60.1,
+    "exTop10Pct": -21
    }
   },
   "dt|none|size|100万x3": {
@@ -6905,8 +6905,8 @@
     "returnPct": 46.2,
     "maxDDPct": 12.5,
     "trades": 337,
-    "noMoney": 182,
-    "usedPct": 47,
+    "noMoney": 181,
+    "usedPct": 47.3,
     "exTop10Pct": 11.5
    }
   },
@@ -6931,8 +6931,8 @@
     "returnPct": 2.7,
     "maxDDPct": 11.2,
     "trades": 141,
-    "noMoney": 615,
-    "usedPct": 28.8,
+    "noMoney": 614,
+    "usedPct": 28.9,
     "exTop10Pct": -25.1
    }
   },
@@ -6957,8 +6957,8 @@
     "returnPct": 18.6,
     "maxDDPct": 3.4,
     "trades": 110,
-    "noMoney": 938,
-    "usedPct": 15.9,
+    "noMoney": 937,
+    "usedPct": 16,
     "exTop10Pct": -2.4
    }
   },
@@ -6980,12 +6980,12 @@
     "exTop10Pct": 91.5
    },
    "last1y": {
-    "returnPct": 85.8,
+    "returnPct": 85.6,
     "maxDDPct": 13.3,
-    "trades": 301,
+    "trades": 300,
     "noMoney": 35,
-    "usedPct": 66,
-    "exTop10Pct": 40.3
+    "usedPct": 66.1,
+    "exTop10Pct": 40.1
    }
   },
   "dt|none|yield|100万x3": {
@@ -7009,8 +7009,8 @@
     "returnPct": 70.2,
     "maxDDPct": 9.3,
     "trades": 345,
-    "noMoney": 125,
-    "usedPct": 47.9,
+    "noMoney": 124,
+    "usedPct": 48.1,
     "exTop10Pct": 38.2
    }
   },
@@ -7035,8 +7035,8 @@
     "returnPct": 3.3,
     "maxDDPct": 15.3,
     "trades": 117,
-    "noMoney": 564,
-    "usedPct": 25.7,
+    "noMoney": 563,
+    "usedPct": 25.8,
     "exTop10Pct": -21.3
    }
   },
@@ -7061,8 +7061,8 @@
     "returnPct": 9.5,
     "maxDDPct": 7.4,
     "trades": 86,
-    "noMoney": 850,
-    "usedPct": 12.7,
+    "noMoney": 849,
+    "usedPct": 12.8,
     "exTop10Pct": -7.3
    }
   },
@@ -7084,12 +7084,12 @@
     "exTop10Pct": 143.6
    },
    "last1y": {
-    "returnPct": 43.7,
+    "returnPct": 43.6,
     "maxDDPct": 25.6,
-    "trades": 265,
+    "trades": 264,
     "noMoney": 78,
-    "usedPct": 59.7,
-    "exTop10Pct": 6
+    "usedPct": 59.9,
+    "exTop10Pct": 5.9
    }
   },
   "dt|c1|size|100万x3": {
@@ -7113,8 +7113,8 @@
     "returnPct": 33.3,
     "maxDDPct": 15.4,
     "trades": 309,
-    "noMoney": 167,
-    "usedPct": 45.3,
+    "noMoney": 166,
+    "usedPct": 45.6,
     "exTop10Pct": 8.2
    }
   },
@@ -7139,8 +7139,8 @@
     "returnPct": 8.1,
     "maxDDPct": 10.5,
     "trades": 123,
-    "noMoney": 547,
-    "usedPct": 26.7,
+    "noMoney": 546,
+    "usedPct": 26.8,
     "exTop10Pct": -15.4
    }
   },
@@ -7165,8 +7165,8 @@
     "returnPct": 22.3,
     "maxDDPct": 2.8,
     "trades": 97,
-    "noMoney": 814,
-    "usedPct": 14.8,
+    "noMoney": 813,
+    "usedPct": 14.9,
     "exTop10Pct": 1.7
    }
   },
@@ -7188,12 +7188,12 @@
     "exTop10Pct": 124.8
    },
    "last1y": {
-    "returnPct": 107.5,
-    "maxDDPct": 10.8,
-    "trades": 277,
+    "returnPct": 107.3,
+    "maxDDPct": 10.9,
+    "trades": 276,
     "noMoney": 31,
-    "usedPct": 64.5,
-    "exTop10Pct": 57.1
+    "usedPct": 64.6,
+    "exTop10Pct": 56.8
    }
   },
   "dt|c1|yield|100万x3": {
@@ -7217,8 +7217,8 @@
     "returnPct": 87.4,
     "maxDDPct": 8.1,
     "trades": 319,
-    "noMoney": 108,
-    "usedPct": 46.5,
+    "noMoney": 107,
+    "usedPct": 46.8,
     "exTop10Pct": 50.7
    }
   },
@@ -7243,8 +7243,8 @@
     "returnPct": 18.5,
     "maxDDPct": 3.9,
     "trades": 119,
-    "noMoney": 339,
-    "usedPct": 31.7,
+    "noMoney": 338,
+    "usedPct": 31.9,
     "exTop10Pct": -4.7
    }
   },
@@ -7269,7 +7269,7 @@
     "returnPct": 28.3,
     "maxDDPct": 2,
     "trades": 78,
-    "noMoney": 656,
+    "noMoney": 655,
     "usedPct": 14,
     "exTop10Pct": 7.7
    }
@@ -7292,12 +7292,12 @@
     "exTop10Pct": 43.7
    },
    "last1y": {
-    "returnPct": 50.7,
+    "returnPct": 50.6,
     "maxDDPct": 8,
-    "trades": 232,
+    "trades": 231,
     "noMoney": 25,
-    "usedPct": 62.1,
-    "exTop10Pct": 16.1
+    "usedPct": 62.3,
+    "exTop10Pct": 16
    }
   },
   "dt|c2|size|100万x3": {
@@ -7321,8 +7321,8 @@
     "returnPct": 45.7,
     "maxDDPct": 7.8,
     "trades": 256,
-    "noMoney": 97,
-    "usedPct": 43.2,
+    "noMoney": 96,
+    "usedPct": 43.5,
     "exTop10Pct": 21.7
    }
   },
@@ -7347,8 +7347,8 @@
     "returnPct": 17.4,
     "maxDDPct": 3.9,
     "trades": 113,
-    "noMoney": 369,
-    "usedPct": 29.6,
+    "noMoney": 368,
+    "usedPct": 29.8,
     "exTop10Pct": -6.4
    }
   },
@@ -7373,8 +7373,8 @@
     "returnPct": 28,
     "maxDDPct": 2,
     "trades": 78,
-    "noMoney": 655,
-    "usedPct": 14.2,
+    "noMoney": 654,
+    "usedPct": 14.3,
     "exTop10Pct": 7.4
    }
   },
@@ -7396,12 +7396,12 @@
     "exTop10Pct": 88
    },
    "last1y": {
-    "returnPct": 101,
+    "returnPct": 100.9,
     "maxDDPct": 5.1,
-    "trades": 232,
+    "trades": 231,
     "noMoney": 17,
-    "usedPct": 62.3,
-    "exTop10Pct": 54.7
+    "usedPct": 62.5,
+    "exTop10Pct": 54.6
    }
   },
   "dt|c2|yield|100万x3": {
@@ -7425,8 +7425,8 @@
     "returnPct": 59.7,
     "maxDDPct": 5.9,
     "trades": 261,
-    "noMoney": 82,
-    "usedPct": 44.5,
+    "noMoney": 81,
+    "usedPct": 44.8,
     "exTop10Pct": 35.5
    }
   },
@@ -7451,8 +7451,8 @@
     "returnPct": -3.2,
     "maxDDPct": 13.3,
     "trades": 112,
-    "noMoney": 538,
-    "usedPct": 25.1,
+    "noMoney": 537,
+    "usedPct": 25.3,
     "exTop10Pct": -26.3
    }
   },
@@ -7477,8 +7477,8 @@
     "returnPct": 6.6,
     "maxDDPct": 5.5,
     "trades": 81,
-    "noMoney": 801,
-    "usedPct": 12.6,
+    "noMoney": 800,
+    "usedPct": 12.7,
     "exTop10Pct": -9.1
    }
   },
@@ -7500,12 +7500,12 @@
     "exTop10Pct": 35.2
    },
    "last1y": {
-    "returnPct": 4.2,
+    "returnPct": 4.1,
     "maxDDPct": 25.8,
-    "trades": 252,
+    "trades": 251,
     "noMoney": 98,
-    "usedPct": 57.1,
-    "exTop10Pct": -22
+    "usedPct": 57.3,
+    "exTop10Pct": -22.1
    }
   },
   "dt|c3|size|100万x3": {
@@ -7529,8 +7529,8 @@
     "returnPct": 34.5,
     "maxDDPct": 11.1,
     "trades": 296,
-    "noMoney": 166,
-    "usedPct": 44.9,
+    "noMoney": 165,
+    "usedPct": 45.2,
     "exTop10Pct": 6.8
    }
   },
@@ -7555,8 +7555,8 @@
     "returnPct": -2.6,
     "maxDDPct": 13.2,
     "trades": 111,
-    "noMoney": 588,
-    "usedPct": 24.5,
+    "noMoney": 587,
+    "usedPct": 24.6,
     "exTop10Pct": -24
    }
   },
@@ -7581,8 +7581,8 @@
     "returnPct": -1.3,
     "maxDDPct": 6.4,
     "trades": 80,
-    "noMoney": 837,
-    "usedPct": 12.2,
+    "noMoney": 836,
+    "usedPct": 12.3,
     "exTop10Pct": -16.3
    }
   },
@@ -7606,10 +7606,10 @@
    "last1y": {
     "returnPct": 76,
     "maxDDPct": 14.8,
-    "trades": 270,
+    "trades": 269,
     "noMoney": 40,
-    "usedPct": 63.8,
-    "exTop10Pct": 32.5
+    "usedPct": 64,
+    "exTop10Pct": 32.4
    }
   },
   "dt|c3|yield|100万x3": {
@@ -7633,8 +7633,8 @@
     "returnPct": 44.5,
     "maxDDPct": 10.2,
     "trades": 298,
-    "noMoney": 128,
-    "usedPct": 44.4,
+    "noMoney": 127,
+    "usedPct": 44.7,
     "exTop10Pct": 18.8
    }
   },
@@ -7659,8 +7659,8 @@
     "returnPct": -3.8,
     "maxDDPct": 13.3,
     "trades": 100,
-    "noMoney": 520,
-    "usedPct": 23.2,
+    "noMoney": 519,
+    "usedPct": 23.4,
     "exTop10Pct": -21.8
    }
   },
@@ -7685,7 +7685,7 @@
     "returnPct": 8.4,
     "maxDDPct": 5.5,
     "trades": 74,
-    "noMoney": 697,
+    "noMoney": 696,
     "usedPct": 11.8,
     "exTop10Pct": -6.8
    }
@@ -7708,12 +7708,12 @@
     "exTop10Pct": 69.7
    },
    "last1y": {
-    "returnPct": 9.1,
+    "returnPct": 9,
     "maxDDPct": 25.5,
-    "trades": 238,
+    "trades": 237,
     "noMoney": 82,
-    "usedPct": 55.5,
-    "exTop10Pct": -18.2
+    "usedPct": 55.7,
+    "exTop10Pct": -18.3
    }
   },
   "dt|c13|size|100万x3": {
@@ -7737,8 +7737,8 @@
     "returnPct": 15.9,
     "maxDDPct": 16.1,
     "trades": 275,
-    "noMoney": 154,
-    "usedPct": 43.6,
+    "noMoney": 153,
+    "usedPct": 43.9,
     "exTop10Pct": -5.2
    }
   },
@@ -7763,8 +7763,8 @@
     "returnPct": 4.5,
     "maxDDPct": 13.2,
     "trades": 103,
-    "noMoney": 520,
-    "usedPct": 23.9,
+    "noMoney": 519,
+    "usedPct": 24,
     "exTop10Pct": -16.9
    }
   },
@@ -7789,8 +7789,8 @@
     "returnPct": 6.4,
     "maxDDPct": 5.5,
     "trades": 74,
-    "noMoney": 740,
-    "usedPct": 12,
+    "noMoney": 739,
+    "usedPct": 12.1,
     "exTop10Pct": -8.3
    }
   },
@@ -7812,12 +7812,12 @@
     "exTop10Pct": 89.1
    },
    "last1y": {
-    "returnPct": 86.1,
+    "returnPct": 86.2,
     "maxDDPct": 13.6,
-    "trades": 256,
+    "trades": 255,
     "noMoney": 33,
-    "usedPct": 63.1,
-    "exTop10Pct": 40.4
+    "usedPct": 63.3,
+    "exTop10Pct": 40.5
    }
   },
   "dt|c13|yield|100万x3": {
@@ -7841,8 +7841,8 @@
     "returnPct": 49.4,
     "maxDDPct": 10.8,
     "trades": 283,
-    "noMoney": 106,
-    "usedPct": 44,
+    "noMoney": 105,
+    "usedPct": 44.3,
     "exTop10Pct": 23.7
    }
   },
@@ -7867,8 +7867,8 @@
     "returnPct": 10.3,
     "maxDDPct": 12.3,
     "trades": 89,
-    "noMoney": 396,
-    "usedPct": 23.9,
+    "noMoney": 395,
+    "usedPct": 24.1,
     "exTop10Pct": -12.4
    }
   },
@@ -7893,8 +7893,8 @@
     "returnPct": 11.9,
     "maxDDPct": 3.5,
     "trades": 61,
-    "noMoney": 547,
-    "usedPct": 11.3,
+    "noMoney": 546,
+    "usedPct": 11.4,
     "exTop10Pct": -4.4
    }
   },
@@ -7916,12 +7916,12 @@
     "exTop10Pct": 107
    },
    "last1y": {
-    "returnPct": 62.7,
+    "returnPct": 62.6,
     "maxDDPct": 18.4,
-    "trades": 218,
+    "trades": 217,
     "noMoney": 39,
-    "usedPct": 59.9,
-    "exTop10Pct": 23.3
+    "usedPct": 60.2,
+    "exTop10Pct": 23.2
    }
   },
   "dt|c134|size|100万x3": {
@@ -7945,8 +7945,8 @@
     "returnPct": 37.6,
     "maxDDPct": 10,
     "trades": 236,
-    "noMoney": 118,
-    "usedPct": 41.8,
+    "noMoney": 117,
+    "usedPct": 42.1,
     "exTop10Pct": 17.4
    }
   },
@@ -7971,8 +7971,8 @@
     "returnPct": 10.8,
     "maxDDPct": 11.9,
     "trades": 91,
-    "noMoney": 396,
-    "usedPct": 24.7,
+    "noMoney": 395,
+    "usedPct": 24.9,
     "exTop10Pct": -11.9
    }
   },
@@ -7997,7 +7997,7 @@
     "returnPct": 8.8,
     "maxDDPct": 3.5,
     "trades": 59,
-    "noMoney": 556,
+    "noMoney": 555,
     "usedPct": 10.8,
     "exTop10Pct": -5.3
    }
@@ -8020,12 +8020,12 @@
     "exTop10Pct": 120.6
    },
    "last1y": {
-    "returnPct": 96,
-    "maxDDPct": 6.5,
-    "trades": 219,
+    "returnPct": 95.9,
+    "maxDDPct": 6.6,
+    "trades": 218,
     "noMoney": 30,
-    "usedPct": 60.7,
-    "exTop10Pct": 52.8
+    "usedPct": 60.9,
+    "exTop10Pct": 52.7
    }
   },
   "dt|c134|yield|100万x3": {
@@ -8049,8 +8049,8 @@
     "returnPct": 46.3,
     "maxDDPct": 6.4,
     "trades": 236,
-    "noMoney": 100,
-    "usedPct": 41.7,
+    "noMoney": 99,
+    "usedPct": 41.9,
     "exTop10Pct": 24.6
    }
   },
@@ -8075,8 +8075,8 @@
     "returnPct": 33.4,
     "maxDDPct": 3.8,
     "trades": 89,
-    "noMoney": 264,
-    "usedPct": 28.9,
+    "noMoney": 263,
+    "usedPct": 29.1,
     "exTop10Pct": 10.6
    }
   },
@@ -8101,8 +8101,8 @@
     "returnPct": 17.3,
     "maxDDPct": 1.5,
     "trades": 52,
-    "noMoney": 390,
-    "usedPct": 11.4,
+    "noMoney": 389,
+    "usedPct": 11.5,
     "exTop10Pct": 3.9
    }
   },
@@ -8124,12 +8124,12 @@
     "exTop10Pct": 54.1
    },
    "last1y": {
-    "returnPct": 53.3,
+    "returnPct": 53.2,
     "maxDDPct": 4.3,
-    "trades": 185,
+    "trades": 184,
     "noMoney": 16,
-    "usedPct": 60.9,
-    "exTop10Pct": 22.3
+    "usedPct": 61.2,
+    "exTop10Pct": 22.2
    }
   },
   "dt|c1234|size|100万x3": {
@@ -8153,8 +8153,8 @@
     "returnPct": 31.1,
     "maxDDPct": 2.5,
     "trades": 199,
-    "noMoney": 80,
-    "usedPct": 42.3,
+    "noMoney": 79,
+    "usedPct": 42.7,
     "exTop10Pct": 12.8
    }
   },
@@ -8179,8 +8179,8 @@
     "returnPct": 32.2,
     "maxDDPct": 3.7,
     "trades": 90,
-    "noMoney": 251,
-    "usedPct": 29,
+    "noMoney": 250,
+    "usedPct": 29.2,
     "exTop10Pct": 9.2
    }
   },
@@ -8205,8 +8205,8 @@
     "returnPct": 15.8,
     "maxDDPct": 1,
     "trades": 52,
-    "noMoney": 397,
-    "usedPct": 11.6,
+    "noMoney": 396,
+    "usedPct": 11.7,
     "exTop10Pct": 3
    }
   },
@@ -8228,12 +8228,12 @@
     "exTop10Pct": 67.2
    },
    "last1y": {
-    "returnPct": 74.5,
+    "returnPct": 74.3,
     "maxDDPct": 4.8,
-    "trades": 185,
+    "trades": 184,
     "noMoney": 18,
-    "usedPct": 60.9,
-    "exTop10Pct": 40
+    "usedPct": 61.2,
+    "exTop10Pct": 39.9
    }
   },
   "dt|c1234|yield|100万x3": {
@@ -8257,8 +8257,8 @@
     "returnPct": 36.1,
     "maxDDPct": 3.6,
     "trades": 197,
-    "noMoney": 76,
-    "usedPct": 42.1,
+    "noMoney": 75,
+    "usedPct": 42.4,
     "exTop10Pct": 14.8
    }
   },
@@ -8275,8 +8275,8 @@
     "returnPct": 13.3,
     "maxDDPct": 18.8,
     "trades": 133,
-    "noMoney": 273,
-    "usedPct": 26.2,
+    "noMoney": 274,
+    "usedPct": 26.1,
     "exTop10Pct": -47
    },
    "last1y": {
@@ -8301,7 +8301,7 @@
     "returnPct": 21.4,
     "maxDDPct": 14.2,
     "trades": 136,
-    "noMoney": 795,
+    "noMoney": 796,
     "usedPct": 12,
     "exTop10Pct": -20.3
    },
@@ -8332,12 +8332,12 @@
     "exTop10Pct": -30.4
    },
    "last1y": {
-    "returnPct": 21.5,
-    "maxDDPct": 22.2,
-    "trades": 86,
-    "noMoney": 10,
-    "usedPct": 40.1,
-    "exTop10Pct": -35.8
+    "returnPct": 58,
+    "maxDDPct": 19.2,
+    "trades": 87,
+    "noMoney": 5,
+    "usedPct": 41.6,
+    "exTop10Pct": -29.3
    }
   },
   "s5|none|size|100万x3": {
@@ -8350,20 +8350,20 @@
     "exTop10Pct": 77.7
    },
    "test": {
-    "returnPct": -3.2,
+    "returnPct": -1.4,
     "maxDDPct": 32.1,
-    "trades": 232,
+    "trades": 233,
     "noMoney": 95,
-    "usedPct": 27.5,
-    "exTop10Pct": -49.3
+    "usedPct": 27.4,
+    "exTop10Pct": -47.5
    },
    "last1y": {
-    "returnPct": -5.7,
+    "returnPct": -3.9,
     "maxDDPct": 20.7,
-    "trades": 115,
-    "noMoney": 59,
-    "usedPct": 25.7,
-    "exTop10Pct": -39.6
+    "trades": 116,
+    "noMoney": 58,
+    "usedPct": 25.8,
+    "exTop10Pct": -37.9
    }
   },
   "s5|none|yield|30万x2": {
@@ -8376,12 +8376,12 @@
     "exTop10Pct": 67.1
    },
    "test": {
-    "returnPct": 75.9,
+    "returnPct": 81.8,
     "maxDDPct": 18.1,
-    "trades": 138,
+    "trades": 139,
     "noMoney": 232,
     "usedPct": 28.6,
-    "exTop10Pct": 1.9
+    "exTop10Pct": 6.6
    },
    "last1y": {
     "returnPct": 1.6,
@@ -8405,7 +8405,7 @@
     "returnPct": 22.6,
     "maxDDPct": 11.7,
     "trades": 136,
-    "noMoney": 825,
+    "noMoney": 826,
     "usedPct": 12.4,
     "exTop10Pct": -17.3
    },
@@ -8428,20 +8428,20 @@
     "exTop10Pct": 47.4
    },
    "test": {
-    "returnPct": 10.9,
+    "returnPct": 14.5,
     "maxDDPct": 15.9,
-    "trades": 167,
+    "trades": 168,
     "noMoney": 19,
-    "usedPct": 40.8,
-    "exTop10Pct": -41
+    "usedPct": 40.7,
+    "exTop10Pct": -37.4
    },
    "last1y": {
-    "returnPct": 6.3,
-    "maxDDPct": 14.5,
+    "returnPct": 13.1,
+    "maxDDPct": 14.1,
     "trades": 86,
     "noMoney": 14,
     "usedPct": 39.5,
-    "exTop10Pct": -36
+    "exTop10Pct": -31
    }
   },
   "s5|none|yield|100万x3": {
@@ -8454,20 +8454,20 @@
     "exTop10Pct": 118
    },
    "test": {
-    "returnPct": 29,
+    "returnPct": 32.6,
     "maxDDPct": 17.9,
-    "trades": 233,
+    "trades": 234,
     "noMoney": 72,
     "usedPct": 28.5,
-    "exTop10Pct": -17.4
+    "exTop10Pct": -14
    },
    "last1y": {
-    "returnPct": 12.1,
+    "returnPct": 13.9,
     "maxDDPct": 11.7,
-    "trades": 115,
-    "noMoney": 47,
-    "usedPct": 26.1,
-    "exTop10Pct": -21.5
+    "trades": 116,
+    "noMoney": 46,
+    "usedPct": 26.2,
+    "exTop10Pct": -19.7
    }
   },
   "s5|c1|size|30万x2": {
@@ -8480,12 +8480,12 @@
     "exTop10Pct": 88.8
    },
    "test": {
-    "returnPct": 58.1,
-    "maxDDPct": 21,
-    "trades": 132,
+    "returnPct": 64.1,
+    "maxDDPct": 20.3,
+    "trades": 133,
     "noMoney": 208,
-    "usedPct": 27.3,
-    "exTop10Pct": -13.7
+    "usedPct": 27.4,
+    "exTop10Pct": -9.1
    },
    "last1y": {
     "returnPct": 14.4,
@@ -8509,8 +8509,8 @@
     "returnPct": 53.3,
     "maxDDPct": 10.6,
     "trades": 130,
-    "noMoney": 619,
-    "usedPct": 12.4,
+    "noMoney": 620,
+    "usedPct": 12.3,
     "exTop10Pct": 7.4
    },
    "last1y": {
@@ -8532,20 +8532,20 @@
     "exTop10Pct": 0.5
    },
    "test": {
-    "returnPct": 85.6,
+    "returnPct": 92.7,
     "maxDDPct": 27.6,
-    "trades": 165,
+    "trades": 166,
     "noMoney": 9,
     "usedPct": 43,
-    "exTop10Pct": -11.1
+    "exTop10Pct": -4.9
    },
    "last1y": {
-    "returnPct": 3.4,
-    "maxDDPct": 26,
+    "returnPct": 30.1,
+    "maxDDPct": 27.4,
     "trades": 82,
-    "noMoney": 11,
-    "usedPct": 37.9,
-    "exTop10Pct": -38.7
+    "noMoney": 8,
+    "usedPct": 39.7,
+    "exTop10Pct": -34.5
    }
   },
   "s5|c1|size|100万x3": {
@@ -8558,20 +8558,20 @@
     "exTop10Pct": 82.8
    },
    "test": {
-    "returnPct": 35.9,
+    "returnPct": 39.5,
     "maxDDPct": 20.1,
-    "trades": 231,
+    "trades": 232,
     "noMoney": 54,
-    "usedPct": 29,
-    "exTop10Pct": -15.7
+    "usedPct": 28.9,
+    "exTop10Pct": -12.2
    },
    "last1y": {
-    "returnPct": 3.5,
+    "returnPct": 5.3,
     "maxDDPct": 17.6,
-    "trades": 113,
-    "noMoney": 52,
-    "usedPct": 25.8,
-    "exTop10Pct": -27.2
+    "trades": 114,
+    "noMoney": 51,
+    "usedPct": 25.9,
+    "exTop10Pct": -25.4
    }
   },
   "s5|c1|yield|30万x2": {
@@ -8584,12 +8584,12 @@
     "exTop10Pct": 82.7
    },
    "test": {
-    "returnPct": 106.8,
+    "returnPct": 112.8,
     "maxDDPct": 9.8,
-    "trades": 137,
+    "trades": 138,
     "noMoney": 187,
     "usedPct": 29.4,
-    "exTop10Pct": 32.3
+    "exTop10Pct": 37
    },
    "last1y": {
     "returnPct": 18.5,
@@ -8613,8 +8613,8 @@
     "returnPct": 54.3,
     "maxDDPct": 9.6,
     "trades": 128,
-    "noMoney": 682,
-    "usedPct": 12.4,
+    "noMoney": 683,
+    "usedPct": 12.3,
     "exTop10Pct": 12.2
    },
    "last1y": {
@@ -8636,20 +8636,20 @@
     "exTop10Pct": 25.8
    },
    "test": {
-    "returnPct": 31.4,
+    "returnPct": 36.8,
     "maxDDPct": 12.7,
-    "trades": 163,
+    "trades": 164,
     "noMoney": 13,
     "usedPct": 41.3,
-    "exTop10Pct": -20.5
+    "exTop10Pct": -16.8
    },
    "last1y": {
-    "returnPct": 19.6,
-    "maxDDPct": 12.5,
+    "returnPct": 25.2,
+    "maxDDPct": 12.4,
     "trades": 82,
     "noMoney": 10,
-    "usedPct": 40.2,
-    "exTop10Pct": -22.6
+    "usedPct": 40.4,
+    "exTop10Pct": -19.8
    }
   },
   "s5|c1|yield|100万x3": {
@@ -8662,20 +8662,20 @@
     "exTop10Pct": 60.4
    },
    "test": {
-    "returnPct": 33.8,
+    "returnPct": 37.4,
     "maxDDPct": 14.2,
-    "trades": 227,
+    "trades": 228,
     "noMoney": 57,
     "usedPct": 28.5,
-    "exTop10Pct": -11.4
+    "exTop10Pct": -8.5
    },
    "last1y": {
-    "returnPct": 14.6,
+    "returnPct": 18.2,
     "maxDDPct": 13,
-    "trades": 113,
-    "noMoney": 36,
-    "usedPct": 25.7,
-    "exTop10Pct": -14.9
+    "trades": 114,
+    "noMoney": 35,
+    "usedPct": 26,
+    "exTop10Pct": -13.2
    }
   },
   "s5|c2|size|30万x2": {
@@ -8688,12 +8688,12 @@
     "exTop10Pct": 88.3
    },
    "test": {
-    "returnPct": 48.4,
+    "returnPct": 54.3,
     "maxDDPct": 12.5,
-    "trades": 115,
+    "trades": 116,
     "noMoney": 207,
-    "usedPct": 24.8,
-    "exTop10Pct": 1.8
+    "usedPct": 24.9,
+    "exTop10Pct": 5.2
    },
    "last1y": {
     "returnPct": 7.6,
@@ -8717,7 +8717,7 @@
     "returnPct": 42.2,
     "maxDDPct": 9.9,
     "trades": 108,
-    "noMoney": 592,
+    "noMoney": 593,
     "usedPct": 11.3,
     "exTop10Pct": 3.6
    },
@@ -8740,20 +8740,20 @@
     "exTop10Pct": 63.8
    },
    "test": {
-    "returnPct": 50.4,
+    "returnPct": 57.5,
     "maxDDPct": 16.8,
-    "trades": 156,
+    "trades": 157,
     "noMoney": 8,
     "usedPct": 43.2,
-    "exTop10Pct": -18.1
+    "exTop10Pct": -13.7
    },
    "last1y": {
-    "returnPct": 15.3,
+    "returnPct": 21.4,
     "maxDDPct": 13.8,
     "trades": 76,
     "noMoney": 9,
-    "usedPct": 44.1,
-    "exTop10Pct": -24.7
+    "usedPct": 44.3,
+    "exTop10Pct": -22.1
    }
   },
   "s5|c2|size|100万x3": {
@@ -8766,20 +8766,20 @@
     "exTop10Pct": 79.6
    },
    "test": {
-    "returnPct": 56,
+    "returnPct": 59.5,
     "maxDDPct": 12.6,
-    "trades": 209,
+    "trades": 210,
     "noMoney": 67,
     "usedPct": 28,
-    "exTop10Pct": 9.4
+    "exTop10Pct": 12.5
    },
    "last1y": {
-    "returnPct": 22.5,
+    "returnPct": 26,
     "maxDDPct": 10.9,
-    "trades": 97,
-    "noMoney": 47,
-    "usedPct": 25.5,
-    "exTop10Pct": -7.9
+    "trades": 98,
+    "noMoney": 46,
+    "usedPct": 25.8,
+    "exTop10Pct": -6
    }
   },
   "s5|c2|yield|30万x2": {
@@ -8792,12 +8792,12 @@
     "exTop10Pct": 121.3
    },
    "test": {
-    "returnPct": 56.1,
+    "returnPct": 62.1,
     "maxDDPct": 12.4,
-    "trades": 118,
+    "trades": 119,
     "noMoney": 219,
-    "usedPct": 26.9,
-    "exTop10Pct": -0.4
+    "usedPct": 27,
+    "exTop10Pct": 3.3
    },
    "last1y": {
     "returnPct": 7.6,
@@ -8821,8 +8821,8 @@
     "returnPct": 42.4,
     "maxDDPct": 11.9,
     "trades": 108,
-    "noMoney": 646,
-    "usedPct": 11.3,
+    "noMoney": 647,
+    "usedPct": 11.2,
     "exTop10Pct": 7
    },
    "last1y": {
@@ -8844,20 +8844,20 @@
     "exTop10Pct": 120.6
    },
    "test": {
-    "returnPct": 36.4,
+    "returnPct": 41.7,
     "maxDDPct": 15.2,
-    "trades": 155,
+    "trades": 156,
     "noMoney": 9,
     "usedPct": 42.8,
-    "exTop10Pct": -24.3
+    "exTop10Pct": -19.9
    },
    "last1y": {
-    "returnPct": 21.4,
-    "maxDDPct": 8.9,
+    "returnPct": 19.5,
+    "maxDDPct": 10.4,
     "trades": 76,
-    "noMoney": 10,
-    "usedPct": 41.9,
-    "exTop10Pct": -20.5
+    "noMoney": 8,
+    "usedPct": 44.6,
+    "exTop10Pct": -20.3
    }
   },
   "s5|c2|yield|100万x3": {
@@ -8870,20 +8870,20 @@
     "exTop10Pct": 127
    },
    "test": {
-    "returnPct": 45.4,
+    "returnPct": 48.9,
     "maxDDPct": 12.4,
-    "trades": 206,
+    "trades": 207,
     "noMoney": 59,
     "usedPct": 27.8,
-    "exTop10Pct": 1.4
+    "exTop10Pct": 4.3
    },
    "last1y": {
-    "returnPct": 14.9,
+    "returnPct": 18.4,
     "maxDDPct": 9.8,
-    "trades": 97,
-    "noMoney": 34,
-    "usedPct": 25.2,
-    "exTop10Pct": -11.5
+    "trades": 98,
+    "noMoney": 33,
+    "usedPct": 25.5,
+    "exTop10Pct": -9.7
    }
   },
   "s5|c3|size|30万x2": {
@@ -8899,8 +8899,8 @@
     "returnPct": 8,
     "maxDDPct": 18.4,
     "trades": 116,
-    "noMoney": 291,
-    "usedPct": 22.8,
+    "noMoney": 292,
+    "usedPct": 22.7,
     "exTop10Pct": -45.2
    },
    "last1y": {
@@ -8925,8 +8925,8 @@
     "returnPct": 28.9,
     "maxDDPct": 8.1,
     "trades": 120,
-    "noMoney": 727,
-    "usedPct": 11.4,
+    "noMoney": 728,
+    "usedPct": 11.3,
     "exTop10Pct": -3.5
    },
    "last1y": {
@@ -8956,12 +8956,12 @@
     "exTop10Pct": -23.9
    },
    "last1y": {
-    "returnPct": 2.1,
-    "maxDDPct": 23,
+    "returnPct": 7.2,
+    "maxDDPct": 22.7,
     "trades": 80,
     "noMoney": 13,
-    "usedPct": 39.6,
-    "exTop10Pct": -36.8
+    "usedPct": 39.3,
+    "exTop10Pct": -33.6
    }
   },
   "s5|c3|size|100万x3": {
@@ -8974,20 +8974,20 @@
     "exTop10Pct": 148.8
    },
    "test": {
-    "returnPct": 38.8,
+    "returnPct": 42.3,
     "maxDDPct": 18.2,
-    "trades": 225,
+    "trades": 226,
     "noMoney": 80,
     "usedPct": 28,
-    "exTop10Pct": -21
+    "exTop10Pct": -17.5
    },
    "last1y": {
-    "returnPct": 36.6,
+    "returnPct": 40.2,
     "maxDDPct": 12.8,
-    "trades": 109,
-    "noMoney": 55,
-    "usedPct": 26.5,
-    "exTop10Pct": -15.2
+    "trades": 110,
+    "noMoney": 54,
+    "usedPct": 26.8,
+    "exTop10Pct": -12.8
    }
   },
   "s5|c3|yield|30万x2": {
@@ -9003,8 +9003,8 @@
     "returnPct": 11.3,
     "maxDDPct": 18.7,
     "trades": 117,
-    "noMoney": 312,
-    "usedPct": 23.6,
+    "noMoney": 313,
+    "usedPct": 23.4,
     "exTop10Pct": -36.6
    },
    "last1y": {
@@ -9029,7 +9029,7 @@
     "returnPct": 28,
     "maxDDPct": 9,
     "trades": 119,
-    "noMoney": 765,
+    "noMoney": 766,
     "usedPct": 11.4,
     "exTop10Pct": -1.6
    },
@@ -9052,20 +9052,20 @@
     "exTop10Pct": 84.6
    },
    "test": {
-    "returnPct": 22.2,
+    "returnPct": 27.5,
     "maxDDPct": 13.5,
-    "trades": 159,
+    "trades": 160,
     "noMoney": 20,
-    "usedPct": 39.3,
-    "exTop10Pct": -29.3
+    "usedPct": 39.4,
+    "exTop10Pct": -24.9
    },
    "last1y": {
-    "returnPct": 15.9,
-    "maxDDPct": 14.5,
+    "returnPct": 20.1,
+    "maxDDPct": 14.4,
     "trades": 80,
-    "noMoney": 13,
-    "usedPct": 39.7,
-    "exTop10Pct": -22.9
+    "noMoney": 12,
+    "usedPct": 40.2,
+    "exTop10Pct": -21.7
    }
   },
   "s5|c3|yield|100万x3": {
@@ -9078,20 +9078,20 @@
     "exTop10Pct": 142.9
    },
    "test": {
-    "returnPct": 45.6,
+    "returnPct": 49.2,
     "maxDDPct": 16.5,
-    "trades": 219,
+    "trades": 220,
     "noMoney": 74,
-    "usedPct": 28.3,
-    "exTop10Pct": -5.3
+    "usedPct": 28.2,
+    "exTop10Pct": -1.9
    },
    "last1y": {
-    "returnPct": 5.7,
+    "returnPct": 7.4,
     "maxDDPct": 15.9,
-    "trades": 109,
-    "noMoney": 55,
-    "usedPct": 25.1,
-    "exTop10Pct": -22.2
+    "trades": 110,
+    "noMoney": 54,
+    "usedPct": 25.2,
+    "exTop10Pct": -20.5
    }
   },
   "s5|c13|size|30万x2": {
@@ -9104,12 +9104,12 @@
     "exTop10Pct": 154.7
    },
    "test": {
-    "returnPct": 46.3,
-    "maxDDPct": 22.8,
-    "trades": 127,
+    "returnPct": 52.3,
+    "maxDDPct": 22.2,
+    "trades": 128,
     "noMoney": 185,
-    "usedPct": 27.5,
-    "exTop10Pct": -25.4
+    "usedPct": 27.6,
+    "exTop10Pct": -20.8
    },
    "last1y": {
     "returnPct": 5.2,
@@ -9133,7 +9133,7 @@
     "returnPct": 26.7,
     "maxDDPct": 7.4,
     "trades": 111,
-    "noMoney": 658,
+    "noMoney": 659,
     "usedPct": 11.1,
     "exTop10Pct": -2.5
    },
@@ -9156,20 +9156,20 @@
     "exTop10Pct": 25.9
    },
    "test": {
-    "returnPct": 46.2,
+    "returnPct": 51.6,
     "maxDDPct": 22.7,
-    "trades": 159,
+    "trades": 160,
     "noMoney": 15,
-    "usedPct": 41.4,
-    "exTop10Pct": -29.5
+    "usedPct": 41.3,
+    "exTop10Pct": -24.5
    },
    "last1y": {
-    "returnPct": 0.1,
-    "maxDDPct": 20.9,
+    "returnPct": 3.8,
+    "maxDDPct": 20.8,
     "trades": 79,
     "noMoney": 11,
-    "usedPct": 39.4,
-    "exTop10Pct": -37.5
+    "usedPct": 39.3,
+    "exTop10Pct": -35.3
    }
   },
   "s5|c13|size|100万x3": {
@@ -9182,20 +9182,20 @@
     "exTop10Pct": 138.6
    },
    "test": {
-    "returnPct": 54.8,
+    "returnPct": 58.3,
     "maxDDPct": 17,
-    "trades": 219,
+    "trades": 220,
     "noMoney": 51,
     "usedPct": 28.6,
-    "exTop10Pct": -6.5
+    "exTop10Pct": -2.9
    },
    "last1y": {
-    "returnPct": 29.6,
+    "returnPct": 33.2,
     "maxDDPct": 13.3,
-    "trades": 109,
-    "noMoney": 46,
-    "usedPct": 26.3,
-    "exTop10Pct": -18.1
+    "trades": 110,
+    "noMoney": 45,
+    "usedPct": 26.6,
+    "exTop10Pct": -16
    }
   },
   "s5|c13|yield|30万x2": {
@@ -9208,12 +9208,12 @@
     "exTop10Pct": 164.6
    },
    "test": {
-    "returnPct": 42.6,
+    "returnPct": 48.5,
     "maxDDPct": 13,
-    "trades": 119,
+    "trades": 120,
     "noMoney": 242,
-    "usedPct": 25.1,
-    "exTop10Pct": -8.3
+    "usedPct": 25.2,
+    "exTop10Pct": -4.6
    },
    "last1y": {
     "returnPct": 10.7,
@@ -9237,7 +9237,7 @@
     "returnPct": 25.1,
     "maxDDPct": 9.5,
     "trades": 110,
-    "noMoney": 698,
+    "noMoney": 699,
     "usedPct": 11,
     "exTop10Pct": -2.4
    },
@@ -9260,20 +9260,20 @@
     "exTop10Pct": 54
    },
    "test": {
-    "returnPct": 38.6,
+    "returnPct": 43.9,
     "maxDDPct": 12.3,
-    "trades": 158,
+    "trades": 159,
     "noMoney": 13,
     "usedPct": 40.4,
-    "exTop10Pct": -12.5
+    "exTop10Pct": -8.6
    },
    "last1y": {
-    "returnPct": 27,
-    "maxDDPct": 9.1,
+    "returnPct": 33.6,
+    "maxDDPct": 9,
     "trades": 79,
     "noMoney": 8,
-    "usedPct": 40.8,
-    "exTop10Pct": -13.1
+    "usedPct": 40.9,
+    "exTop10Pct": -9.5
    }
   },
   "s5|c13|yield|100万x3": {
@@ -9286,20 +9286,20 @@
     "exTop10Pct": 94.9
    },
    "test": {
-    "returnPct": 39,
+    "returnPct": 42.5,
     "maxDDPct": 21.6,
-    "trades": 214,
+    "trades": 215,
     "noMoney": 62,
     "usedPct": 27.6,
-    "exTop10Pct": -11.4
+    "exTop10Pct": -8.1
    },
    "last1y": {
-    "returnPct": 7.8,
+    "returnPct": 9.6,
     "maxDDPct": 18.3,
-    "trades": 108,
-    "noMoney": 48,
-    "usedPct": 25.3,
-    "exTop10Pct": -19.3
+    "trades": 109,
+    "noMoney": 47,
+    "usedPct": 25.4,
+    "exTop10Pct": -17.6
    }
   },
   "s5|c134|size|30万x2": {
@@ -9315,8 +9315,8 @@
     "returnPct": 15.3,
     "maxDDPct": 15,
     "trades": 94,
-    "noMoney": 265,
-    "usedPct": 20.6,
+    "noMoney": 266,
+    "usedPct": 20.5,
     "exTop10Pct": -13.3
    },
    "last1y": {
@@ -9341,7 +9341,7 @@
     "returnPct": 25.8,
     "maxDDPct": 10.7,
     "trades": 96,
-    "noMoney": 547,
+    "noMoney": 548,
     "usedPct": 11.5,
     "exTop10Pct": -1.9
    },
@@ -9364,20 +9364,20 @@
     "exTop10Pct": 31.3
    },
    "test": {
-    "returnPct": -9.6,
+    "returnPct": -6,
     "maxDDPct": 28.2,
-    "trades": 142,
+    "trades": 143,
     "noMoney": 15,
     "usedPct": 42.4,
-    "exTop10Pct": -50
+    "exTop10Pct": -47.3
    },
    "last1y": {
-    "returnPct": -10,
-    "maxDDPct": 15.3,
+    "returnPct": -5.7,
+    "maxDDPct": 14.9,
     "trades": 72,
     "noMoney": 12,
-    "usedPct": 42.1,
-    "exTop10Pct": -36.8
+    "usedPct": 42.3,
+    "exTop10Pct": -34.1
    }
   },
   "s5|c134|size|100万x3": {
@@ -9390,20 +9390,20 @@
     "exTop10Pct": 67.1
    },
    "test": {
-    "returnPct": 6.5,
+    "returnPct": 8.3,
     "maxDDPct": 20.7,
-    "trades": 186,
+    "trades": 187,
     "noMoney": 91,
-    "usedPct": 28.4,
-    "exTop10Pct": -21
+    "usedPct": 28.3,
+    "exTop10Pct": -19.2
    },
    "last1y": {
-    "returnPct": -1,
+    "returnPct": 0.8,
     "maxDDPct": 11.9,
-    "trades": 96,
-    "noMoney": 57,
-    "usedPct": 26.6,
-    "exTop10Pct": -19.4
+    "trades": 97,
+    "noMoney": 56,
+    "usedPct": 26.8,
+    "exTop10Pct": -18
    }
   },
   "s5|c134|yield|30万x2": {
@@ -9416,12 +9416,12 @@
     "exTop10Pct": 65.7
    },
    "test": {
-    "returnPct": 32.1,
+    "returnPct": 38.1,
     "maxDDPct": 18,
-    "trades": 101,
+    "trades": 102,
     "noMoney": 259,
-    "usedPct": 23.7,
-    "exTop10Pct": -2.4
+    "usedPct": 23.8,
+    "exTop10Pct": 0.1
    },
    "last1y": {
     "returnPct": 21.8,
@@ -9445,7 +9445,7 @@
     "returnPct": 24.6,
     "maxDDPct": 9.1,
     "trades": 96,
-    "noMoney": 572,
+    "noMoney": 573,
     "usedPct": 11.2,
     "exTop10Pct": -3.1
    },
@@ -9468,20 +9468,20 @@
     "exTop10Pct": 42
    },
    "test": {
-    "returnPct": 27.9,
+    "returnPct": 33.2,
     "maxDDPct": 25.5,
-    "trades": 142,
+    "trades": 143,
     "noMoney": 12,
     "usedPct": 42.8,
-    "exTop10Pct": -20
+    "exTop10Pct": -16.3
    },
    "last1y": {
-    "returnPct": 14.5,
-    "maxDDPct": 15.9,
+    "returnPct": 19.5,
+    "maxDDPct": 15.5,
     "trades": 72,
-    "noMoney": 10,
-    "usedPct": 41.4,
-    "exTop10Pct": -14.8
+    "noMoney": 9,
+    "usedPct": 42.4,
+    "exTop10Pct": -12.3
    }
   },
   "s5|c134|yield|100万x3": {
@@ -9494,20 +9494,20 @@
     "exTop10Pct": 98.7
    },
    "test": {
-    "returnPct": 22,
+    "returnPct": 25.6,
     "maxDDPct": 17.3,
-    "trades": 188,
+    "trades": 189,
     "noMoney": 68,
     "usedPct": 28.5,
-    "exTop10Pct": -7.2
+    "exTop10Pct": -4.8
    },
    "last1y": {
-    "returnPct": 8.7,
+    "returnPct": 10.5,
     "maxDDPct": 12.1,
-    "trades": 96,
-    "noMoney": 43,
-    "usedPct": 26.7,
-    "exTop10Pct": -12.3
+    "trades": 97,
+    "noMoney": 42,
+    "usedPct": 26.9,
+    "exTop10Pct": -10.9
    }
   },
   "s5|c1234|size|30万x2": {
@@ -9523,8 +9523,8 @@
     "returnPct": 16.4,
     "maxDDPct": 9,
     "trades": 87,
-    "noMoney": 238,
-    "usedPct": 22,
+    "noMoney": 239,
+    "usedPct": 21.9,
     "exTop10Pct": -13.5
    },
    "last1y": {
@@ -9549,8 +9549,8 @@
     "returnPct": 27.6,
     "maxDDPct": 5.1,
     "trades": 82,
-    "noMoney": 417,
-    "usedPct": 11.2,
+    "noMoney": 418,
+    "usedPct": 11.1,
     "exTop10Pct": 0
    },
    "last1y": {
@@ -9572,20 +9572,20 @@
     "exTop10Pct": 32.4
    },
    "test": {
-    "returnPct": -8.6,
+    "returnPct": -5.1,
     "maxDDPct": 25.2,
-    "trades": 129,
+    "trades": 130,
     "noMoney": 12,
     "usedPct": 40.4,
-    "exTop10Pct": -46.6
+    "exTop10Pct": -44
    },
    "last1y": {
-    "returnPct": -8.6,
-    "maxDDPct": 13.5,
+    "returnPct": -4.6,
+    "maxDDPct": 13.9,
     "trades": 65,
     "noMoney": 5,
-    "usedPct": 41.1,
-    "exTop10Pct": -29.8
+    "usedPct": 41.9,
+    "exTop10Pct": -28
    }
   },
   "s5|c1234|size|100万x3": {
@@ -9598,20 +9598,20 @@
     "exTop10Pct": 57.6
    },
    "test": {
-    "returnPct": 20.3,
+    "returnPct": 23.9,
     "maxDDPct": 12.7,
-    "trades": 168,
+    "trades": 169,
     "noMoney": 64,
     "usedPct": 27.5,
-    "exTop10Pct": -6.7
+    "exTop10Pct": -4.6
    },
    "last1y": {
-    "returnPct": 9.2,
+    "returnPct": 10.9,
     "maxDDPct": 6.6,
-    "trades": 83,
-    "noMoney": 41,
-    "usedPct": 25.3,
-    "exTop10Pct": -8.8
+    "trades": 84,
+    "noMoney": 40,
+    "usedPct": 25.5,
+    "exTop10Pct": -7.4
    }
   },
   "s5|c1234|yield|30万x2": {
@@ -9627,8 +9627,8 @@
     "returnPct": 17.8,
     "maxDDPct": 11.2,
     "trades": 87,
-    "noMoney": 236,
-    "usedPct": 22.3,
+    "noMoney": 237,
+    "usedPct": 22.2,
     "exTop10Pct": -14.7
    },
    "last1y": {
@@ -9653,7 +9653,7 @@
     "returnPct": 32.6,
     "maxDDPct": 5.1,
     "trades": 82,
-    "noMoney": 445,
+    "noMoney": 446,
     "usedPct": 10.9,
     "exTop10Pct": 5.4
    },
@@ -9676,20 +9676,20 @@
     "exTop10Pct": 59.9
    },
    "test": {
-    "returnPct": 21.4,
+    "returnPct": 26.7,
     "maxDDPct": 18.7,
-    "trades": 130,
+    "trades": 131,
     "noMoney": 11,
     "usedPct": 42.2,
-    "exTop10Pct": -23
+    "exTop10Pct": -20.1
    },
    "last1y": {
-    "returnPct": 6.6,
-    "maxDDPct": 10.3,
+    "returnPct": 12,
+    "maxDDPct": 10.2,
     "trades": 65,
     "noMoney": 7,
-    "usedPct": 40.6,
-    "exTop10Pct": -16.4
+    "usedPct": 41.3,
+    "exTop10Pct": -13.1
    }
   },
   "s5|c1234|yield|100万x3": {
@@ -9702,20 +9702,20 @@
     "exTop10Pct": 89
    },
    "test": {
-    "returnPct": 29.3,
+    "returnPct": 32.9,
     "maxDDPct": 9.7,
-    "trades": 173,
+    "trades": 174,
     "noMoney": 50,
     "usedPct": 27.7,
-    "exTop10Pct": 0.8
+    "exTop10Pct": 3.2
    },
    "last1y": {
-    "returnPct": 11.3,
+    "returnPct": 14.9,
     "maxDDPct": 8,
-    "trades": 83,
-    "noMoney": 33,
-    "usedPct": 25.8,
-    "exTop10Pct": -6.3
+    "trades": 84,
+    "noMoney": 32,
+    "usedPct": 26.2,
+    "exTop10Pct": -4.9
    }
   },
   "s5gap|none|size|30万x2": {
@@ -9731,8 +9731,8 @@
     "returnPct": 14.3,
     "maxDDPct": 22.5,
     "trades": 110,
-    "noMoney": 245,
-    "usedPct": 22.6,
+    "noMoney": 246,
+    "usedPct": 22.5,
     "exTop10Pct": -36.3
    },
    "last1y": {
@@ -9757,7 +9757,7 @@
     "returnPct": 14.4,
     "maxDDPct": 10.5,
     "trades": 101,
-    "noMoney": 673,
+    "noMoney": 674,
     "usedPct": 9.8,
     "exTop10Pct": -11.3
    },
@@ -9780,20 +9780,20 @@
     "exTop10Pct": 33
    },
    "test": {
-    "returnPct": 66.3,
+    "returnPct": 73.4,
     "maxDDPct": 17,
-    "trades": 160,
+    "trades": 161,
     "noMoney": 10,
     "usedPct": 43.4,
-    "exTop10Pct": -26.8
+    "exTop10Pct": -21.2
    },
    "last1y": {
-    "returnPct": 4.3,
-    "maxDDPct": 18.3,
+    "returnPct": 8.7,
+    "maxDDPct": 18.2,
     "trades": 79,
     "noMoney": 14,
-    "usedPct": 39.8,
-    "exTop10Pct": -39.5
+    "usedPct": 39.5,
+    "exTop10Pct": -36.3
    }
   },
   "s5gap|none|size|100万x3": {
@@ -9806,20 +9806,20 @@
     "exTop10Pct": 99.1
    },
    "test": {
-    "returnPct": 19.1,
+    "returnPct": 22.7,
     "maxDDPct": 15.2,
-    "trades": 212,
+    "trades": 213,
     "noMoney": 88,
     "usedPct": 26.2,
-    "exTop10Pct": -33
+    "exTop10Pct": -29.4
    },
    "last1y": {
-    "returnPct": 17.9,
+    "returnPct": 21.5,
     "maxDDPct": 11.9,
-    "trades": 107,
-    "noMoney": 55,
-    "usedPct": 23.7,
-    "exTop10Pct": -24.2
+    "trades": 108,
+    "noMoney": 54,
+    "usedPct": 24,
+    "exTop10Pct": -22
    }
   },
   "s5gap|none|yield|30万x2": {
@@ -9835,8 +9835,8 @@
     "returnPct": 0.8,
     "maxDDPct": 19.9,
     "trades": 99,
-    "noMoney": 340,
-    "usedPct": 18.9,
+    "noMoney": 341,
+    "usedPct": 18.8,
     "exTop10Pct": -28.6
    },
    "last1y": {
@@ -9861,7 +9861,7 @@
     "returnPct": 12.1,
     "maxDDPct": 10.3,
     "trades": 100,
-    "noMoney": 709,
+    "noMoney": 710,
     "usedPct": 9.8,
     "exTop10Pct": -11.2
    },
@@ -9884,20 +9884,20 @@
     "exTop10Pct": 112.9
    },
    "test": {
-    "returnPct": 20.7,
+    "returnPct": 26.1,
     "maxDDPct": 11.3,
-    "trades": 157,
+    "trades": 158,
     "noMoney": 17,
-    "usedPct": 40.3,
-    "exTop10Pct": -35.8
+    "usedPct": 40.4,
+    "exTop10Pct": -31.5
    },
    "last1y": {
-    "returnPct": 11.7,
-    "maxDDPct": 11.7,
+    "returnPct": 17.8,
+    "maxDDPct": 11.6,
     "trades": 79,
     "noMoney": 13,
-    "usedPct": 40.7,
-    "exTop10Pct": -30.5
+    "usedPct": 40.6,
+    "exTop10Pct": -27.6
    }
   },
   "s5gap|none|yield|100万x3": {
@@ -9910,20 +9910,20 @@
     "exTop10Pct": 128.6
    },
    "test": {
-    "returnPct": -3.5,
+    "returnPct": -1.7,
     "maxDDPct": 21.2,
-    "trades": 209,
+    "trades": 210,
     "noMoney": 88,
     "usedPct": 25.6,
-    "exTop10Pct": -35.6
+    "exTop10Pct": -33.8
    },
    "last1y": {
-    "returnPct": -8.4,
+    "returnPct": -6.7,
     "maxDDPct": 19.8,
-    "trades": 106,
-    "noMoney": 52,
-    "usedPct": 23.7,
-    "exTop10Pct": -36.4
+    "trades": 107,
+    "noMoney": 51,
+    "usedPct": 23.8,
+    "exTop10Pct": -34.9
    }
   },
   "s5gap|c1|size|30万x2": {
@@ -9939,8 +9939,8 @@
     "returnPct": -3.1,
     "maxDDPct": 23.6,
     "trades": 98,
-    "noMoney": 288,
-    "usedPct": 19.2,
+    "noMoney": 289,
+    "usedPct": 19.1,
     "exTop10Pct": -34.2
    },
    "last1y": {
@@ -9965,7 +9965,7 @@
     "returnPct": 10.4,
     "maxDDPct": 9.9,
     "trades": 97,
-    "noMoney": 607,
+    "noMoney": 608,
     "usedPct": 9.9,
     "exTop10Pct": -14.7
    },
@@ -9988,20 +9988,20 @@
     "exTop10Pct": 6.9
    },
    "test": {
-    "returnPct": 43.1,
+    "returnPct": 48.5,
     "maxDDPct": 21.7,
-    "trades": 156,
+    "trades": 157,
     "noMoney": 13,
     "usedPct": 40.8,
-    "exTop10Pct": -36.2
+    "exTop10Pct": -31.6
    },
    "last1y": {
-    "returnPct": 5.7,
-    "maxDDPct": 17.9,
+    "returnPct": 10,
+    "maxDDPct": 17.8,
     "trades": 78,
     "noMoney": 11,
-    "usedPct": 39.8,
-    "exTop10Pct": -37.3
+    "usedPct": 39.6,
+    "exTop10Pct": -34.4
    }
   },
   "s5gap|c1|size|100万x3": {
@@ -10014,20 +10014,20 @@
     "exTop10Pct": 65.5
    },
    "test": {
-    "returnPct": 23.6,
+    "returnPct": 27.2,
     "maxDDPct": 15.9,
-    "trades": 204,
+    "trades": 205,
     "noMoney": 68,
-    "usedPct": 26.4,
-    "exTop10Pct": -25.3
+    "usedPct": 26.5,
+    "exTop10Pct": -22.2
    },
    "last1y": {
-    "returnPct": 7.8,
+    "returnPct": 9.6,
     "maxDDPct": 13.2,
-    "trades": 106,
-    "noMoney": 48,
-    "usedPct": 24.3,
-    "exTop10Pct": -27.4
+    "trades": 107,
+    "noMoney": 47,
+    "usedPct": 24.5,
+    "exTop10Pct": -25.6
    }
   },
   "s5gap|c1|yield|30万x2": {
@@ -10043,8 +10043,8 @@
     "returnPct": 1,
     "maxDDPct": 19.9,
     "trades": 96,
-    "noMoney": 325,
-    "usedPct": 19,
+    "noMoney": 326,
+    "usedPct": 18.9,
     "exTop10Pct": -28.2
    },
    "last1y": {
@@ -10069,8 +10069,8 @@
     "returnPct": 6.2,
     "maxDDPct": 8.8,
     "trades": 94,
-    "noMoney": 642,
-    "usedPct": 9.8,
+    "noMoney": 643,
+    "usedPct": 9.7,
     "exTop10Pct": -15.9
    },
    "last1y": {
@@ -10092,20 +10092,20 @@
     "exTop10Pct": 31.9
    },
    "test": {
-    "returnPct": 37.1,
+    "returnPct": 42.4,
     "maxDDPct": 11.3,
-    "trades": 156,
+    "trades": 157,
     "noMoney": 10,
     "usedPct": 39.9,
-    "exTop10Pct": -20.1
+    "exTop10Pct": -15.8
    },
    "last1y": {
-    "returnPct": 23.6,
-    "maxDDPct": 9.7,
+    "returnPct": 28.8,
+    "maxDDPct": 9.4,
     "trades": 78,
     "noMoney": 8,
-    "usedPct": 41.2,
-    "exTop10Pct": -21.1
+    "usedPct": 41.5,
+    "exTop10Pct": -18.9
    }
   },
   "s5gap|c1|yield|100万x3": {
@@ -10118,20 +10118,20 @@
     "exTop10Pct": 103
    },
    "test": {
-    "returnPct": 0.5,
+    "returnPct": 2.2,
     "maxDDPct": 21.6,
-    "trades": 203,
+    "trades": 204,
     "noMoney": 74,
     "usedPct": 26.2,
-    "exTop10Pct": -32.4
+    "exTop10Pct": -30.6
    },
    "last1y": {
-    "returnPct": -0.6,
+    "returnPct": 1.2,
     "maxDDPct": 19.8,
-    "trades": 106,
-    "noMoney": 40,
-    "usedPct": 24.9,
-    "exTop10Pct": -29.2
+    "trades": 107,
+    "noMoney": 39,
+    "usedPct": 25,
+    "exTop10Pct": -27.8
    }
   },
   "s5gap|c2|size|30万x2": {
@@ -10147,8 +10147,8 @@
     "returnPct": -0.5,
     "maxDDPct": 16.3,
     "trades": 83,
-    "noMoney": 296,
-    "usedPct": 16.8,
+    "noMoney": 297,
+    "usedPct": 16.7,
     "exTop10Pct": -27.5
    },
    "last1y": {
@@ -10173,7 +10173,7 @@
     "returnPct": 30,
     "maxDDPct": 5.1,
     "trades": 84,
-    "noMoney": 522,
+    "noMoney": 523,
     "usedPct": 9.4,
     "exTop10Pct": 5.7
    },
@@ -10196,20 +10196,20 @@
     "exTop10Pct": 118.2
    },
    "test": {
-    "returnPct": 2.7,
+    "returnPct": 6.2,
     "maxDDPct": 19.7,
-    "trades": 143,
+    "trades": 144,
     "noMoney": 15,
     "usedPct": 37.3,
-    "exTop10Pct": -44.1
+    "exTop10Pct": -41.2
    },
    "last1y": {
-    "returnPct": 1.3,
-    "maxDDPct": 19.8,
+    "returnPct": 6,
+    "maxDDPct": 19.1,
     "trades": 69,
     "noMoney": 13,
-    "usedPct": 36.8,
-    "exTop10Pct": -35.1
+    "usedPct": 36.7,
+    "exTop10Pct": -32
    }
   },
   "s5gap|c2|size|100万x3": {
@@ -10222,20 +10222,20 @@
     "exTop10Pct": 94.3
    },
    "test": {
-    "returnPct": 56.4,
+    "returnPct": 60,
     "maxDDPct": 10.8,
-    "trades": 187,
+    "trades": 188,
     "noMoney": 48,
     "usedPct": 27.7,
-    "exTop10Pct": 7
+    "exTop10Pct": 10.1
    },
    "last1y": {
-    "returnPct": 26.1,
+    "returnPct": 29.6,
     "maxDDPct": 9.9,
-    "trades": 88,
-    "noMoney": 39,
-    "usedPct": 23.6,
-    "exTop10Pct": -8.3
+    "trades": 89,
+    "noMoney": 38,
+    "usedPct": 23.9,
+    "exTop10Pct": -6.2
    }
   },
   "s5gap|c2|yield|30万x2": {
@@ -10251,8 +10251,8 @@
     "returnPct": 19.8,
     "maxDDPct": 16.8,
     "trades": 86,
-    "noMoney": 302,
-    "usedPct": 18,
+    "noMoney": 303,
+    "usedPct": 17.9,
     "exTop10Pct": -13.8
    },
    "last1y": {
@@ -10277,7 +10277,7 @@
     "returnPct": 31.4,
     "maxDDPct": 5.3,
     "trades": 87,
-    "noMoney": 529,
+    "noMoney": 530,
     "usedPct": 9.7,
     "exTop10Pct": 8.7
    },
@@ -10300,20 +10300,20 @@
     "exTop10Pct": 102.7
    },
    "test": {
-    "returnPct": 39.8,
+    "returnPct": 45.2,
     "maxDDPct": 11.1,
-    "trades": 146,
+    "trades": 147,
     "noMoney": 9,
     "usedPct": 39.2,
-    "exTop10Pct": -23.3
+    "exTop10Pct": -19
    },
    "last1y": {
-    "returnPct": 10.8,
-    "maxDDPct": 10.4,
+    "returnPct": 17.6,
+    "maxDDPct": 10.3,
     "trades": 69,
     "noMoney": 9,
-    "usedPct": 35.9,
-    "exTop10Pct": -25.8
+    "usedPct": 36.4,
+    "exTop10Pct": -22.3
    }
   },
   "s5gap|c2|yield|100万x3": {
@@ -10326,20 +10326,20 @@
     "exTop10Pct": 84.1
    },
    "test": {
-    "returnPct": 62.1,
+    "returnPct": 65.7,
     "maxDDPct": 9.4,
-    "trades": 187,
+    "trades": 188,
     "noMoney": 49,
     "usedPct": 27.7,
-    "exTop10Pct": 12.1
+    "exTop10Pct": 15.1
    },
    "last1y": {
-    "returnPct": 21.7,
+    "returnPct": 25.3,
     "maxDDPct": 9.8,
-    "trades": 88,
-    "noMoney": 32,
-    "usedPct": 23.7,
-    "exTop10Pct": -11
+    "trades": 89,
+    "noMoney": 31,
+    "usedPct": 24,
+    "exTop10Pct": -8.9
    }
   },
   "s5gap|c3|size|30万x2": {
@@ -10355,8 +10355,8 @@
     "returnPct": 14.3,
     "maxDDPct": 22.5,
     "trades": 110,
-    "noMoney": 245,
-    "usedPct": 22.6,
+    "noMoney": 246,
+    "usedPct": 22.5,
     "exTop10Pct": -36.3
    },
    "last1y": {
@@ -10381,7 +10381,7 @@
     "returnPct": 14.4,
     "maxDDPct": 10.5,
     "trades": 101,
-    "noMoney": 673,
+    "noMoney": 674,
     "usedPct": 9.8,
     "exTop10Pct": -11.3
    },
@@ -10404,20 +10404,20 @@
     "exTop10Pct": 33
    },
    "test": {
-    "returnPct": 66.3,
+    "returnPct": 73.4,
     "maxDDPct": 17,
-    "trades": 160,
+    "trades": 161,
     "noMoney": 10,
     "usedPct": 43.4,
-    "exTop10Pct": -26.8
+    "exTop10Pct": -21.2
    },
    "last1y": {
-    "returnPct": 4.3,
-    "maxDDPct": 18.3,
+    "returnPct": 8.7,
+    "maxDDPct": 18.2,
     "trades": 79,
     "noMoney": 14,
-    "usedPct": 39.8,
-    "exTop10Pct": -39.5
+    "usedPct": 39.5,
+    "exTop10Pct": -36.3
    }
   },
   "s5gap|c3|size|100万x3": {
@@ -10430,20 +10430,20 @@
     "exTop10Pct": 99.1
    },
    "test": {
-    "returnPct": 19.1,
+    "returnPct": 22.7,
     "maxDDPct": 15.2,
-    "trades": 212,
+    "trades": 213,
     "noMoney": 88,
     "usedPct": 26.2,
-    "exTop10Pct": -33
+    "exTop10Pct": -29.4
    },
    "last1y": {
-    "returnPct": 17.9,
+    "returnPct": 21.5,
     "maxDDPct": 11.9,
-    "trades": 107,
-    "noMoney": 55,
-    "usedPct": 23.7,
-    "exTop10Pct": -24.2
+    "trades": 108,
+    "noMoney": 54,
+    "usedPct": 24,
+    "exTop10Pct": -22
    }
   },
   "s5gap|c3|yield|30万x2": {
@@ -10459,8 +10459,8 @@
     "returnPct": 0.8,
     "maxDDPct": 19.9,
     "trades": 99,
-    "noMoney": 340,
-    "usedPct": 18.9,
+    "noMoney": 341,
+    "usedPct": 18.8,
     "exTop10Pct": -28.6
    },
    "last1y": {
@@ -10485,7 +10485,7 @@
     "returnPct": 12.1,
     "maxDDPct": 10.3,
     "trades": 100,
-    "noMoney": 709,
+    "noMoney": 710,
     "usedPct": 9.8,
     "exTop10Pct": -11.2
    },
@@ -10508,20 +10508,20 @@
     "exTop10Pct": 112.9
    },
    "test": {
-    "returnPct": 20.7,
+    "returnPct": 26.1,
     "maxDDPct": 11.3,
-    "trades": 157,
+    "trades": 158,
     "noMoney": 17,
-    "usedPct": 40.3,
-    "exTop10Pct": -35.8
+    "usedPct": 40.4,
+    "exTop10Pct": -31.5
    },
    "last1y": {
-    "returnPct": 11.7,
-    "maxDDPct": 11.7,
+    "returnPct": 17.8,
+    "maxDDPct": 11.6,
     "trades": 79,
     "noMoney": 13,
-    "usedPct": 40.7,
-    "exTop10Pct": -30.5
+    "usedPct": 40.6,
+    "exTop10Pct": -27.6
    }
   },
   "s5gap|c3|yield|100万x3": {
@@ -10534,20 +10534,20 @@
     "exTop10Pct": 128.6
    },
    "test": {
-    "returnPct": -3.5,
+    "returnPct": -1.7,
     "maxDDPct": 21.2,
-    "trades": 209,
+    "trades": 210,
     "noMoney": 88,
     "usedPct": 25.6,
-    "exTop10Pct": -35.6
+    "exTop10Pct": -33.8
    },
    "last1y": {
-    "returnPct": -8.4,
+    "returnPct": -6.7,
     "maxDDPct": 19.8,
-    "trades": 106,
-    "noMoney": 52,
-    "usedPct": 23.7,
-    "exTop10Pct": -36.4
+    "trades": 107,
+    "noMoney": 51,
+    "usedPct": 23.8,
+    "exTop10Pct": -34.9
    }
   },
   "s5gap|c13|size|30万x2": {
@@ -10563,8 +10563,8 @@
     "returnPct": -3.1,
     "maxDDPct": 23.6,
     "trades": 98,
-    "noMoney": 288,
-    "usedPct": 19.2,
+    "noMoney": 289,
+    "usedPct": 19.1,
     "exTop10Pct": -34.2
    },
    "last1y": {
@@ -10589,7 +10589,7 @@
     "returnPct": 10.4,
     "maxDDPct": 9.9,
     "trades": 97,
-    "noMoney": 607,
+    "noMoney": 608,
     "usedPct": 9.9,
     "exTop10Pct": -14.7
    },
@@ -10612,20 +10612,20 @@
     "exTop10Pct": 6.9
    },
    "test": {
-    "returnPct": 43.1,
+    "returnPct": 48.5,
     "maxDDPct": 21.7,
-    "trades": 156,
+    "trades": 157,
     "noMoney": 13,
     "usedPct": 40.8,
-    "exTop10Pct": -36.2
+    "exTop10Pct": -31.6
    },
    "last1y": {
-    "returnPct": 5.7,
-    "maxDDPct": 17.9,
+    "returnPct": 10,
+    "maxDDPct": 17.8,
     "trades": 78,
     "noMoney": 11,
-    "usedPct": 39.8,
-    "exTop10Pct": -37.3
+    "usedPct": 39.6,
+    "exTop10Pct": -34.4
    }
   },
   "s5gap|c13|size|100万x3": {
@@ -10638,20 +10638,20 @@
     "exTop10Pct": 65.5
    },
    "test": {
-    "returnPct": 23.6,
+    "returnPct": 27.2,
     "maxDDPct": 15.9,
-    "trades": 204,
+    "trades": 205,
     "noMoney": 68,
-    "usedPct": 26.4,
-    "exTop10Pct": -25.3
+    "usedPct": 26.5,
+    "exTop10Pct": -22.2
    },
    "last1y": {
-    "returnPct": 7.8,
+    "returnPct": 9.6,
     "maxDDPct": 13.2,
-    "trades": 106,
-    "noMoney": 48,
-    "usedPct": 24.3,
-    "exTop10Pct": -27.4
+    "trades": 107,
+    "noMoney": 47,
+    "usedPct": 24.5,
+    "exTop10Pct": -25.6
    }
   },
   "s5gap|c13|yield|30万x2": {
@@ -10667,8 +10667,8 @@
     "returnPct": 1,
     "maxDDPct": 19.9,
     "trades": 96,
-    "noMoney": 325,
-    "usedPct": 19,
+    "noMoney": 326,
+    "usedPct": 18.9,
     "exTop10Pct": -28.2
    },
    "last1y": {
@@ -10693,8 +10693,8 @@
     "returnPct": 6.2,
     "maxDDPct": 8.8,
     "trades": 94,
-    "noMoney": 642,
-    "usedPct": 9.8,
+    "noMoney": 643,
+    "usedPct": 9.7,
     "exTop10Pct": -15.9
    },
    "last1y": {
@@ -10716,20 +10716,20 @@
     "exTop10Pct": 31.9
    },
    "test": {
-    "returnPct": 37.1,
+    "returnPct": 42.4,
     "maxDDPct": 11.3,
-    "trades": 156,
+    "trades": 157,
     "noMoney": 10,
     "usedPct": 39.9,
-    "exTop10Pct": -20.1
+    "exTop10Pct": -15.8
    },
    "last1y": {
-    "returnPct": 23.6,
-    "maxDDPct": 9.7,
+    "returnPct": 28.8,
+    "maxDDPct": 9.4,
     "trades": 78,
     "noMoney": 8,
-    "usedPct": 41.2,
-    "exTop10Pct": -21.1
+    "usedPct": 41.5,
+    "exTop10Pct": -18.9
    }
   },
   "s5gap|c13|yield|100万x3": {
@@ -10742,20 +10742,20 @@
     "exTop10Pct": 103
    },
    "test": {
-    "returnPct": 0.5,
+    "returnPct": 2.2,
     "maxDDPct": 21.6,
-    "trades": 203,
+    "trades": 204,
     "noMoney": 74,
     "usedPct": 26.2,
-    "exTop10Pct": -32.4
+    "exTop10Pct": -30.6
    },
    "last1y": {
-    "returnPct": -0.6,
+    "returnPct": 1.2,
     "maxDDPct": 19.8,
-    "trades": 106,
-    "noMoney": 40,
-    "usedPct": 24.9,
-    "exTop10Pct": -29.2
+    "trades": 107,
+    "noMoney": 39,
+    "usedPct": 25,
+    "exTop10Pct": -27.8
    }
   },
   "s5gap|c134|size|30万x2": {
@@ -10771,8 +10771,8 @@
     "returnPct": -8.3,
     "maxDDPct": 18.9,
     "trades": 74,
-    "noMoney": 277,
-    "usedPct": 16.1,
+    "noMoney": 278,
+    "usedPct": 16,
     "exTop10Pct": -32.2
    },
    "last1y": {
@@ -10797,7 +10797,7 @@
     "returnPct": 4.6,
     "maxDDPct": 10.5,
     "trades": 72,
-    "noMoney": 539,
+    "noMoney": 540,
     "usedPct": 9.2,
     "exTop10Pct": -16.2
    },
@@ -10820,20 +10820,20 @@
     "exTop10Pct": 15.2
    },
    "test": {
-    "returnPct": -2.3,
+    "returnPct": 1.2,
     "maxDDPct": 29.7,
-    "trades": 131,
+    "trades": 132,
     "noMoney": 17,
     "usedPct": 41.8,
-    "exTop10Pct": -48.8
+    "exTop10Pct": -45.9
    },
    "last1y": {
-    "returnPct": -5.4,
-    "maxDDPct": 16.9,
+    "returnPct": -1.2,
+    "maxDDPct": 17,
     "trades": 68,
     "noMoney": 12,
-    "usedPct": 41.8,
-    "exTop10Pct": -36.4
+    "usedPct": 42.2,
+    "exTop10Pct": -34.2
    }
   },
   "s5gap|c134|size|100万x3": {
@@ -10846,20 +10846,20 @@
     "exTop10Pct": 68.6
    },
    "test": {
-    "returnPct": 11.7,
+    "returnPct": 15.3,
     "maxDDPct": 12.8,
-    "trades": 173,
+    "trades": 174,
     "noMoney": 63,
     "usedPct": 27.1,
-    "exTop10Pct": -18.2
+    "exTop10Pct": -15.9
    },
    "last1y": {
-    "returnPct": -2.2,
+    "returnPct": -0.4,
     "maxDDPct": 12.7,
-    "trades": 92,
-    "noMoney": 45,
-    "usedPct": 25.8,
-    "exTop10Pct": -23.7
+    "trades": 93,
+    "noMoney": 44,
+    "usedPct": 26,
+    "exTop10Pct": -22.3
    }
   },
   "s5gap|c134|yield|30万x2": {
@@ -10875,8 +10875,8 @@
     "returnPct": 9.5,
     "maxDDPct": 12.1,
     "trades": 77,
-    "noMoney": 268,
-    "usedPct": 17.3,
+    "noMoney": 269,
+    "usedPct": 17.2,
     "exTop10Pct": -20.5
    },
    "last1y": {
@@ -10901,7 +10901,7 @@
     "returnPct": 5.2,
     "maxDDPct": 9.1,
     "trades": 72,
-    "noMoney": 545,
+    "noMoney": 546,
     "usedPct": 9.1,
     "exTop10Pct": -15.8
    },
@@ -10924,20 +10924,20 @@
     "exTop10Pct": 53.6
    },
    "test": {
-    "returnPct": 22.5,
+    "returnPct": 27.8,
     "maxDDPct": 22.4,
-    "trades": 131,
+    "trades": 132,
     "noMoney": 12,
     "usedPct": 41,
-    "exTop10Pct": -21.7
+    "exTop10Pct": -19.1
    },
    "last1y": {
-    "returnPct": 13.3,
-    "maxDDPct": 15.6,
+    "returnPct": 19.5,
+    "maxDDPct": 15.5,
     "trades": 68,
     "noMoney": 8,
-    "usedPct": 42.3,
-    "exTop10Pct": -18.2
+    "usedPct": 42.2,
+    "exTop10Pct": -15.5
    }
   },
   "s5gap|c134|yield|100万x3": {
@@ -10950,20 +10950,20 @@
     "exTop10Pct": 87.7
    },
    "test": {
-    "returnPct": 5.1,
+    "returnPct": 6.9,
     "maxDDPct": 18.8,
-    "trades": 173,
+    "trades": 174,
     "noMoney": 61,
     "usedPct": 26.9,
-    "exTop10Pct": -24.9
+    "exTop10Pct": -23.2
    },
    "last1y": {
-    "returnPct": -2.3,
+    "returnPct": -0.5,
     "maxDDPct": 12.5,
-    "trades": 92,
-    "noMoney": 39,
-    "usedPct": 26,
-    "exTop10Pct": -23.4
+    "trades": 93,
+    "noMoney": 38,
+    "usedPct": 26.2,
+    "exTop10Pct": -22
    }
   },
   "s5gap|c1234|size|30万x2": {
@@ -10979,8 +10979,8 @@
     "returnPct": 19.1,
     "maxDDPct": 11.8,
     "trades": 71,
-    "noMoney": 226,
-    "usedPct": 17.9,
+    "noMoney": 227,
+    "usedPct": 17.8,
     "exTop10Pct": -10.4
    },
    "last1y": {
@@ -11005,8 +11005,8 @@
     "returnPct": 17.2,
     "maxDDPct": 5.6,
     "trades": 65,
-    "noMoney": 407,
-    "usedPct": 9.2,
+    "noMoney": 408,
+    "usedPct": 9.1,
     "exTop10Pct": -5.2
    },
    "last1y": {
@@ -11028,20 +11028,20 @@
     "exTop10Pct": 34.2
    },
    "test": {
-    "returnPct": 16.8,
+    "returnPct": 22.1,
     "maxDDPct": 17.8,
-    "trades": 123,
+    "trades": 124,
     "noMoney": 8,
     "usedPct": 41.8,
-    "exTop10Pct": -25
+    "exTop10Pct": -22.2
    },
    "last1y": {
-    "returnPct": -11.7,
-    "maxDDPct": 17.7,
+    "returnPct": -7.3,
+    "maxDDPct": 17.5,
     "trades": 63,
     "noMoney": 8,
-    "usedPct": 38.6,
-    "exTop10Pct": -29.6
+    "usedPct": 38.4,
+    "exTop10Pct": -27.7
    }
   },
   "s5gap|c1234|size|100万x3": {
@@ -11054,20 +11054,20 @@
     "exTop10Pct": 71.5
    },
    "test": {
-    "returnPct": 23.2,
+    "returnPct": 26.8,
     "maxDDPct": 10,
-    "trades": 161,
+    "trades": 162,
     "noMoney": 35,
     "usedPct": 28.5,
-    "exTop10Pct": -5.2
+    "exTop10Pct": -2.9
    },
    "last1y": {
-    "returnPct": 6.9,
+    "returnPct": 8.7,
     "maxDDPct": 6.1,
-    "trades": 80,
-    "noMoney": 30,
-    "usedPct": 24,
-    "exTop10Pct": -10.3
+    "trades": 81,
+    "noMoney": 29,
+    "usedPct": 24.2,
+    "exTop10Pct": -8.9
    }
   },
   "s5gap|c1234|yield|30万x2": {
@@ -11083,8 +11083,8 @@
     "returnPct": 17.4,
     "maxDDPct": 12.1,
     "trades": 77,
-    "noMoney": 212,
-    "usedPct": 20.1,
+    "noMoney": 213,
+    "usedPct": 20,
     "exTop10Pct": -19
    },
    "last1y": {
@@ -11109,7 +11109,7 @@
     "returnPct": 21.2,
     "maxDDPct": 5.6,
     "trades": 66,
-    "noMoney": 397,
+    "noMoney": 398,
     "usedPct": 9.2,
     "exTop10Pct": -1.6
    },
@@ -11132,20 +11132,20 @@
     "exTop10Pct": 49.5
    },
    "test": {
-    "returnPct": 42.8,
+    "returnPct": 48.1,
     "maxDDPct": 9.8,
-    "trades": 123,
+    "trades": 124,
     "noMoney": 5,
     "usedPct": 41,
-    "exTop10Pct": -5.4
+    "exTop10Pct": -2
    },
    "last1y": {
-    "returnPct": 12.8,
+    "returnPct": 18.7,
     "maxDDPct": 9.9,
     "trades": 63,
     "noMoney": 6,
-    "usedPct": 38.8,
-    "exTop10Pct": -12.1
+    "usedPct": 39.1,
+    "exTop10Pct": -9.7
    }
   },
   "s5gap|c1234|yield|100万x3": {
@@ -11158,20 +11158,20 @@
     "exTop10Pct": 85.1
    },
    "test": {
-    "returnPct": 31.6,
+    "returnPct": 35.1,
     "maxDDPct": 7.1,
-    "trades": 161,
+    "trades": 162,
     "noMoney": 39,
     "usedPct": 28,
-    "exTop10Pct": 2.9
+    "exTop10Pct": 5.4
    },
    "last1y": {
-    "returnPct": 8.2,
+    "returnPct": 10,
     "maxDDPct": 6.4,
-    "trades": 81,
-    "noMoney": 25,
-    "usedPct": 25.2,
-    "exTop10Pct": -8.9
+    "trades": 82,
+    "noMoney": 24,
+    "usedPct": 25.4,
+    "exTop10Pct": -7.6
    }
   }
  }
