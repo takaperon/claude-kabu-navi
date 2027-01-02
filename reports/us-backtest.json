@@ -12,7 +12,7 @@
     "trades": 312,
     "ok": true,
     "score": 27.9,
-    "chosenAt": "2027-01-01T22:49:20.354Z",
+    "chosenAt": "2027-01-02T02:42:53.576Z",
     "rule": "前半・後半ともS&P500超え・最大の減り30%以内の中で、年率の低い方の半分が一番大きいもの"
   },
   "candidates": [
@@ -73,11 +73,11 @@
       "hold": 40,
       "idle": "spy",
       "trainPct": 100.8,
-      "testPct": 92.3,
+      "testPct": 90.7,
       "trainCagr": 22.3,
-      "testCagr": 31.4,
+      "testCagr": 31,
       "maxDD": 28.7,
-      "trades": 260,
+      "trades": 261,
       "ok": true,
       "score": 22.3
     },
@@ -190,11 +190,11 @@
       "hold": 40,
       "idle": "cash",
       "trainPct": 74.7,
-      "testPct": 70.9,
+      "testPct": 69.4,
       "trainCagr": 17.5,
-      "testCagr": 25.1,
+      "testCagr": 24.6,
       "maxDD": 22.7,
-      "trades": 260,
+      "trades": 261,
       "ok": true,
       "score": 17.5
     },
@@ -203,11 +203,11 @@
       "hold": 40,
       "idle": "trend",
       "trainPct": 71.2,
-      "testPct": 85,
+      "testPct": 84,
       "trainCagr": 16.8,
-      "testCagr": 29.3,
+      "testCagr": 29,
       "maxDD": 25.4,
-      "trades": 260,
+      "trades": 261,
       "ok": true,
       "score": 16.8
     }
@@ -372,8 +372,8 @@
         "profitFactor": 0.76
       },
       "test": {
-        "n": 5982,
-        "winRate": 0.4393,
+        "n": 5986,
+        "winRate": 0.439,
         "avgRet": -0.002,
         "profitFactor": 0.73
       },
@@ -383,9 +383,9 @@
         "trades": 8572
       },
       "portfolioTest": {
-        "returnPct": -71.2,
+        "returnPct": -71.3,
         "maxDDPct": 72.2,
-        "trades": 5982
+        "trades": 5986
       }
     },
     "all_overnight": {
@@ -397,8 +397,8 @@
         "profitFactor": 0.65
       },
       "test": {
-        "n": 5970,
-        "winRate": 0.4023,
+        "n": 5974,
+        "winRate": 0.4021,
         "avgRet": -0.0014,
         "profitFactor": 0.7
       },
@@ -408,9 +408,9 @@
         "trades": 8573
       },
       "portfolioTest": {
-        "returnPct": -56.2,
-        "maxDDPct": 56.9,
-        "trades": 5970
+        "returnPct": -56.3,
+        "maxDDPct": 57,
+        "trades": 5974
       }
     }
   },
@@ -2203,7 +2203,7 @@
       }
     ]
   },
-  "generatedAt": "2027-01-01T22:49:20.711Z",
+  "generatedAt": "2027-01-02T02:42:53.846Z",
   "universe": 499,
   "days": 1507,
   "periods": {
@@ -2248,7 +2248,7 @@
       "p90": 50.9
     },
     "test": {
-      "avg": 22.7,
+      "avg": 23.1,
       "p90": 45.4
     }
   },
